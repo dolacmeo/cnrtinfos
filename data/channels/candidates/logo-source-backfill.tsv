@@ -1,0 +1,50 @@
+number	channel	mediaType	level	repo	repo_path	url	ambiguity	has_logo	width	height	kind	size_check
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/CCTV News.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV%20News.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/CCTVNEWS.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTVNEWS.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/CGTN.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CGTN.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/cgtn.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/cgtn.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/CGTN英語.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CGTN%E8%8B%B1%E8%AA%9E.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/CGTN英语.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CGTN%E8%8B%B1%E8%AF%AD.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	ccsh	logo/cgtn英语.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/cgtn%E8%8B%B1%E8%AF%AD.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	china-iptv	logo/CGTN.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/CGTN.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	kakaxi	LOGO/CGTN.png	https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/CGTN.png		yes				未校验
+0000000025	CGTN 英语新闻	tv	central	zhejiang-telecom	Logo/CGTN.png	https://raw.githubusercontent.com/LionixQ/Zhejiang_Telecom_IPTV/main/Logo/CGTN.png		yes				未校验
+1300000005	河北少儿·科教频道	tv	province	ccsh	logo/河北少儿科教.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99.png		yes				未校验
+1300000005	河北少儿·科教频道	tv	province	ccsh	logo/河北少儿科教频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E5%B0%91%E5%84%BF%E7%A7%91%E6%95%99%E9%A2%91%E9%81%93.png		yes				未校验
+1304001001	邯郸新闻综合广播	radio	city	ccsh	logo/邯郸新闻综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%82%AF%E9%83%B8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+1308001001	承德综合广播	radio	city	ccsh	logo/承德电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%89%BF%E5%BE%B7%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	yes				未校验
+1408001001	运城综合广播	radio	city	ccsh	logo/运城.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BF%90%E5%9F%8E.png	ambig	yes				未校验
+1408001001	运城综合广播	radio	city	ccsh	logo/运城电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BF%90%E5%9F%8E%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	yes				未校验
+2100000004	辽宁教育·青少频道	tv	province	ccsh	logo/辽宁教育青少.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E6%95%99%E8%82%B2%E9%9D%92%E5%B0%91.png		yes				未校验
+2100000004	辽宁教育·青少频道	tv	province	ccsh	logo/辽宁教育青少频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E6%95%99%E8%82%B2%E9%9D%92%E5%B0%91%E9%A2%91%E9%81%93.png		yes				未校验
+2200000006	吉林综艺·文化频道	tv	province	ccsh	logo/吉林综艺文化.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%90%89%E6%9E%97%E7%BB%BC%E8%89%BA%E6%96%87%E5%8C%96.png		yes				未校验
+2203001001	四平综合广播	radio	city	ccsh	logo/四平综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B9%B3%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+2302000002	齐齐哈尔经济·法治频道	tv	city	ccsh	logo/齐齐哈尔经济法治.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E7%BB%8F%E6%B5%8E%E6%B3%95%E6%B2%BB.png		yes				未校验
+2306001001	大庆综合广播	radio	city	ccsh	logo/大庆.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A7%E5%BA%86.png	ambig	yes				未校验
+2327001001	大兴安岭综合广播	radio	city	ccsh	logo/大兴安岭.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD.png	ambig	yes				未校验
+3100000001	上海电视频道	tv	province	ccsh	logo/上海电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%8A%E6%B5%B7%E7%94%B5%E8%A7%86%E5%8F%B0.png		yes				未校验
+3400000004	安徽综艺•体育频道	tv	province	ccsh	logo/安徽综艺体育.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png		yes				未校验
+3400000004	安徽综艺•体育频道	tv	province	ccsh	logo/安徽综艺体育频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2%E9%A2%91%E9%81%93.png		yes				未校验
+3400000004	安徽综艺•体育频道	tv	province	china-iptv	logo/安徽综艺体育.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E5%AE%89%E5%BE%BD%E7%BB%BC%E8%89%BA%E4%BD%93%E8%82%B2.png		yes				未校验
+3400000005	安徽农业•科教频道	tv	province	ccsh	logo/安徽农业科教.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png		yes				未校验
+3400000005	安徽农业•科教频道	tv	province	ccsh	logo/安徽农业科教频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99%E9%A2%91%E9%81%93.png		yes				未校验
+3400000005	安徽农业•科教频道	tv	province	china-iptv	logo/安徽农业科教.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E5%AE%89%E5%BE%BD%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png		yes				未校验
+3704001001	枣庄综合广播	radio	city	ccsh	logo/枣庄电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%9E%A3%E5%BA%84%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	yes				未校验
+3705001001	东营综合广播	radio	city	ccsh	logo/东营.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E8%90%A5.png	ambig	yes				未校验
+3705001001	东营综合广播	radio	city	ccsh	logo/东营电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E8%90%A5%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	yes				未校验
+3715001001	聊城综合广播频道	radio	city	ccsh	logo/聊城.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%81%8A%E5%9F%8E.png	ambig	yes				未校验
+4212001001	咸宁综合广播	radio	city	ccsh	logo/咸宁综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%92%B8%E5%AE%81%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+4213001001	随州综合广播	radio	city	ccsh	logo/随州综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9A%8F%E5%B7%9E%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+4409001001	茂名综合广播	radio	city	ccsh	logo/茂名.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%8C%82%E5%90%8D.png	ambig	yes				未校验
+4409001001	茂名综合广播	radio	city	ccsh	logo/茂名综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%8C%82%E5%90%8D%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+4505001001	北海新闻综合广播	radio	city	ccsh	logo/北海新闻综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+5103001001	自贡综合广播	radio	city	ccsh	logo/自贡综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%87%AA%E8%B4%A1%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+5108001001	广元综合广播	radio	city	ccsh	logo/广元综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B9%BF%E5%85%83%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+5110001001	内江综合广播	radio	city	ccsh	logo/内江综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%86%85%E6%B1%9F%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+5114001001	眉山综合广播	radio	city	ccsh	logo/眉山电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%9C%89%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png		yes				未校验
+5114001001	眉山综合广播	radio	city	ccsh	logo/眉山综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%9C%89%E5%B1%B1%E7%BB%BC%E5%90%88.png		yes				未校验
+5200000005	贵州生态·乡村频道	tv	province	china-iptv	logo/贵州生态乡村.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E8%B4%B5%E5%B7%9E%E7%94%9F%E6%80%81%E4%B9%A1%E6%9D%91.png		yes				未校验
+5203001001	遵义综合广播	radio	city	ccsh	logo/遵义电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%81%B5%E4%B9%89%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	yes				未校验
+5203001001	遵义综合广播	radio	city	ccsh	logo/遵义综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%81%B5%E4%B9%89%E7%BB%BC%E5%90%88.png	ambig	yes				未校验
+6102001001	铜川综合广播	radio	city	ccsh	logo/铜川.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%93%9C%E5%B7%9D.png	ambig	yes				未校验
+6102001001	铜川综合广播	radio	city	ccsh	logo/铜川综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%93%9C%E5%B7%9D%E7%BB%BC%E5%90%88.png	ambig	yes				未校验

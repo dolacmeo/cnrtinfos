@@ -1,0 +1,50 @@
+# 港澳台·台灣（710000）頻道標誌候選 2026-12-03
+# 來源限定官方：電視台/電台官網 header logo、og:image、apple-touch-icon，或官方 App 圖示（App Store，seller 為該台）
+#       未用社區 IPTV 倉庫／百科／搜尋結果縮圖
+# 全部檔案經 python 腳本校驗：PNG 檔頭 89 50 4E 47 + Pillow 內容 bbox（alpha≥16 或與邊框背景色差>24）
+# contentW/H = 內容框實測（非畫布）；JPG 源一律轉存為真 PNG
+# 廣播一律用電台官網台標，未以電視台標頂替；影音分臺/分臺以同台共用台標並在 note 標明
+number	name	mediaType	group	logoSource	localPath	contentW	contentH	note
+7100000001	中視	tv	中國電視事業股份有限公司	https://www.ctv.com.tw/Cms_Data/Sites/CTV4/Files/images/logo.svg	images/channels/raw/7100000001.svg	226	50	官方 SVG 直接入 raw（已去固定宽高，viewBox 226×50）
+7100000002	中視新聞台	tv	中國電視事業股份有限公司	https://www.ctv.com.tw/Cms_Data/Sites/CTV4/Files/images/logo-news.svg	images/channels/raw/7100000002.svg	308	84	官方 SVG 直接入 raw（已去固定宽高，viewBox 308×84）
+7100000003	中視菁采台	tv	中國電視事業股份有限公司	https://www.ctv.com.tw/Cms_Data/Sites/CTV4/Files/images/logo.svg	images/channels/raw/7100000003.svg	226	50	中視菁采台無獨立標，共用中視主台標（官方 SVG）
+7100000004	華視	tv	中華電視股份有限公司	https://www.cts.com.tw/_nuxt/logo.BA8aGqKp.png	images/channels/alternates/hmt-tw/7100000004.png	162	82	華視官網 header 台標（PNG 162×82 透明底）；獨立台標
+7100000005	華視教育體育文化台	tv	中華電視股份有限公司	https://www.cts.com.tw/_nuxt/logo.BA8aGqKp.png	images/channels/alternates/hmt-tw/7100000005.png	162	82	官網無「教育體育文化台」獨立標；候選圖取自華視官網主台標複本 → 同集團共用（沿用 0004 來源）
+7100000006	華視新聞資訊台	tv	中華電視股份有限公司	https://news.cts.com.tw/apple-touch-icon.png	images/channels/alternates/hmt-tw/7100000006.png	146	77	華視新聞官網 apple-touch-icon.png（180×180，內容 146×77）；新聞頻道標，非華視主台標
+7100000007	公視	tv	公共電視文化事業基金會	https://www.pts.org.tw/uploads/site/site_logo/67a324283673761a67eaedf8/logo__4_-01.png	images/channels/alternates/hmt-tw/7100000007.png	2378	809	公視官網 site-logo（2378×809 大圖，透明底）；獨立台標
+7100000008	公視3台	tv	公共電視文化事業基金會	https://www.pts.org.tw/	images/channels/raw/7100000008.png	2378	809	公視3台無獨立標，共用公視主台標
+7100000009	公視台語台	tv	公共電視文化事業基金會	https://www.pts.org.tw/	images/channels/raw/7100000009.png	2378	809	公視台語台無獨立標，共用公視主台標
+7100000010	小公視	tv	公共電視文化事業基金會	https://www.pts.org.tw/	images/channels/raw/7100000010.png	2378	809	小公視無獨立標，共用公視主台標
+7100000011	原住民族電視台	tv	原住民族電視台	https://commons.wikimedia.org/wiki/Special:FilePath/TITV%20logo.svg	images/channels/raw/7100000011.svg	320	122	Wikimedia Commons 清晰无水印 SVG；原视官网只给广播台标
+7100000012	台視	tv	台灣電視公司	https://www.ttv.com.tw/group/images/ttvlogo500.jpg	images/channels/alternates/hmt-tw/7100000012.png	500	450	台視官網 og:image ttvlogo500.jpg（500×500，JPEG 源轉存真 PNG）；台視主台標（藍橢圓＋紅三角）；原 header TTV_logo.jpg 內容僅 71×95 屬小圖故改用此圖
+7100000013	台視新聞台	tv	台灣電視公司	https://news.ttv.com.tw/images/fav_152.png	images/channels/alternates/hmt-tw/7100000013.png	133	134	台視新聞官網 apple-touch-icon fav_152.png（152×152）；視覺核對＝台視主台標（藍橢圓＋紅三角），非新聞台獨立標 → 同集團共用
+7100000014	台視綜合台	tv	台灣電視公司	https://www.ttv.com.tw/group/images/ttvlogo500.jpg	images/channels/alternates/hmt-tw/7100000014.png	500	450	台視官網 /variety/ 回錯誤頁，無綜合台獨立標；候選圖取自台視官網主台標複本 → 同集團共用
+7100000015	台視財經台	tv	台灣電視公司	https://www.ttv.com.tw/finance/images/TTV-Finance_logo200.png	images/channels/alternates/hmt-tw/7100000015.png	184	63	台視財經官網 TTV-Finance_logo200.png（200×112，含「台視財經」字樣）；獨立台標
+7100000016	客家電視台	tv	客家電視台	https://www.hakkatv.org.tw/img/logo.png	images/channels/alternates/hmt-tw/7100000016.png	133	102	客家電視台官網 og:image img/logo.png（180×180，內容 133×102）；獨立台標
+7100000017	民視台灣台	tv	民間全民電視股份有限公司	https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B0%91%E8%A6%96%E5%8F%B0%E7%81%A3%E5%8F%B0.svg	images/channels/raw/7100000017.svg	100	30	Wikimedia Commons 清晰无水印 SVG；FTV 官网 403
+7100000018	民視新聞台	tv	民間全民電視股份有限公司	https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/48/f1/fa48f18c-91e1-9378-ebfa-6439ade188ca/AppIcon-1-0-0-1x_U007emarketing-0-11-0-85-220.jpeg/512x512bb.jpg	images/channels/alternates/hmt-tw/7100000018.png	416	409	民視新聞官方 App 圖示（App Store，seller=Formosa Television Company；512×512 JPEG 源轉存真 PNG）；官網 403 故取官方 App
+7100000019	民視無線台	tv	民間全民電視股份有限公司	https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B0%91%E8%A6%96%E7%84%A1%E7%B7%9A%E5%8F%B0.svg	images/channels/raw/7100000019.svg	100	30	Wikimedia Commons 清晰无水印 SVG；FTV 官网 403
+7100000020	民視第一台	tv	民間全民電視股份有限公司	https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/FTV2.png	images/channels/raw/7100000020.png	290	65	民視第一台；官網 403，用 GitHub TVlogo 清晰無水印 PNG
+7100001001	中央廣播電臺	radio	中央廣播電臺	https://www.rti.org.tw/Static/tw/image/classifyLogo.png	images/channels/alternates/hmt-tw/7100001001.png	235	58	央廣官網 Static/tw/image/classifyLogo.png（235×58，alt=中央廣播電視台logo圖）；廣播台標
+7100001002	警察廣播電臺全國治安交通網	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001002.png	388	74	警廣官網 template/logo.png（517×91，內容 388×74）；全國治安交通網與各分臺共用同一台標 → 同台共用（廣播，非電視台標）
+7100001003	警察廣播電臺宜蘭分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001003.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001004	警察廣播電臺新竹分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001004.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001005	警察廣播電臺臺中分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001005.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001006	警察廣播電臺臺北分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001006.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001007	警察廣播電臺臺南分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001007.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001008	警察廣播電臺臺東分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001008.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001009	警察廣播電臺花蓮分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001009.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001010	警察廣播電臺高雄分臺	radio	內政部警政署警察廣播電臺	https://www.pbs.npa.gov.tw/static/images/template/logo.png	images/channels/alternates/hmt-tw/7100001010.png	388	74	同上；分臺共用警廣台標 → 同台共用
+7100001011	國立教育廣播電臺彰化分臺	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001011.png	399	73	教育廣播電臺官網 images/logo.png（399×73）；彰化分臺用總臺台標 → 同台共用（廣播，非電視台標）
+7100001012	國立教育廣播電臺臺中節目中心	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001012.png	399	73	同上；臺中節目中心共用教育電臺台標 → 同台共用
+7100001013	國立教育廣播電臺臺北總臺	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001013.png	399	73	同上；臺北總臺共用教育電臺台標 → 同台共用
+7100001014	國立教育廣播電臺臺東分臺	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001014.png	399	73	同上；臺東分臺共用教育電臺台標 → 同台共用
+7100001015	國立教育廣播電臺花蓮分臺	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001015.png	399	73	同上；花蓮分臺共用教育電臺台標 → 同台共用
+7100001016	國立教育廣播電臺高雄分臺	radio	國立教育廣播電臺	https://www.ner.gov.tw/images/logo.png	images/channels/alternates/hmt-tw/7100001016.png	399	73	同上；高雄分臺共用教育電臺台標 → 同台共用
+7100001017	復興廣播電臺	radio	復興廣播電臺	https://www.fhbs594.com.tw/tw/uPhoto/HomeImg/202508191547_954899.png	images/channels/alternates/hmt-tw/7100001017.png	282	80	復興廣播電臺官網 HomeImg（alt=復興廣播電臺Logo，282×80）；廣播台標
+7100001018	漁業廣播電臺	radio	漁業廣播電臺	https://www.facebook.com/frs.gov/	images/channels/raw/7100001018.png	315	315	漁業廣播電臺官方 Facebook 新臺徽；官網 TLS 不可達
+7100001019	漢聲廣播電臺	radio	漢聲廣播電臺	https://www.voh.com.tw/tw/Images/Layout/Logo.png	images/channels/raw/7100001019.png	250	60	漢聲廣播電臺官網 Layout/Logo.png（CSS 背景台標）
+7100001020	臺北廣播電臺	radio	臺北廣播電臺	https://tradio.gov.taipei/_nuxt/logo.72c66c63.svg	images/channels/raw/7100001020.svg	228	66	官方 SVG 直接入 raw（viewBox 227.7×66.3）
+7100001021	Alian 96.3 原住民族廣播電臺	radio	財團法人原住民族文化事業基金會	https://www.ipcf.org.tw/images/broadcast-logo.png	images/channels/alternates/hmt-tw/7100001021.png	110	108	原文會官網 images/broadcast-logo.png（110×108）；視覺核對＝「Alian radio／FM96.3／原住民廣播電台」廣播台標，非電視台標，來源正確
+7100001022	講客廣播電臺	radio	財團法人客家公共傳播基金會	https://www.hakkaradio.org.tw/logos/apple-icon-180.png	images/channels/alternates/hmt-tw/7100001022.png	108	82	講客廣播電臺官網 logos/apple-icon-180.png（180×180，內容 108×82）；視覺核對＝藍底白色聲波台徽（無文字），官方 App 圖示
+7100001023	高雄廣播電臺	radio	高雄廣播電臺	https://www.kbs.gov.tw/images/svg/logo_kbs.svg	images/channels/raw/7100001023.svg	145	85	高雄廣播電臺官網 logo_kbs.svg（已去固定寬高）

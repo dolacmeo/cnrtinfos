@@ -1,0 +1,476 @@
+{
+  "schema": "cnrtinfos/regulations/v1",
+  "source": "国家广播电视总局",
+  "fetchedAt": "2026-12-02",
+  "count": 17,
+  "updatedAt": "2026-12-03",
+  "scope": "user",
+  "items": [
+    {
+      "id": "国务院令第228号",
+      "category": "法律、行政法规",
+      "group": "law",
+      "title": "广播电视管理条例",
+      "publishedAt": "2022-02-11",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2022/2/11/art_2060_59538.html",
+      "pdf": "pdf/国务院令第228号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第228号.md",
+      "pdfBytes": 171262,
+      "pdfSha256": "7b58e9ee7002531a8f9ce47a89ac837e30f69aee734ae3459da13ef63b1eb6b0",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "user",
+      "scope": [
+        "broadcast",
+        "service"
+      ],
+      "statusBasis": "2020-11-29《国务院关于修改和废止部分行政法规的决定》第三次修订；以总局2022-02-11发布文本为准",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第17号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第17号： 《有线广播电视运营服务管理规定》",
+      "publishedAt": "2026-10-27",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/col/col1588/art/2026/art_6f835a21905c4299b554a90a13235e62.html",
+      "pdf": "pdf/总局令第17号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第17号.md",
+      "pdfBytes": 208832,
+      "pdfSha256": "6725d708c576c25660809be03f0adf0c11cef4f11d8e8ebacbd0a93abc75a9e6",
+      "topics": [
+        "有线"
+      ],
+      "needs": [
+        "1"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "device",
+        "supervision"
+      ],
+      "statusBasis": "总局令第17号，2026-11-27施行；第51条废止2018年《有线广播电视运营服务管理暂行规定》",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第18号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第18号： 《交互式网络电视运营服务管理暂行规定》",
+      "publishedAt": "2026-10-27",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/col/col1588/art/2026/art_86d1405c4d964f07ac1baa7422a34669.html",
+      "pdf": "pdf/总局令第18号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第18号.md",
+      "pdfBytes": 208679,
+      "pdfSha256": "4981377d007228aefb31ebf43dd0d0f1fe9e8d270a59f92a7e28c082d3dfa5de",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "1",
+        "2"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "device",
+        "supervision"
+      ],
+      "statusBasis": "总局令第18号，2026-11-27施行",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "国务院令第129号",
+      "category": "法律、行政法规",
+      "group": "law",
+      "title": "卫星电视广播地面接收设施管理规定",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_2060_43738.html",
+      "pdf": "pdf/国务院令第129号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第129号.md",
+      "pdfBytes": 84779,
+      "pdfSha256": "2b5744c538b79bc6b72fc139f3d67baa3a33780bc02700034c2f0206a7ff094d",
+      "topics": [
+        "卫星"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "device"
+      ],
+      "statusBasis": "2013-07-18《国务院关于废止和修改部分行政法规的决定》修订",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广播电影电视部令第11号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "《卫星电视广播地面接收设施管理规定》实施细则",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43622.html",
+      "pdf": "pdf/广播电影电视部令第11号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广播电影电视部令第11号.md",
+      "pdfBytes": 136672,
+      "pdfSha256": "5dbd0eaba290df41b2fbd4fa6717d5ac70413309083b9170c5b3f4ed5b0ba748",
+      "topics": [
+        "卫星"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "device"
+      ],
+      "statusBasis": "2021-10-09总局令第10号第四批修改",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第60号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "卫星电视广播地面接收设施安装服务暂行办法",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43794.html",
+      "pdf": "pdf/广电总局令第60号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第60号.md",
+      "pdfBytes": 143525,
+      "pdfSha256": "6a2e7cb8f37a8f5ed89eda8350d5807e61f8c82d630c69a14072cb1dee439aa1",
+      "topics": [
+        "卫星"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "device"
+      ],
+      "statusBasis": "2021-10-09总局令第10号第四批修改",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电办发〔2026〕125号",
+      "category": "规范性文件（技术指南）",
+      "group": "guide",
+      "title": "国家广播电视总局办公厅关于印发《IPTV同播频道统一序号技术实施指南（2026版）》的通知",
+      "publishedAt": "2026-05-28",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2026/5/28/art_113_73382.html",
+      "pdf": "pdf/广电办发〔2026〕125号.pdf",
+      "pdfOrigin": "original",
+      "md": "md/广电办发〔2026〕125号.md",
+      "pdfBytes": 16339639,
+      "pdfSha256": "5fd606788f0ae4cc51fcf337d834f613f3cf3cd91caa3a31e97db816682b63b1",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2"
+      ],
+      "audience": "user",
+      "scope": [
+        "device",
+        "service"
+      ],
+      "statusBasis": "广电办发〔2026〕125号，2026-05-28",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第12号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第12号：《广播电视节目传送业务管理办法》",
+      "publishedAt": "2022-09-30",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2022/9/30/art_1588_61988.html",
+      "pdf": "pdf/总局令第12号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第12号.md",
+      "pdfBytes": 140970,
+      "pdfSha256": "57eb026e95d43bf0b9c054ed5ca97ae9475f3dddd148b69c7a33738bb4fca5fc",
+      "topics": [
+        "传输覆盖",
+        "节目管理"
+      ],
+      "needs": [
+        "1",
+        "2"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "broadcast"
+      ],
+      "statusBasis": "总局令第12号，2022-09-26公布施行；废止2004年总局令第33号",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第13号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第13号：《广播电视无线传输覆盖网管理办法》",
+      "publishedAt": "2022-09-30",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2022/9/30/art_1588_61990.html",
+      "pdf": "pdf/总局令第13号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第13号.md",
+      "pdfBytes": 160313,
+      "pdfSha256": "5d3c43e7602f4a6e5ee95110b2f1ecc45f442c540a4f8bab4115d1efc01e6e36",
+      "topics": [
+        "传输覆盖"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "broadcast"
+      ],
+      "statusBasis": "总局令第13号，2022-09-26公布施行；废止2004年总局令第45号",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第62号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "广播电视安全播出管理规定",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43826.html",
+      "pdf": "pdf/广电总局令第62号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第62号.md",
+      "pdfBytes": 188364,
+      "pdfSha256": "40a4dc09a8c5d1dce31235a42574a0bb0f00d069e28ff46e0bfd72bfbcbef9f7",
+      "topics": [
+        "安全播出"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "broadcast",
+        "supervision"
+      ],
+      "statusBasis": "2021-03-23总局令第8号第二批修改",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "国务院令第295号",
+      "category": "法律、行政法规",
+      "group": "law",
+      "title": "广播电视设施保护条例",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_2060_43736.html",
+      "pdf": "pdf/国务院令第295号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第295号.md",
+      "pdfBytes": 141006,
+      "pdfSha256": "37daa4e6a693b4a9d95b7a25c2d6ff96c208d89e8544faa99547782dd5af8d81",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "user",
+      "scope": [
+        "broadcast",
+        "supervision"
+      ],
+      "statusBasis": "国务院令第295号，2000-11-05公布施行；总局现行文本页未见废止",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电发〔2020〕1号",
+      "category": "规范性文件",
+      "group": "normative",
+      "title": "广电总局印发《关于加强广播电视公共服务体系建设的指导意见》的通知",
+      "publishedAt": "2020-01-06",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2020/1/6/art_2062_53546.html",
+      "pdf": "pdf/广电发〔2020〕1号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电发〔2020〕1号.md",
+      "pdfBytes": 196065,
+      "pdfSha256": "57c006d67dcfacc687204906b6559a2a0bc6782b56952aa8785c070d2cbf53ee",
+      "topics": [
+        "公共服务"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "public-service",
+        "broadcast"
+      ],
+      "statusBasis": "广电发〔2020〕1号，2020-01-02",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "国办发〔2016〕20号",
+      "category": "国务院文件",
+      "group": "statecouncil",
+      "title": "国务院办公厅关于加快推进广播电视村村通向户户通升级工作的通知",
+      "publishedAt": "2016-04-27",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2016/4/27/art_3745_43930.html",
+      "pdf": "pdf/国办发〔2016〕20号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国办发〔2016〕20号.md",
+      "pdfBytes": 155025,
+      "pdfSha256": "0bce8f9dc662a9de94ee2fa04eb089455dacc06ecad5d31856141c0a55240f93",
+      "topics": [
+        "公共服务"
+      ],
+      "needs": [
+        "1"
+      ],
+      "audience": "user",
+      "scope": [
+        "public-service",
+        "broadcast"
+      ],
+      "statusBasis": "国办发〔2016〕20号，2016-04-05",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "GY-T-376-2023",
+      "category": "行业技术标准",
+      "group": "standard",
+      "title": "GY/T 376-2023 IPTV音视频技术质量要求和测量方法",
+      "publishedAt": "2023-09-14",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2023/9/14/art_3715_65553.html",
+      "pdf": "pdf/GY-T-376-2023.pdf",
+      "pdfOrigin": "original",
+      "md": "md/GY-T-376-2023.md",
+      "pdfBytes": 455709,
+      "pdfSha256": "b80736bdbfd6baa2e8359ae413dd08f61b6264c750d21830e722f3f30dabec1c",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "device"
+      ],
+      "statusBasis": "GY/T 376-2023，2023-08-18发布实施",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "GY-T-381-2023",
+      "category": "行业技术标准",
+      "group": "standard",
+      "title": "GY/T 381-2023《IPTV业务技术要求》",
+      "publishedAt": "2023-11-27",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2023/11/27/art_3715_66220.html",
+      "pdf": "pdf/GY-T-381-2023.pdf",
+      "pdfOrigin": "original",
+      "md": "md/GY-T-381-2023.md",
+      "pdfBytes": 371626,
+      "pdfSha256": "6e12a10543ff282038083ac1aa3051797b83b92437d0caa221b031da51c2d88f",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "device",
+        "service"
+      ],
+      "statusBasis": "GY/T 381-2023，2023年发布；网页发布2023-11-27；未见废止/替代",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "GY-T-428-2026",
+      "category": "行业技术标准",
+      "group": "standard",
+      "title": "GY/T 428—2026 《一体化电视专网电视业务应用技术要求和测量方法》",
+      "publishedAt": "2026-08-06",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2026/8/6/art_3715_73815.html",
+      "pdf": "pdf/GY-T-428-2026.pdf",
+      "pdfOrigin": "original",
+      "md": "md/GY-T-428-2026.md",
+      "pdfBytes": 424560,
+      "pdfSha256": "b0fa35fb8e128459f36e4ce736e7e51d0f264358f371d10b3e6f6bd30148f6be",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2",
+        "3"
+      ],
+      "audience": "user",
+      "scope": [
+        "device"
+      ],
+      "statusBasis": "GY/T 428-2026，2026-06-15发布实施",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第56号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "互联网视听节目服务管理规定",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43750.html",
+      "pdf": "pdf/广电总局令第56号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第56号.md",
+      "pdfBytes": 177090,
+      "pdfSha256": "6a047149bc44d5a9127634b854ac60fd102cdf76986aef5dd00b86dffd752587",
+      "topics": [
+        "节目管理"
+      ],
+      "needs": [
+        "1",
+        "2"
+      ],
+      "audience": "user",
+      "scope": [
+        "service",
+        "supervision"
+      ],
+      "statusBasis": "2007年总局、信息产业部令第56号；2015-08-28修订；未见废止/替代",
+      "statusCheckedAt": "2026-12-03"
+    }
+  ]
+}

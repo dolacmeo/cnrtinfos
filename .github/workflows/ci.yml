@@ -1,0 +1,40 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -r requirements.txt
+      - name: Scripts import cleanly (deps present)
+        run: python scripts/selfcheck_imports.py
+      - name: Channel ids follow the documented rules
+        run: python scripts/gen_ids.py --audit
+      - name: NRTA snapshot matches archived originals
+        run: python scripts/gen_cnnrta.py --check
+      - name: Broadcaster table matches snapshot
+        run: python scripts/gen_broadcasters.py --check
+      - name: National channel codes match the snapshot
+        run: python scripts/gen_nrta_code.py --check
+      - name: Build artifacts are reproducible
+        run: python scripts/build.py --check
+      - name: Validate artifacts
+        run: python scripts/validate.py
+      - name: Review catalog matches data sources
+        run: python scripts/gen_review.py --check
+      - name: Logo states match the spec
+        run: python scripts/build_logos.py verify
+      - name: Scripts self-test
+        run: |
+          python scripts/build_number.py --demo
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p "test_*.py"

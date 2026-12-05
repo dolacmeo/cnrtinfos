@@ -1,0 +1,24 @@
+# 第二批频率回源证据表
+# 口径：优先层级1/2；无则百科/聚合站/台标图面/台站介绍页照收，sourceTier=3、updatedAt 留空、note 标「未核实」
+# sourceKind: gdj=省广电局 / wzb=省无线电管理机构 / station=台站官网·聚合站 / nrta=总局
+number	name	province	band	value	source	sourceKind	updatedAt	tier	note
+2105001001	本溪综合广播	辽宁	FM	94	http://guangbomi.com/live/ln/benxi-FM94.0.html	station		3	未核实｜guangbomi「本溪电台新闻综合广播频率AM1296 FM94.0」；同页另证本溪经济107.4/生活96.4与本库一致，故「综合」对「新闻综合」
+2105001001	本溪综合广播	辽宁	AM	1296	http://guangbomi.com/live/ln/benxi-FM94.0.html	station		3	未核实｜同上
+2114001003	葫芦岛故事广播	辽宁	FM	103.1	http://guangbomi.com/live/ln/FM103.1.html	station		3	未核实｜guangbomi「葫芦岛广播电视台故事广播频率FM103.1」，台名完全一致
+2110001002	辽阳评书广播	辽宁	FM	106	http://guangbomi.com/live/ln/AM648-FM106.html	station		3	未核实｜guangbomi「辽阳广播电视台评书戏曲广播频率AM648 FM106」；页面标「停播」
+2110001002	辽阳评书广播	辽宁	AM	648	http://guangbomi.com/live/ln/AM648-FM106.html	station		3	未核实｜同上，页面标「停播」
+3400001007	安徽老年广播	安徽	FM	107.4	http://guangbomi.com/live/ah/AM1395-FM1074.html	station		3	未核实｜guangbomi「安徽电台老年广播AM1395 FM107.4」，台名完全一致
+3400001007	安徽老年广播	安徽	AM	1395	http://guangbomi.com/live/ah/AM1395-FM1074.html	station		3	未核实｜同上
+3604001003	九江文化旅游广播	江西	FM	101.7	http://pic.qtfm.cn/2018/1219/20181219142100824.png	station		3	未核实｜台标图面文字「FM 101.7 九江文化旅游广播」（视觉识别，见 candidates/radio-freq-need-logo-source.tsv）
+5300001003	云南国际广播	云南	SW	6035	http://guangbomi.com/live/yn/yn-SW6035.html	station		3	未核实｜guangbomi「云南广播电视台国际广播频率SW6035香格里拉之声」，台名完全一致
+5328001001	西双版纳汉语综合广播	云南	FM	101.4	http://guangbomi.com/live/yn/FM1014.html	station		3	未核实｜guangbomi「西双版纳广播电视台综合广播频率FM101.4」；民族语广播另为FM90.6
+5134001001	凉山综合广播	四川	FM	95.8	http://guangbomi.com/live/sc/FM95.8-FM101.5.html	station		3	未核实｜guangbomi「凉山人民广播电台新闻综合广播FM95.8」，同页列FM95.8/FM101.5
+5134001001	凉山综合广播	四川	FM	101.5	http://guangbomi.com/live/sc/FM95.8-FM101.5.html	station		3	未核实｜同上
+2311001001	黑河综合广播	黑龙江	FM	103.8	http://guangbomi.com/live/hlj/heihe-FM103.8.html	station		3	未核实｜guangbomi「黑河人民广播电台FM103.8频率」，黑河仅此一台
+1300001004	河北三农广播频道	河北	FM	98.1	http://guangbomi.com/live/hebei/FM98.1-AM558.html	station		3	未核实｜guangbomi「河北广播电视台农民广播FM98.1 AM558」；疑为三农广播频道改名
+1300001004	河北三农广播频道	河北	AM	558	http://guangbomi.com/live/hebei/FM98.1-AM558.html	station		3	未核实｜同上
+3300001001	浙江综合广播	浙江	FM	88	http://guangbomi.com/live/zj/AM810news.html	station		3	未核实｜guangbomi「浙江之声FM88频率FM101.6 AM810」
+3300001001	浙江综合广播	浙江	FM	101.6	http://guangbomi.com/live/zj/AM810news.html	station		3	未核实｜同上
+3300001001	浙江综合广播	浙江	AM	810	http://guangbomi.com/live/zj/AM810news.html	station		3	未核实｜同上
+1501001001	呼和浩特综合广播	内蒙古	AM	882	http://guangbomi.com/live/nm/FM92.9-news.html	station		3	未核实｜guangbomi「呼和浩特广播电视台新闻综合广播频率FM92.9 AM882」；FM92.9 已属 1501001003，此处只取 AM882
+1306001002	保定民生广播	河北	FM	104.8	https://m.qtfm.cn/channels/20168	station		3	未核实｜蜻蜓FM「FM104.8 保定民生广播」；guangbomi 同频点标为保定交通广播（疑改名）

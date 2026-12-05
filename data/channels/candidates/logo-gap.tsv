@@ -1,0 +1,108 @@
+number	channel	mediaType	level	repo	repo_path	url	ambiguity	has_logo	width	height	kind	size_check	note
+0000000022	CCTV-中国电影	tv	central	ccsh	logo/cmc.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/cmc.png		NO	8288	4866	png	OK	
+0000000022	CCTV-中国电影	tv	central	ccsh	logo/中国电影.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1.png		NO	300	180	png	OK	
+0000000022	CCTV-中国电影	tv	central	ccsh	logo/中国电影频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1%E9%A2%91%E9%81%93.png		NO	492	535	png	OK	
+0000000022	CCTV-中国电影	tv	central	ccsh	logo/中國電影頻道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%BD%B1%E9%A0%BB%E9%81%93.png		NO	698	698	png	OK	
+0000000022	CCTV-中国电影	tv	central	kakaxi	LOGO/中国电影频道.png	https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1%E9%A2%91%E9%81%93.png		NO	300	180	png	OK	
+0000000919	体育赛事	tv	central	ccsh	logo/体育赛事.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png	ambig	NO	180	180	png	OK	
+0000000919	体育赛事	tv	central	ccsh	logo/体育高清赛事.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%BD%93%E8%82%B2%E9%AB%98%E6%B8%85%E8%B5%9B%E4%BA%8B.png	ambig	NO	200	90	png	OK	
+0000001007	粤港澳大湾区之声	radio	central	ccsh	logo/大湾区之声.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E4%B9%8B%E5%A3%B0.png		NO	512	330	png	OK	广播频道，需确认不是同类电视台标
+1100000009	北京电视台频道	tv	province	ccsh	logo/北京.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E4%BA%AC.png		NO	540	540	png	OK	
+1100000009	北京电视台频道	tv	province	ccsh	logo/北京4K.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E4%BA%AC4K.png		NO	300	180	png	OK	
+1100000009	北京电视台频道	tv	province	ccsh	logo/北京4K超清.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E4%BA%AC4K%E8%B6%85%E6%B8%85.png		NO	300	180	png	OK	
+1100000009	北京电视台频道	tv	province	ccsh	logo/北京8K.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E4%BA%AC8K.png		NO	300	180	png	OK	
+1300001004	河北三农广播频道	radio	province	ccsh	logo/河北三农频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E4%B8%89%E5%86%9C%E9%A2%91%E9%81%93.png	ambig	NO	200	200	png	OK	广播频道，需确认不是同类电视台标
+1308000001	承德综合频道	tv	city	ccsh	logo/承德电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%89%BF%E5%BE%B7%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	102	86	png	OK	
+1407001001	晋中综合广播	radio	city	ccsh	logo/晋中电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E4%B8%AD%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	132	79	png	OK	广播频道，需确认不是同类电视台标
+1407001001	晋中综合广播	radio	city	ccsh	logo/晋中综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%99%8B%E4%B8%AD%E7%BB%BC%E5%90%88.png	ambig	NO	342	151	png	OK	广播频道，需确认不是同类电视台标
+1409001001	忻州综合广播	radio	city	ccsh	logo/忻州综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BF%BB%E5%B7%9E%E7%BB%BC%E5%90%88.png	ambig	NO	200	199	png	OK	广播频道，需确认不是同类电视台标
+1529001001	阿拉善综合广播	radio	city	ccsh	logo/阿拉善.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%98%BF%E6%8B%89%E5%96%84.png	ambig	NO	154	110	png	OK	广播频道，需确认不是同类电视台标
+1529001001	阿拉善综合广播	radio	city	china-iptv	logo/阿拉善.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E9%98%BF%E6%8B%89%E5%96%84.png	ambig	NO	154	110	png	OK	广播频道，需确认不是同类电视台标
+2100001004	辽宁都市广播	radio	province	ccsh	logo/辽宁都市.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E9%83%BD%E5%B8%82.png	ambig	NO	300	180	png	OK	广播频道，需确认不是同类电视台标
+2100001004	辽宁都市广播	radio	province	ccsh	logo/辽宁都市频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E9%83%BD%E5%B8%82%E9%A2%91%E9%81%93.png	ambig	NO	600	250	png	OK	广播频道，需确认不是同类电视台标
+2100001008	辽宁生活广播	radio	province	ccsh	logo/辽宁生活.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png	ambig	NO	300	180	png	OK	广播频道，需确认不是同类电视台标
+2100001008	辽宁生活广播	radio	province	ccsh	logo/辽宁生活频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB%E9%A2%91%E9%81%93.png	ambig	NO	600	250	png	OK	广播频道，需确认不是同类电视台标
+2107000001	锦州新闻综合频道	tv	city	ccsh	logo/锦州.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%94%A6%E5%B7%9E.png		NO	200	200	png	OK	
+2107000001	锦州新闻综合频道	tv	city	ccsh	logo/锦州新闻.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%94%A6%E5%B7%9E%E6%96%B0%E9%97%BB.png	ambig	NO	169	168	png	OK	
+2200000007	吉林长影频道	tv	province	ccsh	logo/长影.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%95%BF%E5%BD%B1.png		NO	290	142	png	OK	
+2200000007	吉林长影频道	tv	province	ccsh	logo/长影频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%95%BF%E5%BD%B1%E9%A2%91%E9%81%93.png		NO	1025	1025	png	OK	
+2202001001	吉林市综合广播	radio	city	ccsh	logo/吉林市综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%90%89%E6%9E%97%E5%B8%82%E7%BB%BC%E5%90%88.png	ambig	NO	1025	1025	png	OK	广播频道，需确认不是同类电视台标
+2300000005	黑龙江新闻·法治频道	tv	province	ccsh	logo/黑龙江新闻法治.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB.png		NO	300	180	png	OK	
+2300000005	黑龙江新闻·法治频道	tv	province	ccsh	logo/黑龙江新闻法治频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB%E9%A2%91%E9%81%93.png		NO	520	300	png	OK	
+2300000006	黑龙江农业·科教频道	tv	province	ccsh	logo/黑龙江农业科教.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png		NO	283	283	png	OK	
+2300000006	黑龙江农业·科教频道	tv	province	ccsh	logo/黑龙江农业科教频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99%E9%A2%91%E9%81%93.png		NO	520	300	png	OK	
+2304001001	鹤岗综合广播	radio	city	ccsh	logo/鹤岗电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%B9%A4%E5%B2%97%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	112	103	png	OK	广播频道，需确认不是同类电视台标
+2305001001	双鸭山综合广播	radio	city	ccsh	logo/双鸭山电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8F%8C%E9%B8%AD%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	104	92	png	OK	广播频道，需确认不是同类电视台标
+2309000001	七台河新闻综合频道	tv	city	ccsh	logo/七台河电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%83%E5%8F%B0%E6%B2%B3%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	296	277	png	OK	
+2309001001	七台河综合广播	radio	city	ccsh	logo/七台河电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%83%E5%8F%B0%E6%B2%B3%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	296	277	png	OK	广播频道，需确认不是同类电视台标
+3100000800	上海东方购物频道	tv	province	ccsh	logo/东方购物.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E6%96%B9%E8%B4%AD%E7%89%A9.png		NO	444	115	png	OK	
+3100000800	上海东方购物频道	tv	province	china-iptv	logo/东方购物.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E4%B8%9C%E6%96%B9%E8%B4%AD%E7%89%A9.png		NO	444	115	png	OK	
+3100000906	多彩文体4K	tv	province	zhejiang-telecom	Logo/多彩文体.png	https://raw.githubusercontent.com/LionixQ/Zhejiang_Telecom_IPTV/main/Logo/%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%93.png		NO	300	106	png	OK	
+3200000800	江苏好享购物频道	tv	province	ccsh	logo/好享购物.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A5%BD%E4%BA%AB%E8%B4%AD%E7%89%A9.png		NO	292	90	png	OK	
+3200000800	江苏好享购物频道	tv	province	china-iptv	logo/好享购物.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E5%A5%BD%E4%BA%AB%E8%B4%AD%E7%89%A9.png		NO	292	90	png	OK	
+3202001005	无锡生活广播	radio	city	ccsh	logo/无锡生活.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A0%E9%94%A1%E7%94%9F%E6%B4%BB.png	ambig	NO	58	65	png	W<100	广播频道，需确认不是同类电视台标
+3202001005	无锡生活广播	radio	city	ccsh	logo/无锡生活频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A0%E9%94%A1%E7%94%9F%E6%B4%BB%E9%A2%91%E9%81%93.png	ambig	NO	384	367	png	OK	广播频道，需确认不是同类电视台标
+3206001001	南通综合广播	radio	city	ccsh	logo/南通电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8D%97%E9%80%9A%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	285	240	png	OK	广播频道，需确认不是同类电视台标
+3207001001	连云港综合广播	radio	city	ccsh	logo/连云港电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BF%9E%E4%BA%91%E6%B8%AF%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	1067	1073	png	OK	广播频道，需确认不是同类电视台标
+3303001001	温州综合广播	radio	city	ccsh	logo/温州.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B8%A9%E5%B7%9E.png	ambig	NO	200	200	png	OK	广播频道，需确认不是同类电视台标
+3304000001	嘉兴新闻综合频道	tv	city	zhejiang-telecom	Logo/嘉兴新闻综合.png	https://raw.githubusercontent.com/LionixQ/Zhejiang_Telecom_IPTV/main/Logo/%E5%98%89%E5%85%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png		NO	300	113	png	OK	
+3305000001	湖州新闻综合频道	tv	city	zhejiang-telecom	Logo/湖州新闻综合.png	https://raw.githubusercontent.com/LionixQ/Zhejiang_Telecom_IPTV/main/Logo/%E6%B9%96%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png		NO	300	115	png	OK	
+3500000004	福建文旅·体育频道	tv	province	china-iptv	logo/福建文旅·体育.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E7%A6%8F%E5%BB%BA%E6%96%87%E6%97%85%C2%B7%E4%BD%93%E8%82%B2.png		NO	300	180	png	OK	
+3504001001	三明综合广播	radio	city	ccsh	logo/三明.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%89%E6%98%8E.png	ambig	NO	142	170	png	OK	广播频道，需确认不是同类电视台标
+3504001001	三明综合广播	radio	city	ccsh	logo/三明电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%89%E6%98%8E%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	147	141	png	OK	广播频道，需确认不是同类电视台标
+3604001001	九江综合广播	radio	city	ccsh	logo/九江.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B9%9D%E6%B1%9F.png	ambig	NO	151	150	png	OK	广播频道，需确认不是同类电视台标
+3605001001	新余综合广播	radio	city	ccsh	logo/新余.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%96%B0%E4%BD%99.png	ambig	NO	143	153	png	OK	广播频道，需确认不是同类电视台标
+3701000001	济南新闻综合频道	tv	city	ccsh	logo/济南新闻.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%8E%E5%8D%97%E6%96%B0%E9%97%BB.png	ambig	NO	270	216	png	OK	
+3701000001	济南新闻综合频道	tv	city	ccsh	logo/济南新闻综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%8E%E5%8D%97%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png	ambig	NO	210	210	png	OK	
+3701000005	济南鲁中频道	tv	city	ccsh	logo/济南鲁中.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%8E%E5%8D%97%E9%B2%81%E4%B8%AD.png		NO	270	216	png	OK	
+3701001007	济南都市广播	radio	city	ccsh	logo/济南都市.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%8E%E5%8D%97%E9%83%BD%E5%B8%82.png	ambig	NO	270	216	png	OK	广播频道，需确认不是同类电视台标
+3704000001	枣庄新闻综合频道	tv	city	ccsh	logo/枣庄电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%9E%A3%E5%BA%84%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	138	139	png	OK	
+3707000004	潍坊科教文化频道	tv	city	ccsh	logo/WFTV4.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/WFTV4.png		NO	639	255	png	OK	
+3707000004	潍坊科教文化频道	tv	city	china-iptv	logo/WFTV4.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/WFTV4.png		NO	639	255	png	OK	
+3709001001	泰安综合广播	radio	city	ccsh	logo/泰安综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B3%B0%E5%AE%89%E7%BB%BC%E5%90%88.png	ambig	NO	1413	822	png	OK	广播频道，需确认不是同类电视台标
+3716000001	滨州电视频道	tv	city	ccsh	logo/滨州.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%BB%A8%E5%B7%9E.png	ambig	NO	180	180	png	OK	
+3716001001	滨州综合广播	radio	city	ccsh	logo/滨州.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%BB%A8%E5%B7%9E.png	ambig	NO	180	180	png	OK	广播频道，需确认不是同类电视台标
+4100001001	河南新闻广播频道	radio	province	ccsh	logo/河南新闻.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png	ambig	NO	300	180	png	OK	广播频道，需确认不是同类电视台标
+4100001001	河南新闻广播频道	radio	province	ccsh	logo/河南新闻频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93.png	ambig	NO	210	210	png	OK	广播频道，需确认不是同类电视台标
+4100001001	河南新闻广播频道	radio	province	china-iptv	logo/河南新闻.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E6%B2%B3%E5%8D%97%E6%96%B0%E9%97%BB.png	ambig	NO	300	180	png	OK	广播频道，需确认不是同类电视台标
+4101001005	郑州文体旅游广播	radio	city	ccsh	logo/郑州文体旅游.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%83%91%E5%B7%9E%E6%96%87%E4%BD%93%E6%97%85%E6%B8%B8.png	ambig	NO	580	475	png	OK	广播频道，需确认不是同类电视台标
+4104000003	平顶山城市频道	tv	city	ccsh	logo/平顶山城市.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B9%B3%E9%A1%B6%E5%B1%B1%E5%9F%8E%E5%B8%82.png		NO	333	280	png	OK	
+4114000003	商丘文体科教频道	tv	city	ccsh	logo/商丘文体科教.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%95%86%E4%B8%98%E6%96%87%E4%BD%93%E7%A7%91%E6%95%99.png		NO	281	280	png	OK	
+4115000003	信阳教育	tv	city	ccsh	logo/信阳教育.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%BF%A1%E9%98%B3%E6%95%99%E8%82%B2.png		NO	365	280	png	OK	
+4201001001	武汉综合广播	radio	city	ccsh	logo/武汉电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%AD%A6%E6%B1%89%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	244	202	png	OK	广播频道，需确认不是同类电视台标
+4202000002	黄石都市频道	tv	city	ccsh	logo/黄石都市.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%84%E7%9F%B3%E9%83%BD%E5%B8%82.png		NO	300	180	png	OK	
+4202001001	黄石综合广播	radio	city	ccsh	logo/黄石电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%84%E7%9F%B3%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	1681	394	png	OK	广播频道，需确认不是同类电视台标
+4206000002	襄阳经济生活频道	tv	city	ccsh	logo/襄阳经济生活.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%A5%84%E9%98%B3%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png		NO	300	180	png	OK	
+4210000002	荆州垄上频道	tv	city	ccsh	logo/荆州垄上.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%8D%86%E5%B7%9E%E5%9E%84%E4%B8%8A.png		NO	300	180	png	OK	
+4212000002	咸宁经济生活频道	tv	city	ccsh	logo/咸宁经济生活.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%92%B8%E5%AE%81%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png		NO	300	180	png	OK	
+4213000002	随州农村频道	tv	city	ccsh	logo/随州农村.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9A%8F%E5%B7%9E%E5%86%9C%E6%9D%91.png		NO	300	180	png	OK	
+4308001001	张家界新闻综合广播	radio	city	ccsh	logo/张家界新闻.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BC%A0%E5%AE%B6%E7%95%8C%E6%96%B0%E9%97%BB.png	ambig	NO	300	180	png	OK	广播频道，需确认不是同类电视台标
+4404001001	珠海综合广播	radio	city	ccsh	logo/珠海.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%8F%A0%E6%B5%B7.png	ambig	NO	398	366	png	OK	广播频道，需确认不是同类电视台标
+4404001001	珠海综合广播	radio	city	ccsh	logo/珠海综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%8F%A0%E6%B5%B7%E7%BB%BC%E5%90%88.png	ambig	NO	398	366	png	OK	广播频道，需确认不是同类电视台标
+4417000001	阳江综合频道	tv	city	ccsh	logo/「广东」阳江综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E3%80%8C%E5%B9%BF%E4%B8%9C%E3%80%8D%E9%98%B3%E6%B1%9F%E7%BB%BC%E5%90%88.png	ambig	NO	300	186	not-png:jpeg	not-png:jpeg	
+4417000001	阳江综合频道	tv	city	ccsh	logo/阳江电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%98%B3%E6%B1%9F%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	300	180	png	OK	
+4452001001	揭阳综合广播	radio	city	ccsh	logo/揭阳综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%8F%AD%E9%98%B3%E7%BB%BC%E5%90%88.png	ambig	NO	1148	1088	png	OK	广播频道，需确认不是同类电视台标
+4501001001	南宁综合广播	radio	city	ccsh	logo/南宁综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8D%97%E5%AE%81%E7%BB%BC%E5%90%88.png	ambig	NO	580	169	png	OK	广播频道，需确认不是同类电视台标
+4510001001	百色综合广播	radio	city	ccsh	logo/百色综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%99%BE%E8%89%B2%E7%BB%BC%E5%90%88.png	ambig	NO	540	540	png	OK	广播频道，需确认不是同类电视台标
+4511001001	贺州综合广播	radio	city	ccsh	logo/贺州综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%B4%BA%E5%B7%9E%E7%BB%BC%E5%90%88.png	ambig	NO	540	540	png	OK	广播频道，需确认不是同类电视台标
+4513001001	来宾综合广播	radio	city	ccsh	logo/来宾综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%9D%A5%E5%AE%BE%E7%BB%BC%E5%90%88.png	ambig	NO	540	540	png	OK	广播频道，需确认不是同类电视台标
+4513001001	来宾综合广播	radio	city	ccsh	logo/来宾综合高清.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%9D%A5%E5%AE%BE%E7%BB%BC%E5%90%88%E9%AB%98%E6%B8%85.png	ambig	NO	540	540	png	OK	广播频道，需确认不是同类电视台标
+4514001001	崇左综合广播	radio	city	ccsh	logo/崇左综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B4%87%E5%B7%A6%E7%BB%BC%E5%90%88.png	ambig	NO	540	540	png	OK	广播频道，需确认不是同类电视台标
+4600000003	海南社会与法频道	tv	province	china-iptv	logo/海南社会与法.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E6%B5%B7%E5%8D%97%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png		NO	300	180	png	OK	
+4601001001	海口综合广播	radio	city	ccsh	logo/海口.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%B7%E5%8F%A3.png	ambig	NO	500	500	png	OK	广播频道，需确认不是同类电视台标
+4601001001	海口综合广播	radio	city	ccsh	logo/海口电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%B7%E5%8F%A3%E7%94%B5%E8%A7%86%E5%8F%B0.png	ambig	NO	512	242	png	OK	广播频道，需确认不是同类电视台标
+5000000004	重庆红叶频道	tv	province	china-iptv	logo/重庆红叶.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E9%87%8D%E5%BA%86%E7%BA%A2%E5%8F%B6.png		NO	640	320	png	OK	
+5100001005	四川新闻广播	radio	province	ccsh	logo/四川新闻.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png	ambig	NO	671	204	png	OK	广播频道，需确认不是同类电视台标
+5100001005	四川新闻广播	radio	province	ccsh	logo/四川新闻频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93.png	ambig	NO	1031	260	png	OK	广播频道，需确认不是同类电视台标
+5100001005	四川新闻广播	radio	province	ccsh	logo/四川新闻高清.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB%E9%AB%98%E6%B8%85.png	ambig	NO	635	214	png	OK	广播频道，需确认不是同类电视台标
+5100001005	四川新闻广播	radio	province	china-iptv	logo/四川新闻.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB.png	ambig	NO	671	204	png	OK	广播频道，需确认不是同类电视台标
+5101001001	成都新闻广播	radio	city	ccsh	logo/成都新闻综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%88%90%E9%83%BD%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png	ambig	NO	322	204	png	OK	广播频道，需确认不是同类电视台标
+5101001001	成都新闻广播	radio	city	ccsh	logo/成都新闻综合频道.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%88%90%E9%83%BD%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png	ambig	NO	210	210	png	OK	广播频道，需确认不是同类电视台标
+5101001001	成都新闻广播	radio	city	china-iptv	logo/成都新闻综合.png	https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E6%88%90%E9%83%BD%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png	ambig	NO	322	204	png	OK	广播频道，需确认不是同类电视台标
+5105000002	泸州科教生活频道	tv	city	ccsh	logo/泸州科教生活.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B3%B8%E5%B7%9E%E7%A7%91%E6%95%99%E7%94%9F%E6%B4%BB.png		NO	242	150	png	OK	
+5107001001	绵阳综合广播	radio	city	ccsh	logo/绵阳综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%BB%B5%E9%98%B3%E7%BB%BC%E5%90%88.png	ambig	NO	169	65	png	OK	广播频道，需确认不是同类电视台标
+5227001001	黔南综合广播	radio	city	ccsh	logo/黔南.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%94%E5%8D%97.png	ambig	NO	318	256	png	OK	广播频道，需确认不是同类电视台标
+5331001001	德宏综合广播	radio	city	ccsh	logo/德宏综合.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BE%B7%E5%AE%8F%E7%BB%BC%E5%90%88.png	ambig	NO	136	55	png	OK	广播频道，需确认不是同类电视台标
+5334001002	迪庆藏语广播	radio	city	ccsh	logo/迪庆藏语.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BF%AA%E5%BA%86%E8%97%8F%E8%AF%AD.png	ambig	NO	139	42	png	OK	广播频道，需确认不是同类电视台标
+6322000001	海北新闻综合频道	tv	city	ccsh	logo/海北电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%B7%E5%8C%97%E7%94%B5%E8%A7%86%E5%8F%B0.png		NO	258	258	png	OK	
+6323000001	黄南综合频道	tv	city	ccsh	logo/黄南电视台.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%84%E5%8D%97%E7%94%B5%E8%A7%86%E5%8F%B0.png		NO	295	295	png	OK	

@@ -1,0 +1,8 @@
+# 第一批台标采集剔除（人工复核：非台标照片/横幅/占位图）
+number	name	mediaType	level	province	source	kind	tier	width	height	contentWidth	contentHeight	sha256	note	rejectReason
+2100001009	辽宁资讯广播	radio	province	辽宁	https://m.qtfm.cn/channels/5022018	png	3	354	354	354	354	2730efd0bced9a6cd4a6bbd10ab435332548b598c76e102b11131fd0e04fe218	蜻蜓FM 频道页封面 https://pic.qtfm.cn/2015/0104/20150104160017643.jpg；页名「辽宁资讯广播fm90.6大连分台」	微信公众平台封面（FM906 大连分台），非台标
+4300001004	湖南金鹰之声	radio	province	湖南	https://m.qtfm.cn/channels/4937	png	3	200	200	200	200	845260bcb8fe270c802daf85bb6b17ce5da075ce476b89b34292b369faeb77d2	蜻蜓FM 频道页封面 https://pic.qtfm.cn/2014/0606/20140606062037891.jpg；页名「湖南金鹰955电台」	摩天轮宣传图，非台标
+1307001003	张家口旅游广播	radio	city	河北	https://m.qtfm.cn/channels/5021507	png	3	230	228	229	228	9b438ecb9cd3d87b1f5ef3e84b8792d2ac0a80728af4e7fe2f2cf99001460473	蜻蜓FM 频道页封面 https://pic.qtfm.cn/2015/0213/20150213151934431.png；页名「张家口旅游广播」	麦克风照片，非台标
+4211001001	黄冈新闻综合广播	radio	city	湖北	https://m.qtfm.cn/channels/1301	png	3	450	472	450	472	7c43cec384cd38606a243699a26b39bf8a855080c87e1e6e359065800291bade	蜻蜓FM 频道页封面 https://pic.qtfm.cn/2015/1208/20151208122815541.jpg；页名「黄冈新闻综合广播」	黄冈广电大楼照片，非台标
+2300000902	经典剧场	tv	province	黑龙江	https://github.com/CCSH/IPTV/blob/main/logo/%E7%BB%8F%E5%85%B8%E5%89%A7%E5%9C%BA.png	png	3	300	180	300	180	df1594a193f2fc8b744d99ac4ed9cff5f3c61a4a9000973f398210ff9c21d7af	公开台标库 CCSH/IPTV 的 经典剧场.png（300x180，内容 300x180）	IPTV 通用占位图（蓝底 IPTV 经典剧场），非频道台标
+3100000920	武侠剧场	tv	province	上海	https://github.com/CCSH/IPTV/blob/main/logo/IPTV武侠剧场.png	png	3	300	180	286	133	92a873a00b77b634925f039ab676e5b0b113d2cd68b95ff81ed84052c34a36c2	公开台标库 CCSH/IPTV 的 IPTV武侠剧场.png（300x180，内容 286x133）	IPTV 通用占位图（蓝底 IPTV 武侠剧场），非频道台标

@@ -1,0 +1,99 @@
+{
+  "schema": "cnrtinfos/channel-history/v1",
+  "updatedAt": "2026-12-04",
+  "events": [
+    {
+      "eventId": "hebeisannong-rename-c1",
+      "channelId": "hbsngbpd.cn",
+      "channelName": "河北三农广播频道",
+      "type": "rename",
+      "sourceUrl": "http://guangbomi.com/live/hebei/FM98.1-AM558.html",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "广播迷页标题为「农民广播」，总局 2026-11 名录河北台广播节目已列「三农广播」、无「农民广播」，判为改名；日期不详"
+    },
+    {
+      "eventId": "baodingminsheng-rename-c1",
+      "channelId": "bdmsgb.cn",
+      "channelName": "保定民生广播",
+      "type": "rename",
+      "sourceUrl": "https://m.qtfm.cn/channels/20168",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "蜻蜓FM 频道页标题「FM104.8 保定民生广播」；广播迷同频点仍标「保定交通广播」，判为改台/改呼号，日期不详"
+    },
+    {
+      "eventId": "2024-12-19-qjzhgb-frequency-change",
+      "channelId": "qjzhgb-500114.cn",
+      "channelName": "黔江综合广播",
+      "type": "frequency_change",
+      "effectiveDate": "2024-12-26",
+      "announcedAt": "2024-12-19",
+      "sourceUrl": "http://www.wldsb.com/wldsw_content/2024-12/19/content_10754265.htm",
+      "sourceTier": 1,
+      "evidenceLevel": "A",
+      "status": "verified",
+      "from": {
+        "band": "FM",
+        "value": 104.7
+      },
+      "to": {
+        "band": "FM",
+        "value": 105.5
+      },
+      "note": "黔江区融媒体中心通告：2024-12-26 24 时起由调频 104.7 兆赫调整为 105.5 兆赫"
+    },
+    {
+      "eventId": "2025-05-19-hfwlgb-rename",
+      "channelId": "hfwlgb.cn",
+      "channelName": "合肥文旅广播",
+      "type": "rename",
+      "effectiveDate": "2025-05-19",
+      "sourceUrl": "https://zh.wikipedia.org/zh-hans/合肥市广播电视台",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "原呼号「合肥故事广播」（FM98.8/AM1170），2025-05 调整呼号为「文旅广播」；维基记 5 月 19 日、百科记 5 月 17 日更名并改版上线，日期待官方源确认"
+    },
+    {
+      "eventId": "2024-05-20-sqxncgb-frequency-change",
+      "channelId": "sqxncgb.cn",
+      "channelName": "宿迁新农村广播",
+      "type": "frequency_change",
+      "announcedAt": "2024-05-20",
+      "sourceUrl": "https://jsgd.jiangsu.gov.cn/col/col90856/index.html",
+      "sourceTier": 1,
+      "evidenceLevel": "B",
+      "status": "candidate",
+      "from": {
+        "band": "FM",
+        "value": 105.5
+      },
+      "note": "总局 2016 表记 FM105.5；江苏省广电局 2024-05-20《在播调频广播频率名录》宿迁段无该节目，105.5 现由「宿迁音乐广播」使用（广播迷页标题）。该台在总局 2026-11 名录中仍在册，故记为频率变更而非停播"
+    },
+    {
+      "eventId": "huludao-jtwl-rename-c1",
+      "channelId": "hldjtwlgb.cn",
+      "channelName": "葫芦岛交通文旅广播",
+      "type": "rename",
+      "sourceUrl": "https://tingfm.com/radio/16449",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "TingFM 台名仍为「交通文艺广播」，本库/总局 2026-11 名录为「交通文旅广播」；判为改名，日期未取得"
+    },
+    {
+      "eventId": "kunming-jtyy-brand-c1",
+      "channelId": "kmjtyygbpd.cn",
+      "channelName": "昆明交通音乐广播频道",
+      "type": "other",
+      "sourceUrl": "https://zh.wikipedia.org/zh-hans/昆明广播电视台",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "维基：交通音乐广播 FM95.4「对外以汽车音乐广播名义播出」；属对外品牌名差异，非正式更名，故记 other"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+region	gb	group	name	mediaType	category	status	sourceUrl	sourceTier	evidence	note
+澳门	820000	澳門廣播電視股份有限公司	澳視澳門	tv	general	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	TDM〈電視、電台及多媒體平台〉原文列《澳視澳門 91台》，並自述「澳廣視下設五個免費地面數字電視頻道」	免費地面數字電視；91 為台方自頻道號，非本庫台號
+澳门	820000	澳門廣播電視股份有限公司	澳視葡文	tv	other	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳視葡文 92台》，屬五個免費地面數字電視頻道	免費地面數字電視；葡語頻道，category 依 id-spec §一.8「外語歸 other」，若按綜合定位可改 general
+澳门	820000	澳門廣播電視股份有限公司	澳門體育	tv	sports	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳門體育 93台》，屬五個免費地面數字電視頻道	免費地面數字電視；93 為台方自頻道號
+澳门	820000	澳門廣播電視股份有限公司	澳門資訊	tv	news	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳門資訊 94台》，屬五個免費地面數字電視頻道	免費地面數字電視；94 為台方自頻道號
+澳门	820000	澳門廣播電視股份有限公司	澳門綜藝	tv	culture	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳門綜藝 95台》，屬五個免費地面數字電視頻道	免費地面數字電視；95 為台方自頻道號；綜藝按 data-model 歸 culture
+澳门	820000	澳門廣播電視股份有限公司	澳門-Macau	tv	general	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳門-Macau 96台》衛星電視頻道，官網註明「一個衛星電視頻道」	衛星頻道（非地面）；96 為台方自頻道號；2025 起陸續落地葡語國家
+澳门	820000	澳門廣播電視股份有限公司	澳門電台	radio	general	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《澳門電台》，屬「兩個FM電台頻道」之一	FM；粵語廣播，官網未給頻率，frequencies 留空
+澳门	820000	澳門廣播電視股份有限公司	Rádio Macau	radio	other	active	https://www.tdm.com.mo/zh-hant/about_us/media_technic	2	同上原文列《Rádio Macau》葡文電台頻道，屬「兩個FM電台頻道」之一	FM；葡語廣播，category 依 id-spec §一.8「外語歸 other」；官網未給頻率，frequencies 留空

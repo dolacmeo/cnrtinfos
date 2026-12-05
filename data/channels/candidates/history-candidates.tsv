@@ -1,0 +1,18 @@
+# 变更事件候选表：核查到的变更先追加到这里，复核后升入 data/channels/history.json
+# 一行一个事件；字段：eventDate(YYYY-MM-DD 或空) announcedAt(YYYY-MM-DD 或空) type number(台号或空) channelName from to sourceUrl sourceTier evidenceLevel foundBy note
+# type: launch/close/revive/rename/revamp/frequency_change/merge/move/other；源层级 1/2/3；证据 A/B/C；foundBy 写发现者
+eventDate	announcedAt	type	number	channelName	from	to	sourceUrl	sourceTier	evidenceLevel	foundBy	note
+
+		rename	1300001004	河北三农广播频道	农民广播	三农广播	http://guangbomi.com/live/hebei/FM98.1-AM558.html	3	C	freq-fill	广播迷页标题为「农民广播」，总局 2026-11 名录河北台广播节目已列「三农广播」、无「农民广播」，判为改名；日期不详
+		rename	3300001001	浙江综合广播	浙江综合广播	浙江之声	https://m.qtfm.cn/channels/4518	3	C	logo-fill	蜻蜓FM 台站页标题为「浙江之声」，本库名「浙江综合广播」；推断为品牌化改名，日期与官方公告待核
+		rename	6300000002	青海经济生活频道	青海经济生活频道	青海经视	https://github.com/CCSH/IPTV/blob/main/logo/%E9%9D%92%E6%B5%B7%E7%BB%8F%E8%A7%86%E9%A2%91%E9%81%93.png	3	C	logo-fill	公开台标库文件名与画面均为「青海经视」，本库名「青海经济生活频道」；推断为简称/改名，日期待核
+		rename	3700000007	山东农村科普频道	山东农科频道	山东农村科普频道	https://github.com/CCSH/IPTV/blob/main/logo/%E5%B1%B1%E4%B8%9C%E5%86%9C%E7%A7%91.png	3	C	logo-fill	公开台标库文件名「山东农科」，本库名「山东农村科普频道」；推断为频道改名，日期与官方公告待核
+		rename	6100000008	陕西农林科技频道	陕西农林卫视	陕西农林科技频道	https://github.com/CCSH/IPTV/blob/main/logo/%E9%99%95%E8%A5%BF%E5%86%9C%E6%9E%97.png	3	C	logo-fill	公开台标库该图字样为「农林卫视」，本库为「陕西农林科技频道」；二者是否同频待核（可能为卫视/地面双版本）
+		rename	2114001002	葫芦岛交通文旅广播	葫芦岛交通文艺广播	葫芦岛交通文旅广播	https://tingfm.com/radio/16449	3	C	logo-vision	聚合站(tingfm)台名仍为「交通文艺广播」，本库/总局2026-11名录为「交通文旅广播」，判为改名；改名日期未取得，方向按「总局名录=新名」推定
+		other	1307001004	张家口城市生活广播	品味音乐广播（FM98.6）	城市生活广播	http://qqfm.net/live/hebei/FM98.6-zhangjiakou.html	3	C	logo-vision	西贝视听页面标题并列「品味音乐广播FM98.6」与「城市生活广播」，疑同一频率不同时期名称；先后与日期均未确认，故记 other
+		other	1100001900	戏曲	戏曲	戏曲综艺广播	https://tingfm.com/radio/207	3	C	logo-vision	tingfm台名「北京戏曲综艺广播」，广播迷对应页为「北京电台有线广播戏曲、曲艺调频CFM105.1」，本库/总局名「戏曲」；疑同一频率品牌名差异，是否改名未确认
+		other	1500001006	内蒙古蒙语对外广播	内蒙古蒙语对外广播	草原之声	http://guangbomi.com/live/nm/FM105.html	3	C	logo-vision	广播迷页作「内蒙古电台对外广播 草原之声 FM105」、百科词条作「草原之声广播」；总局名录为「蒙语对外广播」，疑同一频率品牌名差异，未确认改名
+		other	5301001002	昆明交通音乐广播频道	昆明交通音乐广播	昆明汽车音乐广播	https://tingfm.com/radio/386	3	C	logo-vision	tingfm台名「昆明汽车音乐广播」，本库名「昆明交通音乐广播频道」、别名仅「昆明交通音乐」，无「汽车音乐」；若确为同台改名则其图面 FM95.4 可填本台，未确认故不采频点
+		other	3404001002	淮南交通广播	库内 FM97.9（广播迷 tier 3）	头像印「1069 新媒体」	https://weibo.com/u/7848355550	3	C	maintainer	复核：总局 2026-11 名录淮南台广播节目为「综合广播 / 交通广播」，与库名一致；2016 总局频率表无「交通广播」节目（只有综合 103.7/648、音乐故事 104.9），故 97.9 仅广播迷单源；106.9 无任何官方源。结论：保留 97.9，106.9 作为新媒体品牌存疑
+		frequency_change	3502001002	厦门交通旅游广播	库内 FM94.0 / AM1008	头像印 FM107	https://weibo.com/u/1750354532	3	C	maintainer	复核：总局 2026-11 名录厦门台广播节目为「综合 / 交通旅游 / 音乐」，无「旅游广播」「经济交通广播」；2016 频率表「旅游广播」94+1008、「经济交通广播」107+1278。改名对应关系不明，暂不改数，待官方频率表
+		frequency_change	4406001003	佛山顺德广播	库内 FM90.1	头像印「906」	https://weibo.com/u/1768049853	3	C	maintainer	复核：总局 2016 频率表「顺德广播」确为 90.1，「三水广播」90.6——头像的 906 与三水频点相同，疑头像沿用旧台或串台，结论：保留 90.1

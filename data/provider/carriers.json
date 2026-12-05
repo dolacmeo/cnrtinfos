@@ -1,0 +1,35 @@
+{
+  "schema": "cnrtinfos/provider/v1",
+  "note": "四大运营商品牌信息；品牌标识版权归各公司，文件位于 images/carriers/。",
+  "carriers": [
+    {
+      "code": "cm",
+      "name": "中国移动",
+      "shortName": "移动",
+      "logo": "images/carriers/cm.svg",
+      "status": "active"
+    },
+    {
+      "code": "ct",
+      "name": "中国电信",
+      "shortName": "电信",
+      "logo": "images/carriers/ct.svg",
+      "status": "active"
+    },
+    {
+      "code": "cu",
+      "name": "中国联通",
+      "shortName": "联通",
+      "logo": "images/carriers/cu.svg",
+      "status": "active"
+    },
+    {
+      "code": "cbn",
+      "name": "中国广电",
+      "shortName": "广电",
+      "logo": "images/carriers/cbn.png",
+      "status": "active",
+      "source": "https://baike.baidu.com/item/中国广电"
+    }
+  ]
+}

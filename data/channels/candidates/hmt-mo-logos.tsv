@@ -1,0 +1,15 @@
+# 港澳台·澳門（820000）頻道標誌候選 2026-12-03
+# 來源：澳門廣播電視股份有限公司（TDM／澳廣視）官網直播數據介面 https://www.tdm.com.mo/api/v1.0/live/categories 的 channelInfo[].logo 欄
+#        （圖檔託管於官方 CDN https://cdn2.tdm.com.mo/uploads/attachment/…，屬官網原圖；未用社區 IPTV 倉庫／百科／搜尋縮圖）
+# contentW/H = python scripts/image_bbox_report.py --dir images/channels/alternates/hmt-mo（按 alpha 內容邊界實測，非畫布尺寸）
+# 8 條（電視 6 + 廣播 2）全部取得「頻道獨立台標」，含 2 個 FM 頻率各自獨立台標，無同集團共用；無 <100px 小圖
+# 候選圖僅寫入 images/channels/alternates/hmt-mo/，未覆蓋 raw/（該 8 台號在 raw/refine/final/x256 原本均無圖）
+number	name	mediaType	group	logoSource	localPath	contentW	contentH	note
+8200000001	澳視澳門	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-03/a8fbac1841a5372178278304967c69fb.png	images/channels/alternates/hmt-mo/8200000001.png	445	115	官網獨立台標（中文「澳視澳門」）；內容 445×115／畫布 464×142；raw 原本無圖
+8200000002	澳視葡文	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-03/595c1e8233d7a436a0747bad38a27e81.png	images/channels/alternates/hmt-mo/8200000002.png	192	199	官網獨立台標（葡文「Macau」縱版）；內容 192×199／畫布 206×214；葡語頻道，raw 原本無圖
+8200000003	澳門-Macau	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-09/931a1b83173c0557b46f6b7343e7e9f2.png	images/channels/alternates/hmt-mo/8200000003.png	769	166	官網獨立台標（「澳門Macau」衛星頻道）；內容 769×166／畫布 785×191；最大電視台標；raw 原本無圖
+8200000004	澳門綜藝	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-03/3a515e0352b60f146b1c6a79ddd4c54d.png	images/channels/alternates/hmt-mo/8200000004.png	450	115	官網獨立台標（「澳門綜藝」）；內容 450×115／畫布 464×142；raw 原本無圖
+8200000005	澳門資訊	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-03/5bde9db9db093ab310ceef6976cd0ee2.png	images/channels/alternates/hmt-mo/8200000005.png	449	115	官網獨立台標（「澳門資訊」）；內容 449×115／畫布 464×142；raw 原本無圖
+8200000006	澳門體育	tv	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-03/0fb7aed6ff1aca16c34963fcee8eb367.png	images/channels/alternates/hmt-mo/8200000006.png	451	117	官網獨立台標（「澳門體育」）；內容 451×117／畫布 464×142；raw 原本無圖
+8200001001	Rádio Macau	radio	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-09/f07735614d6ae85453c50b6e22329756.png	images/channels/alternates/hmt-mo/8200001001.png	5311	2402	官網廣播頻率獨立台標（「FM98／Rádio Macau」，非電視台標）；內容 5311×2402／畫布 5951×2834（超大原圖，入 raw 前建議按 refine 縮放）；raw 原本無圖
+8200001002	澳門電台	radio	澳門廣播電視股份有限公司	https://cdn2.tdm.com.mo/uploads/attachment/2021-06/55e035ae8e46ed9a38ae9245ca84c8e1.png	images/channels/alternates/hmt-mo/8200001002.png	312	122	官網廣播頻率獨立台標（「FM100.7 澳門電台」，非電視台標）；內容 312×122／畫布 320×142；raw 原本無圖

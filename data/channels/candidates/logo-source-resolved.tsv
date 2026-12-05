@@ -1,0 +1,212 @@
+# 台标来源补注（L2-2）：203 张「raw 存在但 refs.logoSource 为空」的台标，逐条给可核验来源
+# 判定方法：下载候选图 → 与 images/channels/raw/<台号>.png 逐像素比对（同尺寸或重采样到 raw 尺寸）；
+#   mae(平均绝对误差)<=3 且 ncc(归一化互相关)>=0.99 判为「同一张图」= 原始下载地址；
+#   阈值由三条已知同源样本标定（gbm 235x147 mae=0.00；qtfm 500x500 mae=0.02；非同源 mae>36）。
+# sourceTier: origin-verified=像素一致，可直接写入 refs.logoSource；
+#   candidate-mismatch=仅有候选但像素不一致（同频道其它图/站标，非本图出处）；unresolved=无候选来源
+# sourceTier=3：同 logo 不同文件（蜻蜓FM 图源），像素比对 mae<=3 且 ncc>=0.99 通过，可作 logoSource
+# 依 docs/sources.md：logoSource = 该台标的原始下载地址，没有留痕的留空，不猜测。故 candidate-mismatch 一律留空。
+number	channel	mediaType	province	sourceTier	sourceUrl	evidence	note
+5306001001	昭通新闻综合广播	radio	云南	3	http://pic.qtfm.cn/2016/0222/20160222160532121.png	蜻蜓FM 台标原图，与 raw/5306001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/21249	蜻蜓FM 页面台名「昭通新闻综合广播」；与库名「昭通新闻综合广播」一致
+5323001001	楚雄综合广播	radio	云南	3	http://pic.qtfm.cn/2020/0405/20200405120206.png	蜻蜓FM 台标原图，与 raw/5323001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4030	蜻蜓FM 页面台名「楚雄综合广播」；与库名「楚雄综合广播」一致
+5325001001	红河之声	radio	云南	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+5326001002	文山交通广播	radio	云南	3	http://pic.qtfm.cn/2022/0406/20220406105245.png	蜻蜓FM 台标原图，与 raw/5326001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5021637	蜻蜓FM 页面台名「文山交通广播」；与库名「文山交通广播」一致
+5329001001	大理综合广播	radio	云南	3	http://pic.qtfm.cn/sso/198/1614907970518_TZNtYYlz9.jpeg	蜻蜓FM 台标原图，与 raw/5329001001.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20207747	蜻蜓FM 页面台名「大理综合广播」；与库名「大理综合广播」一致
+1500001003	内蒙古交通之声	radio	内蒙古	3	http://pic.qtfm.cn/2020/0305/20200305053951.jpeg	蜻蜓FM 台标原图，与 raw/1500001003.png 像素比对 mae=0.32 ncc=0.9996；台站页 https://m.qtfm.cn/channels/1884	蜻蜓FM 页面台名「内蒙古交通之声」；与库名「内蒙古交通之声」一致
+1501001002	呼和浩特交通广播	radio	内蒙古	3	http://pic.qtfm.cn/2022/1207/20221207064610.jpeg	蜻蜓FM 台标原图，与 raw/1501001002.png 像素比对 mae=0.19 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5021545	蜻蜓FM 页面台名「呼和浩特交通广播」；与库名「呼和浩特交通广播」一致
+1502001003	包头交通广播	radio	内蒙古	3	http://pic.qtfm.cn/2026/0318/20260318050548.jpeg	蜻蜓FM 台标原图，与 raw/1502001003.png 像素比对 mae=0.04 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1890	蜻蜓FM 页面台名「包头交通广播」；与库名「包头交通广播」一致
+1503001001	乌海综合广播	radio	内蒙古	3	http://pic.qtfm.cn/2017/0223/20170223120547248.jpg	蜻蜓FM 台标原图，与 raw/1503001001.png 像素比对 mae=0.36 ncc=0.9997；台站页 https://m.qtfm.cn/channels/15318706	蜻蜓FM 页面台名「乌海综合广播」；与库名「乌海综合广播」一致
+1503001002	乌海交通音乐广播	radio	内蒙古	3	http://pic.qtfm.cn/2017/0223/2017022312061743.jpg	蜻蜓FM 台标原图，与 raw/1503001002.png 像素比对 mae=0.51 ncc=0.9997；台站页 https://m.qtfm.cn/channels/15318704	蜻蜓FM 页面台名「乌海交通音乐广播」；与库名「乌海交通音乐广播」一致
+1504001003	赤峰交通广播	radio	内蒙古	3	http://pic.qtfm.cn/2024/1120/20241120084033.jpeg	蜻蜓FM 台标原图，与 raw/1504001003.png 像素比对 mae=0.01 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1899	蜻蜓FM 页面台名「赤峰交通广播」；与库名「赤峰交通广播」一致
+1508001002	巴彦淖尔交通广播	radio	内蒙古	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1529001002	阿拉善蒙语综合广播	radio	内蒙古	3	http://pic.qtfm.cn/2015/0813/20150813163319767.jpg	蜻蜓FM 台标原图，与 raw/1529001002.png 像素比对 mae=0.19 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022555	蜻蜓FM 页面台名「阿拉善蒙语综合广播」；与库名「阿拉善蒙语综合广播」一致
+2200001003	吉林音乐广播	radio	吉林	3	http://pic.qtfm.cn/2021/0730/20210730064142.jpeg	蜻蜓FM 台标原图，与 raw/2200001003.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1831	蜻蜓FM 页面台名「吉林音乐广播」；与库名「吉林音乐广播」一致
+2200001005	吉林健康娱乐广播	radio	吉林	3	http://pic.qtfm.cn/2023/0607/20230607014518.jpeg	蜻蜓FM 台标原图，与 raw/2200001005.png 像素比对 mae=0.04 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4952	蜻蜓FM 页面台名「吉林健康娱乐广播」；与库名「吉林健康娱乐广播」一致
+2200001006	吉林资讯广播	radio	吉林	3	http://pic.qtfm.cn/2017/0419/20170419085948.png	蜻蜓FM 台标原图，与 raw/2200001006.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/3978	蜻蜓FM 页面台名「吉林资讯广播」；与库名「吉林资讯广播」一致
+2200001008	吉林旅游广播	radio	吉林	3	http://pic.qtfm.cn/2014/0128/20140128050241985.jpg	蜻蜓FM 台标原图，与 raw/2200001008.png 像素比对 mae=0.06 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20487	蜻蜓FM 页面台名「吉林旅游广播」；与库名「吉林旅游广播」一致
+2201001001	长春新闻综合广播	radio	吉林	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+2201001003	长春交通之声	radio	吉林	3	http://pic.qtfm.cn/2012/0821/20120821104235396.jpg	蜻蜓FM 台标原图，与 raw/2201001003.png 像素比对 mae=0.10 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4967	蜻蜓FM 页面台名「长春交通之声」；与库名「长春交通之声」一致
+2202001004	吉林市音乐广播	radio	吉林	3	http://pic.qtfm.cn/2018/0705/20180705042126.jpeg	蜻蜓FM 台标原图，与 raw/2202001004.png 像素比对 mae=0.13 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20211679	蜻蜓FM 页面台名「吉林市音乐广播」；与库名「吉林市音乐广播」一致
+2203001001	四平综合广播	radio	吉林	3	http://pic.qtfm.cn/2019/0319/20190319033640.jpeg	蜻蜓FM 台标原图，与 raw/2203001001.png 像素比对 mae=0.20 ncc=0.9998；台站页 https://m.qtfm.cn/channels/15318197	蜻蜓FM 页面台名「四平综合广播」；与库名「四平综合广播」一致
+2205001002	通化交通文艺广播	radio	吉林	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+2207001001	松原新闻综合广播	radio	吉林	3	http://pic.qtfm.cn/2017/0731/20170731164526169.png	蜻蜓FM 台标原图，与 raw/2207001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5079	蜻蜓FM 页面台名「松原新闻综合广播」；与库名「松原新闻综合广播」一致
+2207001002	松原交通文艺广播	radio	吉林	3	http://pic.qtfm.cn/2020/0731/20200731094409.jpeg	蜻蜓FM 台标原图，与 raw/2207001002.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qingting.fm/channels/20212256	蜻蜓FM 页面台名「松原交通文艺广播」；与库名「松原交通文艺广播」一致
+2207001003	松原大众生活广播	radio	吉林	3	http://pic.qtfm.cn/2015/0324/20150324151336749.jpg	蜻蜓FM 台标原图，与 raw/2207001003.png 像素比对 mae=0.14 ncc=1.0000；台站页 https://m.qingting.fm/channels/5082	蜻蜓FM 页面台名「松原大众生活广播」；与库名「松原大众生活广播」一致
+5103001001	自贡综合广播	radio	四川	3	http://pic.qtfm.cn/2017/0717/20170717161608555.png	蜻蜓FM 台标原图，与 raw/5103001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/20207784	蜻蜓FM 页面台名「自贡综合广播」；与库名「自贡综合广播」一致
+5104001001	攀枝花综合广播	radio	四川	3	http://pic.qtfm.cn/2013/channel_logo/4904.jpg	蜻蜓FM 台标原图，与 raw/5104001001.png 像素比对 mae=0.86 ncc=0.9992；台站页 https://m.qingting.fm/channels/4904	蜻蜓FM 页面台名「攀枝花综合广播」；与库名「攀枝花综合广播」一致
+5104001002	攀枝花交通音乐广播	radio	四川	3	http://pic.qtfm.cn/2021/1214/20211214105037.png	蜻蜓FM 台标原图，与 raw/5104001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4905	蜻蜓FM 页面台名「攀枝花交通音乐广播」；与库名「攀枝花交通音乐广播」一致
+5106001001	德阳综合广播	radio	四川	3	http://pic.qtfm.cn/2015/0814/20150814153555247.jpg	蜻蜓FM 台标原图，与 raw/5106001001.png 像素比对 mae=0.05 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4987	蜻蜓FM 页面台名「德阳综合广播」；与库名「德阳综合广播」一致
+5106001002	德阳经济生活广播	radio	四川	3	http://pic.qtfm.cn/2015/0814/20150814154132400.jpg	蜻蜓FM 台标原图，与 raw/5106001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022110	蜻蜓FM 页面台名「德阳经济生活广播」；与库名「德阳经济生活广播」一致
+5108001001	广元综合广播	radio	四川	3	http://pic.qtfm.cn/2017/0319/20170319100642.jpeg	蜻蜓FM 台标原图，与 raw/5108001001.png 像素比对 mae=0.13 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022580	蜻蜓FM 页面台名「广元综合广播」；与库名「广元综合广播」一致
+5108001002	广元交通旅游广播	radio	四川	3	http://pic.qtfm.cn/2019/1125/20191125084630.jpeg	蜻蜓FM 台标原图，与 raw/5108001002.png 像素比对 mae=0.05 ncc=1.0000；台站页 https://m.qingting.fm/channels/5022581	蜻蜓FM 页面台名「广元交通旅游广播」；与库名「广元交通旅游广播」一致
+5110001001	内江综合广播	radio	四川	3	http://pic.qtfm.cn/sso/48/1790668876650_P7ORSs7tV.jpeg	蜻蜓FM 台标原图，与 raw/5110001001.png 像素比对 mae=0.42 ncc=0.9994；台站页 https://m.qtfm.cn/channels/5021907	蜻蜓FM 页面台名「内江综合广播」；与库名「内江综合广播」一致
+5114001001	眉山综合广播	radio	四川	3	http://pic.qtfm.cn/2011/1205/20111205125620382.jpg	蜻蜓FM 台标原图，与 raw/5114001001.png 像素比对 mae=0.20 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4027	蜻蜓FM 页面台名「眉山综合广播」；与库名「眉山综合广播」一致
+5114001002	眉山交通音乐广播	radio	四川	3	http://pic.qtfm.cn/2019/1030/20191030112640.png	蜻蜓FM 台标原图，与 raw/5114001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20207781	蜻蜓FM 页面台名「眉山交通音乐广播」；与库名「眉山交通音乐广播」一致
+5117001001	达州综合广播	radio	四川	3	http://pic.qtfm.cn/2022/0129/20220129042627.jpeg	蜻蜓FM 台标原图，与 raw/5117001001.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022394	蜻蜓FM 页面台名「达州综合广播」；与库名「达州综合广播」一致
+5119001002	巴中交通旅游广播	radio	四川	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+5134001001	凉山综合广播	radio	四川	3	http://pic.qtfm.cn/2019/0719/20190719040709.jpeg	蜻蜓FM 台标原图，与 raw/5134001001.png 像素比对 mae=0.17 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022143	蜻蜓FM 页面台名「凉山综合广播」；与库名「凉山综合广播」一致
+6400001002	宁夏交通广播	radio	宁夏	3	http://pic.qtfm.cn/2015/1125/20151125112804631.jpg	蜻蜓FM 台标原图，与 raw/6400001002.png 像素比对 mae=0.10 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1840	蜻蜓FM 页面台名「宁夏交通广播」；与库名「宁夏交通广播」一致
+6402001001	石嘴山综合广播	radio	宁夏	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3400001004	安徽生活广播	radio	安徽	3	http://pic.qtfm.cn/2023/0209/20230209013623.jpeg	蜻蜓FM 台标原图，与 raw/3400001004.png 像素比对 mae=0.05 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 http://m.qingting.fm/channels/1948/from/20251116220000/
+3400001006	安徽农村广播	radio	安徽	3	http://pic.qtfm.cn/2018/0108/20180108015724.png	蜻蜓FM 台标原图，与 raw/3400001006.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1950	蜻蜓FM 页面台名「安徽农村广播」；与库名「安徽农村广播」一致
+3400001007	安徽老年广播	radio	安徽	3	http://pic.qtfm.cn/2023/0103/20230103030203.jpeg	蜻蜓FM 台标原图，与 raw/3400001007.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1951	蜻蜓FM 页面台名「安徽老年广播」；与库名「安徽老年广播」一致
+3401001004	合肥文旅广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3402001001	芜湖综合广播	radio	安徽	3	http://pic.qtfm.cn/2025/0304/20250304102443.png	蜻蜓FM 台标原图，与 raw/3402001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5029	蜻蜓FM 页面台名「芜湖综合广播」；与库名「芜湖综合广播」一致
+3402001002	芜湖交通经济广播	radio	安徽	3	http://pic.qtfm.cn/2018/0710/20180710115339.jpeg	蜻蜓FM 台标原图，与 raw/3402001002.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5027	蜻蜓FM 页面台名「芜湖交通经济广播」；与库名「芜湖交通经济广播」一致
+3402001003	芜湖音乐故事广播	radio	安徽	3	http://pic.qtfm.cn/2015/0116/20150116164937118.png	蜻蜓FM 台标原图，与 raw/3402001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5028	蜻蜓FM 页面台名「芜湖音乐故事广播」；与库名「芜湖音乐故事广播」一致
+3403001002	蚌埠交通文艺广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3406001001	淮北综合广播	radio	安徽	3	http://pic.qtfm.cn/2018/0502/20180502105316.jpeg	蜻蜓FM 台标原图，与 raw/3406001001.png 像素比对 mae=0.06 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20211648	蜻蜓FM 页面台名「淮北综合广播」；与库名「淮北综合广播」一致
+3406001002	淮北交通广播	radio	安徽	3	https://pic.qtfm.cn/2026/1119/20261119024939.jpeg	蜻蜓FM 台标原图，与 raw/3406001002.png 像素比对 mae=0.08 ncc=1.0000；台站页 https://m.qingting.fm/channels/20211647	蜻蜓FM 页面台名「淮北交通广播」；与库名「淮北交通广播」一致
+3407001002	铜陵交通生活广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3408001001	安庆综合广播	radio	安徽	3	http://pic.qtfm.cn/2023/1202/20231202034254.jpeg	蜻蜓FM 台标原图，与 raw/3408001001.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1965	蜻蜓FM 页面台名「安庆综合广播」；与库名「安庆综合广播」一致
+3412001001	阜阳综合广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3412001002	阜阳经济广播	radio	安徽	3	http://pic.qtfm.cn/sso/48/1710834874831_4OrXyksqS.png	蜻蜓FM 台标原图，与 raw/3412001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022571	蜻蜓FM 页面台名「阜阳经济广播」；与库名「阜阳经济广播」一致
+3412001003	阜阳交通广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3413001001	宿州综合广播	radio	安徽	3	http://pic.qtfm.cn/sso/48/1793331744386_gfxAGMsVz.jpeg	蜻蜓FM 台标原图，与 raw/3413001001.png 像素比对 mae=0.23 ncc=0.9999；台站页 https://m.qingting.fm/channels/5022399	蜻蜓FM 页面台名「宿州综合广播」；与库名「宿州综合广播」一致
+3413001002	宿州交通音乐广播	radio	安徽	3	http://pic.qtfm.cn/sso/48/1793325494679_HCyfycOeO.jpeg	蜻蜓FM 台标原图，与 raw/3413001002.png 像素比对 mae=0.71 ncc=0.9997；台站页 https://m.qtfm.cn/channels/5022400	蜻蜓FM 页面台名「宿州交通音乐广播」；与库名「宿州交通音乐广播」一致
+3416001002	亳州交通音乐广播	radio	安徽	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3417001001	池州综合广播	radio	安徽	3	http://pic.qtfm.cn/2015/0701/20150701154716192.png	蜻蜓FM 台标原图，与 raw/3417001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022373	蜻蜓FM 页面台名「池州综合广播」；与库名「池州综合广播」一致
+3701001002	济南经济广播	radio	山东	3	http://pic.qtfm.cn/2012/0816/20120816114101877.jpg	蜻蜓FM 台标原图，与 raw/3701001002.png 像素比对 mae=0.08 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 http://m.qingting.fm/channels/1668/from/20260812080000/
+3701001003	济南交通广播	radio	山东	3	http://pic.qtfm.cn/2013/channel_logo/1669.jpg	蜻蜓FM 台标原图，与 raw/3701001003.png 像素比对 mae=1.92 ncc=0.9981；台站页 https://m.qtfm.cn/channels/1669	蜻蜓FM 页面台名「济南交通广播」；与库名「济南交通广播」一致
+3701001006	济南故事广播	radio	山东	3	http://pic.qtfm.cn/2012/0816/20120816032527380.jpg	蜻蜓FM 台标原图，与 raw/3701001006.png 像素比对 mae=0.15 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1672	蜻蜓FM 页面台名「济南故事广播」；与库名「济南故事广播」一致
+3702001001	青岛新闻综合广播	radio	山东	3	http://pic.qtfm.cn/2021/0112/20210112095009.jpeg	蜻蜓FM 台标原图，与 raw/3702001001.png 像素比对 mae=0.39 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qtfm.cn/channels/1673/
+3702001002	青岛经济广播	radio	山东	3	http://pic.qtfm.cn/2020/0721/20200721085832.png	蜻蜓FM 台标原图，与 raw/3702001002.png 像素比对 mae=0.00 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 http://m.qingting.fm/channels/1674/from/20260902120000/
+3702001003	青岛交通广播	radio	山东	3	http://pic.qtfm.cn/2021/0125/20210125040657.jpeg	蜻蜓FM 台标原图，与 raw/3702001003.png 像素比对 mae=0.02 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 http://m.qingting.fm/channels/1676/
+3702001004	青岛音乐体育广播	radio	山东	3	http://pic.qtfm.cn/2021/0330/20210330084513.jpeg	蜻蜓FM 台标原图，与 raw/3702001004.png 像素比对 mae=0.63 ncc=0.9999	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/1677/from/20240519120000/
+3703001001	淄博综合广播	radio	山东	3	http://pic.qtfm.cn/2020/0417/20200417022435.png	蜻蜓FM 台标原图，与 raw/3703001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1678	蜻蜓FM 页面台名「淄博综合广播」；与库名「淄博综合广播」一致
+3703001003	淄博交通音乐广播	radio	山东	3	http://pic.qtfm.cn/2021/0517/20210517055236.jpeg	蜻蜓FM 台标原图，与 raw/3703001003.png 像素比对 mae=0.00 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qtfm.cn/channels/1680/
+3704001001	枣庄综合广播	radio	山东	3	http://pic.qtfm.cn/2015/0619/20150619095510432.jpg	蜻蜓FM 台标原图，与 raw/3704001001.png 像素比对 mae=0.35 ncc=1.0000；台站页 https://m.qingting.fm/channels/1686	蜻蜓FM 页面台名「枣庄综合广播」；与库名「枣庄综合广播」一致
+3704001002	枣庄经济生活广播	radio	山东	3	http://pic.qtfm.cn/2015/0330/20150330162635349.jpg	蜻蜓FM 台标原图，与 raw/3704001002.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qingting.fm/channels/1687	蜻蜓FM 页面台名「枣庄经济生活广播」；与库名「枣庄经济生活广播」一致
+3704001003	枣庄交通文艺广播	radio	山东	3	http://pic.qtfm.cn/2015/0810/20150810185329986.jpg	蜻蜓FM 台标原图，与 raw/3704001003.png 像素比对 mae=2.77 ncc=0.9963；台站页 https://m.qtfm.cn/channels/1688	蜻蜓FM 页面台名「枣庄交通文艺广播」；与库名「枣庄交通文艺广播」一致
+3705001001	东营综合广播	radio	山东	3	http://pic.qtfm.cn/2022/0823/20220823111830.jpeg	蜻蜓FM 台标原图，与 raw/3705001001.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20144	蜻蜓FM 页面台名「东营综合广播」；与库名「东营综合广播」一致
+3705001003	东营生活广播	radio	山东	3	http://pic.qtfm.cn/sso/198/1559532442556_yaY313W1-.jpeg	蜻蜓FM 台标原图，与 raw/3705001003.png 像素比对 mae=0.10 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/20211580/from/20260526070000/
+3710001001	威海新闻综合广播	radio	山东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3710001003	威海交通广播	radio	山东	3	http://pic.qtfm.cn/2018/0829/20180829040638.jpeg	蜻蜓FM 台标原图，与 raw/3710001003.png 像素比对 mae=0.50 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/20671/
+3711001002	日照交通生活广播	radio	山东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3713001003	临沂交通旅游广播	radio	山东	3	http://pic.qtfm.cn/2018/0328/20180328033351.jpeg	蜻蜓FM 台标原图，与 raw/3713001003.png 像素比对 mae=0.43 ncc=0.9999	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/3993/
+3715001001	聊城综合广播频道	radio	山东	3	http://pic.qtfm.cn/2017/1013/20171013012759.jpeg	蜻蜓FM 台标原图，与 raw/3715001001.png 像素比对 mae=0.88 ncc=0.9997；台站页 https://m.qingting.fm/channels/5022264	蜻蜓FM 页面台名「聊城综合广播」；与库名「聊城综合广播频道」一致
+3715001002	聊城经济广播频道	radio	山东	3	http://pic.qtfm.cn/2020/0827/20200827025934.png	蜻蜓FM 台标原图，与 raw/3715001002.png 像素比对 mae=0.00 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/5022262/
+3715001003	聊城交通广播频道	radio	山东	3	http://pic.qtfm.cn/2016/1014/20161014111400.jpeg	蜻蜓FM 台标原图，与 raw/3715001003.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qingting.fm/channels/5022263	蜻蜓FM 页面台名「聊城交通广播」；与库名「聊城交通广播频道」一致
+3717001001	菏泽新闻广播	radio	山东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3717001002	菏泽交通广播	radio	山东	3	http://pic.qtfm.cn/2019/0320/20190320175410791.png	蜻蜓FM 台标原图，与 raw/3717001002.png 像素比对 mae=0.00 ncc=1.0000	同 logo 不同文件（非原下载地址）；台站页 https://m.qingting.fm/channels/20212294/
+1402001002	大同经济文艺广播	radio	山西	3	http://pic.qtfm.cn/2020/0217/20200217094845.jpeg	蜻蜓FM 台标原图，与 raw/1402001002.png 像素比对 mae=0.16 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20211689	蜻蜓FM 页面台名「大同经济文艺广播」；与库名「大同经济文艺广播」一致
+1402001003	大同交通广播	radio	山西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1403001003	阳泉交通广播	radio	山西	3	http://pic.qtfm.cn/2015/1223/20151223123452419.jpg	蜻蜓FM 台标原图，与 raw/1403001003.png 像素比对 mae=0.32 ncc=1.0000；台站页 https://m.qtfm.cn/channels/15318165	蜻蜓FM 页面台名「阳泉交通广播」；与库名「阳泉交通广播」一致
+1404001001	长治综合广播	radio	山西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1404001002	长治交通广播	radio	山西	3	http://pic.qtfm.cn/2024/0903/20240903033015.png	蜻蜓FM 台标原图，与 raw/1404001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5021851	蜻蜓FM 页面台名「长治交通广播」；与库名「长治交通广播」一致
+1405001002	晋城交通广播	radio	山西	3	http://pic.qtfm.cn/2015/0615/20150615164801261.jpg	蜻蜓FM 台标原图，与 raw/1405001002.png 像素比对 mae=0.59 ncc=0.9998；台站页 https://m.qtfm.cn/channels/1189	蜻蜓FM 页面台名「晋城交通广播」；与库名「晋城交通广播」一致
+1408001001	运城综合广播	radio	山西	3	http://pic.qtfm.cn/2022/0722/20220722093154.jpeg	蜻蜓FM 台标原图，与 raw/1408001001.png 像素比对 mae=1.88 ncc=0.9976；台站页 https://m.qingting.fm/channels/1190	蜻蜓FM 页面台名「运城综合广播」；与库名「运城综合广播」一致
+1408001002	运城文艺广播	radio	山西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1411001001	吕梁综合广播	radio	山西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1411001002	吕梁交通广播	radio	山西	3	http://pic.qtfm.cn/2020/0405/20200405081248.jpeg	蜻蜓FM 台标原图，与 raw/1411001002.png 像素比对 mae=0.74 ncc=0.9979；台站页 https://m.qtfm.cn/channels/4899	蜻蜓FM 页面台名「吕梁交通广播」；与库名「吕梁交通广播」一致
+4400001004	广东南方生活广播	radio	广东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+4400001005	广东交通之声	radio	广东	3	http://pic.qtfm.cn/2025/0311/20250311045956.png	蜻蜓FM 台标原图，与 raw/4400001005.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1262	蜻蜓FM 页面台名「广东交通之声」；与库名「广东交通之声」一致
+4407001002	江门旅游之声	radio	广东	3	http://pic.qtfm.cn/2013/channel_logo/1283.jpg	蜻蜓FM 台标原图，与 raw/4407001002.png 像素比对 mae=1.79 ncc=0.9989；台站页 https://m.qtfm.cn/channels/1283	蜻蜓FM 页面台名「江门旅游之声」；与库名「江门旅游之声」一致
+4409001001	茂名综合广播	radio	广东	3	http://pic.qtfm.cn/2023/0425/20230425101811.jpeg	蜻蜓FM 台标原图，与 raw/4409001001.png 像素比对 mae=0.19 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500088	蜻蜓FM 页面台名「茂名综合广播」；与库名「茂名综合广播」一致
+4413001002	惠州音乐广播	radio	广东	3	http://pic.qtfm.cn/2017/0907/20170907082917.jpeg	蜻蜓FM 台标原图，与 raw/4413001002.png 像素比对 mae=0.23 ncc=1.0000；台站页 https://m.qingting.fm/channels/5021523	蜻蜓FM 页面台名「惠州音乐广播」；与库名「惠州音乐广播」一致
+4451001002	潮州戏曲广播	radio	广东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+4451001003	潮州交通音乐广播	radio	广东	3	http://pic.qtfm.cn/2012/0906/20120906035229820.jpg	蜻蜓FM 台标原图，与 raw/4451001003.png 像素比对 mae=0.28 ncc=1.0000；台站页 https://m.qingting.fm/channels/4594	蜻蜓FM 页面台名「潮州交通音乐广播」；与库名「潮州交通音乐广播」一致
+4502001001	柳州综合广播	radio	广西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+4505001001	北海新闻综合广播	radio	广西	3	http://pic.qtfm.cn/2016/0519/20160519115810372.png	蜻蜓FM 台标原图，与 raw/4505001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20861	蜻蜓FM 页面台名「北海新闻综合广播」；与库名「北海新闻综合广播」一致
+4505001002	北海交通音乐广播	radio	广西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+6500001005	新疆交通广播	radio	新疆	3	http://pic.qtfm.cn/2013/channel_logo/1910.jpg	蜻蜓FM 台标原图，与 raw/6500001005.png 像素比对 mae=2.71 ncc=0.9978；台站页 https://m.qtfm.cn/channels/1910	蜻蜓FM 页面台名「新疆交通广播」；与库名「新疆交通广播」一致
+6501001003	乌鲁木齐维吾尔语广播	radio	新疆	3	http://pic.qtfm.cn/2021/1122/20211122085801.jpeg	蜻蜓FM 台标原图，与 raw/6501001003.png 像素比对 mae=0.60 ncc=0.9996；台站页 https://m.qtfm.cn/channels/1923	蜻蜓FM 页面台名「乌鲁木齐维吾尔语广播」；与库名「乌鲁木齐维吾尔语广播」一致
+6501001005	乌鲁木齐新闻广播	radio	新疆	3	http://pic.qtfm.cn/2018/1225/20181225105550.jpeg	蜻蜓FM 台标原图，与 raw/6501001005.png 像素比对 mae=0.14 ncc=1.0000；台站页 https://m.qingting.fm/channels/1918	蜻蜓FM 页面台名「乌鲁木齐新闻广播」；与库名「乌鲁木齐新闻广播」一致
+6540001001	伊犁汉语综合广播	radio	新疆	3	http://pic.qtfm.cn/2026/0331/20260331042339.jpeg	蜻蜓FM 台标原图，与 raw/6540001001.png 像素比对 mae=1.08 ncc=0.9996；台站页 https://m.qtfm.cn/channels/20211711	蜻蜓FM 页面台名「伊犁汉语综合广播」；与库名「伊犁汉语综合广播」一致
+6540001004	伊犁交通音乐广播	radio	新疆	3	http://pic.qtfm.cn/2015/1027/20151027122118779.jpg	蜻蜓FM 台标原图，与 raw/6540001004.png 像素比对 mae=1.36 ncc=0.9994；台站页 https://m.qingting.fm/channels/5022689	蜻蜓FM 页面台名「伊犁交通音乐广播」；与库名「伊犁交通音乐广播」一致
+3203001003	徐州交通广播	radio	江苏	3	http://pic.qtfm.cn/2024/0329/20240329101019.jpeg	蜻蜓FM 台标原图，与 raw/3203001003.png 像素比对 mae=0.01 ncc=1.0000；台站页 https://m.qingting.fm/channels/4924	蜻蜓FM 页面台名「徐州交通广播」；与库名「徐州交通广播」一致
+3204001002	常州经济广播	radio	江苏	3	http://pic.qtfm.cn/2011/1115/20111115042031501.jpg	蜻蜓FM 台标原图，与 raw/3204001002.png 像素比对 mae=0.08 ncc=1.0000；台站页 https://m.qtfm.cn/channels/2794	蜻蜓FM 页面台名「常州经济广播」；与库名「常州经济广播」一致
+3204001003	常州交通广播	radio	江苏	3	http://pic.qtfm.cn/2023/0119/20230119022544.jpeg	蜻蜓FM 台标原图，与 raw/3204001003.png 像素比对 mae=0.12 ncc=1.0000；台站页 https://m.qtfm.cn/channels/2796	蜻蜓FM 页面台名「常州交通广播」；与库名「常州交通广播」一致
+3204001004	常州音乐广播	radio	江苏	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3206001003	南通交通广播	radio	江苏	3	http://pic.qtfm.cn/2017/0308/20170308043545.jpeg	蜻蜓FM 台标原图，与 raw/3206001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5021533	蜻蜓FM 页面台名「南通交通广播」；与库名「南通交通广播」一致
+3207001002	连云港交通广播	radio	江苏	3	http://pic.qtfm.cn/2021/0714/20210714033025.jpeg	蜻蜓FM 台标原图，与 raw/3207001002.png 像素比对 mae=0.98 ncc=0.9989；台站页 https://m.qtfm.cn/channels/2775	蜻蜓FM 页面台名「连云港交通广播」；与库名「连云港交通广播」一致
+3209001002	盐城交通广播	radio	江苏	3	http://pic.qtfm.cn/2025/0328/20250328034052.jpeg	蜻蜓FM 台标原图，与 raw/3209001002.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20326	蜻蜓FM 页面台名「盐城交通广播」；与库名「盐城交通广播」一致
+3210001001	扬州新闻广播	radio	江苏	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3210001003	扬州交通广播	radio	江苏	3	http://pic.qtfm.cn/2013/channel_logo/2804.jpg	蜻蜓FM 台标原图，与 raw/3210001003.png 像素比对 mae=1.50 ncc=0.9988；台站页 https://m.qtfm.cn/channels/2804	蜻蜓FM 页面台名「扬州交通广播」；与库名「扬州交通广播」一致
+3600001005	江西财经广播	radio	江西	3	http://pic.qtfm.cn/2023/0328/20230328033535.jpeg	蜻蜓FM 台标原图，与 raw/3600001005.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qingting.fm/channels/5021665	蜻蜓FM 页面台名「江西财经广播（成功992）」；与库名「江西财经广播」一致
+3602001001	景德镇新闻综合广播	radio	江西	3	http://pic.qtfm.cn/sso/48/1767173909067_0tEDQHmmx.jpeg	蜻蜓FM 台标原图，与 raw/3602001001.png 像素比对 mae=0.40 ncc=0.9996；台站页 https://m.qingting.fm/channels/5022025	蜻蜓FM 页面台名「景德镇新闻综合广播」；与库名「景德镇新闻综合广播」一致
+3604001003	九江文化旅游广播	radio	江西	3	http://pic.qtfm.cn/2018/1219/20181219142100824.png	蜻蜓FM 台标原图，与 raw/3604001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20212210	蜻蜓FM 页面台名「九江文化旅游广播」；与库名「九江文化旅游广播」一致
+3610001001	抚州新闻综合广播	radio	江西	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+3610001002	抚州交通音乐广播	radio	江西	3	http://pic.qtfm.cn/sso/48/1730445756612_mPcC-dRZ9.png	蜻蜓FM 台标原图，与 raw/3610001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/20500015	蜻蜓FM 页面台名「抚州交通音乐广播」；与库名「抚州交通音乐广播」一致
+1301001003	石家庄交通广播	radio	河北	3	http://pic.qtfm.cn/2025/0225/20250225102521.jpeg	蜻蜓FM 台标原图，与 raw/1301001003.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1655	蜻蜓FM 页面台名「石家庄交通广播」；与库名「石家庄交通广播」一致
+1303001003	秦皇岛交通广播	radio	河北	3	http://pic.qtfm.cn/2019/0222/20190222114250.png	蜻蜓FM 台标原图，与 raw/1303001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20849	蜻蜓FM 页面台名「秦皇岛交通广播」；与库名「秦皇岛交通广播」一致
+1304001001	邯郸新闻综合广播	radio	河北	candidate-mismatch		已下载 1 条候选，均与 raw 不一致（最优 mae=178.0 ncc=-0.124）	候选为同频道其它图/台级站标（ambiguity=ambig），不能当本图出处；样本 https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%82%AF%E9%83%B8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.p
+1304001002	邯郸音乐广播	radio	河北	3	http://pic.qtfm.cn/2021/0730/20210730055726.jpeg	蜻蜓FM 台标原图，与 raw/1304001002.png 像素比对 mae=0.06 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4601	蜻蜓FM 页面台名「邯郸音乐广播」；与库名「邯郸音乐广播」一致
+1304001003	邯郸交通广播	radio	河北	3	http://pic.qtfm.cn/2021/0713/20210713031222.jpeg	蜻蜓FM 台标原图，与 raw/1304001003.png 像素比对 mae=0.01 ncc=1.0000；台站页 https://m.qtfm.cn/channels/3950	蜻蜓FM 页面台名「邯郸交通广播」；与库名「邯郸交通广播」一致
+1305001001	邢台综合广播	radio	河北	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1305001002	邢台经济生活广播	radio	河北	3	http://pic.qtfm.cn/2023/0519/20230519010552.jpeg	蜻蜓FM 台标原图，与 raw/1305001002.png 像素比对 mae=0.49 ncc=0.9998；台站页 https://m.qtfm.cn/channels/15318265	蜻蜓FM 页面台名「邢台经济生活广播」；与库名「邢台经济生活广播」一致
+1305001003	邢台交通音乐广播	radio	河北	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1306001001	保定新闻广播	radio	河北	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+1308001001	承德综合广播	radio	河北	3	http://pic.qtfm.cn/2020/0417/20200417062536.png	蜻蜓FM 台标原图，与 raw/1308001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500052	蜻蜓FM 页面台名「承德综合广播」；与库名「承德综合广播」一致
+1308001003	承德旅游生活广播	radio	河北	3	http://pic.qtfm.cn/2023/1031/20231031035912.jpeg	蜻蜓FM 台标原图，与 raw/1308001003.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/15318158	蜻蜓FM 页面台名「承德旅游生活广播」；与库名「承德旅游生活广播」一致
+1309001003	沧州交通广播	radio	河北	3	http://pic.qtfm.cn/2015/0317/20150317142857824.jpg	蜻蜓FM 台标原图，与 raw/1309001003.png 像素比对 mae=0.06 ncc=1.0000；台站页 https://m.qingting.fm/channels/3954	蜻蜓FM 页面台名「沧州交通广播」；与库名「沧州交通广播」一致
+1311001001	衡水综合广播	radio	河北	3	http://pic.qtfm.cn/2021/0805/20210805104727.jpeg	蜻蜓FM 台标原图，与 raw/1311001001.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022040	蜻蜓FM 页面台名「衡水综合广播」；与库名「衡水综合广播」一致
+4101001003	郑州音乐广播	radio	河南	3	http://pic.qtfm.cn/2025/0429/20250429053701.jpeg	蜻蜓FM 台标原图，与 raw/4101001003.png 像素比对 mae=0.04 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4921	蜻蜓FM 页面台名「郑州音乐广播」；与库名「郑州音乐广播」一致
+4101001004	郑州交通广播	radio	河南	3	http://pic.qtfm.cn/2020/0405/20200405021046.jpeg	蜻蜓FM 台标原图，与 raw/4101001004.png 像素比对 mae=0.63 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1211	蜻蜓FM 页面台名「郑州交通广播」；与库名「郑州交通广播」一致
+4102001003	开封交通旅游广播	radio	河南	3	http://pic.qtfm.cn/2022/0630/20220630054859.jpeg	蜻蜓FM 台标原图，与 raw/4102001003.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1214	蜻蜓FM 页面台名「开封交通旅游广播」；与库名「开封交通旅游广播」一致
+4103001002	洛阳音乐广播	radio	河南	3	http://pic.qtfm.cn/2022/0217/20220217121421.jpeg	蜻蜓FM 台标原图，与 raw/4103001002.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1226	蜻蜓FM 页面台名「洛阳音乐广播」；与库名「洛阳音乐广播」一致
+4103001003	洛阳交通广播	radio	河南	3	http://pic.qtfm.cn/2012/0712/20120712100438693.jpg	蜻蜓FM 台标原图，与 raw/4103001003.png 像素比对 mae=0.12 ncc=1.0000；台站页 https://m.qingting.fm/channels/1227	蜻蜓FM 页面台名「洛阳交通广播」；与库名「洛阳交通广播」一致
+4104001002	平顶山交通广播	radio	河南	3	http://pic.qtfm.cn/2015/0825/20150825112748568.jpg	蜻蜓FM 台标原图，与 raw/4104001002.png 像素比对 mae=0.59 ncc=0.9998；台站页 https://m.qingting.fm/channels/5022421	蜻蜓FM 页面台名「平顶山交通广播」；与库名「平顶山交通广播」一致
+4105001002	安阳交通广播	radio	河南	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+4108001001	焦作新闻综合广播	radio	河南	3	http://pic.qtfm.cn/2018/0912/20180912062044.jpeg	蜻蜓FM 台标原图，与 raw/4108001001.png 像素比对 mae=0.50 ncc=0.9998；台站页 https://m.qtfm.cn/channels/5022557	蜻蜓FM 页面台名「焦作新闻综合广播」；与库名「焦作新闻综合广播」一致
+4108001002	焦作交通旅游广播	radio	河南	3	http://pic.qtfm.cn/2018/0802/20180802105556.jpeg	蜻蜓FM 台标原图，与 raw/4108001002.png 像素比对 mae=0.09 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20805	蜻蜓FM 页面台名「焦作交通旅游广播」；与库名「焦作交通旅游广播」一致
+4109001002	濮阳交通广播	radio	河南	3	http://pic.qtfm.cn/2020/1010/20201010124730.png	蜻蜓FM 台标原图，与 raw/4109001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1233	蜻蜓FM 页面台名「濮阳交通广播」；与库名「濮阳交通广播」一致
+4111001002	漯河交通广播	radio	河南	3	http://pic.qtfm.cn/2015/0513/20150513163337451.jpg	蜻蜓FM 台标原图，与 raw/4111001002.png 像素比对 mae=0.64 ncc=0.9999；台站页 https://m.qtfm.cn/channels/5022452	蜻蜓FM 页面台名「漯河交通广播」；与库名「漯河交通广播」一致
+4117001002	驻马店交通广播	radio	河南	3	https://pic.qtfm.cn/2026/0929/20260929113753.jpeg	蜻蜓FM 台标原图，与 raw/4117001002.png 像素比对 mae=0.36 ncc=0.9986；台站页 https://m.qtfm.cn/channels/5022119	蜻蜓FM 页面台名「驻马店交通广播」；与库名「驻马店交通广播」一致
+3303001004	温州交通广播	radio	浙江	3	http://pic.qtfm.cn/sso/48/1755502236317_FelPaWiEW.jpeg	蜻蜓FM 台标原图，与 raw/3303001004.png 像素比对 mae=0.20 ncc=0.9997；台站页 https://m.qtfm.cn/channels/1156	蜻蜓FM 页面台名「温州交通广播」；与库名「温州交通广播」一致
+3304001001	嘉兴综合广播	radio	浙江	3	http://pic.qtfm.cn/sso/198/1610074180745_jNazsOAR9.jpeg	蜻蜓FM 台标原图，与 raw/3304001001.png 像素比对 mae=0.36 ncc=0.9993；台站页 https://m.qtfm.cn/channels/1154	蜻蜓FM 页面台名「嘉兴综合广播」；与库名「嘉兴综合广播」一致
+3305001002	湖州交通文艺广播	radio	浙江	3	http://pic.qtfm.cn/2024/0304/20240304043350.png	蜻蜓FM 台标原图，与 raw/3305001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/2811	蜻蜓FM 页面台名「湖州交通文艺广播」；与库名「湖州交通文艺广播」一致
+3308001002	衢州交通音乐广播	radio	浙江	3	http://pic.qtfm.cn/2023/0725/20230725094329.jpeg	蜻蜓FM 台标原图，与 raw/3308001002.png 像素比对 mae=0.04 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20442	蜻蜓FM 页面台名「衢州交通音乐广播」；与库名「衢州交通音乐广播」一致
+3310001002	台州音乐广播	radio	浙江	3	http://pic.qtfm.cn/2021/0406/20210406123718.jpeg	蜻蜓FM 台标原图，与 raw/3310001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/1144	蜻蜓FM 页面台名「台州音乐广播」；与库名「台州音乐广播」一致
+3310001003	台州交通广播	radio	浙江	3	http://pic.qtfm.cn/2013/channel_logo/1146.jpg	蜻蜓FM 台标原图，与 raw/3310001003.png 像素比对 mae=2.46 ncc=0.9975；台站页 https://m.qtfm.cn/channels/1146	蜻蜓FM 页面台名「台州交通广播」；与库名「台州交通广播」一致
+4600001005	海南民生广播	radio	海南	3	http://pic.qtfm.cn/2016/0304/20160304212659684.png	蜻蜓FM 台标原图，与 raw/4600001005.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/21243	蜻蜓FM 页面台名「海南民生广播」；与库名「海南民生广播」一致
+4201001004	武汉交通广播	radio	湖北	3	http://pic.qtfm.cn/2018/0101/20180101120944.jpeg	蜻蜓FM 台标原图，与 raw/4201001004.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4665	蜻蜓FM 页面台名「武汉交通广播」；与库名「武汉交通广播」一致
+4203001002	十堰交通音乐广播频道	radio	湖北	3	http://pic.qtfm.cn/2016/1212/20161212033610.jpeg	蜻蜓FM 台标原图，与 raw/4203001002.png 像素比对 mae=0.76 ncc=0.9991；台站页 https://m.qtfm.cn/channels/20342	蜻蜓FM 页面台名「十堰交通音乐广播」；与库名「十堰交通音乐广播频道」一致
+4206001002	襄阳交通音乐广播	radio	湖北	3	http://pic.qtfm.cn/sso/198/1617351277703_d5H0ioSOL.jpeg	蜻蜓FM 台标原图，与 raw/4206001002.png 像素比对 mae=0.65 ncc=0.9983；台站页 https://m.qtfm.cn/channels/1308	蜻蜓FM 页面台名「襄阳交通音乐广播」；与库名「襄阳交通音乐广播」一致
+4206001003	襄阳文化教育广播	radio	湖北	3	http://pic.qtfm.cn/sso/198/1617257566515_u992tgyrr.png	蜻蜓FM 台标原图，与 raw/4206001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/5057	蜻蜓FM 页面台名「襄阳文化教育广播」；与库名「襄阳文化教育广播」一致
+4208001001	荆门综合广播	radio	湖北	3	http://pic.qtfm.cn/2017/1121/20171121044209.jpeg	蜻蜓FM 台标原图，与 raw/4208001001.png 像素比对 mae=0.12 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20211577	蜻蜓FM 页面台名「荆门综合广播」；与库名「荆门综合广播」一致
+4209001002	孝感交通音乐广播	radio	湖北	3	http://pic.qtfm.cn/2016/0330/20160330172255421.png	蜻蜓FM 台标原图，与 raw/4209001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022063	蜻蜓FM 页面台名「孝感交通音乐广播」；与库名「孝感交通音乐广播」一致
+4211001002	黄冈交通音乐广播	radio	湖北	3	http://pic.qtfm.cn/2017/0627/20170627045850.jpeg	蜻蜓FM 台标原图，与 raw/4211001002.png 像素比对 mae=0.04 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20207776	蜻蜓FM 页面台名「黄冈交通音乐广播」；与库名「黄冈交通音乐广播」一致
+4212001001	咸宁综合广播	radio	湖北	candidate-mismatch		已下载 1 条候选，均与 raw 不一致（最优 mae=126.4 ncc=0.105）	候选为同频道其它图/台级站标（ambiguity=ambig），不能当本图出处；样本 https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%92%B8%E5%AE%81%E7%BB%BC%E5%90%88.png
+4213001001	随州综合广播	radio	湖北	candidate-mismatch		已下载 1 条候选，均与 raw 不一致（最优 mae=135.5 ncc=-0.125）	候选为同频道其它图/台级站标（ambiguity=ambig），不能当本图出处；样本 https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9A%8F%E5%B7%9E%E7%BB%BC%E5%90%88.png
+4213001002	随州交通经济广播	radio	湖北	3	http://pic.qtfm.cn/2024/0320/20240320043934.jpeg	蜻蜓FM 台标原图，与 raw/4213001002.png 像素比对 mae=0.29 ncc=1.0000；台站页 https://m.qtfm.cn/channels/21027	蜻蜓FM 页面台名「随州交通经济广播」；与库名「随州交通经济广播」一致
+4302001001	株洲交通广播	radio	湖南	3	http://pic.qtfm.cn/2018/0112/20180112113313.png	蜻蜓FM 台标原图，与 raw/4302001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/3971	蜻蜓FM 页面台名「株洲交通广播」；与库名「株洲交通广播」一致
+4304001001	衡阳综合广播	radio	湖南	3	http://pic.qtfm.cn/2023/0607/20230607082808.png	蜻蜓FM 台标原图，与 raw/4304001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/15318386	蜻蜓FM 页面台名「衡阳综合广播」；与库名「衡阳综合广播」一致
+4304001002	衡阳交通经济广播	radio	湖南	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+4305001001	邵阳综合广播	radio	湖南	3	http://pic.qtfm.cn/2017/0501/20170501094224.jpeg	蜻蜓FM 台标原图，与 raw/4305001001.png 像素比对 mae=0.86 ncc=0.9997；台站页 https://m.qingting.fm/channels/20148	蜻蜓FM 页面台名「邵阳综合广播」；与库名「邵阳综合广播」一致
+4306001003	岳阳交通广播	radio	湖南	3	http://pic.qtfm.cn/2023/0320/20230320091434.jpeg	蜻蜓FM 台标原图，与 raw/4306001003.png 像素比对 mae=0.49 ncc=1.0000；台站页 https://m.qingting.fm/channels/20987	蜻蜓FM 页面台名「岳阳交通广播」；与库名「岳阳交通广播」一致
+4310001001	郴州综合广播	radio	湖南	3	http://pic.qtfm.cn/2017/0329/20170329110426942.jpg	蜻蜓FM 台标原图，与 raw/4310001001.png 像素比对 mae=0.78 ncc=0.9995；台站页 https://m.qtfm.cn/channels/20489	蜻蜓FM 页面台名「郴州综合广播」；与库名「郴州综合广播」一致
+4313001001	娄底综合广播	radio	湖南	3	http://pic.qtfm.cn/2026/0324/20260324082923.png	蜻蜓FM 台标原图，与 raw/4313001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/21213	蜻蜓FM 页面台名「娄底综合广播」；与库名「娄底综合广播」一致
+4313001002	娄底交通广播	radio	湖南	3	http://pic.qtfm.cn/2013/0702/20130702104433318.jpg	蜻蜓FM 台标原图，与 raw/4313001002.png 像素比对 mae=0.58 ncc=0.9997；台站页 https://m.qingting.fm/channels/20507	蜻蜓FM 页面台名「娄底交通广播」；与库名「娄底交通广播」一致
+6205001001	天水综合广播	radio	甘肃	3	http://pic.qtfm.cn/2017/0427/20170427044815.jpeg	蜻蜓FM 台标原图，与 raw/6205001001.png 像素比对 mae=0.01 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20460	蜻蜓FM 页面台名「天水综合广播」；与库名「天水综合广播」一致
+6207001001	张掖新闻综合广播	radio	甘肃	3	http://pic.qtfm.cn/2015/0318/20150318164025982.jpg	蜻蜓FM 台标原图，与 raw/6207001001.png 像素比对 mae=0.02 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022096	蜻蜓FM 页面台名「张掖新闻综合广播」；与库名「张掖新闻综合广播」一致
+6211001002	定西交通广播	radio	甘肃	3	http://pic.qtfm.cn/2019/0128/20190128065744.jpeg	蜻蜓FM 台标原图，与 raw/6211001002.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qingting.fm/channels/20212230	蜻蜓FM 页面台名「定西交通广播」；与库名「定西交通广播」一致
+3501001002	福州交通之声	radio	福建	3	http://pic.qtfm.cn/2020/0922/20200922115239.png	蜻蜓FM 台标原图，与 raw/3501001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5026	蜻蜓FM 页面台名「福州交通之声」；与库名「福州交通之声」一致
+5200001004	贵州交通广播	radio	贵州	3	http://pic.qtfm.cn/2018/1015/20181015104033.png	蜻蜓FM 台标原图，与 raw/5200001004.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qingting.fm/channels/20057	蜻蜓FM 页面台名「贵州交通广播」；与库名「贵州交通广播」一致
+5203001001	遵义综合广播	radio	贵州	3	http://pic.qtfm.cn/2026/0108/20260108081959.jpeg	蜻蜓FM 台标原图，与 raw/5203001001.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qingting.fm/channels/20741	蜻蜓FM 页面台名「遵义综合广播」；与库名「遵义综合广播」一致
+5205001001	毕节交通音乐广播	radio	贵州	3	http://pic.qtfm.cn/2015/1105/20151105175139709.jpg	蜻蜓FM 台标原图，与 raw/5205001001.png 像素比对 mae=0.03 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022712	蜻蜓FM 页面台名「毕节交通音乐广播」；与库名「毕节交通音乐广播」一致
+2102001003	大连体育广播	radio	辽宁	3	http://pic.qtfm.cn/sso/198/1572602808032_aLDLW2SXN.jpeg	蜻蜓FM 台标原图，与 raw/2102001003.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1085	蜻蜓FM 页面台名「大连体育广播」；与库名「大连体育广播」一致
+2102001004	大连交通广播	radio	辽宁	3	http://pic.qtfm.cn/2024/1216/20241216092705.jpeg	蜻蜓FM 台标原图，与 raw/2102001004.png 像素比对 mae=0.30 ncc=0.9996；台站页 https://m.qingting.fm/channels/3997	蜻蜓FM 页面台名「大连交通广播」；与库名「大连交通广播」一致
+2110001003	辽阳交通文艺广播	radio	辽宁	3	http://pic.qtfm.cn/2017/0928/20170928082850.png	蜻蜓FM 台标原图，与 raw/2110001003.png 像素比对 mae=0.47 ncc=0.9996；台站页 https://m.qingting.fm/channels/5022030	蜻蜓FM 页面台名「辽阳交通文艺广播」；与库名「辽阳交通文艺广播」一致
+2113001002	朝阳交通广播	radio	辽宁	3	http://pic.qtfm.cn/2015/1126/20151126092914139.jpg	蜻蜓FM 台标原图，与 raw/2113001002.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qingting.fm/channels/20719	蜻蜓FM 页面台名「朝阳交通广播」；与库名「朝阳交通广播」一致
+6101001003	西安音乐广播	radio	陕西	3	http://pic.qtfm.cn/2015/0528/20150528101127365.jpg	蜻蜓FM 台标原图，与 raw/6101001003.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/1612	蜻蜓FM 页面台名「西安音乐广播」；与库名「西安音乐广播」一致
+6102001001	铜川综合广播	radio	陕西	candidate-mismatch		已下载 2 条候选，均与 raw 不一致（最优 mae=148.2 ncc=0.119）	候选为同频道其它图/台级站标（ambiguity=ambig），不能当本图出处；样本 https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%93%9C%E5%B7%9D%E7%BB%BC%E5%90%88.png
+6300001004	青海经济生活广播	radio	青海	3	http://pic.qtfm.cn/sso/48/1756690067399_lT9FZIriR.jpeg	蜻蜓FM 台标原图，与 raw/6300001004.png 像素比对 mae=0.28 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5008	蜻蜓FM 页面台名「青海经济生活广播」；与库名「青海经济生活广播」一致
+2300001002	黑龙江生活广播	radio	黑龙江	3	http://pic.qtfm.cn/2021/1205/20211205040132.png	蜻蜓FM 台标原图，与 raw/2300001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4970	蜻蜓FM 页面台名「黑龙江生活广播」；与库名「黑龙江生活广播」一致
+2300001004	黑龙江交通广播	radio	黑龙江	3	http://pic.qtfm.cn/2021/1231/20211231014716.jpeg	蜻蜓FM 台标原图，与 raw/2300001004.png 像素比对 mae=0.05 ncc=1.0000；台站页 https://m.qtfm.cn/channels/4973	蜻蜓FM 页面台名「黑龙江交通广播」；与库名「黑龙江交通广播」一致
+2301001002	哈尔滨经济广播	radio	黑龙江	3	http://pic.qtfm.cn/2019/0306/20190306114349.png	蜻蜓FM 台标原图，与 raw/2301001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/837	蜻蜓FM 页面台名「哈尔滨经济广播」；与库名「哈尔滨经济广播」一致
+2301001003	哈尔滨文艺广播	radio	黑龙江	3	http://pic.qtfm.cn/sso/48/1694752887690_rypUKhx3C.jpeg	蜻蜓FM 台标原图，与 raw/2301001003.png 像素比对 mae=0.08 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20083	蜻蜓FM 页面台名「哈尔滨文艺广播」；与库名「哈尔滨文艺广播」一致
+2301001004	哈尔滨交通广播	radio	黑龙江	3	http://pic.qtfm.cn/2018/0103/20180103014457.jpeg	蜻蜓FM 台标原图，与 raw/2301001004.png 像素比对 mae=0.07 ncc=1.0000；台站页 https://m.qingting.fm/channels/838	蜻蜓FM 页面台名「哈尔滨交通广播」；与库名「哈尔滨交通广播」一致
+2301001005	哈尔滨音乐广播	radio	黑龙江	3	http://pic.qtfm.cn/2015/1210/20151210172937967.jpg	蜻蜓FM 台标原图，与 raw/2301001005.png 像素比对 mae=0.10 ncc=1.0000；台站页 https://m.qtfm.cn/channels/839	蜻蜓FM 页面台名「哈尔滨音乐广播」；与库名「哈尔滨音乐广播」一致
+2303001001	鸡西综合广播	radio	黑龙江	3	http://pic.qtfm.cn/sso/198/1608270100204_r-yPPObLT.png	蜻蜓FM 台标原图，与 raw/2303001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500089	蜻蜓FM 页面台名「鸡西综合广播」；与库名「鸡西综合广播」一致
+2303001002	鸡西交通广播	radio	黑龙江	3	http://pic.qtfm.cn/2021/0419/20210419102841.jpeg	蜻蜓FM 台标原图，与 raw/2303001002.png 像素比对 mae=0.34 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500087	蜻蜓FM 页面台名「鸡西交通广播」；与库名「鸡西交通广播」一致
+2306001001	大庆综合广播	radio	黑龙江	3	http://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png	蜻蜓FM 台标原图，与 raw/2306001001.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500060	蜻蜓FM 页面台名「大庆综合广播」；与库名「大庆综合广播」一致
+2306001002	大庆交通广播	radio	黑龙江	3	http://pic.qtfm.cn/sso/48/1710402249722_qFJRRCI6f.png	蜻蜓FM 台标原图，与 raw/2306001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500061	蜻蜓FM 页面台名「大庆交通广播」；与库名「大庆交通广播」一致
+2306001003	大庆音乐广播	radio	黑龙江	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+2310001002	牡丹江交通广播	radio	黑龙江	3	http://pic.qtfm.cn/2023/0407/20230407034024.png	蜻蜓FM 台标原图，与 raw/2310001002.png 像素比对 mae=0.00 ncc=1.0000；台站页 https://m.qtfm.cn/channels/5022354	蜻蜓FM 页面台名「牡丹江交通广播」；与库名「牡丹江交通广播」一致
+2327001001	大兴安岭综合广播	radio	黑龙江	3	http://pic.qtfm.cn/2020/0514/20200514045520.jpeg	蜻蜓FM 台标原图，与 raw/2327001001.png 像素比对 mae=0.06 ncc=1.0000；台站页 https://m.qtfm.cn/channels/20500057	蜻蜓FM 页面台名「大兴安岭综合广播」；与库名「大兴安岭综合广播」一致
+0000000025	CGTN 英语新闻	tv	中央	origin-verified	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CGTN.png	HTTP 200，候选图 512x137，mae=0.00 ncc=1.0000，与 raw/0000000025.png（512x137）一致	候选库 ccsh:logo/CGTN.png，另 1 条同图候选（同一文件）
+3700000800	居家购物	tv	山东	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+5200000005	贵州生态·乡村频道	tv	贵州	candidate-mismatch		已下载 1 条候选，均与 raw 不一致（最优 mae=104.1 ncc=-0.033）	候选为同频道其它图/台级站标（ambiguity=无），不能当本图出处；样本 https://raw.githubusercontent.com/xisohi/CHINA-IPTV/main/logo/%E8%B4%B5%E5%B7%9E%E7%94%9F%E6%80%81%E4%B9%A1%E6
+5200000800	贵州家有购物频道	tv	贵州	unresolved		无候选来源：旧 logos/raw/sources.json（git ad2ab4b）该条 url=null src=unknown，本次未定位到可核验 URL	待查：需按台名回查台官网/百科/聚合站原图页
+2302000002	齐齐哈尔经济·法治频道	tv	黑龙江	candidate-mismatch		已下载 1 条候选，均与 raw 不一致（最优 mae=58.9 ncc=0.187）	候选为同频道其它图/台级站标（ambiguity=无），不能当本图出处；样本 https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BD%90%E9%BD%90%E5%93%88%E5%B0%94%E7%BB%8F%E6%B5%8E%E

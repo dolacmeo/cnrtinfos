@@ -1,0 +1,102 @@
+kind	model_id	brand	model	type	carriers	missing	existing_refs	suggested_action
+gap	huawei-ec6106-v1	huawei	EC6106V1	iptv	cm	cpu,evidence-C	https://www.znds.com/tv-571741-1-1.html https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-ec6106-v3	huawei	EC6106V3	iptv	other	cpu,evidence-C	https://www.znds.com/jc/waparticle/6995.html https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-ec6106v6	huawei	EC6106V6	iptv	cu	cpu,evidence-C	https://www.znds.com/tv-246462-1-1.html https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-ec6108v92	huawei	EC6108V92	iptv	ct,cu	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1241091-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-ec6108v97	huawei	EC6108V97	iptv	ct,cu	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1241091-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-ec6109-t	huawei	EC6109-T	iptv	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-q21c	huawei	Q21C	iptv	ct,cu	evidence-C	https://www.znds.com/tv-1241091-1-1.html https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	huawei-q21e	huawei	Q21E	iptv	ct,cu	evidence-C	https://www.znds.com/tv-1241091-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b600	zte	B600	iptv	ct	cpu	https://forum.eepw.com.cn/thread/235229/1 https://zte.corp.dav01.com/product/2009/06/p13307.html https://www.olenovo.com.cn/Product/ZXV/IPTV/33.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b760ev3	zte	B760EV3	iptv	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b760hv2	zte	B760HV2	iptv	ct,cu	product-image	https://github.com/xisohi/IPTVbox https://support.zte.com.cn/support/news/NewsDetail.aspx?newsId=1013962	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b800	zte	B800	iptv	ct	cpu,evidence-C	http://m.newmaker.com/product-detail-8447.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av1-1t	zte	B860AV1.1T	iptv	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av1-2	zte	B860AV1.2	iptv	cu	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av2-1-t	zte	B860AV2.1-T	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av2-2	zte	B860AV2.2	iptv	cu,cm	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1027962-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av3-1-m2	zte	B860AV3.1-M2	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av3-1-t2	zte	B860AV3.1-T2	iptv	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av3-2-m	zte	B860AV3.2-M	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av5-1-u	zte	B860AV5.1-U	iptv	cu	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av5-2-m	zte	B860AV5.2-M	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b860av5-2-u	zte	B860AV5.2-U	iptv	cu	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b862av3-1-m2	zte	B862AV3.1-M2	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b862av3-2-u	zte	B862AV3.2-U	iptv	cu	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b862av3-2m	zte	B862AV3.2M	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b863av3-1-m2	zte	B863AV3.1-M2	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	zte-b863av3-2t	zte	B863AV3.2T	iptv	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a1	skyworth	A1	ott	other	product-image,cpu	https://github.com/xisohi/IPTVbox https://www.skyworthdigital.com/retail_info_17.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a11	skyworth	A11	ott	other	product-image	https://github.com/xisohi/IPTVbox https://g.pconline.com.cn/product/hd_player/skyworth/646836.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a11plus	skyworth	A11Plus	ott	other	product-image,evidence-C	https://github.com/xisohi/IPTVbox https://wx.ediaohuo.com/StoreNew/goods_info/store/6nNMGQn/id/27535	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a1c	skyworth	A1C	ott	other	cpu,evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a1plus	skyworth	A1Plus	ott	other	evidence-C	https://github.com/xisohi/IPTVbox https://product.suning.com/0071168912/11865131719.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a3	skyworth	A3	ott	other	product-image	https://github.com/xisohi/IPTVbox https://www.pcpop.com/article/2912182.shtml	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a5	skyworth	A5	ott	other	cpu	https://github.com/xisohi/IPTVbox https://www.skyworthdigital.com/retail_info_13.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a7	skyworth	A7	ott	other	cpu,evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a8	skyworth	A8	ott	other	product-image,cpu	https://github.com/xisohi/IPTVbox https://www.skyworthdigital.com/retail_info_12.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a818	skyworth	A818	ott	other	cpu,evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a818c	skyworth	A818C	ott	other	cpu,evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a818s	skyworth	A818S	ott	other	product-image,cpu,evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-a9	skyworth	A9	ott	other	product-image,evidence-C	https://github.com/xisohi/IPTVbox http://www.shafa.com/product/box/yN9nNYQgrz4WnNNl/params.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e2100	skyworth	E2100	iptv	ct	product-image,cpu	https://www.skyworthdigital.com/products_info_23.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e310	skyworth	E310	iptv	ct	cpu	https://www.skyworthdigital.com/products_info_19.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e5100	skyworth	E5100	iptv	ct	cpu	https://www.skyworthdigital.com/products_info_24.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e8010	skyworth	E8010	iptv	ct	cpu	https://www.skyworthdigital.com/products_info_25.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e900v21d	skyworth	E900V21D	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e900v21e	skyworth	E900V21E	iptv	ct,cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e909	skyworth	E909	converter	ct	cpu	https://www.skyworthdigital.com/products_info_51.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e910e	skyworth	E910E	iptv	cu	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/forum.php?mod=forumdisplay&fid=351	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e920s	skyworth	E920S	iptv	ct,cu	cpu	https://www.skyworthdigital.com/products_info_48.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-e951	skyworth	E951	iptv	ct,cu	cpu	https://www.skyworthdigital.com/products_info_46.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-lb2004	skyworth	LB2004	ott	cm	product-image	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1273388-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	skyworth-q0105	skyworth	Q0105	ott	other	product-image,evidence-C	https://github.com/xisohi/IPTVbox https://dmm.ink/2023/01/12/q0105_0107/	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-kb	fiberhome	HG680-KB	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1231547-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-kc	fiberhome	HG680-KC	iptv	cm	cpu,evidence-C	https://www.fiberhome.com/cptz/20240830/46975.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-kf	fiberhome	HG680-KF	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1268848-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-kg	fiberhome	HG680-KG	iptv	cm	cpu,evidence-C	https://www.fiberhome.com/cptz/20240830/46975.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-ky	fiberhome	HG680-KY	iptv	cm	cpu	https://www.fiberhome.com/sxzdcp/20230110/42733.html https://www.znds.com/tv-1231547-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-lf	fiberhome	HG680-LF	iptv	ct,cu	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680-my	fiberhome	HG680-MY	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-hg680kas	fiberhome	HG680KAS	iptv	other	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-mr820-kk	fiberhome	MR820-KK	converter	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	fiberhome-mr820-lk	fiberhome	MR820-LK	converter	ct	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	tianyi-ty1208-2	tianyi	TY1208-2	iptv	ct	evidence-C	https://www.znds.com/tv-1171247-1-1.html https://item.m.jd.com/product/10150616972441.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	tianyi-ty1610	tianyi	TY1610	iptv	ct	cpu,evidence-C	https://www.znds.com/tag-933317.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sunniwell-b115na	sunniwell	B115NA	iptv	ct	evidence-C	https://www.znds.com/forum.php?fid=342&filter=typeid&mod=forumdisplay&typeid=2467	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sunniwell-sbox-2540b	sunniwell	S-Box 2540B	iptv	other	cpu,evidence-C	https://www.znds.com/forum.php?fid=342&filter=typeid&mod=forumdisplay&typeid=2467	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sunniwell-sbox-r1402	sunniwell	S-Box R1402	iptv	other	cpu,evidence-C	https://www.znds.com/forum.php?fid=342&filter=typeid&mod=forumdisplay&typeid=2467	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sumavision-q2	sumavision	Q2	iptv	cu	cpu,evidence-C	https://detail.1688.com/offer/834804320916.html https://www.jianshu.com/p/7d8486df6db4 https://www.emuelec.cn/193.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sumavision-q3	sumavision	Q3	iptv	cu	cpu,evidence-C	https://detail.1688.com/offer/834804320916.html https://www.jianshu.com/p/7d8486df6db4 https://www.emuelec.cn/193.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	sumavision-s3	sumavision	S3	iptv	cu	cpu,evidence-C	https://www.znds.com/tv-529665-1-1.html https://www.jianshu.com/p/7d8486df6db4 https://www.emuelec.cn/193.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	changhong-iho-3300a	changhong	IHO-3300A	iptv	cu	cpu	https://www.znds.com/tv-1176324-1-1.html http://www.iccsz.com/4g/news.Asp?ID=84d3fe23c9884bfc94537713bf03bb27	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	coship-n7300	coship	N7300	cable	cbn	product-image,cpu,evidence-C	https://www.taobao.com/list/item/SWNYQXVlSkM1VHJwdUVWUGN4R3BnZz09.htm	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	coship-n7700	coship	N7700	cable	cbn	cpu,evidence-C	https://www.taobao.com/list/item/SWNYQXVlSkM1VHJwdUVWUGN4R3BnZz09.htm https://shuma.taobao.com/topic/yaokongshebei_273/0c4b8a27860e8cb919830c89d36a6ad0.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	coship-n8606	coship	N8606	cable	cbn	product-image,cpu,evidence-C	https://www.taobao.com/list/item/SWNYQXVlSkM1VHJwdUVWUGN4R3BnZz09.htm	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	coship-n8908	coship	N8908	cable	cbn	cpu,evidence-C	https://zh.wikiversity.org/zh-cn/%E5%AF%BF%E5%85%89%E6%9C%89%E7%BA%BF%E6%95%B0%E5%AD%97%E7%94%B5%E8%A7%86	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	konka-han370	konka	HAN370	iptv	other	product-image,cpu,evidence-C	https://www.znds.com/bbs-377-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	konka-ipb2110	konka	IPB2110	iptv	ct	cpu	http://product.pjtime.com/stb/konka/18607/Index.shtml	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	konka-ipb2130	konka	IPB2130	iptv	ct	cpu	http://product.pjtime.com/stb/konka/18606/Index.shtml	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	konka-sdt921	konka	SDT921	iptv	other	cpu,evidence-C	https://www.znds.com/archiver/tid-722572.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip106h	hisense	IP106H	iptv	ct,cu	product-image,cpu,evidence-C	https://www.znds.com/tv-725287-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip208h	hisense	IP208H	iptv	cm	cpu	https://www.theuwa.com/terminal-detail/3?page=4	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip308h	hisense	IP308H	iptv	cm	cpu	https://www.theuwa.com/terminal-detail/3?page=4	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip501h	hisense	IP501H	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1268824-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip810n	hisense	IP810N	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1268824-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	hisense-ip811n	hisense	IP811N	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	gosbell-gd-6020	gosbell	GD-6020	cable	cbn	product-image,cpu	https://lmtw.com/mzw/content/detail/id/56609/keyword_id/-1	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	gosbell-gd-7021	gosbell	GD-7021	cable	cbn	product-image,cpu	https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=3259194&stockid=002848 http://m.gospell.com/Private/Files/25246697ded8216e4117.pdf	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	gosbell-gtr-ska301	gosbell	GTR-SKA301	converter	other	product-image	http://m.gospell.com/m/products.aspx?TypeId=101&FId=t3:101:3	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	nokia-s-010w-av2s	nokia	S-010W-AV2S	iptv	cu	cpu	https://www.znds.com/tv-1259248-1-1.html https://product.suning.com/0071171488/12049410809.html http://www.iccsz.com/4g/news.Asp?ID=84d3fe23c9884bfc94537713bf03bb27	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	nokia-s-010w-av2t	nokia	S-010W-AV2T	iptv	cu	cpu	https://product.suning.com/0071171488/12049410809.html http://www.iccsz.com/4g/news.Asp?ID=84d3fe23c9884bfc94537713bf03bb27	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	utstarcom-mc6098b	utstarcom	MC6098B	iptv	ct	product-image,cpu,evidence-C	http://www.iccsz.com/4g/News.Asp?NewsID=2fdb4634d87048f3be2d7e22cd9de7e8	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	inspur-ipbs9700	inspur	IPBS9700	iptv	other	cpu	https://www.prnasia.com/story/158216-1.shtml	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	youhua-mt5001	youhua	MT5001	iptv	ct	cpu,evidence-C	https://www.mydigit.cn/thread-419648-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	mobaihe-cm201-2-ys	mobaihe	CM201-2-YS	iptv	cm	evidence-C	https://www.znds.com/tv-1262203-1-1.html https://github.com/xisohi/IPTVbox	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	mobaihe-cm311-1sa-zg2	mobaihe	CM311-1Sa-ZG2	iptv	cm	evidence-C	https://www.znds.com/forum.php?fid=342&filter=typeid&mod=forumdisplay&typeid=2467	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	mobaihe-tbx1-2e	mobaihe	TBX1-2E	iptv	cm	evidence-C	https://github.com/xisohi/IPTVbox https://ic-online.com/en/products/hisilicon/hi3798mv320	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	gehua-dvbip-1003	gehua	DVBIP-1003	cable	cbn	cpu	http://www.cst21.com.cn/rgzn/cpjy/9777.html https://www.znds.com/tv-1174306-1-1.html https://github.com/xisohi/IPTVbox https://github.com/xisohi/IPTVbox https://www.znds.com/tv-1248288-1-1.html https://bbs.histb.com/d/4725-hi3798cv200-dvbip-1001100210041006-debian-zhi-chi	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	galaxy-hd5000a	galaxy	HD5000A	cable	cbn	cpu	http://m.pjtime.com/product/stb/yinhedianzi/index.shtml	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	tcl-tb3201	tcl	TB3201	iptv	ct	cpu	http://product.pjtime.com/stb/tcl/18320/	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	tcl-tk6200	tcl	TK6200	iptv	cm	evidence-C	https://www.znds.com/archiver/?tid-1237213.html&page=4	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs
+gap	tcl-tk8296	tcl	TK8296	iptv	cm	evidence-C	https://www.znds.com/tv-1026421-1-1.html	查厂商官网/运营商集采公告 → 拆机帖/电商页；补 images[] 或 hardware.cpu，证据等级 B/C 并写 refs

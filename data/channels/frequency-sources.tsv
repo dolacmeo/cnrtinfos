@@ -1,0 +1,102 @@
+# 广播电视频率的官方信息发布位置清单（living list，持续补）
+# kind: nrta(总局) / gdj(省广播电视局) / wzb(省无线电管理机构·无委办·工信厅) / station(台站官网)
+# freqContent: yes(页面直接给频率/发射台) / partial(汇总或需进正文) / no(栏目里没有频率) / notfound(未找到官方页)
+# status: live / dead / notfound；lastChecked 为实测日期
+source_id	province	kind	name	url	freqContent	status	lastChecked	note
+nrta-frequency	全国	nrta	总局·经批准可使用频率频道表（FM/MW）	http://211.146.6.56/Plpd.aspx	yes	dead	2026-12-02	旧版发射频率表页，已下线；表内自述更新至 2016-09-30，此后无新版；副本见 data/cnnrta/raw/2026-09/freq-fm.xlsx / freq-mw.xlsx
+nrta-col69	全国	nrta	总局·播出机构（频道）栏目	https://www.nrta.gov.cn/col/col69/index.html	no	live	2026-12-02	机构名录/教育台/县级名录的发布栏目，不含频率
+nrta-col70	全国	nrta	总局·付费频道栏目	https://www.nrta.gov.cn/col/col70/index.html	no	live	2026-12-02	付费频道名录发布栏目，不含频率
+nrta-col71	全国	nrta	总局·移动数字电视频道栏目	https://www.nrta.gov.cn/col/col71/index.html	no	live	2026-12-02	移动数字电视频道名录发布栏目，不含频率
+bj-gdj	北京	gdj	行政许可信息公示	https://gdj.beijing.gov.cn/xzxkxxgsNEW/2026/	no	live	2026-12-02	按年度分栏（2016–2026）；实测栏目内无频率/发射台字样
+bj-wzb	北京	wzb	行政执法信息公示（市无线电管理局）	https://jxj.beijing.gov.cn/zwgk/yfxzgs/	partial	live	2026-12-02	无线电管理局行政许可公示表，周更，汇总式
+tj-gdj	天津	gdj	审批公示	https://whly.tj.gov.cn/WSBSYZXBS4230/ZXBS9097/SPGS4525/	partial	live	2026-12-02	文旅局（含广电）行政许可周报汇总，需进正文解析
+he-gdj	河北	gdj	行政许可（行政执法信息公示专栏）	http://rta.hebei.gov.cn/lists/20/28/	no	live	2026-12-02	实测栏目内无频率/发射台字样
+he-wzb	河北	wzb	行政许可（无线电监督执法局）	https://gxt.hebei.gov.cn/hbgyhxxht/ztzl11/xzzfgs7/shgk61/xzxk45/	partial	live	2026-12-02	按市分条发布，周更
+sx-gdj	山西	gdj	双公示	https://gdj.shanxi.gov.cn/zwfw/jggs/	no	live	2026-12-02	附件式，实测栏目内无频率/发射台字样
+nm-gdj	内蒙古	gdj	通知公告	http://gbdsj.nmg.gov.cn/ywdt/gdj_tzgg/	no	live	2026-12-02	栏目为通知公告
+ln-gdj	辽宁	gdj	通知公告	https://gdj.ln.gov.cn/gdj/index/tzgg/index.shtml	no	live	2026-12-02	栏目为通知公告
+ln-wzb	辽宁	wzb	双公示（公共资源配置）	https://gxt.ln.gov.cn/gxt/yfxz/sgsggzypz/index.shtml	yes	live	2026-12-02	逐条发布「无线电频率使用许可」「无线电台（站）设置使用及呼号指配审批」——目前最好的省级频率源，实测含频率字样
+jl-gdj	吉林	gdj	通知公告	https://gdj.jl.gov.cn/zwgk/tzgg/	no	live	2026-12-02	栏目为通知公告
+hlj-gdj	黑龙江	gdj	通知公告	https://hljgdj.hlj.gov.cn/hljgdj/c104776/list.shtml	no	live	2026-12-02	栏目为通知公告
+	北京	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	天津	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	河北	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	山西	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	内蒙古	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	辽宁	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	吉林	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+	黑龙江	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；检索结果只有维基/百科/论坛，不得采用
+yn-gdj	云南	gdj	行政许可/行政审批结果公示	http://ynsgbdsj.yn.gov.cn/zwgk/fdzdgknr/xzxkxzspjggs/	no	live	2026-12-02	条目为「XX公司申请设立广播电视节目制作经营单位行政许可」；未见频率/发射台条目
+yn-wzb	云南	wzb	省工信厅·行政许可	https://gxt.yn.gov.cn/zfxxgk/fdzdgknr/xzxk/	partial	live	2026-12-02	页内可见「2023年无线电管理行政许可情况」(2024-01-05)；其余为其他许可，需进详情页
+xz-gdj	西藏	gdj	公示公告	http://gdj.xizang.gov.cn/ggfw/gsgg/	partial	live	2026-12-02	含「波密中波转播台整台迁建项目」等台站项目公示——是台站建设公告，不是频率许可结果
+xz-wzb	西藏	wzb	双公示（区经信厅）	http://jxt.xizang.gov.cn/xzweb/xzgovlist/146	partial	live	2026-12-02	条目为「区经信厅X年X-X月份行政许可事项」，详情页是 .xls 附件，需下载解析
+sn-gdj	陕西	gdj	行政执法信息公示	http://gdj.shaanxi.gov.cn/zfxxgk/fdzdgknr/xzxk/	no	live	2026-12-02	行政许可事项清单、执法人员信息公示；无频率/发射台条目
+sn-wzb	陕西	wzb	行政许可、审批事项（省无线电管理委员会）	http://wxd.shaanxi.gov.cn/newstyle/pub_newschannel.asp?chid=100428	partial	live	2026-12-02	含「无线电台（站）频率占用费收费标准表」「卫星地球站许可」入口；老式 asp 参数页，更新停在 2021-10
+gs-gdj	甘肃	gdj	未找到		notfound	notfound	2026-12-02	全省政务网站返回 HTTP 412 拦截页（疑 WAF/JS 挑战），web_fetch 与本地请求均拿不到 200；需浏览器内核或本地代理才能纳入
+gs-wzb	甘肃	wzb	未找到		notfound	notfound	2026-12-02	gxt.gansu.gov.cn 同样 412，无法验证栏目页
+qh-gdj	青海	gdj	双公示信息	http://gdj.qinghai.gov.cn/channel/5dd5f43b1e8299f68516e56f	no	live	2026-12-02	节目制作经营许可证公示、换证公示；未见频率/台站条目
+qh-wzb	青海	wzb	行政许可事项清单公示（省无线电管理办公室）	http://www.qinghai.gov.cn/qhww/zt1/	partial	live	2026-12-02	标题即「X年行政许可事项公示目录/内容」，正文含「申请延期使用无线电台（站）获得许可」；目录页与内容页成对发布
+nx-gdj	宁夏	gdj	许可审批	https://gdj.nx.gov.cn/xxgk/zfxxgkml/xksp/	no	live	2026-12-02	节目制作经营业务批复；未见频率/台站条目
+nx-wzb	宁夏	wzb	行政许可·服务指南（无线电管理办公室）	https://nxww.nx.gov.cn/bsfw/ywgl/fwzn/	no	live	2026-12-02	只有办事指南与流程图，不是许可结果公示；深层栏目有 WAF 405，仅浅层页可用
+xj-gdj	新疆	gdj	行政许可	http://gdj.xinjiang.gov.cn/xjgdj/gkxzxk/zfxxgk_gknrz.shtml	no	live	2026-12-02	含「2026年行政许可办理结果」「行政许可事项清单（2023年版）公示」；无频率/发射台条目
+xj-wzb	新疆	wzb	通知公告（区工信厅）	https://gxt.xinjiang.gov.cn/gxt/tzgg/list.shtml	partial	live	2026-12-02	发布「X年X-X月行政许可（无线电）结果公示」；列表页无频率字样，需进详情页
+xj-wzb-zf	新疆	wzb	行政执法公示（区工信厅）	https://gxt.xinjiang.gov.cn/gxt/xzzfgs/list.shtml	partial	live	2026-12-02	无线电管理执法典型案例、行政检查计划
+bt-gdgz	兵团	gdj	广电工作（兵团文体广旅局）	https://wtgl.xjbt.gov.cn/gdgz/	no	live	2026-12-02	资格考试公告、节目奖推荐公示；无频率/台站条目
+bt-zfgs	兵团	gdj	执法公示（兵团文体广旅局）	https://wtgl.xjbt.gov.cn/zfgs/	no	live	2026-12-02	涉企行政检查公示
+	云南	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	西藏	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	陕西	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	甘肃	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	青海	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	宁夏	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	新疆	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+	兵团	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页；省台官网只有在线收听/节目单，网传频率表均为百科或转载，不可采用
+sh-gdj	上海	gdj	近期信息公开（市文旅局）	https://whlyj.sh.gov.cn/jqxxgk/index.html	no	live	2026-12-02	20 条；含《广播电视节目制作经营许可证》有效证件情况等，无频率要素
+sh-wzb	上海	wzb	公示公告（市经信委·无线电管理局）	https://sheitc.sh.gov.cn/gg/	partial	live	2026-12-02	含「（上海市无线电管理局）关于进博会期间无线电管理有关事项的通知」等；混在经信委综合公告里，须按关键词过滤
+sh-station	上海	station	上海广播电视台官网「广播频率」区块	https://www.smg.cn/	yes	live	2026-12-02	首页底部逐条列 FM：新闻 93.4 / 长三角之声 89.9 / 交通 105.7 / 第一财经 90.9 / 动感101 101.7 / Love Radio 103.7 / 经典947 94.7 / 戏曲 97.2；无独立频率表栏目页，页面无日期
+js-gdj	江苏	gdj	公告公示	https://jsgd.jiangsu.gov.cn/col/col69983/index.html	no	live	2026-12-02	51 条；产业集聚区设立公示、资格考试公告等
+js-fm	江苏	gdj	在播调频广播频率名录	https://jsgd.jiangsu.gov.cn/col/col90856/index.html	yes	live	2026-12-02	表「江苏省调频广播频率节目名录表」，字段 序号·区县·发射频率(兆赫)·节目；更新至 2024-05-20，此后长期未动；**已用于入库**：59 个江苏频道 / 166 条（2026-12-02）
+js-mw	江苏	gdj	在播中波广播频率名录	https://jsgd.jiangsu.gov.cn/col/col90857/index.html	yes	live	2026-12-02	已抓取 56 条（序号/区/县/频率/节目，末列为播出时段）；其中 6200 kHz 一条落在短波波段，入库时按 SW 记；**已用于入库**：59 个江苏频道 / 166 条（2026-12-02）
+js-ch	江苏	gdj	省市频道频率名录	https://jsgd.jiangsu.gov.cn/col/col71524/index.html	no	live	2026-12-02	频道名录类，不含发射频率
+js-wzb	江苏	wzb	行政许可（省工信厅）	https://gxt.jiangsu.gov.cn/col/col75859/index.html	partial	live	2026-12-02	详情页如「江苏省广播电视总台 无线电台执照」许可决定；列表由 iframe 动态加载，静态抓取为空
+zj-gdj	浙江	gdj	审批结果（省文广旅厅）	https://ct.zj.gov.cn/col/col1673825/index.html	no	live	2026-12-02	条目以旅行社 / 网络科技类设立公示为主，未见频率类
+zj-wzb	浙江	wzb	行政许可/其他对外管理服务（省经信厅）	https://jxt.zj.gov.cn/col/col1229123371/index.html	partial	live	2026-12-02	下设「行政许可结果公示」子栏，需进子栏
+ah-gdj	安徽	gdj	行政许可（省文旅厅·行政权力运行结果）	https://ct.ah.gov.cn/public/column/6595841?type=4&action=list&nav=3&sub=&catId=6717550	no	live	2026-12-02	15 条；节目制作经营类
+ah-gdj-tz	安徽	gdj	通知公告	https://ct.ah.gov.cn/zwxw/tzgg/index.html	no	live	2026-12-02	征求意见、赛事公示等，无频率要素
+fj-gdj	福建	gdj	行政权力运行（许可结果）	http://gdj.fujian.gov.cn/gkai/xzqlyx/	no	live	2026-12-02	105 条，均为节目制作经营许可证 / 动画片发行许可
+fj-wzb	福建	wzb	行政许可公示（省工信厅·信用公示）	https://gxt.fujian.gov.cn/zwfw/tsfw/xzxkhxzcfxyxxgs/xzxkgs/	yes	live	2026-12-02	**日更**，逐条「无线电频率使用许可审批结果公示」「无线电台（站）设置、使用许可结果公示」——目前粒度最好的省级频率源
+jx-gdj	江西	gdj	通知公告	http://gdj.jiangxi.gov.cn/jxsgbdsj/tzgg71/index.html	no	live	2026-12-02	列表由前端异步加载，静态抓取只剩导航与标题
+sd-gdj	山东	gdj	通知公告	http://gd.shandong.gov.cn/channels/ch06297/	partial	live	2026-12-02	499 条；含「规范广播电视播出机构频道频率呼号的通知」「《广播电视专用频段频率使用许可证(乙类)》重新登记」——有频率/许可要素，但不是频率清单
+sd-gdj-xzxk	山东	gdj	行政许可和对外管理服务	http://gd.shandong.gov.cn/channels/ch07695/	no	live	2026-12-02	挂「办理结果(ch07701)」子栏，但直连 404，本页条目区为空
+sd-station	山东	station	齐鲁网「听广播」	https://v.iqilu.com/radio/	yes	live	2026-12-02	逐条列 FM：综合 95/97.1、经济 98.6、文艺 97.5、经典音乐 105、交通 101.1、音乐 99.1；页面无日期
+hn-gdj	河南	gdj	行政许可（信用信息公示）	https://gd.henan.gov.cn/xxgk/xyxxgs/xzxk/	no	live	2026-12-02	月度汇总页，最新一条为 2024 年公示
+hn-wzb	河南	wzb	行政许可和其他对外管理服务（省工信厅）	http://gxt.henan.gov.cn/xxgk/xzxkxzcfgs/xzxkgs/	partial	live	2026-12-02	10 条，以煤矿安全生产许可为主，未见无线电专条
+hn-station	河南	station	大象网「广播」频率列表	https://www.hntv.tv/radio/article/1/1261231948903354368	yes	live	2026-12-02	逐条 FM：新闻 95.5、经济 103.2、交通 104.1、戏曲 97.6、音乐 88.1、农村 107.4、MyRadio 90.0、旅游 99.9、教育 106.6
+	江苏	station	台站官网频率页		notfound	notfound	2026-12-02	省台官网「大蓝鲸」有 FM 列表，但本轮未取得稳定的栏目页 URL
+	浙江	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
+	安徽	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
+	福建	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
+	江西	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
+hb-gdj	湖北	gdj	地级以上广播电视播出机构及频道频率名录	https://gdj.hubei.gov.cn/bsfw2020/bmcxfw/djml/	yes	live	2026-12-02	省局自建名录页，页内注「数据更新至 2026 年 6 月」，含频道/频率与筛选、地图查询——省级层面少见的高价值源
+hb-wzb	湖北	wzb	行政许可结果（省经信厅）	http://jxt.hubei.gov.cn/fbjd/xxgkml/xkfw/xzxkjg_jxt/	partial	live	2026-12-02	含「无线电行政许可事项办结情况汇总表」「电台呼号指配审批」，更新 2026-11-06
+hn-gdj	湖南	gdj	通知公告	http://gbdsj.hunan.gov.cn/gbdsj/xxgk/tzgg/newxxgklist_nochn.html	no	live	2026-12-02	职称、大赛公告为主，无频率/发射台要素
+hn-wzb	湖南	wzb	频率台站（省工信厅专题）	http://gxt.hunan.gov.cn/gxt/wxd_ycl/jcjs_ycl/pltz_ycl/index.html	yes	live	2026-12-02	逐条含台站档案号 / MHz / 设置使用许可——省级频率源里质量最高的一类
+gd-gdj	广东	gdj	信用信息双公示	https://gbdsj.gd.gov.cn/zwgk/xyxxsgs/index.html	no	live	2026-12-02	广电行业双公示目录，指向「信用广东网」
+gd-wzb	广东	wzb	未找到		notfound	notfound	2026-12-02	gdii.gd.gov.cn 无行政许可结果栏目；政务服务网 branch-hall 返回 0 事项
+gx-gdj	广西	gdj	双公示	http://gbdsj.gxzf.gov.cn/zwgk/fdzdgknr/sgs/	no	live	2026-12-02	行政许可信息归集
+gx-wzb	广西	wzb	行政许可行政处罚双公示（工信厅）	http://gxt.gxzf.gov.cn/wzsy/xzsp_6719903/xzxkxzcfsgs_82317/	partial	live	2026-12-02	「政务服务事项办理结果公示表」，含无线电/频率
+gx-station	广西	station	频率（广西广播电视台 H5 页）	https://h5.gxtv.cn/special/2025PCradio/default.html	partial	live	2026-12-02	有频率/广播/频道，但数据由 JS 异步加载，静态 HTML 取不到 MHz 值
+ha-gdj	海南	gdj	公示公告（省旅文厅）	http://lwt.hainan.gov.cn/xxgk_55333/0400/	no	live	2026-12-02	文旅体综合公示，无频率要素
+ha-wzb	海南	wzb	无线电监督管理局（省工信厅）	https://iitb.hainan.gov.cn/iitb/wxdjd/list3.shtml	no	live	2026-12-02	无线电监测、业余电台验证，无台站设置使用许可结果
+cq-gdj	重庆	gdj	行政许可·办理结果	https://gbdsj.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/xzxk/bljg/	no	live	2026-12-02	许可证编号/对象/事项，节目制作类
+cq-wzb	重庆	wzb	未找到		notfound	notfound	2026-12-02	jjxxw.cq.gov.cn 所有 xzxk / sgs 路径均为 404
+sc-gdj	四川	gdj	行政许可/处罚	http://gdj.sc.gov.cn/scgdj/xzxk/zfxxgklist.shtml	partial	live	2026-12-02	逐条含「广播电视专用频段频率使用许可审批」与审批文号——广电局侧少数带频率要素的栏目
+sc-wzb	四川	wzb	未找到		notfound	notfound	2026-12-02	jxt.sc.gov.cn 列表靠 JS 渲染，静态为空壳
+gz-gdj	贵州	gdj	双公示	http://gbdsj.guizhou.gov.cn/zwgk/zfxxgk/fdzdgk/qtfdnr/sgs/	no	live	2026-12-02	行政审批服务信息通报
+gz-wzb	贵州	wzb	未找到		notfound	notfound	2026-12-02	行政执法公示栏目重定向到 sgyhxxht/index.html 后内容为空
+	湖北	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面
+	湖南	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面
+	海南	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面
+	重庆	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面
+	四川	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面
+	贵州	station	台站官网频率页		notfound	notfound	2026-12-02	省级广播电视台官网均无「收听频率 / 覆盖频率 / 频率表」页面

@@ -1,0 +1,360 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/dolacmeo/cnrtinfos/main/dist/schema.json",
+  "title": "CNRTINFOS",
+  "type": "object",
+  "required": [
+    "schema",
+    "generatedAt",
+    "channels"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cnrtinfos/v1"
+    },
+    "generatedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "fetchedAt": {
+            "type": "string"
+          },
+          "publishedAt": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "channels": {
+          "type": "integer"
+        },
+        "tv": {
+          "type": "integer"
+        },
+        "radio": {
+          "type": "integer"
+        },
+        "logos": {
+          "type": "integer"
+        }
+      }
+    },
+    "idRule": {
+      "type": "string"
+    },
+    "broadcasters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "province": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tvCount": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "radioCount": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "carriers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "shortName": {
+            "type": "string"
+          },
+          "logo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "number",
+          "name",
+          "mediaType",
+          "category",
+          "level",
+          "status",
+          "region"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z]{2,5}$"
+          },
+          "number": {
+            "type": "string",
+            "pattern": "^[0-9]{10}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameHans": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "groupHans": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mediaType": {
+            "enum": [
+              "tv",
+              "radio"
+            ]
+          },
+          "category": {
+            "type": "string"
+          },
+          "level": {
+            "enum": [
+              "central",
+              "province",
+              "city",
+              "county"
+            ]
+          },
+          "status": {
+            "enum": [
+              "active",
+              "closed"
+            ]
+          },
+          "region": {
+            "type": "object",
+            "required": [
+              "province",
+              "gb"
+            ],
+            "properties": {
+              "province": {
+                "type": "string"
+              },
+              "gb": {
+                "type": "string",
+                "pattern": "^[0-9]{6}$"
+              }
+            }
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quality": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "max": {
+                "enum": [
+                  "SD",
+                  "HD",
+                  "4K",
+                  "8K"
+                ]
+              },
+              "variants": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "SD",
+                    "HD",
+                    "4K",
+                    "8K"
+                  ]
+                }
+              },
+              "simulcast": {
+                "type": "boolean"
+              }
+            }
+          },
+          "frequencies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "band",
+                "value"
+              ],
+              "properties": {
+                "band": {
+                  "enum": [
+                    "FM",
+                    "AM",
+                    "MW",
+                    "SW",
+                    "DAB"
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "city": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "refs": {
+            "type": "object"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "mediaType": {
+                  "const": "tv"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "general",
+                    "news",
+                    "sports",
+                    "movie",
+                    "kids",
+                    "education",
+                    "business",
+                    "science",
+                    "culture",
+                    "agriculture",
+                    "shopping",
+                    "paid",
+                    "other"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "mediaType": {
+                  "const": "radio"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "general",
+                    "news",
+                    "traffic",
+                    "music",
+                    "business",
+                    "culture",
+                    "life",
+                    "agriculture",
+                    "education",
+                    "sports",
+                    "elder",
+                    "ethnic",
+                    "paid",
+                    "other"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

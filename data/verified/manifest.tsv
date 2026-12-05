@@ -1,0 +1,4 @@
+# CNRTINFOS 核验清单 —— 上单即锁定：改动必须重新核验（规矩见 docs/workflow.md 第 3 节）
+# 列：path  sha256  kind  verified_by  verified_at  note（TSV 6 列，# 开头为注释）
+# 只在维护者明确确认「这张/这份我核验过了」之后才追加；未确认的一律不进本表。
+# path	sha256	kind	verified_by	verified_at	note

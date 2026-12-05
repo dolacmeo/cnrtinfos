@@ -1,0 +1,1403 @@
+{
+  "schema": "cnrtinfos/devices/v1",
+  "updatedAt": "2026-12-01",
+  "evidenceDoc": "docs/devices-sources.md",
+  "note": "IPTV 机顶盒品牌与型号库（v2）。LOGO 位于 images/vendors/<code>.png，版权归各品牌方；型号来自公开资料汇编，refs 指向 sources；逐品牌证据见 docs/devices-sources.md。",
+  "modelsDetail": "data/devices/models.json",
+  "logoSpec": {
+    "format": "PNG",
+    "maxSize": 1024,
+    "minWidth": 100,
+    "background": "透明或白底",
+    "note": "本目录保留供应商原始高清图（≤1024px），透明底由维护者人工处理；未去底的图仍是白底 PNG"
+  },
+  "stats": {
+    "brands": 24,
+    "models": 63,
+    "carrierModels": 2,
+    "logos": 24
+  },
+  "sources": [
+    {
+      "id": "znds-m301h",
+      "title": "魔百盒 M301H/CM201-2(SM/CW/JL/ZN/ZG/CH) 全红外蓝牙语音固件-2024版",
+      "url": "https://www.znds.com/tv-1240924-1-1.html"
+    },
+    {
+      "id": "csdn-m301h-zn",
+      "title": "安徽移动新魔百和 M301H（兆能/创维代工）固件说明",
+      "url": "https://blog.csdn.net/gitblog_09756/article/details/142946681"
+    },
+    {
+      "id": "znds-unt403a",
+      "title": "九联 UNT403A 打开 ADB 步骤（中国移动魔百盒）",
+      "url": "https://www.znds.com/tv-1214277-1-1.html"
+    },
+    {
+      "id": "csdn-unt403g",
+      "title": "九联 UNT403G/UNT413G 刷机全攻略",
+      "url": "https://blog.csdn.net/gamma/article/details/154763527"
+    },
+    {
+      "id": "right-e900v22e",
+      "title": "创维 E900V22E 固件甄别与刷机指南",
+      "url": "https://www.right.com.cn/forum/thread-8465972-1-1.html"
+    },
+    {
+      "id": "zhihu-hg680ka",
+      "title": "湖北电信烽火 HG680-KA 刷机教程",
+      "url": "https://zhuanlan.zhihu.com/p/681965898"
+    },
+    {
+      "id": "jd-ty1608",
+      "title": "天邑 TY1608 / TY1208-2 机顶盒商品页",
+      "url": "https://item.m.jd.com/product/10150616972441.html"
+    },
+    {
+      "id": "csdn-b860",
+      "title": "中兴 B860AV 全系固件对比",
+      "url": "https://blog.csdn.net/blue42/article/details/155314170"
+    },
+    {
+      "id": "jd-ec6108",
+      "title": "华为悦盒 EC6108V9A 型号页",
+      "url": "https://www.jd.com/xinghao/7370b4e7d36f8fe9515.html"
+    },
+    {
+      "id": "znds-e900",
+      "title": "创维 E900 系列机顶盒论坛",
+      "url": "https://www.znds.com/forum.php?mod=forumdisplay&fid=351"
+    },
+    {
+      "id": "cm-2023-stb",
+      "title": "2023 中国移动智能机顶盒集采：固定库与市场库中标名单",
+      "url": "https://finance.sina.cn/tech/2023-01-05/detail-imxzayip8998933.d.html"
+    },
+    {
+      "id": "cu-2023-stb",
+      "title": "2023 中国联通智能机顶盒集采：中兴、海信、创维、数码视讯中标",
+      "url": "https://m.c114.com.cn/w119-1244141.html"
+    },
+    {
+      "id": "ct-2024-stb",
+      "title": "2024-2025 中国电信 IPTV 智能机顶盒集采 9 家厂商中标",
+      "url": "https://www.sohu.com/a/793775626_121124362"
+    },
+    {
+      "id": "ct-2017-p30",
+      "title": "2017 中国电信 IPTV 智能机顶盒 P30 集采 8 家名单",
+      "url": "https://v.lmtw.com/mzs/content/detail/id/146124"
+    },
+    {
+      "id": "ct-2016-stb",
+      "title": "2016 中国电信 IPTV 智能机顶盒首次集采 8 家",
+      "url": "http://www.iccsz.com/4g/news.Asp?ID=f7930a2ef791492e91e17b7ae3103d1e"
+    },
+    {
+      "id": "cu-2018-4k",
+      "title": "2018 中国联通 IPTV 全 4K 机顶盒集采 14 家及 19 个终端型号",
+      "url": "https://lmtw.com/mzw/content/detail/id/163492"
+    },
+    {
+      "id": "youhua-product",
+      "title": "友华 MT5021 4K 家庭云盒产品页",
+      "url": "https://www.youhuatech.com/products/show-17.html"
+    }
+  ],
+  "brands": [
+    {
+      "code": "huawei",
+      "name": "华为",
+      "nameEn": "Huawei",
+      "fullName": "华为技术有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/huawei.png",
+      "logoSource": "https://assets.stickpng.com/images/58ac4d880aaa10546adf2711.png",
+      "website": "https://www.huawei.com/cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2017-p30",
+        "ct-2016-stb",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "zte",
+      "name": "中兴",
+      "nameEn": "ZTE",
+      "fullName": "中兴通讯股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/zte.png",
+      "logoSource": "https://assets.stickpng.com/images/62dfce69af097fb141479cf9.png",
+      "website": "https://www.zte.com.cn/china/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "cu-2023-stb",
+        "ct-2024-stb",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "skyworth",
+      "name": "创维",
+      "nameEn": "Skyworth",
+      "fullName": "创维数字股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/skyworth.png",
+      "logoSource": "https://static.cdnlogo.com/logos/s/81/skyworth-cn.svg",
+      "website": "https://www.skyworthdigital.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "cu-2023-stb",
+        "ct-2024-stb",
+        "ct-2017-p30",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "fiberhome",
+      "name": "烽火",
+      "nameEn": "FiberHome",
+      "fullName": "烽火通信科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/fiberhome.png",
+      "logoSource": "https://e-eway.oss-cn-shenzhen.aliyuncs.com/image/brand/587928083437329302.png",
+      "website": "https://www.fiberhome.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "ct-2024-stb",
+        "ct-2017-p30",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "tianyi",
+      "name": "天邑",
+      "nameEn": "Tianyi",
+      "fullName": "四川天邑康和通信股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/tianyi.png",
+      "logoSource": "https://www.tianyisc.com/Uploadfiles/Picture/2020-11-10/202011101627539603.png",
+      "website": "https://www.tianyisc.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "ct-2024-stb",
+        "ct-2017-p30"
+      ]
+    },
+    {
+      "code": "unionman",
+      "name": "九联",
+      "nameEn": "Unionman",
+      "fullName": "广东九联科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/unionman.png",
+      "logoSource": "https://pic.nximg.cn/file/20260130/4178545_215524916102_2.jpg",
+      "website": "https://www.unionman.com.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "ct-2016-stb",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "zhaoneng",
+      "name": "兆能",
+      "nameEn": "Zhaoneng",
+      "fullName": "深圳市兆能讯通科技有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/zhaoneng.png",
+      "logoSource": "https://filehuoshan.shuidi.cn/imgautoadjust/upload/images_logo/77/0f/50/770f50cbae7baf08ddej8fp4ev266d7f616f.png/300x300.png",
+      "website": "http://www.superelectron.com.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2024-stb",
+        "ct-2017-p30",
+        "znds-m301h"
+      ]
+    },
+    {
+      "code": "sunniwell",
+      "name": "朝歌",
+      "nameEn": "Sunniwell",
+      "fullName": "北京朝歌数码科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/sunniwell.png",
+      "logoSource": "https://pic.nximg.cn/file/20230323/27769199_141739018104_2.jpg",
+      "website": "https://www.sunniwell.net/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2024-stb",
+        "znds-m301h"
+      ]
+    },
+    {
+      "code": "sumavision",
+      "name": "数码视讯",
+      "nameEn": "Sumavision",
+      "fullName": "北京数码视讯科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/sumavision.png",
+      "logoSource": "https://www.sumavision.com.cn/wp-content/uploads/2020/09/1680417931-%E6%95%B0%E7%A0%81%E8%A7%86%E8%AE%AFlogo.png",
+      "website": "https://www.sumavision.com.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cu-2023-stb",
+        "ct-2024-stb",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "changhong",
+      "name": "长虹",
+      "nameEn": "Changhong",
+      "fullName": "四川长虹电器股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/changhong.png",
+      "logoSource": "https://bkimg.cdn.bcebos.com/pic/a6efce1b9d16fdfa6b203a92b68f8c5494ee7b7a?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+      "website": "https://group.changhong.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2024-stb",
+        "ct-2017-p30",
+        "znds-m301h"
+      ]
+    },
+    {
+      "code": "jiuzhou",
+      "name": "九州",
+      "nameEn": "Jiuzhou",
+      "fullName": "四川九州电子科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/jiuzhou.png",
+      "logoSource": "https://www.jiuzhougroup.com/public/v3/images/logo.png",
+      "website": "https://www.jiuzhou.com.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "ct-2016-stb",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "coship",
+      "name": "同洲",
+      "nameEn": "Coship",
+      "fullName": "深圳市同洲电子股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/coship.png",
+      "logoSource": "https://gbaike-image.cdn.bcebos.com/b21bb051f8198618924fbd544bed2e738ad4e6d2/b21bb051f8198618924fbd544bed2e738ad4e6d2_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
+      "website": "https://www.coship.com/",
+      "status": "active",
+      "evidenceLevel": "C",
+      "evidenceNote": "官网/行业资料，非运营商集采直接证据",
+      "evidenceRefs": []
+    },
+    {
+      "code": "konka",
+      "name": "康佳",
+      "nameEn": "Konka",
+      "fullName": "康佳集团股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/konka.png",
+      "logoSource": "https://imgservice.suning.cn/uimg1/b2c/image/LefZTMdzr59GabBk7yN0nA.jpg_800w_800h_4e_80Q_is",
+      "website": "https://www.konka.com/",
+      "status": "active",
+      "evidenceLevel": "C",
+      "evidenceNote": "官网/行业资料，非运营商集采直接证据",
+      "evidenceRefs": []
+    },
+    {
+      "code": "hisense",
+      "name": "海信",
+      "nameEn": "Hisense",
+      "fullName": "海信集团有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/hisense.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Hisense_logo_new.png",
+      "website": "https://www.hisense.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb",
+        "cu-2023-stb",
+        "ct-2017-p30",
+        "cu-2018-4k"
+      ],
+      "logoSpecNote": ""
+    },
+    {
+      "code": "gosbell",
+      "name": "高斯贝尔",
+      "nameEn": "Gosbell",
+      "fullName": "高斯贝尔数码科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/gosbell.png",
+      "logoSource": "http://www.szyhtlab.com/static/picture/20200422151749_5760.jpg",
+      "website": "http://www.gosbell.com.cn/",
+      "status": "active",
+      "evidenceLevel": "C",
+      "evidenceNote": "官网/行业资料，非运营商集采直接证据",
+      "evidenceRefs": []
+    },
+    {
+      "code": "nokia",
+      "name": "上海诺基亚贝尔",
+      "nameEn": "Nokia Shanghai Bell",
+      "fullName": "上海诺基亚贝尔股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/nokia.png",
+      "logoSource": "https://cdn.simpleicons.org/nokia",
+      "website": "https://www.nokia.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2017-p30",
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "utstarcom",
+      "name": "UT斯达康",
+      "nameEn": "UTStarcom",
+      "fullName": "UT斯达康（中国）股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/utstarcom.png",
+      "logoSource": "https://ml.globenewswire.com/Resource/Download/111a05ce-ae19-4b1f-9189-c5b1ad0b16b4",
+      "website": "https://www.utstarcom.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "gci",
+      "name": "杰赛科技",
+      "nameEn": "GCI",
+      "fullName": "中电科普天科技股份有限公司（原广州杰赛科技股份有限公司）",
+      "type": "vendor",
+      "logo": "images/vendors/gci.png",
+      "logoSource": "http://www.chinagci.com/static/home/uploadfiles/Bottom003063_logo.png",
+      "website": "http://www.chinagci.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cu-2018-4k"
+      ],
+      "logoSpecNote": ""
+    },
+    {
+      "code": "newland",
+      "name": "新大陆通信",
+      "nameEn": "Newland",
+      "fullName": "福建新大陆通信科技股份有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/newland.png",
+      "logoSource": "https://www.newland.com.cn/lib/file/logogimfwz2.png",
+      "website": "https://www.newland.com.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "inspur",
+      "name": "浪潮",
+      "nameEn": "Inspur",
+      "fullName": "浪潮软件集团有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/inspur.png",
+      "logoSource": "https://www.inspur.com/uiFramework/commonResource/image/logo.png（官方白色版，重着色为品牌蓝）",
+      "website": "https://www.inspur.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "code": "youhua",
+      "name": "友华",
+      "nameEn": "Youhua",
+      "fullName": "深圳市友华通信技术有限公司",
+      "type": "vendor",
+      "logo": "images/vendors/youhua.png",
+      "logoSource": "https://youhuatech.com/uploads/img/header/logo.png",
+      "website": "https://youhuatech.com/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "ct-2024-stb"
+      ]
+    },
+    {
+      "code": "cmterminal",
+      "name": "中国移动终端",
+      "nameEn": "China Mobile Terminal",
+      "fullName": "中国移动通信集团终端有限公司",
+      "type": "operator",
+      "carrier": "cm",
+      "logo": "images/vendors/cmterminal.png",
+      "logoSource": "images/carriers/cm.png",
+      "website": "https://www.10086.cn/",
+      "status": "active",
+      "evidenceLevel": "A",
+      "evidenceRefs": [
+        "cm-2023-stb"
+      ]
+    },
+    {
+      "code": "mobaihe",
+      "name": "魔百和",
+      "nameEn": "Mobaihe",
+      "fullName": "中国移动智慧家庭机顶盒品牌（2023 年更名“移动高清”）",
+      "type": "operator",
+      "carrier": "cm",
+      "logo": "images/vendors/mobaihe.png",
+      "logoSource": "https://www.10086.cn/uploadBaseDir/content/png/20220929/20220929152639358Di1.png",
+      "status": "renamed",
+      "renamedTo": "移动高清",
+      "aliases": [
+        "魔百盒",
+        "移动高清"
+      ]
+    },
+    {
+      "code": "guangdianhuijia",
+      "name": "广电慧家",
+      "nameEn": "Guangdian Huijia",
+      "fullName": "中国广电智慧家庭品牌",
+      "type": "operator",
+      "carrier": "cbn",
+      "logo": "images/vendors/guangdianhuijia.png",
+      "logoSource": "https://download.txrjy.com/forum/202206/15/104006do9n884olvyyo9nb.png",
+      "website": "https://www.cbn.cn/",
+      "status": "active"
+    }
+  ],
+  "carriers": [
+    {
+      "code": "cm",
+      "name": "中国移动",
+      "boxBrand": "移动高清",
+      "formerBoxBrand": "魔百和",
+      "aliases": [
+        "魔百和",
+        "魔百盒",
+        "移动高清"
+      ]
+    },
+    {
+      "code": "ct",
+      "name": "中国电信",
+      "boxBrand": "天翼高清",
+      "aliases": [
+        "天翼高清",
+        "天翼机顶盒",
+        "iTV"
+      ]
+    },
+    {
+      "code": "cu",
+      "name": "中国联通",
+      "boxBrand": "沃家电视",
+      "aliases": [
+        "沃家电视",
+        "联通电视",
+        "智慧沃家"
+      ]
+    },
+    {
+      "code": "cbn",
+      "name": "中国广电",
+      "boxBrand": "广电慧家",
+      "aliases": [
+        "广电慧家"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "huawei-ec6108v8",
+      "brand": "huawei",
+      "model": "EC6108V8",
+      "series": "悦盒 EC6108",
+      "carriers": [
+        "ct",
+        "cu"
+      ],
+      "notes": "悦盒早期型号",
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "huawei-ec6108v9",
+      "brand": "huawei",
+      "model": "EC6108V9",
+      "series": "悦盒 EC6108",
+      "carriers": [
+        "ct",
+        "cu"
+      ],
+      "notes": "悦盒主力型号；V9A/V9C/V9U 等尾缀为运营商定制版",
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "huawei-ec6108v9a",
+      "brand": "huawei",
+      "model": "EC6108V9A",
+      "series": "悦盒 EC6108",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "huawei-ec6108v9c",
+      "brand": "huawei",
+      "model": "EC6108V9C",
+      "series": "悦盒 EC6108",
+      "carriers": [
+        "ct",
+        "cm"
+      ],
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "huawei-ec6108v9u",
+      "brand": "huawei",
+      "model": "EC6108V9U",
+      "series": "悦盒 EC6108",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "huawei-ec6110-t",
+      "brand": "huawei",
+      "model": "EC6110-T",
+      "series": "悦盒 EC6110",
+      "carriers": [
+        "cm",
+        "ct"
+      ],
+      "notes": "4K 智能机顶盒，M 为移动定制版",
+      "refs": [
+        "jd-ec6108"
+      ]
+    },
+    {
+      "id": "zte-b700",
+      "brand": "zte",
+      "model": "B700",
+      "series": "ZXV10 B700",
+      "carriers": [
+        "ct"
+      ],
+      "notes": "早期 IPTV 机顶盒",
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "zte-b760",
+      "brand": "zte",
+      "model": "B760",
+      "series": "ZXV10 B760",
+      "carriers": [
+        "ct",
+        "cm"
+      ],
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "zte-b860a",
+      "brand": "zte",
+      "model": "B860A",
+      "series": "ZXV10 B860",
+      "carriers": [
+        "ct",
+        "cu"
+      ],
+      "notes": "B860 系列第一代",
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "zte-b860av1-1",
+      "brand": "zte",
+      "model": "B860AV1.1",
+      "series": "ZXV10 B860AV",
+      "carriers": [
+        "ct",
+        "cu"
+      ],
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "zte-b860av2-1",
+      "brand": "zte",
+      "model": "B860AV2.1",
+      "series": "ZXV10 B860AV",
+      "carriers": [
+        "cm",
+        "ct"
+      ],
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "zte-b860av3-2",
+      "brand": "zte",
+      "model": "B860AV3.2",
+      "series": "ZXV10 B860AV",
+      "carriers": [
+        "cm",
+        "ct"
+      ],
+      "notes": "B860AV 后期 4K 型号",
+      "refs": [
+        "csdn-b860"
+      ]
+    },
+    {
+      "id": "skyworth-e900",
+      "brand": "skyworth",
+      "model": "E900",
+      "series": "E900",
+      "carriers": [
+        "ct"
+      ],
+      "notes": "创维早期 IPTV 机顶盒",
+      "refs": [
+        "znds-e900"
+      ]
+    },
+    {
+      "id": "skyworth-e900-s",
+      "brand": "skyworth",
+      "model": "E900-S",
+      "series": "E900",
+      "carriers": [
+        "ct",
+        "cu"
+      ],
+      "refs": [
+        "znds-e900"
+      ]
+    },
+    {
+      "id": "skyworth-e900v21c",
+      "brand": "skyworth",
+      "model": "E900V21C",
+      "series": "E900V21",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-e900"
+      ],
+      "cpu": "晶晨 S905L2"
+    },
+    {
+      "id": "skyworth-e900v21e",
+      "brand": "skyworth",
+      "model": "E900V21E",
+      "series": "E900V21",
+      "carriers": [
+        "cm",
+        "ct"
+      ],
+      "refs": [
+        "right-e900v22e"
+      ],
+      "cpu": "海思 Hi3798MV300"
+    },
+    {
+      "id": "skyworth-e900v22c",
+      "brand": "skyworth",
+      "model": "E900V22C",
+      "series": "E900V22",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "right-e900v22e"
+      ]
+    },
+    {
+      "id": "skyworth-e900v22d",
+      "brand": "skyworth",
+      "model": "E900V22D",
+      "series": "E900V22",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "right-e900v22e"
+      ]
+    },
+    {
+      "id": "skyworth-e900v22e",
+      "brand": "skyworth",
+      "model": "E900V22E",
+      "series": "E900V22",
+      "carriers": [
+        "cm",
+        "ct",
+        "cu"
+      ],
+      "notes": "运营商投放量较大的 4K 型号",
+      "refs": [
+        "right-e900v22e"
+      ]
+    },
+    {
+      "id": "skyworth-e900v22f",
+      "brand": "skyworth",
+      "model": "E900V22F",
+      "series": "E900V22",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "right-e900v22e"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-j",
+      "brand": "fiberhome",
+      "model": "HG680-J",
+      "series": "HG680",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "zhihu-hg680ka"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-ka",
+      "brand": "fiberhome",
+      "model": "HG680-KA",
+      "series": "HG680",
+      "carriers": [
+        "ct"
+      ],
+      "notes": "电信定制主力型号",
+      "refs": [
+        "zhihu-hg680ka"
+      ],
+      "cpu": "海思 Hi3798MV300"
+    },
+    {
+      "id": "fiberhome-hg680-kb",
+      "brand": "fiberhome",
+      "model": "HG680-KB",
+      "series": "HG680",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "zhihu-hg680ka"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-l",
+      "brand": "fiberhome",
+      "model": "HG680-L",
+      "series": "HG680",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "zhihu-hg680ka"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-lc",
+      "brand": "fiberhome",
+      "model": "HG680-LC",
+      "series": "HG680",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "zhihu-hg680ka"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-m",
+      "brand": "fiberhome",
+      "model": "HG680-M",
+      "series": "HG680",
+      "carriers": [
+        "cm",
+        "ct"
+      ],
+      "refs": [
+        "zhihu-hg680ka"
+      ]
+    },
+    {
+      "id": "tianyi-ty1208-z",
+      "brand": "tianyi",
+      "model": "TY1208-Z",
+      "series": "TY1208",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ty1608"
+      ]
+    },
+    {
+      "id": "tianyi-ty1608",
+      "brand": "tianyi",
+      "model": "TY1608",
+      "series": "TY1608",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ty1608"
+      ]
+    },
+    {
+      "id": "tianyi-ty1610",
+      "brand": "tianyi",
+      "model": "TY1610",
+      "series": "TY1610",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ty1608"
+      ]
+    },
+    {
+      "id": "tianyi-ty1612",
+      "brand": "tianyi",
+      "model": "TY1612",
+      "series": "TY1612",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ty1608"
+      ]
+    },
+    {
+      "id": "tianyi-ty1616",
+      "brand": "tianyi",
+      "model": "TY1616",
+      "series": "TY1616",
+      "carriers": [
+        "ct"
+      ],
+      "refs": [
+        "jd-ty1608"
+      ]
+    },
+    {
+      "id": "unionman-unt400b",
+      "brand": "unionman",
+      "model": "UNT400B",
+      "series": "UNT400",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-unt403a"
+      ]
+    },
+    {
+      "id": "unionman-unt400c",
+      "brand": "unionman",
+      "model": "UNT400C",
+      "series": "UNT400",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-unt403a"
+      ]
+    },
+    {
+      "id": "unionman-unt401h",
+      "brand": "unionman",
+      "model": "UNT401H",
+      "series": "UNT401",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-unt403a"
+      ]
+    },
+    {
+      "id": "unionman-unt402a",
+      "brand": "unionman",
+      "model": "UNT402A",
+      "series": "UNT402",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-unt403a"
+      ]
+    },
+    {
+      "id": "unionman-unt403a",
+      "brand": "unionman",
+      "model": "UNT403A",
+      "series": "UNT403",
+      "carriers": [
+        "cm"
+      ],
+      "notes": "移动魔百盒常见代工型号",
+      "refs": [
+        "znds-unt403a"
+      ]
+    },
+    {
+      "id": "unionman-unt403g",
+      "brand": "unionman",
+      "model": "UNT403G",
+      "series": "UNT403",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "csdn-unt403g"
+      ]
+    },
+    {
+      "id": "unionman-unt413a",
+      "brand": "unionman",
+      "model": "UNT413A",
+      "series": "UNT413",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "csdn-unt403g"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m301",
+      "brand": "zhaoneng",
+      "model": "ZN-M301",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m302",
+      "brand": "zhaoneng",
+      "model": "ZN-M302",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m303",
+      "brand": "zhaoneng",
+      "model": "ZN-M303",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m304",
+      "brand": "zhaoneng",
+      "model": "ZN-M304",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m305",
+      "brand": "zhaoneng",
+      "model": "ZN-M305",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m306",
+      "brand": "zhaoneng",
+      "model": "ZN-M306",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn-m307",
+      "brand": "zhaoneng",
+      "model": "ZN-M307",
+      "series": "ZN-M30x",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "zhaoneng-zn90",
+      "brand": "zhaoneng",
+      "model": "ZN90",
+      "series": "ZN90",
+      "carriers": [
+        "cm"
+      ],
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "huawei-ec6110-u",
+      "brand": "huawei",
+      "model": "EC6110-U",
+      "series": "悦盒 EC6110",
+      "cpu": "海思 Hi3798MV310",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "zte-b860av2-1-b",
+      "brand": "zte",
+      "model": "B860AV2.1-B",
+      "series": "ZXV10 B860AV",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "zte-b860av2-3-u",
+      "brand": "zte",
+      "model": "B860AV2.3-U",
+      "series": "ZXV10 B860AV",
+      "cpu": "中兴微电子 ZX296716V2",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "fiberhome-hg680-lu",
+      "brand": "fiberhome",
+      "model": "HG680-LU",
+      "series": "HG680",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "hisense-ip116h",
+      "brand": "hisense",
+      "model": "IP116H",
+      "series": "IP 系列",
+      "cpu": "海思 Hi3798M30O",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "hisense-ip108h",
+      "brand": "hisense",
+      "model": "IP108H",
+      "series": "IP 系列",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "sumavision-q7",
+      "brand": "sumavision",
+      "model": "Q7",
+      "series": "Q 系列",
+      "cpu": "晶晨 S905L-B",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "jiuzhou-ptv-8618",
+      "brand": "jiuzhou",
+      "model": "PTV-8618",
+      "series": "PTV 系列",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "unionman-unt400g1",
+      "brand": "unionman",
+      "model": "UNT400G1",
+      "series": "UNT400",
+      "cpu": "晶晨 S905L-B",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "changhong-iho-3300ad",
+      "brand": "changhong",
+      "model": "IHO-3300AD",
+      "series": "IHO 系列",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "nokia-s-010w-av2a",
+      "brand": "nokia",
+      "model": "S-010W-AV2A",
+      "series": "S-010W",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "nokia-s-010w-av2",
+      "brand": "nokia",
+      "model": "S-010W-AV2",
+      "series": "S-010W",
+      "cpu": "瑞芯微 RK3228H",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "utstarcom-mc8638s",
+      "brand": "utstarcom",
+      "model": "MC8638S",
+      "series": "MC 系列",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "gci-s65",
+      "brand": "gci",
+      "model": "S65",
+      "series": "S 系列",
+      "cpu": "晶晨 S905L",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "newland-nl-5101",
+      "brand": "newland",
+      "model": "NL-5101",
+      "series": "NL 系列",
+      "cpu": "瑞芯微 RK3228H",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "inspur-ipbs3930",
+      "brand": "inspur",
+      "model": "IPBS3930",
+      "series": "IPBS 系列",
+      "cpu": "海思 Hi3798MV300",
+      "carriers": [
+        "cu"
+      ],
+      "refs": [
+        "cu-2018-4k"
+      ]
+    },
+    {
+      "id": "youhua-mt5021",
+      "brand": "youhua",
+      "model": "MT5021",
+      "series": "MT 系列",
+      "carriers": [
+        "ct"
+      ],
+      "notes": "4K AI 智能机顶盒，IPTV/OTT/云电脑",
+      "refs": [
+        "ct-2024-stb",
+        "youhua-product"
+      ]
+    }
+  ],
+  "carrierModels": [
+    {
+      "id": "cm-m301h",
+      "carrier": "cm",
+      "model": "M301H",
+      "name": "魔百和 M301H",
+      "vendors": [
+        "skyworth",
+        "unionman",
+        "zhaoneng",
+        "sunniwell",
+        "sumavision",
+        "changhong"
+      ],
+      "vendorCodes": [
+        "CW",
+        "JL",
+        "ZN",
+        "ZG",
+        "SM",
+        "CH"
+      ],
+      "notes": "同型号存在多家代工版本，固件按尾缀区分",
+      "refs": [
+        "znds-m301h",
+        "csdn-m301h-zn"
+      ]
+    },
+    {
+      "id": "cm-cm201-2",
+      "carrier": "cm",
+      "model": "CM201-2",
+      "name": "魔百和 CM201-2",
+      "vendors": [
+        "skyworth",
+        "unionman",
+        "zhaoneng",
+        "sunniwell",
+        "sumavision",
+        "changhong"
+      ],
+      "vendorCodes": [
+        "CW",
+        "JL",
+        "ZN",
+        "ZG",
+        "SM",
+        "CH"
+      ],
+      "notes": "M301H 同代产品，代工尾缀一致",
+      "refs": [
+        "znds-m301h"
+      ]
+    }
+  ]
+}

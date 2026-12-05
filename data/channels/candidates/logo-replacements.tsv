@@ -1,0 +1,14 @@
+# 台标 / 供应商 LOGO 换源候选
+# contentW/H = scripts/image_bbox_report.py 按内容边界（透明/纯色留白外接框）实测，不是画布尺寸
+# 候选图：images/channels/alternates/<台号>--ccsh.png（未落 raw，等人工审核采纳）；供应商暂无候选
+key	sourceUrl	localPath	contentW	contentH	note
+2106000002	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%B9%E4%B8%9C%E7%94%9F%E6%B4%BB.png		84	50	未找到更清源：CCSH 同名文件与现图同尺寸（84×50，边框不纯按整幅计）；丹东台官方站未定位到台标图（检索结果只有维基/百科/广播迷收录页，非出图站）
+3202000003	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A0%E9%94%A1%E9%83%BD%E5%B8%82%E8%B5%84%E8%AE%AF.png		56	59	未找到更清源：CCSH 同名文件画布 63×65、内容 56×59，比现图（63×65）还小；台标库 vircloud/TVLogo 只有「无锡新闻综合」（同城其他频道，不能顶替）
+4104000004	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B9%B3%E9%A1%B6%E5%B1%B1%E6%95%99%E8%82%B2.png		69	46	未找到更清源：CCSH 同名文件画布 87×80、内容 69×46；平顶山台官网 pdsrtv.cn「教体」栏目页 14 张图无频道台标，仅站标 /images/logo.png（非本频道）
+4413001001	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%83%A0%E5%B7%9E%E7%BB%BC%E5%90%88.png	images/channels/alternates/4413001001--ccsh.png	273	378	同图放大：与现图同一 HZTV-1 图案（源文件实为 JPEG 640×397，已转 PNG）；内容 273×378，仍 <300，且留白 57%（裁边可到 273×378）。注意现图与候选均为「HZTV-1 惠州电视台一套」标，是否代表综合广播频率存疑，需人工判定频道口径，不得当电视其他频道标顶替
+4416001001	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E6%BA%90%E7%BB%BC%E5%90%88.png	images/channels/alternates/4416001001--ccsh.png	1046	1176	同图案放大：红蓝波形与现图一致，多出「河源综合」文字；内容 1046×1176 远超现图 63×68，可直接替换（若要求无文字版可裁上部图案）
+4418001001	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B8%85%E8%BF%9C%E7%BB%BC%E5%90%88.png		78	74	未找到更清源：CCSH 同名文件与现图完全同尺寸（78×74 透明底）；清远台官方站未定位到台标资源
+4420001001	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%B1%B1%E7%BB%BC%E5%90%88.png	images/channels/alternates/4420001001--ccsh.png	370	489	同图案放大：三色旋涡与现图一致，「中山综合」文字由 5px 可辨提升到清晰；内容 370×489 达 ≥300 目标，建议采纳
+guangdianhuijia		http://www.cbn.cn/			未找到 ≥512 源：cbn.cn 首页 8 张图无 logo/品牌资源（疑 JS 渲染或内联 SVG）；现图 319×143，原图 328×152 出自论坛 txrjy；需浏览器渲染官网「广电慧家」品牌页再抓
+tianyi		https://www.tianyisc.com/			未找到 ≥512 源：tianyisc.com 首页 9 张图无 logo/品牌资源（疑 JS 渲染）；现图 340×45 出自官网 2020-11-10 上传图，原图即 340 宽，未见更高清版本
+zhaoneng		http://www.superelectron.com.cn/			未找到 ≥512 源：superelectron.com.cn 首页仅 1 张图且无 logo；现图 255×145 出自水滴 300×300 缩略图，官网未找到原始 LOGO

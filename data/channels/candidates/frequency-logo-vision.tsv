@@ -1,0 +1,39 @@
+number	name	province	hasLogo	logoPath	logoSource	visionText	extractedFreqs	stationNameOnImage	decision	reason
+0000001900	爵士音乐	中央	no						reject	无图：中央付费（数字）广播频道；仓库 raw/alternates 均无；蜻蜓FM 区域抓取、tingfm「爵士」/「爵士音乐广播 台标」检索（≤3 次）均无本台台标页，无图面可读，且付费数字频道常无 FM 频点
+1100001900	戏曲	北京	yes	tmp/freq-logo/1100001900.c0.jpg	https://tingfm.com/radio/207（北京戏曲综艺广播，oss-us.fileget.net/tingfm/2012/12/20110829042811421.jpg）	图上只有 RCA 台徽与英文，无 kHz/MHz 等频率数字与频点		RBC 北京人民广播电台	reject	无频率：仓库 raw/1100001900.png 前次 vision 记为「IPTV 戏曲」频道标识（电视台标）；本次 tingfm「北京戏曲综艺广播」台标为 RBC 台徽，两者均未印频点
+1301001004	石家庄健康之声广播	河北	no						reject	无图：仓库无图；蜻蜓FM 河北 12 页仅石家庄新闻/音乐/经济/交通/915绿色之声；tingfm 「石家庄」「石家庄健康之声广播」检索（≤3 次）无本台；网页检索仅返回城市词条
+1304001002	邯郸音乐广播	河北	yes	tmp/freq-logo/1304001002.jpg	https://tingfm.com/radio/967（邯郸音乐广播；图 https://oss-us.fileget.net/tingfm/2017/12/2016010415382925.jpg）	1028邯郸音乐广播		邯郸音乐广播	reject	图上只有品牌数字「1028」、无 FM 前缀或单位，102.8 需推断，按「不得推断」不采为独立值；库内既有 FM102.8 与图面品牌数字 1028 自洽（可作核对线索）
+1307001004	张家口城市生活广播	河北	no						reject	无图：蜻蜓FM 张家口 4 台（986音乐/1074综合/交通/旅游）非本台；西贝视听/广播迷聚合页无台标图，仅标题文字
+1411001003	吕梁音乐广播	山西	no						reject	无图：蜻蜓FM 吕梁仅综合广播/交通广播，无音乐广播台站页；tingfm「吕梁」检索 3 条均非本台
+1500001004	内蒙古文艺之声广播	内蒙古	no						reject	无图：蜻蜓FM 内蒙古区域条目（交通之声/新闻综合/音乐之声/绿野/草原/蒙语）不含文艺之声；库内已有 FM93.6，本次无图可校
+1500001005	内蒙古城乡生活广播	内蒙古	no						reject	无图：同上，蜻蜓FM/tingfm 均无「城乡生活」台站页；库内已有 FM91.9，本次无图可校
+1500001006	内蒙古蒙语对外广播	内蒙古	no						reject	无图：蜻蜓FM 仅有「内蒙古蒙古语广播」（对内），无对外/草原之声台标；网页检索仅得文字页（广播迷/百科），无台标图
+1522001003	兴安盟交通之声	内蒙古	no	tmp/freq-logo/1522001003.webp	https://tingfm.com/radio/14048（兴安盟交通之声；图 https://oss-us.fileget.net/tingfm/2026/08/oss-6a7be70ab2f66.webp）	TingFM（平台默认头像）		TingFM	reject	无可用台标：tingfm 本台台站页使用平台默认头像（图上仅 TingFM 字样），非台标，图上无频点
+2102001002	大连老友之声	辽宁	no	tmp/freq-logo/2102001002.webp	https://tingfm.com/radio/16452（大连电台老友之声）	TingFM（平台默认头像）		TingFM	reject	无可用台标：tingfm 台名与「大连电台老友之声」吻合，但封面为平台默认头像，图上无频点
+2103001002	鞍山都市生活广播	辽宁	no						reject	无图：蜻蜓FM 鞍山仅新闻广播（其台标亦为平台占位图）；tingfm「鞍山」检索 4 条（含马鞍山）无本台
+2103001003	鞍山评书故事广播	辽宁	no						reject	无图：蜻蜓FM/tingfm 鞍山均无评书故事广播台站页；网页检索仅得文字页
+2107001001	锦州新闻广播	辽宁	no	tmp/freq-logo/2107001001.webp	https://tingfm.com/radio/13625（锦州综合广播）	TingFM（平台默认头像）		TingFM	reject	无可用台标：蜻蜓FM 锦州仅交通/综合/经济，tingfm「锦州综合广播」封面为平台默认头像，图上无频点
+2112001001	铁岭综合广播	辽宁	no						reject	无图：蜻蜓FM 铁岭仅交通广播；tingfm「铁岭」仅 1 条（交通广播，占位图）
+2112001002	铁岭乡村广播	辽宁	no						reject	无图：蜻蜓FM/tingfm 均无本台台站页；库内已有 FM101.2，本次无图可校
+2112001003	铁岭交通广播	辽宁	no	tmp/freq-logo/2112001003.webp	https://tingfm.com/radio/16451（铁岭交通广播；图 https://oss-us.fileget.net/tingfm/2026/08/oss-6a7be70ab2f66.webp）	TingFM（平台默认头像）		TingFM	reject	无可用台标：tingfm 台名完全吻合但封面为平台默认头像，图上无频点；库内已有 FM102.8
+2114001002	葫芦岛交通文旅广播	辽宁	no	tmp/freq-logo/2114001002.webp	https://tingfm.com/radio/16449（葫芦岛交通文艺广播）	TingFM（平台默认头像）		TingFM	reject	无可用台标：tingfm 对应台名为「交通文艺广播」（见 history 候选），封面为平台默认头像，图上无频点
+3213001003	宿迁新农村广播	江苏	no						reject	无图：蜻蜓FM 宿迁仅交通广播/汽车音乐台；tingfm「宿迁」检索返回连接异常（未取得结果）
+3401001004	合肥文旅广播	安徽	yes	tmp/freq-logo/3401001004.jpg	https://pic.qtfm.cn/2025/0604/20250604044418.jpeg（蜻蜓FM 合肥文旅广播 1961）	圆形台标内为艺术化数字「98」（二次 OCR 只读出 9、8，未见小数点），无 MHz/兆赫等字样		合肥文旅广播	reject	图面为艺术化数字 9、8，未印小数点与单位，98 与 98.8 无法从图面确证（两次 vision 读数不一致），按「不推断」不采；库内既有 FM98.8/AM1170，本条仅作弱佐证
+3611001002	上饶交通音乐广播	江西	yes	tmp/freq-logo/3611001002.jpg	https://tingfm.com/radio/336（上饶交通音乐广播；图 https://oss-us.fileget.net/tingfm/2012/12/sync6399bbf3a08f2.jpeg）	FM96.6 上饶交通音乐广播 TRAFFIC MUSIC	FM 96.6	上饶交通音乐广播	accept	图面明确印有「FM96.6」，台名「上饶交通音乐广播」与本库完全一致，频点落 FM 频段（60–108）；本库原无该台频率，为本次新增值
+4101001005	郑州文体旅游广播	河南	no	tmp/freq-logo/4101001005.png	https://raw.githubusercontent.com/CCSH/IPTV/main/logo/郑州文体旅游.png（CCSH/IPTV 台标库，580×475 PNG）	TV 3 文体旅游		TV 3 文体旅游	reject	图为电视三套「文体旅游」台标，非广播台标且无频点；tingfm 本台封面亦为平台默认头像
+4103001001	洛阳综合广播	河南	yes	tmp/freq-logo/4103001001.jpg	https://tingfm.com/radio/10994（洛阳综合广播；图 https://oss-us.fileget.net/tingfm/2022/06/sync63ad83bb4758d.jpeg）	FM 88.1 洛阳综合广播（一次读数 FM881，二次 OCR 逐字符为 F M 8 8 . 1）	FM 88.1	洛阳综合广播	accept	图面印有「FM 88.1」（一次 vision 读数 FM881，二次逐字符 OCR 为 F M 8 8 . 1）且台名「洛阳综合广播」与本库一致，频点落 FM 频段；库内既有 FM88.1，本条为同值佐证（非新增）
+4114001003	商丘文旅音乐广播	河南	no						reject	无图：蜻蜓FM 商丘仅新闻综合/交通1007；tingfm「商丘」「商丘文旅音乐广播」检索 3 条无本台
+4602001001	三亚新闻综合广播	海南	no	tmp/freq-logo/4602001001.jpg	https://tingfm.com/radio/10997（三亚天涯之声）	SUNNY RADIO 天涯之声（无频率数字）		SUNNY RADIO / 天涯之声	reject	图上无频点；台名为「天涯之声」，与本库「三亚新闻综合广播」名称不对应，无法确认为同一台（库内另有「三亚旅游广播」FM103.8，不可混用）
+5001141001	黔江综合广播	重庆	no						reject	无图：蜻蜓FM 重庆区域条目无黔江台；tingfm「黔江」检索 0 条；网页检索仅得重庆频率问答帖（非图）
+5301001002	昆明交通音乐广播频道	云南	no	tmp/freq-logo/5301001002.jpg	https://tingfm.com/radio/386（昆明汽车音乐广播，标题含 FM 95.4）	FM95.4（图上无台站名称）			reject	图上仅印 FM95.4、无台名；来源页台名为「昆明汽车音乐广播」，与本库「昆明交通音乐广播频道」名称不符（库内别名亦无汽车音乐），无法确认同一台，按「不能类比」不采
+5325001001	红河之声	云南	yes	tmp/freq-logo/5325001001.qt.png	https://pic.qtfm.cn/2026/0827/20260827083338.png（蜻蜓FM 红河之声 4033）	红河之声（无频率数字）		红河之声	reject	蜻蜓FM「红河之声」台标仅台名与图形，无频点；tingfm「红河综合广播」图为 HHR 红河人民广播电台 新闻广播，亦无频率数字
+5400001003	西藏交通文旅广播	西藏	no	tmp/freq-logo/5400001003.jpg	https://tingfm.com/radio/249（标注为西藏对外交通广播）	Top Radio；河北旅游文化广播（无频率数字）		Top Radio / 河北旅游文化广播	reject	图面文字为「Top Radio／河北旅游文化广播」，与本库台名不符（疑聚合站串台），且无频点
+5405001001	山南综合广播	西藏	no						reject	无图：蜻蜓FM 西藏区域仅 1 条（省级诸台），无山南台；tingfm「山南」检索 0 条；网页检索仅得百科文字
+5425001001	阿里综合广播	西藏	no						reject	无图：tingfm「阿里」检索仅返回韩国/延边「阿里郎」台；蜻蜓FM 西藏区域无阿里台
+6203001002	金昌交通音乐广播	甘肃	no	tmp/freq-logo/6203001002.webp	https://tingfm.com/radio/13680（金昌综合广播）	TingFM（平台默认头像）		TingFM	reject	无可用台标：蜻蜓FM 甘肃区域无金昌台；tingfm「金昌」仅「金昌综合广播」，封面为平台默认头像，与本台亦非同一频道
+6302001001	海东新闻综合广播	青海	no						reject	无图：蜻蜓FM 青海区域仅省级台；tingfm「海东」检索返回上海东方广播（同名干扰），无海东台
+6322001001	海北新闻综合广播	青海	no						reject	无图：蜻蜓FM/tingfm 青海均无海北台站页（检索 0 条）
+6323001001	黄南新闻综合广播	青海	no						reject	无图：蜻蜓FM/tingfm 青海均无黄南台站页（检索 0 条）
+6325001001	海南州新闻综合广播	青海	no						reject	无图：tingfm「海南州」检索 0 条（返回海南省级台），蜻蜓FM 青海区域无海南州台
+6328001001	海西新闻综合广播	青海	no	tmp/freq-logo/6328001001.webp	https://tingfm.com/radio/16725（海西汉语广播）	TingFM（平台默认头像）		TingFM	reject	无可用台标：tingfm「海西汉语广播」封面为平台默认头像；与其台名亦不完全对应（汉语广播 vs 新闻综合广播）
+6530001001	克孜勒苏汉语综合广播	新疆	no						reject	无图：蜻蜓FM 新疆区域 39 台无克州台；tingfm「克州」检索 0 条；网页检索仅得百科文字（非台标图）

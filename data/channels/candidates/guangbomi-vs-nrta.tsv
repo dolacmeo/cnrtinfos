@@ -1,0 +1,1688 @@
+# 广播迷条目 × 广电总局名录回溯（2026-12-02）
+# 判据：只有能在总局名录里查到的机构/频道才补；查不到的一律不补，但广播迷原始数据留存
+# 1 已在本库 / 2 名录列了该频道、本库缺 / 3 机构在名录但名录未列该频道 / 4 县级机构在名录（名录不列频道名）/ 5 总局名录查无此机构
+prov	name	freq	href	verdict	matchNumber	matchName	nrtaInstitution	program
+安徽	安徽交通广播	FM90.8	/live/ah/FM90.8-jiaotong.html	1 已在本库	3400001005	安徽交通广播		
+安徽	安徽经典音乐广播	FM92.9	/live/ah/HiFM929.html	1 已在本库	0000001004	经典音乐广播		
+安徽	安徽经济广播	AM864,FM971	/live/ah/AM864-FM971.html	1 已在本库	3400001002	安徽经济广播		
+安徽	安徽旅游广播	FM96.1,FM106.5	/live/ah/FM961-FM1065.html	1 已在本库	3400001009	安徽旅游广播		
+安徽	安徽农村广播	FM103.6	/live/ah/FM103.6-nongcun.html	1 已在本库	3400001006	安徽农村广播		
+安徽	安徽生活广播	FM105.5,AM603	/live/ah/LifeRadio-FM1055-AM603.html	1 已在本库	3400001004	安徽生活广播		
+安徽	安徽戏曲广播	FM995	/live/ah/FM995.html	1 已在本库	3400001008	安徽戏曲广播		
+安徽	安徽小说评书广播	AM1395,FM107.4	/live/ah/AM1395-FM1074.html	3 机构在名录、名录未列该频道			安徽广播电视台	小说评书
+安徽	安徽新闻综合广播	FM95.5	/live/ah/FM95.5-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	安徽音乐广播	FM89.5,AM801	/live/ah/FM895-AM801.html	1 已在本库	3400001003	安徽音乐广播		
+安徽	安庆交通音乐广播	FM93.7	/live/ah/FM977-music.html	3 机构在名录、名录未列该频道			安庆广播电视台	交通音乐
+安徽	安庆综合广播	FM107.7,AM1584	/live/ah/FM903-AM1584.html	1 已在本库	3408001001	安庆综合广播		
+安徽	蚌埠怀远之声	FM95.1	/live/ah/hyFM951.html	3 机构在名录、名录未列该频道			蚌埠广播电视台	怀远之声
+安徽	蚌埠交通文艺广播	FM98.4	/live/ah/FM98.4-weiyi.html	1 已在本库	3403001002	蚌埠交通文艺广播		
+安徽	蚌埠经典1042	FM104.2,AM1098	/live/ah/FM104.2-AM1098-jj.html	3 机构在名录、名录未列该频道			蚌埠广播电视台	经典1042
+安徽	蚌埠新闻广播	FM107.9,AM765	/live/ah/FM107.9-news.html	1 已在本库	0000001011	藏语广播		
+安徽	包河之声都市调频	FM104.3	/live/ah/FM100.8.html	5 总局名录查无此机构				
+安徽	亳州交通音乐广播	FM107.2	/live/ah/FM107.2-jiaotong.html	1 已在本库	3416001002	亳州交通音乐广播		
+安徽	亳州新闻综合广播	FM88.2,AM999	/live/ah/FM88.2-AM999-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	池州交通旅游广播	FM96.6	/live/ah/FM96.6-jiaotong.html	3 机构在名录、名录未列该频道			池州广播电视台	交通旅游
+安徽	池州新闻综合广播	FM97.7	/live/ah/FM97.7-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	滁州旅游交通广播	FM105.4	/live/ah/FM105.4-jiaotong.html	1 已在本库	3411001002	滁州旅游交通广播		
+安徽	滁州文艺故事广播	FM97,AM1377	/live/ah/FM97-AM1377-story.html	3 机构在名录、名录未列该频道			滁州广播电视台	文艺故事
+安徽	滁州新闻综合广播	FM95	/live/ah/FM95-news.html	1 已在本库	0000001011	藏语广播		
+安徽	当涂汽车音乐调频	FM90.1	/live/ah/FM90.1.html	4 县级机构在名录（名录不列频道）			当涂县广播电视台	
+安徽	东至人民广播电台	FM95.2	/live/ah/dzFM952.html	4 县级机构在名录（名录不列频道）			东至县广播电视台	
+安徽	凤台人民广播电台	FM88.7	/live/ah/ftFM887.html	4 县级机构在名录（名录不列频道）			凤台县广播电视台	
+安徽	阜阳交通广播	FM90,FM103.5	/live/ah/FM90-FM103.5-jiaotong.html	1 已在本库	3412001003	阜阳交通广播		
+安徽	阜阳经济广播	FM94.1,AM801	/live/ah/FM94.1-AM801-jingji.html	1 已在本库	3412001002	阜阳经济广播		
+安徽	阜阳新闻广播	FM91.6	/live/ah/FM91.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	固镇人民广播电台	FM90.3	/live/ah/FM90.3.html	4 县级机构在名录（名录不列频道）			固镇县广播电视台	
+安徽	合肥巢湖之声	FM93.8	/live/ah/FM938.html	3 机构在名录、名录未列该频道			合肥广播电视台	巢湖之声
+安徽	合肥电台MYFM96.1	FM96.1	/live/ah/MY-FM96.1.html	3 机构在名录、名录未列该频道			合肥广播电视台	电台MYFM96.1
+安徽	合肥故事广播	FM98.8,AM1170	/live/ah/FM98.8-story.html	3 机构在名录、名录未列该频道			合肥广播电视台	故事
+安徽	合肥徽商广播	FM100.3	/live/ah/huishang.html	3 机构在名录、名录未列该频道			合肥广播电视台	徽商
+安徽	合肥交通广播	FM120.6,AM1053	/live/ah/FM120.6-jiaotong.html	2 名录列了该频道、本库缺			合肥广播电视台	交通
+安徽	合肥魅力音乐广播	FM88.6	/live/ah/FM88.6-music.html	3 机构在名录、名录未列该频道			合肥广播电视台	魅力音乐
+安徽	合肥文艺广播	FM87.6,AM747	/live/ah/FM87.6-wenyi.html	1 已在本库	3401001002	合肥文艺广播		
+安徽	合肥新城资讯广播	AM846,FM88.1	/live/ah/FM88.1-AM846.html	3 机构在名录、名录未列该频道			合肥广播电视台	新城资讯
+安徽	合肥新闻综合广播	AM666,FM91.5	/live/ah/FM91.5-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	淮北交通广播	FM100.4	/live/ah/FM100.4-music.html	1 已在本库	3406001002	淮北交通广播		
+安徽	淮北新闻综合广播	AM1431,FM94.9	/live/ah/AM1431-FM94.9-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	淮南交通文艺广播	FM97.9	/live/ah/FM97.9-jiaotong.html	1 已在本库	3404001002	淮南交通广播		
+安徽	淮南新闻综合广播	FM101.8,AM648	/live/ah/FM101.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	淮南音乐故事广播	FM104.9	/live/ah/FM104.9-music.html	3 机构在名录、名录未列该频道			淮南广播电视台	音乐故事
+安徽	黄山交通旅游广播	FM100.4	/live/ah/FM100.4-jiaotong.html	2 名录列了该频道、本库缺			黄山广播电视台	交通旅游
+安徽	黄山新闻综合广播	FM93.3	/live/ah/FM93.3-zonghe.html	1 已在本库	0000001011	藏语广播		
+安徽	界首新闻综合广播	FM96.3	/live/ah/FM96.3.html	1 已在本库	0000001011	藏语广播		
+安徽	烈山南湖之声	FM103.2	/live/ah/FM103.2.html	5 总局名录查无此机构				
+安徽	临泉交通音乐广播	FM103.2	/live/ah/FM94.9.html	4 县级机构在名录（名录不列频道）			临泉县广播电视台	
+安徽	六安交通音乐广播	FM964	/live/ah/FM96.4-music.html	1 已在本库	3415001002	六安交通音乐广播		
+安徽	六安新闻综合广播	FM002.1,AM1170	/live/ah/AM1170-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	庐江交通之声FM103.9	FM103.9	/live/ah/FM103.9.html	4 县级机构在名录（名录不列频道）			庐江县广播电视台	
+安徽	马鞍山都市生活广播	FM95.4	/live/ah/FM95.4-dushi.html	1 已在本库	2103001002	鞍山都市生活广播		
+安徽	马鞍山交通音乐广播	FM92.8	/live/ah/FM92.8-jiaotong.html	1 已在本库	3405001003	马鞍山交通音乐广播		
+安徽	马鞍山新闻综合广播	FM105.1	/live/ah/FM105.1-xinwen.html	1 已在本库	2103001001	鞍山新闻综合广播		
+安徽	蒙城人民广播电台	FM94.7	/live/ah/FM947.html	4 县级机构在名录（名录不列频道）			蒙城县广播电视台	
+安徽	南谯之声经典983	FM98.3	/live/ah/FM89.3-dushi.html	5 总局名录查无此机构				
+安徽	潘集之声好朋友1060	FM106.0	/live/ah/panji-FM106.0.html	5 总局名录查无此机构				
+安徽	舒城广播电台		/live/ah/shucheng.html	4 县级机构在名录（名录不列频道）			舒城县广播电视台	
+安徽	宿州交通广播	FM107.3,FM97.1	/live/ah/FM107.3.html	2 名录列了该频道、本库缺			宿州广播电视台	交通
+安徽	宿州文艺广播	FM96.1	/live/ah/suzhou-FM96.1.html	3 机构在名录、名录未列该频道			宿州广播电视台	文艺
+安徽	宿州新闻综合广播	FM100.8,AM1251	/live/ah/suzhou-FM100.8.html	1 已在本库	0000001011	藏语广播		
+安徽	太和综合广播	FM104.3	/live/ah/FM104.3.html	4 县级机构在名录（名录不列频道）			太和县广播电视台	
+安徽	天长人民广播电台	FM104.8	/live/ah/tianchang-FM104.8.html	4 县级机构在名录（名录不列频道）			天长市广播电视台	
+安徽	铜陵交通生活广播	FM88.7	/live/ah/tongling-FM88.7.html	1 已在本库	3407001002	铜陵交通生活广播		
+安徽	铜陵新闻综合广播	FM95.9	/live/ah/tongling-FM95.9.html	1 已在本库	0000001011	藏语广播		
+安徽	芜湖交通经济广播	FM96.3	/live/ah/FM100.7-jingji.html	1 已在本库	3402001002	芜湖交通经济广播		
+安徽	芜湖新闻综合广播	FM100.4	/live/ah/FM100.4-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	芜湖音乐故事广播	FM98.2	/live/ah/FM98.2-music.html	1 已在本库	3402001003	芜湖音乐故事广播		
+安徽	宣城交通文艺广播	FM106.1	/live/ah/FM106.1-jiaotong.html	1 已在本库	3418001002	宣城交通文艺广播		
+安徽	宣城新闻综合广播	FM100.6,AM1170	/live/ah/FM100.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+安徽	义安天井湖之声	FM102.4	/live/ah/FM102.4.html	5 总局名录查无此机构				
+安徽	岳西综合广播	FM104	/live/ah/FM104.html	4 县级机构在名录（名录不列频道）			岳西县广播电视台	
+北京	北京城市广播	FM107.3,AM1026	/live/bj/bj-fm1073.html	1 已在本库	1100001002	北京城市广播		
+北京	北京大兴广播	FM98.6	/live/bj/FM98.6.html	3 机构在名录、名录未列该频道			北京广播电视台	大兴
+北京	北京古典音乐广播	cfm986	/live/bj/bj-am927.html	3 机构在名录、名录未列该频道			北京广播电视台	古典音乐
+北京	北京好朋友959	FM95.9	/live/bj/FM89.2.html	3 机构在名录、名录未列该频道			北京广播电视台	好朋友959
+北京	北京怀旧金曲	fm107.5	/live/bj/bj-iradio.html	3 机构在名录、名录未列该频道			北京广播电视台	怀旧金曲
+北京	北京交通广播	FM103.9	/live/bj/bf-fm1039.html	1 已在本库	1100001005	北京交通广播		
+北京	北京年代好音乐广播	FM95.9	/live/bj/FM95.9.html	3 机构在名录、名录未列该频道			北京广播电视台	年代好音乐
+北京	北京体育广播	FM102.5,AM927	/live/bj/bj-fm1025.html	3 机构在名录、名录未列该频道			北京广播电视台	体育
+北京	北京文艺广播	FM87.6	/live/bj/bj-fm876.html	1 已在本库	1100001004	北京文艺广播		
+北京	北京新城广播	FM107.7	/live/bj/FM107.7.html	3 机构在名录、名录未列该频道			北京广播电视台	新城
+北京	北京新闻广播	FM100.6	/live/bj/bj-fm1006.html	1 已在本库	1100001001	北京新闻广播		
+北京	北京音乐广播	FM97.4	/live/bj/bjfm974.html	1 已在本库	1100001003	北京音乐广播		
+北京	北京悦动私家车广播	FM99.9	/live/bj/FM99.9.html	3 机构在名录、名录未列该频道			北京广播电视台	悦动私家车
+北京	房山经典调频969	FM96.9	/live/bj/Funhill-Radio-FM96.9.html	5 总局名录查无此机构				
+北京	房山人民广播电台	FM107	/live/bj/FM107.html	5 总局名录查无此机构				
+北京	京津冀之声	FM100.6	/live/bj/FM100.6.html	1 已在本库	1100001006	北京京津冀之声		
+北京	顺义人民广播电台	FM92.9	/live/bj/FM92.9.html	5 总局名录查无此机构				
+中央	中央人民广播电台唐山		/live/cnr/yinheNetradio.html	3 机构在名录、名录未列该频道			中央广播电视总台	人民广播电台唐山
+中央	cctv13音频直播	CCTV13	/live/cnr/CCTV13.html	5 总局名录查无此机构				
+中央	cctv1音频直播		/live/cnr/cctv1.html	5 总局名录查无此机构				
+中央	cctv2音频直播	CCTV2	/live/cnr/cctv2.html	5 总局名录查无此机构				
+中央	cctv3音频直播	CCTV3	/live/cnr/CCTV3.html	5 总局名录查无此机构				
+中央	cctv4音频直播	CCTV4	/live/cnr/CCTV4.html	5 总局名录查无此机构				
+中央	cctv5+音频直播	cctv5plus	/live/cnr/cctv5plus.html	5 总局名录查无此机构				
+中央	cctv5音频直播	CCTV5	/live/cnr/CCTV5.html	5 总局名录查无此机构				
+中央	CNR藏语广播	FM105.7,AM1098	/live/cnr/cnr-zangyu.html	1 已在本库	0000001011	藏语广播		
+中央	cnr大湾区之声	FM101.2,AM1215	/live/cnr/FM878s.html	1 已在本库	0000001007	粤港澳大湾区之声		
+中央	CNR哈语广播	FM89.5,FM90.1	/live/cnr/cnr-hayu.html	5 总局名录查无此机构				
+中央	cnr经典音乐广播	FM101.8	/live/cnr/fm1018.html	1 已在本库	0000001004	经典音乐广播		
+中央	cnr经济之声	FM96.6,FM91.4,F	/live/cnr/business-radio.html	1 已在本库	0000001002	经济之声		
+中央	CNR老年之声	AM1053	/live/cnr/AM1053.html	1 已在本库	0000001010	老年之声		
+中央	cnr民族之声	FM105.7,AM1098	/live/cnr/minzu.html	1 已在本库	0000001008	民族之声		
+中央	cnr神州之声	AM549	/live/cnr/cnrRadio6.html	1 已在本库	0000001006	神州之声		
+中央	cnr台海之声	AM549	/live/cnr/AM549cnr.html	1 已在本库	0000001005	台海之声		
+中央	CNR维语广播	FM90.6,AM1422	/live/cnr/cnr-weiyu.html	1 已在本库	0000001012	维吾尔语广播		
+中央	cnr文艺之声	FM106.6	/live/cnr/FM1066.html	1 已在本库	0000001009	文艺之声		
+中央	cnr香港之声	FM87.8,AM675	/live/cnr/cnr-hkradio.html	1 已在本库	0000001013	香港之声		
+中央	cnr音乐之声	FM90.0	/live/cnr/MusicRadio.html	1 已在本库	0000001003	音乐之声		
+中央	CNR阅读之声	AM747	/live/cnr/AM747.html	5 总局名录查无此机构				
+中央	CNR中国交通广播	FM99.6	/live/cnr/cnr-FM99.6.html	1 已在本库	0000001014	中国交通广播		
+中央	cnr中国乡村之声	AM720	/live/cnr/AM720.html	1 已在本库	0000001015	乡村之声		
+中央	cnr中国之声	CCTV2	/live/cnr/china-national-radio.html	1 已在本库	0000001001	中国之声		
+重庆	巴南电台麻辣电台广播	FM100.3	/live/cq/FM100.3.html	5 总局名录查无此机构				
+重庆	巴渝之声广播	FM104.5	/live/cq/FM104.5.html	5 总局名录查无此机构				
+重庆	重庆大足之声	FM103.3	/live/cq/FM103.3.html	3 机构在名录、名录未列该频道			重庆人民广播电台	大足之声
+重庆	重庆嘉陵之声	FM97.4	/live/cq/FM97.4.html	3 机构在名录、名录未列该频道			重庆人民广播电台	嘉陵之声
+重庆	重庆江津人民广播电台	FM106.7	/live/cq/FM106.7.html	3 机构在名录、名录未列该频道			重庆人民广播电台	江津人民广播电台
+重庆	重庆交通广播	FM95.5	/live/cq/cq-jiaotong.html	1 已在本库	5000001002	重庆交通广播		
+重庆	重庆经济广播	FM101.5	/live/cq/cq-EconomicRadio.html	3 机构在名录、名录未列该频道			重庆人民广播电台	经济
+重庆	重庆私家车广播	FM93.8	/live/cq/cq-CityRadio.html	3 机构在名录、名录未列该频道			重庆人民广播电台	私家车
+重庆	重庆万盛旅游交通广播	FM92.2	/live/cq/FM92.2.html	3 机构在名录、名录未列该频道			重庆人民广播电台	万盛旅游交通
+重庆	重庆文艺广播	FM103.5	/live/cq/FM103.5.html	3 机构在名录、名录未列该频道			重庆人民广播电台	文艺
+重庆	重庆新闻广播	FM96.8,AM1314	/live/cq/cq-news.html	1 已在本库	0000001011	藏语广播		
+重庆	重庆音乐广播	FM88.1	/live/cq/cq-MusicRadio.html	1 已在本库	5000001003	重庆音乐广播		
+重庆	重庆永川之声	FM100.7	/live/cq/FM100.7.html	3 机构在名录、名录未列该频道			重庆人民广播电台	永川之声
+重庆	涪陵人民广播电台	FM101.1,FM103.4	/live/cq/FM101.1-FM103.4.html	3 机构在名录、名录未列该频道			涪陵区人民广播电台	人民广播电台
+重庆	开县人民广播电台	FM89.0	/live/cq/kaixian-FM89.0.html	5 总局名录查无此机构				
+重庆	梁平人民广播电台	FM107.9	/live/cq/FM107.9.html	5 总局名录查无此机构				
+重庆	南川区人民广播电台	FM107	/live/cq/FM107.html	5 总局名录查无此机构				
+重庆	荣昌综合广播荣昌之声	FM88.7	/live/cq/FM88.7.html	5 总局名录查无此机构				
+重庆	万州交通广播	FM91.0	/live/cq/FM91.0.html	1 已在本库	5001011002	万州交通广播		
+重庆	万州综合广播	FM102.8,FM99.3	/live/cq/FM102.8-FM99.3.html	1 已在本库	5001011001	万州综合广播		
+重庆	忠县人民广播电台忠州之声	FM97.7	/live/cq/FM97.7.html	5 总局名录查无此机构				
+福建	安溪汽车音乐广播	FM94.6	/live/fj/axFM946.html	5 总局名录查无此机构				
+福建	德化广播电台	FM88.0,FM91.9	/live/fj/FM88.0-FM91.9.html	5 总局名录查无此机构				
+福建	福鼎综合广播	FM98.6	/live/fj/FM97.9-zonghe.html	5 总局名录查无此机构				
+福建	福建东南广播	AM585	/live/fj/dongnan.html	1 已在本库	3500001004	福建东南广播		
+福建	福建都市生活广播	FM98.7	/live/fj/FM98.7-dushi.html	1 已在本库	3500001005	福建都市生活广播		
+福建	福建交通广播	FM100.7	/live/fj/FM100.7-jiaotong.html	1 已在本库	3500001003	福建交通广播		
+福建	福建经济广播	FM96.1	/live/fj/FM96.1-jingji.html	1 已在本库	3500001002	福建经济广播		
+福建	福建汽车娱乐广播	FM88.3	/live/fj/FM88.3.html	1 已在本库	0000001009	文艺之声		
+福建	福建新闻综合广播	FM103.6	/live/fj/FM103.6-xinwen.html	1 已在本库	3500001001	福建新闻综合广播		
+福建	福建音乐广播	FM91.3	/live/fj/FM91.3-music.html	3 机构在名录、名录未列该频道			福建人民广播电台	音乐
+福建	福州交通广播	FM87.6	/live/fj/FM87.6-jiaotong.html	2 名录列了该频道、本库缺			福州广播电视台	交通
+福建	福州新闻广播	FM94.4,AM1332	/live/fj/FM94.4-AM1332-xinwen.html	1 已在本库	3501001001	福州新闻广播		
+福建	福州音乐广播	FM89.3	/live/fj/FM89.3-music.html	3 机构在名录、名录未列该频道			福州广播电视台	音乐
+福建	福州左海之声	FM90.1	/live/fj/FM90.1-zuohai.html	1 已在本库	3501001003	福州左海之声		
+福建	海峡之声广播电台	FM90.6AM666	/live/fj/FM90.6-lvyou.html	5 总局名录查无此机构				
+福建	海峡之声闽南话广播	AM783	/live/fj/fangyan.html	5 总局名录查无此机构				
+福建	海峡之声文化生活广播	FM99.6	/live/fj/FM99.6-bashi.html	5 总局名录查无此机构				
+福建	海峡之声新闻广播	AM666	/live/fj/AM666-xinwen.html	1 已在本库	0000001011	藏语广播		
+福建	华艺广播电台		/live/fj/chbcnet.html	5 总局名录查无此机构				
+福建	建瓯人民广播电台	FM99.5	/live/fj/jianou.html	5 总局名录查无此机构				
+福建	晋江综合广播	FM91.4	/live/fj/FM91.4.html	5 总局名录查无此机构				
+福建	龙岩旅游之声广播	FM94.6	/live/fj/FM94.6-lvyou.html	3 机构在名录、名录未列该频道			龙岩广播电视台	旅游之声
+福建	龙岩新闻综合广播	FM92.5	/live/fj/FM92.5-xinwen.html	1 已在本库	0000001011	藏语广播		
+福建	闽侯综合广播	FM102.8	/live/fj/FM102.8.html	5 总局名录查无此机构				
+福建	南安综合广播	FM88.1	/live/fj/FM88.1.html	5 总局名录查无此机构				
+福建	南平旅游交通广播	FM88.8,FM107.8	/live/fj/FM888.html	3 机构在名录、名录未列该频道			南平广播电视台	旅游交通
+福建	南平新闻综合广播	FM95.1	/live/fj/FM95.1-xinwen.html	1 已在本库	0000001011	藏语广播		
+福建	宁德新闻综合广播	FM93.3	/live/fj/FM93.3.html	1 已在本库	0000001011	藏语广播		
+福建	宁德新闻综合广播	FM101.7	/live/fj/ningde-FM101.7.html	1 已在本库	0000001011	藏语广播		
+福建	平潭人民广播电台	FM98.5	/live/fj/FM98.5.html	4 县级机构在名录（名录不列频道）			平潭县广播电视台	
+福建	莆田文艺广播	FM103.0	/live/fj/FM103.0.html	2 名录列了该频道、本库缺			莆田广播电视台	文艺
+福建	莆田新闻综合广播	FM93.7	/live/fj/FM93.7.html	1 已在本库	0000001011	藏语广播		
+福建	泉州刺桐之声广播	FM105.9	/live/fj/FM105.9-citong.html	1 已在本库	3505001003	泉州刺桐之声广播		
+福建	泉州交通之声广播	FM90.4	/live/fj/FM90.4-jiaotong.html	1 已在本库	3505001002	泉州交通广播		
+福建	泉州经济生活广播	FM92.3	/live/fj/FM92.3-dushi.html	1 已在本库	4101001002	郑州经济生活广播		
+福建	泉州新闻广播	FM88.9,AM576	/live/fj/FM88.9-xinwen.html	1 已在本库	3505001001	泉州新闻综合广播		
+福建	三明交通音乐广播	FM105.6	/live/fj/smFM1056.html	1 已在本库	5301001002	昆明交通音乐广播频道		
+福建	三明新闻综合广播	FM103.4	/live/fj/smFM1034.html	1 已在本库	0000001011	藏语广播		
+福建	沙县沙溪之声	FM99.5	/live/fj/sxFM995.html	5 总局名录查无此机构				
+福建	厦门集美广播	FM88.8,FM107.8	/live/fj/jimei.html	3 机构在名录、名录未列该频道			厦门人民广播电台	集美
+福建	厦门经济交通广播	FM107	/live/fj/FM107-jingji.html	3 机构在名录、名录未列该频道			厦门人民广播电台	经济交通
+福建	厦门旅游广播	FM94,AM1008	/live/fj/FM94-lvyou.html	2 名录列了该频道、本库缺			厦门人民广播电台	旅游
+福建	厦门闽南之声	FM101.2,AM801	/live/fj/FM101.2-AM801.html	3 机构在名录、名录未列该频道			厦门人民广播电台	闽南之声
+福建	厦门新闻综合广播	FM99.6,AM1107	/live/fj/FM99.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+福建	厦门音乐广播	FM90.9	/live/fj/FM90.9-music.html	1 已在本库	3502001003	厦门音乐广播		
+福建	石狮汽车音乐广播	FM104.7	/live/fj/ss-FM104.7.html	5 总局名录查无此机构				
+福建	同安人民广播电台	FM89.8	/live/fj/taFM898.html	5 总局名录查无此机构				
+福建	永安综合广播	FM94.5	/live/fj/FM945.html	5 总局名录查无此机构				
+福建	尤溪人民广播电台	M106.6	/live/fj/FM106.6.html	5 总局名录查无此机构				
+福建	云霄人民广播电台	FM92.5	/live/fj/zzFM925.html	5 总局名录查无此机构				
+福建	漳浦广播电台	FM91.5	/live/fj/FM91.5.html	5 总局名录查无此机构				
+福建	漳州交通广播	FM92.7,FM96.6	/live/fj/FM92.7-FM96.6.html	1 已在本库	3506001002	漳州交通广播		
+福建	漳州综合广播	FM96.2,FM89.6	/live/fj/FM96.2-FM89.6.html	1 已在本库	3506001001	漳州综合广播		
+广东	潮州交通音乐广播	FM91.4	/live/gd/chaozhou-FM91.4.html	1 已在本库	4451001003	潮州交通音乐广播		
+广东	潮州戏曲之声	FM103.1	/live/gd/FM103.1-xiqu.html	1 已在本库	4451001002	潮州戏曲广播		
+广东	潮州综合广播	FM93.9	/live/gd/FM93.9-zonghe.html	1 已在本库	4451001001	潮州综合广播		
+广东	从化综合广播	FM95.4	/live/gd/conghua-FM99.8.html	5 总局名录查无此机构				
+广东	东莞交通广播	FM107.5	/live/gd/FM107.5-music.html	2 名录列了该频道、本库缺			东莞广播电视台	交通
+广东	东莞新闻综合广播	FM100.8	/live/gd/FM100.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+广东	东莞音乐广播	FM104.0	/live/gd/FM104.html	2 名录列了该频道、本库缺			东莞广播电视台	音乐
+广东	东源人民广播电台	FM101.5	/live/gd/FM101.5.html	4 县级机构在名录（名录不列频道）			东源县融媒体中心	
+广东	番禺电台	FM101.7	/live/gd/panyu-FM101.7.html	5 总局名录查无此机构				
+广东	佛山高明广播	FM88.3	/live/gd/FM88.3-lvyou.html	3 机构在名录、名录未列该频道			佛山电视台	高明
+广东	佛山南海广播	FM924	/live/gd/FM92.4-nanhai.html	1 已在本库	4406001002	佛山南海广播		
+广东	佛山三水广播	FM90.6	/live/gd/FM90.6-binfen.html	3 机构在名录、名录未列该频道			佛山电视台	三水
+广东	佛山顺德广播	FM90.1	/live/gd/youngd.html	1 已在本库	4406001003	佛山顺德广播		
+广东	佛山音乐广播	FM98.5	/live/gd/FM98.5-music.html	3 机构在名录、名录未列该频道			佛山电视台	音乐
+广东	佛山综合广播	FM94.6	/live/gd/FM94.6-zonghe.html	1 已在本库	4406001001	佛山综合广播		
+广东	广东城市之声	FM103.6	/live/gd/FM103.6-city.html	3 机构在名录、名录未列该频道			广东广播电视台	城市之声
+广东	广东股市广播	FM95.3,AM927	/live/gd/FM95.3-AM927.html	1 已在本库	4400001007	广东股市广播		
+广东	广东南方生活广播	FM93.6	/live/gd/fm93.6-shenghuo.html	1 已在本库	4400001004	广东南方生活广播		
+广东	广东文体广播	FM107.7,AM603	/live/gd/FM107.7-wenti.html	1 已在本库	4400001006	广东文体广播		
+广东	广东新闻广播	FM91.4	/live/gd/FM91.4-xinwen.html	1 已在本库	4400001001	广东新闻广播		
+广东	广东羊城交通广播	FM105.2	/live/gd/FM105.2-jiaotong.html	3 机构在名录、名录未列该频道			广东广播电视台	羊城交通
+广东	广东音乐之声广播	FM99.3,FM93.9	/live/gd/FM99.3-musicRadio.html	1 已在本库	4400001003	广东音乐之声		
+广东	广东珠江经济台	FM97.4	/live/gd/FM97.4-jingji.html	1 已在本库	4400001002	广东珠江经济台广播		
+广东	广东珠江之声	FM105.7	/live/gd/FM105.7-car.html	1 已在本库	4400001008	广东珠江之声		
+广东	广州都市生活广播	FM95.3,AM927	/live/gd/gzds.html	3 机构在名录、名录未列该频道			广州广播电视台	都市生活
+广东	广州花都广播电台	FM100.5	/live/gd/yj-FM96.4-music.html	3 机构在名录、名录未列该频道			广州广播电视台	花都广播电台
+广东	广州交通广播	FM106.1,AM1098	/live/gd/FM106.1-jiaotong.html	2 名录列了该频道、本库缺			广州广播电视台	交通
+广东	广州汽车音乐广播	FM102.7	/live/gd/FM102.7-car-music.html	3 机构在名录、名录未列该频道			广州广播电视台	汽车音乐
+广东	广州青少年广播	FM88,AM1170	/live/gd/gzFM88.html	1 已在本库	4401001004	广州青少年广播		
+广东	广州新闻资讯广播	FM96.2	/live/gd/FM96.2-xinwen.html	1 已在本库	4401001001	广州新闻资讯广播		
+广东	河源旅游广播	FM97.8	/live/gd/hyly.html	1 已在本库	4416001002	河源旅游广播		
+广东	河源综合广播	FM91.1	/live/gd/hyzh.html	1 已在本库	4416001001	河源综合广播		
+广东	惠州经济环保广播	FM98.8	/live/gd/huizhou-FM98.8.html	3 机构在名录、名录未列该频道			惠州广播电视台	经济环保
+广东	惠州新闻综合广播	FM100,FM88.3	/live/gd/huizhou-FM100-FM88.3.html	1 已在本库	0000001011	藏语广播		
+广东	惠州音乐广播	FM90.7	/live/gd/hzFM907.html	1 已在本库	4413001002	惠州音乐广播		
+广东	江门旅游音乐广播	FM93.3	/live/gd/FM93.3-music.html	3 机构在名录、名录未列该频道			江门广播电视台	旅游音乐
+广东	江门台山广播	FM90.4	/live/gd/taishan-FM90.4.html	3 机构在名录、名录未列该频道			江门广播电视台	台山
+广东	江门新会广播电台	FM98.3	/live/gd/xinhui-FM98.3.html	3 机构在名录、名录未列该频道			江门广播电视台	新会广播电台
+广东	江门新闻综合广播	FM100.2	/live/gd/FM100.2-xinwen.html	1 已在本库	0000001011	藏语广播		
+广东	揭阳交通旅游之声	FM95.2	/live/gd/FM95.2-jiaotong.html	3 机构在名录、名录未列该频道			揭阳广播电视台	交通旅游之声
+广东	揭阳农业交通广播	FM106.5	/live/gd/FM106.5-xiqu.html	3 机构在名录、名录未列该频道			揭阳广播电视台	农业交通
+广东	揭阳综合广播	FM103.9	/live/gd/FM103.9-xinwen.html	1 已在本库	4452001001	揭阳综合广播		
+广东	连州人民广播电台	FM99.9	/live/gd/FM106-zonghe.html	4 县级机构在名录（名录不列频道）			连州市融媒体中心	
+广东	廉江人民广播电台	FM100.3	/live/gd/ljFM923.html	4 县级机构在名录（名录不列频道）			廉江市融媒体中心	
+广东	茂名交通广播	FM93.5	/live/gd/mmFM935.html	3 机构在名录、名录未列该频道			茂名广播电视台	交通
+广东	茂名农村之声广播	FM106.1	/live/gd/mmFM1061.html	3 机构在名录、名录未列该频道			茂名广播电视台	农村之声
+广东	茂名综合广播	FM101.1	/live/gd/mmFM1011.html	1 已在本库	4409001001	茂名综合广播		
+广东	梅县区私家车广播	FM103.9	/live/gd/mzFM1039.html	5 总局名录查无此机构				
+广东	梅州交通广播	FM105.8	/live/gd/FM105.8-jiaotong.html	3 机构在名录、名录未列该频道			梅州广播电视台	交通
+广东	梅州新闻综合广播	FM94.8	/live/gd/FM94.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+广东	清远交通音乐广播	FM95.9	/live/gd/qyFM959.html	3 机构在名录、名录未列该频道			清远广播电视台	交通音乐
+广东	清远农村广播	FM97.8	/live/gd/qyFM978.html	3 机构在名录、名录未列该频道			清远广播电视台	农村
+广东	清远综合广播	FM88.7	/live/gd/qyFM88.7.html	1 已在本库	4418001001	清远综合广播		
+广东	汕头交通之声	FM107.2	/live/gd/FM107.1-music.html	3 机构在名录、名录未列该频道			汕头广播电视台	交通之声
+广东	汕头经济广播	FM102.0	/live/gd/FM99.3-xinwen.html	3 机构在名录、名录未列该频道			汕头广播电视台	经济
+广东	汕头音乐广播	FM102.5	/live/gd/FM102.5-shenghuo.html	1 已在本库	4405001002	汕头音乐广播		
+广东	汕头综合广播	FM107.2	/live/gd/stzh.html	1 已在本库	4405001001	汕头综合广播		
+广东	汕尾农村广播	FM91.3	/live/gd/swFM913.html	3 机构在名录、名录未列该频道			汕尾广播电视台	农村
+广东	汕尾综合广播	FM103.5	/live/gd/swFM1035.html	1 已在本库	4415001001	汕尾综合广播		
+广东	韶关综合广播	FM105.7	/live/gd/shaoguan-FM105.7.html	1 已在本库	4402001001	韶关综合广播		
+广东	深圳宝安广播	FM104.3	/live/gd/baoan-FM104.3.html	3 机构在名录、名录未列该频道			深圳电视台	宝安
+广东	深圳交通广播	FM106.2	/live/gd/FM106.2-jiaotong.html	1 已在本库	4403001003	深圳交通广播		
+广东	深圳龙岗广播	FM99.1	/live/gd/xingguang-FM99.1.html	3 机构在名录、名录未列该频道			深圳电视台	龙岗
+广东	深圳生活广播私家车	FM94.2	/live/gd/FM94.2-shenghuo.html	1 已在本库	4403001004	深圳生活广播		
+广东	深圳新闻广播	FM89.8	/live/gd/FM89.8-xinwen.html	1 已在本库	4403001001	深圳新闻广播		
+广东	深圳音乐广播	FM97.1	/live/gd/FM97.1-feiyang.html	1 已在本库	4403001002	深圳音乐广播		
+广东	遂溪人民广播电台	FM104.8	/live/gd/gdFM104.8.html	4 县级机构在名录（名录不列频道）			遂溪县融媒体中心	
+广东	吴川人民广播电台	FM103	/live/gd/wc-FM103.html	4 县级机构在名录（名录不列频道）			吴川市融媒体中心	
+广东	阳江旅游环保广播	FM89.5	/live/gd/yjFM895.html	3 机构在名录、名录未列该频道			阳江广播电视台	旅游环保
+广东	阳江综合资讯广播	FM91.6	/live/gd/yj-FM91.6.html	3 机构在名录、名录未列该频道			阳江广播电视台	综合资讯
+广东	英德人民广播电台	FM99.9	/live/gd/yd-FM99.9.html	4 县级机构在名录（名录不列频道）			英德市广播电视台	
+广东	云浮佛冈电台	FM98.0	/live/gd/yfFM980.html	3 机构在名录、名录未列该频道			云浮广播电视台	佛冈电台
+广东	云浮交通音乐广播	FM96.4	/live/gd/yfFM964.html	3 机构在名录、名录未列该频道			云浮广播电视台	交通音乐
+广东	云浮新兴电台	FM102.5	/live/gd/yfFM1025.html	3 机构在名录、名录未列该频道			云浮广播电视台	新兴电台
+广东	云浮综合广播	FM100.6	/live/gd/yfFM1006.html	1 已在本库	4453001001	云浮综合广播		
+广东	增城广播电台	FM89	/live/gd/zc-FM89.html	5 总局名录查无此机构				
+广东	湛江交通音乐广播	FM102.1	/live/gd/zhanjiang-FM102.1.html	1 已在本库	3604001002	九江交通音乐广播		
+广东	湛江经济广播	FM95.1	/live/gd/FM98.1-jingji.html	3 机构在名录、名录未列该频道			湛江广播电视台	经济
+广东	湛江新闻综合广播	FM98.1	/live/gd/FM95.1-news.html	1 已在本库	0000001011	藏语广播		
+广东	肇庆929资讯广播	FM92.9	/live/gd/zqFM929.html	3 机构在名录、名录未列该频道			肇庆广播电视台	929资讯
+广东	肇庆旅游之声广播	FM94.9	/live/gd/FM94.9.html	3 机构在名录、名录未列该频道			肇庆广播电视台	旅游之声
+广东	中山环保旅游之声	FM88.8	/live/gd/FM88.8-lvyou.html	1 已在本库	4420001002	中山环保旅游之声		
+广东	中山新锐967广播	FM96.7	/live/gd/FM96.7-xinrui.html	3 机构在名录、名录未列该频道			中山广播电视台	新锐967
+广东	珠海斗门电台	FM92.8	/live/gd/zhFM928.html	3 机构在名录、名录未列该频道			珠海广播电视台	斗门电台
+广东	珠海交通广播	FM87.5	/live/gd/zh-FM87.5.html	3 机构在名录、名录未列该频道			珠海广播电视台	交通
+广东	珠海新闻资讯广播	FM95.1	/live/gd/FM95.1-city.html	3 机构在名录、名录未列该频道			珠海广播电视台	新闻资讯
+广东	珠海音乐广播	FM91.5	/live/gd/FM91.5.html	3 机构在名录、名录未列该频道			珠海广播电视台	音乐
+甘肃	白银广播电台	FM100.5,FM98.8	/live/gs/baiyinFM100.5.html	1 已在本库	6204001001	白银新闻综合广播		
+甘肃	白银人民广播电台	FM104.6	/live/gs/FM1046.html	3 机构在名录、名录未列该频道			白银广播电视台	人民广播电台
+甘肃	定西交通广播	FM88.5	/live/gs/FM885.html	1 已在本库	6211001002	定西交通广播		
+甘肃	定西人民广播电台	FM92.4	/live/gs/FM924.html	3 机构在名录、名录未列该频道			定西广播电视台	人民广播电台
+甘肃	甘南藏语广播	FM100.6	/live/gs/FM1006.html	1 已在本库	6230001002	甘南藏语广播		
+甘肃	甘南汉语综合广播	FM101.7	/live/gs/FM1017.html	5 总局名录查无此机构				
+甘肃	甘肃都市调频	FM106.6	/live/gs/FM106.6-dushi.html	3 机构在名录、名录未列该频道			甘肃电视台	都市调频
+甘肃	甘肃交通广播	FM103.5	/live/gs/FM103.5-jiaotong.html	1 已在本库	6200001002	甘肃交通广播		
+甘肃	甘肃经济广播	FM93.4	/live/gs/FM93.4-jingji.html	3 机构在名录、名录未列该频道			甘肃电视台	经济
+甘肃	甘肃农村广播	FM92.2	/live/gs/FM92.2-nongcun.html	1 已在本库	6200001003	甘肃农村广播		
+甘肃	甘肃少儿广播	FM104.8	/live/gs/FM104.8.html	3 机构在名录、名录未列该频道			甘肃电视台	少儿
+甘肃	甘肃新闻综合广播	FM96.0,AM684	/live/gs/FM96.0-xinwen.html	1 已在本库	6200001001	甘肃新闻综合广播		
+甘肃	嘉峪交通广播	FM92	/live/gs/FM92.html	5 总局名录查无此机构				
+甘肃	嘉峪综合广播	FM100	/live/gs/FM100.html	5 总局名录查无此机构				
+甘肃	金昌新闻综合广播	AM585,FM107.7	/live/gs/jinchang-FM107.7.html	1 已在本库	0000001011	藏语广播		
+甘肃	靖远新闻综合广播	FM93.0	/live/gs/FM93.0.html	1 已在本库	0000001011	藏语广播		
+甘肃	酒泉综合广播	FM101.5	/live/gs/FM1015.html	1 已在本库	6209001001	酒泉综合广播		
+甘肃	兰州交通音乐广播	FM99.5	/live/gs/FM99.5-jiaotong.html	1 已在本库	6201001002	兰州交通音乐广播		
+甘肃	兰州生活文艺广播	FM100.8	/live/gs/FM100.8-wenyi.html	1 已在本库	6201001003	兰州生活文艺广播		
+甘肃	兰州新闻综合广播	FM97.3	/live/gs/FM97.3-xinwen.html	1 已在本库	0000001011	藏语广播		
+甘肃	庆阳交通广播	FM96.5	/live/gs/FM965.html	3 机构在名录、名录未列该频道			庆阳广播电视台	交通
+甘肃	庆阳新闻综合广播	FM95.2	/live/gs/FM952.html	1 已在本库	6210001001	庆阳新闻综合广播		
+甘肃	肃州综合广播	FM106.6	/live/gs/FM1066.html	5 总局名录查无此机构				
+甘肃	天水交通广播	FM91.9	/live/gs/FM91.9.html	3 机构在名录、名录未列该频道			天水广播电视台	交通
+甘肃	天水新闻综合广播	FM87.7,AM1143	/live/gs/FM87.7-news.html	1 已在本库	0000001011	藏语广播		
+甘肃	天水音乐文艺广播	FM93.7	/live/gs/FM93.7-music.html	3 机构在名录、名录未列该频道			天水广播电视台	音乐文艺
+甘肃	武威广播电台	FM93.5	/live/gs/wuweiFM93.5.html	1 已在本库	6206001001	武威新闻综合广播		
+甘肃	张掖新闻综合广播	FM101.4	/live/gs/FM1014.html	1 已在本库	6207001001	张掖新闻综合广播		
+广西	百色新闻综合广播	FM105.2	/live/gx/FM1052-news.html	1 已在本库	0000001011	藏语广播		
+广西	百色音乐广播	FM87.6	/live/gx/FM87.6-music.html	1 已在本库	4510001002	百色音乐广播		
+广西	北海广播电台	FM93.5	/live/gx/beihai-FM93.5.html	1 已在本库	4505001001	北海新闻综合广播		
+广西	北海交通音乐广播	FM99.1	/live/gx/bhFM991.html	1 已在本库	4505001002	北海交通音乐广播		
+广西	崇左综合广播	FM97.2	/live/gx/FM972cz.html	1 已在本库	4514001001	崇左综合广播		
+广西	广西北部湾之声	FM93.0	/live/gx/BBR.html	1 已在本库	4500001006	广西北部湾之声		
+广西	广西对外广播电台		/live/gx/duiwai.html	3 机构在名录、名录未列该频道			广西广播电视台	对外广播电台
+广西	广西交通广播	FM100.3	/live/gx/FM100.3-jiaotong.html	1 已在本库	4500001005	广西交通广播		
+广西	广西教育广播	FM93.0	/live/gx/FM93.0-car.html	1 已在本库	4500001003	广西教育广播		
+广西	广西经济广播	FM97.0	/live/gx/FM97.0-nvzhubo.html	1 已在本库	4500001002	广西经济广播		
+广西	广西旅游广播	FM104.0	/live/gx/FM104.0.html	3 机构在名录、名录未列该频道			广西广播电视台	旅游
+广西	广西绿城网络电台	FM91.2	/live/gx/lvcheng-netradio.html	3 机构在名录、名录未列该频道			广西广播电视台	绿城网络电台
+广西	广西文艺音乐广播	FM95.0	/live/gx/FM95.0-Music-Radio.html	1 已在本库	4500001004	广西文艺广播		
+广西	广西新闻综合广播	FM91.0,AM792	/live/gx/FM91.0-xinwen.html	1 已在本库	0000001011	藏语广播		
+广西	贵港交通文艺广播	FM106.8	/live/gx/FM1068gg.html	3 机构在名录、名录未列该频道			贵港广播电视台	交通文艺
+广西	贵港新闻综合广播	FM101.9	/live/gx/FM1019gz.html	1 已在本库	0000001011	藏语广播		
+广西	桂林旅游音乐广播	FM88.3	/live/gx/FM88.3-feiyang.html	1 已在本库	4503001002	桂林旅游音乐广播		
+广西	桂林生活广播最爱912	FM91.2	/live/gx/glFM912.html	3 机构在名录、名录未列该频道			桂林广播电视台	生活广播最爱912
+广西	桂林新闻综合广播	FM97.7	/live/gx/FM97.7-xinwen.html	1 已在本库	0000001011	藏语广播		
+广西	桂平人民广播电台	FM100.5	/live/gx/FM1005.html	4 县级机构在名录（名录不列频道）			桂平市广播电视台	
+广西	河池新闻综合广播	FM98.7	/live/gx/hechi-M98.7.html	1 已在本库	0000001011	藏语广播		
+广西	贺州交通音乐广播	FM91.4,FM95.5	/live/gx/FM95.5-music.html	1 已在本库	1406001002	朔州交通音乐广播		
+广西	贺州新闻综合广播	FM92.1,AM882	/live/gx/FM92.1-xinwen.html	1 已在本库	0000001011	藏语广播		
+广西	横州人民广播电台	FM102.3	/live/gx/FM1023hx.html	4 县级机构在名录（名录不列频道）			横州市融媒体中心	
+广西	来宾桂中之声	FM95.5,FM103.5	/live/gx/laibin-FM95.5.html	3 机构在名录、名录未列该频道			来宾广播电视台	桂中之声
+广西	灵山广播电台FM92.7	FM92.7	/live/gx/lingshan-FM92.7.html	4 县级机构在名录（名录不列频道）			灵山县广播电视台	
+广西	柳州交通广播	FM99.10	/live/gx/FM99.1-jiaotong.html	1 已在本库	4502001002	柳州交通广播		
+广西	柳州乡村生活广播	FM105.9	/live/gx/FM105.9-HappyRadio.html	3 机构在名录、名录未列该频道			柳州广播电视台	乡村生活
+广西	柳州综合广播	FM102.9	/live/gx/FM102.9-xinwen.html	1 已在本库	4502001001	柳州综合广播		
+广西	南宁交通广播	FM107.4	/live/gx/FM1074.html	2 名录列了该频道、本库缺			南宁广播电视台	交通
+广西	南宁经典1049	FM104.9	/live/gx/FM1049.html	3 机构在名录、名录未列该频道			南宁广播电视台	经典1049
+广西	南宁快乐895	FM89.5	/live/gx/FM895.html	3 机构在名录、名录未列该频道			南宁广播电视台	快乐895
+广西	南宁新闻综合广播	FM101.4	/live/gx/FM1014.html	1 已在本库	0000001011	藏语广播		
+广西	钦州新闻综合广播	FM98.6	/live/gx/FM98.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+广西	钦州音乐广播	FM88.9	/live/gx/FM88.9-music.html	1 已在本库	4507001002	钦州音乐广播		
+广西	梧州交通音乐之声	FM107.5	/live/gx/wuzhou-FM107.5.html	1 已在本库	4504001002	梧州交通音乐之声		
+广西	梧州生活广播	FM97.5	/live/gx/wzFM975.html	3 机构在名录、名录未列该频道			梧州广播电视台	生活
+广西	梧州新闻综合广播	FM100.8	/live/gx/FM100.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+广西	玉林城市广播	FM97.8	/live/gx/FM97.8-xinwen.html	3 机构在名录、名录未列该频道			玉林广播电视台	城市
+广西	玉林交通音乐广播	FM99.2	/live/gx/FM99.2-jiaotong.html	3 机构在名录、名录未列该频道			玉林广播电视台	交通音乐
+贵州	安顺交通广播	FM102.9	/live/gz/FM1029.html	3 机构在名录、名录未列该频道			安顺广播电视台	交通
+贵州	安顺新闻综合广播	FM105.9	/live/gz/FM1059.html	1 已在本库	0000001011	藏语广播		
+贵州	毕节交通音乐广播	FM98.0	/live/gz/bjFM980.html	1 已在本库	5205001001	毕节交通音乐广播		
+贵州	赤水旅游交通广播	FM95.8	/live/gz/csFM958.html	4 县级机构在名录（名录不列频道）			赤水市融媒体中心	
+贵州	大方综合广播	FM104.1	/live/gz/FM1041.html	4 县级机构在名录（名录不列频道）			大方县融媒体中心	
+贵州	贵阳交通文艺广播	FM102.7	/live/gz/FM102.7-jiaotong.html	1 已在本库	2110001003	辽阳交通文艺广播		
+贵州	贵阳旅游生活广播	FM90.9	/live/gz/FM90.9.html	3 机构在名录、名录未列该频道			贵阳广播电视台	旅游生活
+贵州	贵阳新闻综合广播	FM88.9	/live/gz/FM88.9-xinwen.html	1 已在本库	0000001011	藏语广播		
+贵州	贵州都市广播	FM106.2	/live/gz/FM106.2-dushi.html	3 机构在名录、名录未列该频道			贵州广播电视台	都市
+贵州	贵州故事广播	FM90.0	/live/gz/FM90.0-story.html	3 机构在名录、名录未列该频道			贵州广播电视台	故事
+贵州	贵州交通广播	FM95.2	/live/gz/FM95.2-jiaotong.html	1 已在本库	5200001004	贵州交通广播		
+贵州	贵州经济广播	FM98.9,AM603	/live/gz/FM104-dushi.html	1 已在本库	5200001002	贵州经济广播		
+贵州	贵州旅游广播	FM97.2	/live/gz/FM97.2-lvyou.html	3 机构在名录、名录未列该频道			贵州广播电视台	旅游
+贵州	贵州新闻综合广播	FM94.6	/live/gz/FM94.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+贵州	贵州音乐广播	FM91.6	/live/gz/FM91.6-music.html	1 已在本库	5200001003	贵州音乐广播		
+贵州	赫章综合广播	FM98.5	/live/gz/FM985.html	4 县级机构在名录（名录不列频道）			赫章县融媒体中心	
+贵州	凯里人民广播电台	FM93.0	/live/gz/FM93.0.html	5 总局名录查无此机构				
+贵州	六盘水交通广播	FM93.8	/live/gz/FM93.8-jiaotong.html	3 机构在名录、名录未列该频道			六盘水广播电视台	交通
+贵州	六盘水新闻综合广播	FM102.7	/live/gz/gz-netradio.html	1 已在本库	0000001011	藏语广播		
+贵州	七星关综合广播	FM91.2	/live/gz/FM91.2.html	5 总局名录查无此机构				
+贵州	黔东南交通广播	FM89.8	/live/gz/FM89.8.html	5 总局名录查无此机构				
+贵州	黔东南新闻综合广播	FM104.9	/live/gz/FM104.9-dushi.html	1 已在本库	0000001011	藏语广播		
+贵州	黔南交通广播	FM93.3	/live/gz/qnFM933.html	5 总局名录查无此机构				
+贵州	黔南新闻广播	FM98.0	/live/gz/qnFM980.html	1 已在本库	0000001011	藏语广播		
+贵州	黔西南交通旅游广播	FM88.3	/live/gz/FM88.3-jiaotong.html	4 县级机构在名录（名录不列频道）			黔西市融媒体中心	
+贵州	黔西南新闻广播	FM107.9	/live/gz/FM107.9-xinwen.html	1 已在本库	0000001011	藏语广播		
+贵州	仁怀新闻交通广播	FM90.2	/live/gz/zyFM902.html	4 县级机构在名录（名录不列频道）			仁怀市融媒体中心	
+贵州	桐梓娄山之声广播	FM101.2	/live/gz/FM1012.html	4 县级机构在名录（名录不列频道）			桐梓县融媒体中心	
+贵州	铜仁交通旅游广播	FM90.7	/live/gz/tongren-FM90.7.html	3 机构在名录、名录未列该频道			铜仁广播电视台	交通旅游
+贵州	铜仁新闻综合广播	FM103.6	/live/gz/tongren-FM103.6.html	1 已在本库	0000001011	藏语广播		
+贵州	威宁人民广播电台	FM94.5	/live/gz/wnFM945.html	5 总局名录查无此机构				
+贵州	习水新闻综合广播	FM90.8	/live/gz/xsFM908.html	1 已在本库	0000001011	藏语广播		
+贵州	兴仁人民广播电台	FM106	/live/gz/FM106.html	4 县级机构在名录（名录不列频道）			兴仁市融媒体中心	
+贵州	兴义人民广播电台	FM93.9	/live/gz/FM939.html	4 县级机构在名录（名录不列频道）			兴义市融媒体中心	
+贵州	余庆综合广播	FM96.5	/live/gz/yqFM965.html	4 县级机构在名录（名录不列频道）			余庆县融媒体中心	
+贵州	织金人民广播电台	FM94.0	/live/gz/FM940.html	4 县级机构在名录（名录不列频道）			织金县融媒体中心	
+贵州	遵义交通文艺广播	FM94.1	/live/gz/zyFM941.html	3 机构在名录、名录未列该频道			遵义广播电视台	交通文艺
+贵州	遵义旅游生活广播	FM88.0	/live/gz/zyFM880.html	3 机构在名录、名录未列该频道			遵义广播电视台	旅游生活
+贵州	遵义综合广播	FM89.8	/live/gz/FM898.html	1 已在本库	5203001001	遵义综合广播		
+海南	海口交通旅游广播	FM95.4	/live/hainan/FM95.4-lvyou.html	3 机构在名录、名录未列该频道			海口广播电视台	交通旅游
+海南	海口生活广播	FM91.6	/live/hainan/hksh.html	1 已在本库	4601001004	海口生活广播		
+海南	海口新闻综合广播	FM101.8	/live/hainan/FM101.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+海南	海口音乐广播	FM91.6	/live/hainan/SIMULRADIO-FM91.6.html	1 已在本库	4601001003	海口音乐广播		
+海南	海南国际旅游岛之声	FM103.8	/live/hainan/FM103.8-lvyou.html	3 机构在名录、名录未列该频道			海南广播电视台	国际旅游岛之声
+海南	海南交通广播	FM100	/live/hainan/FM100-jiaotong.html	1 已在本库	4600001004	海南交通广播		
+海南	海南民生广播	FM101.0	/live/hainan/FM101.html	1 已在本库	4600001005	海南民生广播		
+海南	海南新闻广播	FM88.6	/live/hainan/FM88.6-xinwen.html	1 已在本库	4600001001	海南新闻广播		
+海南	海南音乐广播	FM94.5	/live/hainan/FM94.5-music.html	1 已在本库	4600001003	海南音乐广播		
+海南	琼海人民广播电台	FM93.9	/live/hainan/FM93.9.html	4 县级机构在名录（名录不列频道）			琼海市融媒体中心	
+海南	三亚旅游广播三亚之声	FM103.8	/live/hainan/FM103.8.html	1 已在本库	4602001002	三亚旅游广播		
+海南	三亚天涯之声广播	FM104.6	/live/hainan/FM104.6.html	3 机构在名录、名录未列该频道			三亚广播电视台	天涯之声
+河北	安国私家车音乐广播	FM105.6	/live/hebei/agFM1056.html	4 县级机构在名录（名录不列频道）			安国市融媒体中心	
+河北	霸州汽车音乐广播	FM93.0	/live/hebei/bzFM930.html	4 县级机构在名录（名录不列频道）			霸州市融媒体中心	
+河北	保定城市服务广播	FM101.6	/live/hebei/FM101.6-city.html	3 机构在名录、名录未列该频道			保定广播电视台	城市服务
+河北	保定交通广播	FM104.8,AM747	/live/hebei/FM104.8-AM747.html	3 机构在名录、名录未列该频道			保定广播电视台	交通
+河北	保定交通音乐广播	FM105.8	/live/hebei/flying-FM105.8.html	3 机构在名录、名录未列该频道			保定广播电视台	交通音乐
+河北	保定经济广播	FM99.8,AM1017	/live/hebei/FM99.7-AM1017.html	3 机构在名录、名录未列该频道			保定广播电视台	经济
+河北	保定新闻综合广播	FM91.8	/live/hebei/FM91.8-news.html	1 已在本库	1306001001	保定新闻广播		
+河北	沧州凤凰都市广播	FM102.3	/live/hebei/czFM1023.html	3 机构在名录、名录未列该频道			沧州广播电视台	凤凰都市
+河北	沧州交通音乐广播	FM93.8,AM1206	/live/hebei/FM93.8-AM1206.html	1 已在本库	1309001003	沧州交通广播		
+河北	沧州汽车音乐广播	FM105.8	/live/hebei/czFM1058.html	3 机构在名录、名录未列该频道			沧州广播电视台	汽车音乐
+河北	沧州新闻广播	AM1557,FM97	/live/hebei/AM1557-FM97.html	1 已在本库	0000001011	藏语广播		
+河北	沧州音乐广播	FM103.6	/live/hebei/FM103.6-wenyi.html	1 已在本库	1309001002	沧州音乐广播		
+河北	承德交通文艺广播	FM97.6	/live/hebei/cdFM976.html	1 已在本库	1308001002	承德交通文艺广播		
+河北	承德旅游音乐广播	FM100.6	/live/hebei/cdFM1006.html	3 机构在名录、名录未列该频道			承德广播电视台	旅游音乐
+河北	承德新闻综合广播	FM89.1	/live/hebei/cdFM891.html	1 已在本库	0000001011	藏语广播		
+河北	磁县电台FM90.1	FM90.1	/live/hebei/FM90.1.html	5 总局名录查无此机构				
+河北	定州交通音乐广播	FM103.5	/live/hebei/dzFM1035.html	1 已在本库	1406001002	朔州交通音乐广播		
+河北	肥乡音乐广播	FM103.6	/live/hebei/FM1036.html	5 总局名录查无此机构				
+河北	丰宁调频FM101	FM101	/live/hebei/FM101.html	5 总局名录查无此机构				
+河北	峰峰人民广播电台	FM106	/live/hebei/FM106.html	5 总局名录查无此机构				
+河北	邯郸都市生活广播	FM100.3	/live/hebei/FM1003.html	3 机构在名录、名录未列该频道			邯郸广播电视台	都市生活
+河北	邯郸欢乐调频	FM105.4	/live/hebei/hdhltp.html	3 机构在名录、名录未列该频道			邯郸广播电视台	欢乐调频
+河北	邯郸交通广播	FM106.8,AM1008	/live/hebei/FM106.8-news.html	1 已在本库	1304001003	邯郸交通广播		
+河北	邯郸经济文艺广播	FM102.8,AM1206	/live/hebei/FM102.8-jingji.html	3 机构在名录、名录未列该频道			邯郸广播电视台	经济文艺
+河北	邯郸青春调频	FM105.4	/live/hebei/FM1054.html	3 机构在名录、名录未列该频道			邯郸广播电视台	青春调频
+河北	邯郸戏曲长书广播	FM104.8,AM846	/live/hebei/FM104.8-xiqu.html	3 机构在名录、名录未列该频道			邯郸广播电视台	戏曲长书
+河北	邯郸新闻综合广播	FM96.4,AM963	/live/hebei/FM96.4-xinwen.html	1 已在本库	1304001001	邯郸新闻综合广播		
+河北	邯山区人民广播电台魅力广播	FM95.2	/live/hebei/hdFM952.html	5 总局名录查无此机构				
+河北	河北交通广播	FM99.2	/live/hebei/FM99.2-jiaotong.html	1 已在本库	1300001001	河北交通广播频道		
+河北	河北经济广播	FM107.9,AM112	/live/hebei/hebei-jingji.html	3 机构在名录、名录未列该频道			河北广播电视台	经济
+河北	河北旅游文化广播	FM100.3,AM603	/live/hebei/AM603-lvyou.html	1 已在本库	1300001005	河北旅游文化广播频道		
+河北	河北农民广播	FM98.1,AM558	/live/hebei/FM98.1-AM558.html	3 机构在名录、名录未列该频道			河北广播电视台	农民
+河北	河北汽车音乐广播	FM102.9	/live/hebei/FM102.9.html	3 机构在名录、名录未列该频道			河北广播电视台	汽车音乐
+河北	河北生活广播	FM89,AM783	/live/hebei/AM783-life.html	1 已在本库	1300001002	河北生活广播频道		
+河北	河北文艺广播	FM90.7	/live/hebei/FM90.7-wenyi.html	3 机构在名录、名录未列该频道			河北广播电视台	文艺
+河北	河北新闻广播	FM104.3	/live/hebei/FM104.3-xinwen.html	1 已在本库	1300001006	河北新闻广播频道		
+河北	河北音乐广播	FM102.4	/live/hebei/FM106.4-music.html	1 已在本库	1300001003	河北音乐广播频道		
+河北	河北综合广播	FM104.3,AM1278	/live/hebei/FM104.3.html	1 已在本库	1300001007	河北综合广播		
+河北	河间综合广播	FM106.3	/live/hebei/FM106.3.html	4 县级机构在名录（名录不列频道）			河间市融媒体中心	
+河北	衡水交通评书广播	FM92.5	/live/hebei/FM92.5.html	1 已在本库	1311001003	衡水交通评书广播		
+河北	衡水经典音乐广播	FM90.5	/live/hebei/fm90.5.html	1 已在本库	0000001004	经典音乐广播		
+河北	衡水私家车音乐广播	FM98.7	/live/hebei/hsFM98.7.html	3 机构在名录、名录未列该频道			衡水广播电视台	私家车音乐
+河北	衡水文艺广播湖城之声	FM96.1	/live/hebei/hsFM96.1.html	1 已在本库	1311001002	衡水文艺广播		
+河北	衡水新闻综合广播	FM101.9,AM954	/live/hebei/hsFM1019.html	1 已在本库	0000001011	藏语广播		
+河北	怀来人民广播电台	FM95.4	/live/hebei/hlFM954.html	4 县级机构在名录（名录不列频道）			怀来县融媒体中心	
+河北	廊坊新闻综合广播	AM846,FM95.1	/live/hebei/AM846-FM95.1.html	1 已在本库	0000001011	藏语广播		
+河北	廊坊音乐广播	AM1521,FM105	/live/hebei/AM1521-FM105.html	3 机构在名录、名录未列该频道			廊坊广播电视台	音乐
+河北	年代965经典音乐广播	FM96.5	/live/hebei/FM101.3-AM801.html	1 已在本库	0000001004	经典音乐广播		
+河北	泊头人民广播电台	FM94.4	/live/hebei/FM94.4.html	4 县级机构在名录（名录不列频道）			泊头市融媒体中心	
+河北	迁安人民广播电台	FM104.0	/live/hebei/FM1040.html	4 县级机构在名录（名录不列频道）			迁安市融媒体中心	
+河北	秦皇岛交通广播	FM100.4	/live/hebei/FM100.4-jiaotong.html	1 已在本库	1303001003	秦皇岛交通广播		
+河北	秦皇岛生活广播	FM92.4	/live/hebei/qhdFM924.html	3 机构在名录、名录未列该频道			秦皇岛广播电视台	生活
+河北	秦皇岛私家车广播	FM103.8	/live/hebei/FM103.8-lvyou.html	3 机构在名录、名录未列该频道			秦皇岛广播电视台	私家车
+河北	秦皇岛新闻综合广播	FM89.1	/live/hebei/qhdFM891.html	1 已在本库	0000001011	藏语广播		
+河北	秦皇岛音乐广播	FM97.3	/live/hebei/FM97.3-music.html	2 名录列了该频道、本库缺			秦皇岛广播电视台	音乐
+河北	任丘人民广播电台	FM92.8	/live/hebei/rqFM92.8.html	4 县级机构在名录（名录不列频道）			任丘市融媒体中心	
+河北	涉县交通音乐广播	FM89.9	/live/hebei/FM899.html	5 总局名录查无此机构				
+河北	石家庄交通广播	FM94.6	/live/hebei/FM94.6-jiaotong.html	1 已在本库	1301001003	石家庄交通广播		
+河北	石家庄经济广播	FM100.9,AM1431	/live/hebei/FM100.9-AM1431.html	3 机构在名录、名录未列该频道			石家庄广播电视台	经济
+河北	石家庄农村广播	FM91.5,AM1251	/live/hebei/AM1251-FM96.1.html	3 机构在名录、名录未列该频道			石家庄广播电视台	农村
+河北	石家庄新闻广播	AM882,FM88.2	/live/hebei/AM882-FM88.2.html	1 已在本库	0000001011	藏语广播		
+河北	石家庄音乐台	FM106.7	/live/hebei/FM106.7-music.html	1 已在本库	1301001001	石家庄综合广播		
+河北	唐山曹妃甸之声	AM900	/live/hebei/AM900-xiaoshuo.html	1 已在本库	1302001005	唐山曹妃甸之声广播		
+河北	唐山交通文艺广播	AM1143,FM102	/live/hebei/AM1143-FM102.html	1 已在本库	1302001003	唐山交通文艺广播		
+河北	唐山经济生活广播	AM801,FM95.5	/live/hebei/AM801-FM95.5.html	1 已在本库	1302001002	唐山经济广播		
+河北	唐山文化娱乐广播	FM105.9	/live/hebei/FM105.9-ent.html	1 已在本库	0000001009	文艺之声		
+河北	唐山新闻综合广播	AM684,FM91.7	/live/hebei/AM684-FM91.7.html	1 已在本库	0000001011	藏语广播		
+河北	唐山音乐广播	FM94	/live/hebei/FM94-music.html	1 已在本库	1302001004	唐山音乐广播		
+河北	蔚县人民广播电台	FM89.5	/live/hebei/yxFM895.html	5 总局名录查无此机构				
+河北	魏县鸭梨音乐广播	FM101.6	/live/hebei/FM1016.html	5 总局名录查无此机构				
+河北	武安旅游音乐广播	FM93.4	/live/hebei/FM93.4.html	4 县级机构在名录（名录不列频道）			武安市融媒体中心	
+河北	犀牛音乐广播	FM91.0	/live/hebei/xnFM99.9.html	5 总局名录查无此机构				
+河北	献县人民广播电台	FM91.0	/live/hebei/xxFM910.html	5 总局名录查无此机构				
+河北	辛集人民广播电台	FM90.2	/live/hebei/xjFM902.html	4 县级机构在名录（名录不列频道）			辛集市融媒体中心	
+河北	邢台交通音乐广播	FM91.7,FM99.7	/live/hebei/FM917-FM997.html	1 已在本库	1305001003	邢台交通音乐广播		
+河北	邢台经济生活广播	FM89.6,AM927	/live/hebei/xtFM896.html	1 已在本库	1305001002	邢台经济生活广播		
+河北	邢台新闻综合广播	FM90.3,FM88.5,A	/live/hebei/xtFM903.html	1 已在本库	0000001011	藏语广播		
+河北	邢台信都抗大之声	FM106.2	/live/hebei/FM1062.html	3 机构在名录、名录未列该频道			邢台广播电视台	信都抗大之声
+河北	邢台信都音乐广播	FM98.6	/live/hebei/xtFM986.html	3 机构在名录、名录未列该频道			邢台广播电视台	信都音乐
+河北	邢台音乐广播动听959	FM95.9	/live/hebei/xtFM959.html	3 机构在名录、名录未列该频道			邢台广播电视台	音乐广播动听959
+河北	邢台FM104	FM104	/live/hebei/iradio.html	3 机构在名录、名录未列该频道			邢台广播电视台	FM104
+河北	宣化人民广播电台	FM103.2	/live/hebei/xhFM1032.html	5 总局名录查无此机构				
+河北	张家口崇礼综合广播	FM90.4	/live/hebei/clFM904.html	3 机构在名录、名录未列该频道			张家口广播电视台	崇礼综合
+河北	张家口交通广播	FM100	/live/hebei/FM100.html	3 机构在名录、名录未列该频道			张家口广播电视台	交通
+河北	张家口旅游广播	FM104.3	/live/hebei/zjkly.html	1 已在本库	1307001003	张家口旅游广播		
+河北	张家口品味音乐广播	FM98.6	/live/hebei/FM98.6-zhangjiakou.html	3 机构在名录、名录未列该频道			张家口广播电视台	品味音乐
+河北	张家口私家车广播	FM104.3	/live/hebei/FM1043.html	3 机构在名录、名录未列该频道			张家口广播电视台	私家车
+河北	张家口新闻综合广播	FM107.4	/live/hebei/FM1074.html	1 已在本库	0000001011	藏语广播		
+河北	长城网络电台	网络直播	/live/hebei/C-Radio.html	5 总局名录查无此机构				
+河南	安阳交通广播	FM89.0	/live/henan/FM89.0-jiaotong.html	1 已在本库	4105001002	安阳交通广播		
+河南	安阳私家车广播	FM88.1	/live/henan/ayFM881.html	3 机构在名录、名录未列该频道			安阳广播电视台	私家车
+河南	安阳新闻综合广播	FM97.3	/live/henan/ayFM973.html	1 已在本库	4105001001	安阳新闻综合广播		
+河南	安阳音乐广播	FM100.8	/live/henan/FM100.8-life.html	3 机构在名录、名录未列该频道			安阳广播电视台	音乐
+河南	登封生活广播	FM89.1	/live/henan/dfFM891.html	5 总局名录查无此机构				
+河南	邓州广播电台	FM102	/live/henan/FM102.html	5 总局名录查无此机构				
+河南	方城交通广播	FM105.0	/live/henan/FM1050.html	5 总局名录查无此机构				
+河南	巩义交通文艺广播	FM107.5	/live/henan/gyFM1075.html	5 总局名录查无此机构				
+河南	巩义新闻广播	FM98.2	/live/henan/FM98.2.html	1 已在本库	0000001011	藏语广播		
+河南	光山人民广播电台	FM90.1	/live/henan/FM901.html	5 总局名录查无此机构				
+河南	河南电台电话广播		/live/henan/phone.html	3 机构在名录、名录未列该频道			河南广播电视台	电台电话
+河南	河南古典音乐广播	FM93.6	/live/henan/FM93.6-music.html	3 机构在名录、名录未列该频道			河南广播电视台	古典音乐
+河南	河南华豫网络书场	FM92.7	/live/henan/huayu.html	3 机构在名录、名录未列该频道			河南广播电视台	华豫网络书场
+河南	河南交通广播	FM104.1	/live/henan/FM104.1-jiaotong.html	1 已在本库	4100001003	河南交通广播频道		
+河南	河南教育广播	FM106.6,AM1332	/live/henan/FM106.6-jiaoyu.html	1 已在本库	4100001010	河南教育广播频道		
+河南	河南经典FM	FM93.6	/live/henan/jingdian-FM.html	3 机构在名录、名录未列该频道			河南广播电视台	经典FM
+河南	河南经济广播	AM972,FM103.2	/live/henan/AM972-FM103.2-jingji.html	1 已在本库	4100001002	河南经济广播频道		
+河南	河南旅游广播	FM99.9,AM900	/live/henan/FM99.9-AM900.html	1 已在本库	4100001008	河南旅游广播频道		
+河南	河南农村广播	FM107.4	/live/henan/FM107.4-nongcun.html	1 已在本库	4100001006	河南农村广播频道		
+河南	河南新闻广播	FM95.4,AM657	/live/henan/FM95.4-AM657-xinwen.html	1 已在本库	4100001001	河南新闻广播频道		
+河南	河南信息广播	FM105.6,AM603	/live/henan/FM105.6.html	1 已在本库	4100001005	河南信息广播频道		
+河南	河南音乐广播	FM88.1	/live/henan/FM88.1-music.html	1 已在本库	4100001007	河南音乐广播频道		
+河南	河南娱乐广播	FM97.6,AM1143	/live/henan/FM97.6-AM1143-xiqu.html	1 已在本库	0000001009	文艺之声		
+河南	河南MyRadio广播	FM90.0	/live/henan/FM88.9-AM792.html	3 机构在名录、名录未列该频道			河南广播电视台	MyRadio
+河南	鹤壁交通广播	FM99.4	/live/henan/hbFM994.html	1 已在本库	4106001002	鹤壁交通广播		
+河南	鹤壁综合广播	FM93.5	/live/henan/hbFM935.html	1 已在本库	4106001001	鹤壁综合广播		
+河南	滑县人民广播电台	FM103.7	/live/henan/FM103.7.html	5 总局名录查无此机构				
+河南	济源新闻广播	FM102.0	/live/henan/FM1020.html	1 已在本库	0000001011	藏语广播		
+河南	郏县人民广播电台活力	FM88.4	/live/henan/FM884.html	5 总局名录查无此机构				
+河南	焦作交通旅游广播	FM89.4	/live/henan/jzFM894.html	1 已在本库	4108001002	焦作交通旅游广播		
+河南	焦作私家车音乐电台	FM104.4	/live/henan/FM1044.html	3 机构在名录、名录未列该频道			焦作广播电视台	私家车音乐电台
+河南	焦作新闻综合广播	FM96.3,AM828	/live/henan/jzFM963.html	1 已在本库	4108001001	焦作新闻综合广播		
+河南	开封交通旅游广播	FM105.1	/live/henan/FM105.1-jiaotong.html	1 已在本库	4102001003	开封交通旅游广播		
+河南	开封祥符区广播	FM91.9	/live/henan/kfFM91.9.html	3 机构在名录、名录未列该频道			开封广播电视台	祥符区
+河南	开封新闻广播	FM99.6,FM101.4	/live/henan/FM101.4-xinwen.html	1 已在本库	0000001011	藏语广播		
+河南	开封音乐广播	FM87.7	/live/henan/FM877.html	1 已在本库	4102001002	开封音乐广播		
+河南	开封综合广播	AM873	/live/henan/AM873-zonghe.html	1 已在本库	4102001001	开封综合广播		
+河南	兰考人民广播电台	FM93.4	/live/henan/FM93.4.html	5 总局名录查无此机构				
+河南	林州人民广播电台	FM89.5	/live/henan/FM895.html	5 总局名录查无此机构				
+河南	洛阳交通广播	FM92.7	/live/henan/FM92.7-jiaotong.html	1 已在本库	4103001003	洛阳交通广播		
+河南	洛阳经典音乐广播	FM91.4	/live/henan/FM914.html	1 已在本库	0000001004	经典音乐广播		
+河南	洛阳经济广播	FM93.3,AM1053	/live/henan/AM1053-jingji.html	3 机构在名录、名录未列该频道			洛阳广播电视台	经济
+河南	洛阳新闻广播	FM88.1,AM576	/live/henan/AM576-xinwen.html	1 已在本库	0000001011	藏语广播		
+河南	洛阳音乐广播	FM106.5	/live/henan/FM1065.html	1 已在本库	4103001002	洛阳音乐广播		
+河南	漯河城市广播	FM98.1	/live/henan/FM98.1-car-radio.html	3 机构在名录、名录未列该频道			漯河广播电视台	城市
+河南	漯河交通音乐广播	FM106.7	/live/henan/FM106.7-jiaotong.html	1 已在本库	4111001002	漯河交通广播		
+河南	漯河新闻广播	AM1251,FM89	/live/henan/AM1251-FM89.html	1 已在本库	0000001011	藏语广播		
+河南	漯河音乐广播	FM93.6	/live/henan/lhyy.html	3 机构在名录、名录未列该频道			漯河广播电视台	音乐
+河南	民权人民广播电台	FM103.9	/live/henan/FM103.9.html	5 总局名录查无此机构				
+河南	南乐融媒广播	FM107.0	/live/henan/AM1053-xinnongcun.html	5 总局名录查无此机构				
+河南	南阳城市广播	FM93.6	/live/henan/FM936.html	3 机构在名录、名录未列该频道			南阳广播电视台	城市
+河南	南阳交通音乐广播	FM97.7,AM846	/live/henan/FM97.7-AM846.html	1 已在本库	4113001002	南阳交通音乐广播		
+河南	南阳内乡金曲调频	FM95.8	/live/henan/ntFM958.html	3 机构在名录、名录未列该频道			南阳广播电视台	内乡金曲调频
+河南	南阳私家车广播	FM99.0	/live/henan/FM990.html	3 机构在名录、名录未列该频道			南阳广播电视台	私家车
+河南	南阳宛城之声广播	FM89.2	/live/henan/nyFM892.html	3 机构在名录、名录未列该频道			南阳广播电视台	宛城之声
+河南	南阳新闻广播	FM104.2	/live/henan/FM104.2-xinwen.html	1 已在本库	0000001011	藏语广播		
+河南	平顶山交通广播	FM96.4	/live/henan/FM96.4-jiaotong.html	1 已在本库	4104001002	平顶山交通广播		
+河南	平顶山新闻广播	AM747,FM98.9	/live/henan/AM747-FM98.9.html	1 已在本库	0000001011	藏语广播		
+河南	平舆人民广播电台	FM98.1	/live/henan/FM981.html	5 总局名录查无此机构				
+河南	濮阳交通广播	FM100.1,AM1251	/live/henan/FM100.1-AM1251.html	1 已在本库	4109001002	濮阳交通广播		
+河南	濮阳经典调频1038	FM103.8	/live/henan/FM1038.html	3 机构在名录、名录未列该频道			濮阳广播电视台	经典调频1038
+河南	濮阳快乐调频1053	FM105.3	/live/henan/FM1053.html	3 机构在名录、名录未列该频道			濮阳广播电视台	快乐调频1053
+河南	濮阳新闻综合广播	FM92.0	/live/henan/pyFM920.html	1 已在本库	0000001011	藏语广播		
+河南	淇县朝歌之声	FM95.9	/live/henan/qxFM959.html	5 总局名录查无此机构				
+河南	杞县人民广播电台	FM96.9	/live/henan/FM96.9.html	5 总局名录查无此机构				
+河南	沁阳人民广播电台	FM104.9	/live/henan/FM1049.html	5 总局名录查无此机构				
+河南	汝州之声电台	FM99.8	/live/henan/ruzhou.html	5 总局名录查无此机构				
+河南	三门峡交通文艺广播	FM98.9	/live/henan/smxFM989.html	1 已在本库	4112001002	三门峡交通文艺广播		
+河南	三门峡综合广播	FM104	/live/henan/smxFM104.html	1 已在本库	4112001001	三门峡综合广播		
+河南	商丘交通广播	FM100.7	/live/henan/FM100.7-dushi.html	1 已在本库	4114001002	商丘交通广播		
+河南	商丘私家车广播	FM94.5	/live/henan/FM94.5-jiaotong.html	3 机构在名录、名录未列该频道			商丘广播电视台	私家车
+河南	商丘新闻广播	FM89,AM729	/live/henan/FM89-xinwen.html	1 已在本库	0000001011	藏语广播		
+河南	上蔡人民广播电台	FM98.4	/live/henan/FM984.html	5 总局名录查无此机构				
+河南	社旗交通音乐广播	FM99.3	/live/henan/FM99.3.html	5 总局名录查无此机构				
+河南	汤阴综合广播	FM90.5	/live/henan/FM90.5.html	5 总局名录查无此机构				
+河南	通许交通广播	FM102.6	/live/henan/FM102.6.html	5 总局名录查无此机构				
+河南	尉氏人民广播电台	FM106.8	/live/henan/FM106.8.html	5 总局名录查无此机构				
+河南	卧龙综合广播	FM100.2	/live/henan/FM100.2.html	5 总局名录查无此机构				
+河南	西华交通广播	FM91.8	/live/henan/FM91.8.html	5 总局名录查无此机构				
+河南	项城936广播	FM93.6	/live/henan/xcFM936.html	5 总局名录查无此机构				
+河南	项城传习广播1059	FM105.9	/live/henan/xcFM1059.html	5 总局名录查无此机构				
+河南	新安综合广播	FM100.7	/live/henan/FM100.7.html	5 总局名录查无此机构				
+河南	新密人民广播电台	FM92.8	/live/henan/FM92.8.html	5 总局名录查无此机构				
+河南	新县人民广播电台	FM106.2	/live/henan/FM1062.html	5 总局名录查无此机构				
+河南	新乡都市之声广播	FM101.6	/live/henan/FM1016.html	3 机构在名录、名录未列该频道			新乡广播电视台	都市之声
+河南	新乡风尚908音乐广播	FM90.8	/live/henan/FM908.html	3 机构在名录、名录未列该频道			新乡广播电视台	风尚908音乐
+河南	新乡交通广播	FM99.1	/live/henan/FM99.1-jiaotong.html	1 已在本库	4107001002	新乡交通广播		
+河南	新乡经典音乐广播	FM91.6	/live/henan/FM916.html	1 已在本库	0000001004	经典音乐广播		
+河南	新乡牧野音乐广播飞扬920	FM92.0	/live/henan/FM92.0-music.html	3 机构在名录、名录未列该频道			新乡广播电视台	牧野音乐广播飞扬920
+河南	新乡品质音乐广播	FM98.0	/live/henan/FM980.html	3 机构在名录、名录未列该频道			新乡广播电视台	品质音乐
+河南	新乡私家车广播	FM90.3	/live/henan/FM903.html	3 机构在名录、名录未列该频道			新乡广播电视台	私家车
+河南	新乡卫辉音乐广播	FM92.5	/live/henan/FM925.html	3 机构在名录、名录未列该频道			新乡广播电视台	卫辉音乐
+河南	新乡新闻综合广播	FM92.9	/live/henan/FM92.9-xinwen.html	1 已在本库	0000001011	藏语广播		
+河南	新野交通广播	FM99.8	/live/henan/FM998.html	5 总局名录查无此机构				
+河南	信阳城市广播	FM88.8	/live/henan/xinyang-FM88.8.html	3 机构在名录、名录未列该频道			信阳广播电视台	城市
+河南	信阳交通广播	FM99.6	/live/henan/xyFM996.html	1 已在本库	4115001002	信阳交通广播		
+河南	信阳经济广播	FM106.8	/live/henan/xinyang-FM106.8.html	3 机构在名录、名录未列该频道			信阳广播电视台	经济
+河南	信阳新闻广播	FM89.0,AM837	/live/henan/FM890-AM837.html	1 已在本库	0000001011	藏语广播		
+河南	信阳音乐广播	FM105.4	/live/henan/FM105.4.html	3 机构在名录、名录未列该频道			信阳广播电视台	音乐
+河南	许昌广播新闻综合广播	FM106.0,AM1287	/live/henan/FM1060.html	1 已在本库	4110001001	许昌综合广播		
+河南	许昌交通广播	FM92.6	/live/henan/xcFM926.html	1 已在本库	4110001002	许昌交通广播		
+河南	禹州广播电台	FM93.4	/live/henan/FM93.4.html	5 总局名录查无此机构				
+河南	长垣人民广播电台	FM95.7	/live/henan/FM95.7.html	5 总局名录查无此机构				
+河南	正阳综合广播	FM96.1	/live/henan/FM96.1.html	5 总局名录查无此机构				
+河南	郑州故事广播	FM107.9	/live/henan/FM107.9-gushi.html	3 机构在名录、名录未列该频道			郑州广播电视台	故事
+河南	郑州交通广播	FM91.2	/live/henan/FM91.2-car.html	1 已在本库	4101001004	郑州交通广播		
+河南	郑州经济广播	FM93.1,AM711	/live/henan/FM93.1-AM711.html	2 名录列了该频道、本库缺			郑州广播电视台	经济
+河南	郑州民歌悠扬广播	FM88.7	/live/henan/FM887.html	3 机构在名录、名录未列该频道			郑州广播电视台	民歌悠扬
+河南	郑州汽车音乐广播	FM104.5	/live/henan/FM1045.html	3 机构在名录、名录未列该频道			郑州广播电视台	汽车音乐
+河南	郑州文化娱乐广播	AM100.8,FM91.8	/live/henan/zz-ent.html	1 已在本库	0000001009	文艺之声		
+河南	郑州新闻广播	FM98.6,AM549	/live/henan/FM98.6-news.html	1 已在本库	4101001001	郑州新闻综合广播		
+河南	郑州星光网络怀旧经典	FM107.9	/live/henan/zz-netradio.html	3 机构在名录、名录未列该频道			郑州广播电视台	星光网络怀旧经典
+河南	郑州音乐广播	FM94.4	/live/henan/FM94.4-music.html	1 已在本库	4101001003	郑州音乐广播		
+河南	周口交通广播	FM89.3	/live/henan/zkFM893.html	1 已在本库	4116001002	周口交通广播		
+河南	周口新闻综合广播	FM98.3	/live/henan/ztFM983.html	1 已在本库	0000001011	藏语广播		
+河南	周口音乐广播	FM96.0	/live/henan/zk-jiaotong-music.html	3 机构在名录、名录未列该频道			周口广播电视台	音乐
+河南	驻马店交通广播	FM97.2	/live/henan/FM97.2.html	1 已在本库	4117001002	驻马店交通广播		
+河南	驻马店经济广播	FM102.4	/live/henan/FM1024.html	3 机构在名录、名录未列该频道			驻马店广播电视台	经济
+河南	驻马店综合广播	FM101.9,AM810	/live/henan/FM1019-AM810.html	1 已在本库	4117001001	驻马店综合广播		
+黑龙江	大庆都市广播	FM91.9	/live/hlj/FM91.9-dushi.html	3 机构在名录、名录未列该频道			大庆广播电视台	都市
+黑龙江	大庆交通广播	FM95.0	/live/hlj/FM95.0-jiaotong.html	1 已在本库	2306001002	大庆交通广播		
+黑龙江	大庆新闻广播	FM96.7	/live/hlj/FM96.7-news.html	1 已在本库	0000001011	藏语广播		
+黑龙江	大庆音乐广播	FM106	/live/hlj/FM106-music.html	1 已在本库	2306001003	大庆音乐广播		
+黑龙江	大庆长书广播	FM103.9	/live/hlj/FM103.9-changshu.html	3 机构在名录、名录未列该频道			大庆广播电视台	长书
+黑龙江	大庆综合广播	FM97.5	/live/hlj/FM975.html	1 已在本库	2306001001	大庆综合广播		
+黑龙江	大兴安岭综合广播	FM1038	/live/hlj/daxing.html	1 已在本库	2327001001	大兴安岭综合广播		
+黑龙江	东宁人民广播电台	FM98.4	/live/hlj/dnFM984.html	5 总局名录查无此机构				
+黑龙江	哈尔滨城市之声	FM105.6	/live/hlj/FM105.6-city.html	3 机构在名录、名录未列该频道			哈尔滨广播电视台	城市之声
+黑龙江	哈尔滨古典音乐广播	FM102.6	/live/hlj/FM102.6.html	1 已在本库	2301001006	哈尔滨古典音乐广播		
+黑龙江	哈尔滨交通广播	FM92.5	/live/hlj/FM92.5-jiaotong.html	1 已在本库	2301001004	哈尔滨交通广播		
+黑龙江	哈尔滨经济广播	FM87.6,AM972	/live/hlj/AM972-jingji.html	1 已在本库	2301001002	哈尔滨经济广播		
+黑龙江	哈尔滨文艺广播	FM98.4	/live/hlj/FM98.4-wenyi.html	1 已在本库	2301001003	哈尔滨文艺广播		
+黑龙江	哈尔滨新闻广播	FM106.2,AM873	/live/hlj/AM873-xinwen.html	1 已在本库	0000001011	藏语广播		
+黑龙江	哈尔滨音乐广播	FM90.9	/live/hlj/FM90.9-music.html	1 已在本库	2301001005	哈尔滨音乐广播		
+黑龙江	鹤岗交通文艺广播	FM106.1	/live/hlj/FM1061.html	1 已在本库	2304001002	鹤岗交通文艺广播		
+黑龙江	鹤岗综合广播	FM107.6	/live/hlj/FM1076.html	1 已在本库	2304001001	鹤岗综合广播		
+黑龙江	黑河人民广播电台	FM1038	/live/hlj/heihe-FM103.8.html	3 机构在名录、名录未列该频道			黑河广播电视台	人民广播电台
+黑龙江	黑龙江爱家广播	FM97	/live/hlj/FM97-longguang.html	3 机构在名录、名录未列该频道			黑龙江广播电视台	爱家
+黑龙江	黑龙江北大荒之声	FM103.5,AM873	/live/hlj/FM103.5-AM873.html	3 机构在名录、名录未列该频道			黑龙江广播电视台	北大荒之声
+黑龙江	黑龙江朝鲜语广播	AM873	/live/hlj/AM873-chaoyu.html	1 已在本库	2300001003	黑龙江朝鲜语广播		
+黑龙江	黑龙江都市女性广播	FM102.1	/live/hlj/FM102.1-dushi.html	1 已在本库	2300001006	黑龙江都市女性广播		
+黑龙江	黑龙江高校广播	FM99.3	/live/hlj/FM99.3-gaoxiao.html	1 已在本库	2300001008	黑龙江高校广播		
+黑龙江	黑龙江交通广播	FM99.8	/live/hlj/FM99.8-jiaotong.html	1 已在本库	2300001004	黑龙江交通广播		
+黑龙江	黑龙江私家车广播	FM104.5	/live/hlj/FM104.5-life.html	3 机构在名录、名录未列该频道			黑龙江广播电视台	私家车
+黑龙江	黑龙江乡村广播	AM945	/live/hlj/AM945-xiangcun.html	3 机构在名录、名录未列该频道			黑龙江广播电视台	乡村
+黑龙江	黑龙江新闻广播	AM621,FM94.6	/live/hlj/AM621-FM94.6-xinwen.html	1 已在本库	2300001001	黑龙江新闻广播		
+黑龙江	黑龙江音乐广播	FM95.8	/live/hlj/FM95.8-music.html	1 已在本库	2300001005	黑龙江音乐广播		
+黑龙江	鸡西交通广播	FM98.6,AM1143	/live/hlj/FM98.6-AM1143.html	1 已在本库	2303001002	鸡西交通广播		
+黑龙江	鸡西综合广播	FM95.9	/live/hlj/jxFM959.html	1 已在本库	2303001001	鸡西综合广播		
+黑龙江	佳木斯经济广播	FM96.3,AM1143	/live/hlj/FM963-AM1143.html	3 机构在名录、名录未列该频道			佳木斯广播电视台	经济
+黑龙江	佳木斯文艺交通广播	FM98.0	/live/hlj/FM98.0.html	3 机构在名录、名录未列该频道			佳木斯广播电视台	文艺交通
+黑龙江	佳木斯新闻综合广播	FM101.7AM666	/live/hlj/FM101.7.html	1 已在本库	0000001011	藏语广播		
+黑龙江	牡丹江交通广播	FM98.2	/live/hlj/FM982.html	1 已在本库	2310001002	牡丹江交通广播		
+黑龙江	牡丹江生活广播	FM91.6,AM1476	/live/hlj/FM91.6MHz.html	3 机构在名录、名录未列该频道			牡丹江广播电视台	生活
+黑龙江	牡丹江新闻广播	FM100.7,AM684	/live/hlj/FM1007.html	1 已在本库	0000001011	藏语广播		
+黑龙江	七台河交通广播	FM89.1	/live/hlj/qihetai-FM89.1.html	3 机构在名录、名录未列该频道			七台河广播电视台	交通
+黑龙江	七台河新闻综合广播	AM1062,FM98.8	/live/hlj/AM1062-FM98.8.html	1 已在本库	0000001011	藏语广播		
+黑龙江	齐齐哈尔交通广播	FM94.1	/live/hlj/FM941.html	1 已在本库	2302001002	齐齐哈尔交通广播		
+黑龙江	齐齐哈尔乡村广播	FM102.7	/live/hlj/FM102.7.html	1 已在本库	2302001003	齐齐哈尔乡村广播		
+黑龙江	齐齐哈尔综合广播	FM87.8,AM1197	/live/hlj/FM878-AM1197.html	1 已在本库	2302001001	齐齐哈尔综合广播		
+黑龙江	绥化之声音乐电台		/live/hlj/suihua-music.html	3 机构在名录、名录未列该频道			绥化广播电视台	之声音乐电台
+黑龙江	天涯之声广播	FM104.6	/live/hlj/FM104.6-tianya.html	5 总局名录查无此机构				
+黑龙江	同江人民广播电台	FM94.3	/live/hlj/FM94.3.html	5 总局名录查无此机构				
+黑龙江	伊春交通广播	FM98.5	/live/hlj/FM98.5.html	1 已在本库	2307001002	伊春交通广播		
+黑龙江	伊春综合广播	FM92.4AM909	/live/hlj/FM92.4.html	1 已在本库	2307001001	伊春综合广播		
+湖北	鄂州广播电台	FM940	/live/hubei/FM940-ezhou.html	1 已在本库	4207001001	鄂州综合广播		
+湖北	恩施交通音乐广播	FM94	/live/hubei/esFM94.html	1 已在本库	4228001002	恩施交通音乐广播		
+湖北	恩施新闻综合广播	FM99	/live/hubei/esFM99.html	1 已在本库	0000001011	藏语广播		
+湖北	公安广播电台	FM102.6	/live/hubei/gongan-FM102.6.html	5 总局名录查无此机构				
+湖北	汉川人民广播电台	FM107.2	/live/hubei/FM1072.html	4 县级机构在名录（名录不列频道）			汉川市融媒体中心	
+湖北	鹤峰人民广播电台	FM105.1	/live/hubei/hefeng.html	5 总局名录查无此机构				
+湖北	红安人民广播电台	FM95.6	/live/hubei/FM956.html	4 县级机构在名录（名录不列频道）			红安县融媒体中心	
+湖北	湖北城市之声广播	FM107.8	/live/hubei/hubei-FM107.8.html	3 机构在名录、名录未列该频道			湖北广播电视台	城市之声
+湖北	湖北楚天交通广播	FM92.7	/live/hubei/FM92.7-jiaotong.html	1 已在本库	4200001004	湖北楚天交通广播		
+湖北	湖北楚天音乐广播	FM105.8	/live/hubei/FM105.8-music.html	3 机构在名录、名录未列该频道			湖北广播电视台	楚天音乐
+湖北	湖北妇女儿童广播	FM102.6	/live/hubei/FM102.6-ertong.html	3 机构在名录、名录未列该频道			湖北广播电视台	妇女儿童
+湖北	湖北经典音乐广播	FM103.8	/live/hubei/FM103.8-wenyi.html	1 已在本库	4200001003	湖北经典音乐广播		
+湖北	湖北经济广播	FM99.8	/live/hubei/FM99.8-jingji.html	1 已在本库	4200001002	湖北经济广播		
+湖北	湖北农村广播	FM91.2	/live/hubei/FM91.6-nongcun.html	3 机构在名录、名录未列该频道			湖北广播电视台	农村
+湖北	湖北生活广播	FM96.6	/live/hubei/FM96.6-life.html	3 机构在名录、名录未列该频道			湖北广播电视台	生活
+湖北	湖北之声新闻综合	AM77.4,FM104.6	/live/hubei/AM77.4-FM104.6-xinwen.html	3 机构在名录、名录未列该频道			湖北广播电视台	之声新闻综合
+湖北	黄冈交通音乐广播	FM91.4	/live/hubei/huangang-FM91.4.html	1 已在本库	4211001002	黄冈交通音乐广播		
+湖北	黄冈新闻综合广播	FM107.6	/live/hubei/FM107.6-jiaotong.html	1 已在本库	4211001001	黄冈新闻综合广播		
+湖北	黄梅人民广播电台	FM94.0	/live/hubei/hmFM94.0.html	5 总局名录查无此机构				
+湖北	黄石交通广播	FM103.3	/live/hubei/FM103.3-jiaotong.html	3 机构在名录、名录未列该频道			黄石广播电视台	交通
+湖北	黄石综合广播	FM101.2,AM963	/live/hubei/FM101.2-AM963-xinwen.html	1 已在本库	4202001001	黄石综合广播		
+湖北	监利人民广播电台	FM100.7	/live/hubei/jlFM1007.html	4 县级机构在名录（名录不列频道）			监利市融媒体中心	
+湖北	江陵综合广播		/live/hubei/jiangling.html	5 总局名录查无此机构				
+湖北	荆门交通音乐广播	FM99.3	/live/hubei/FM1057.html	3 机构在名录、名录未列该频道			荆门广播电视台	交通音乐
+湖北	荆门新闻综合广播	FM89.7,AM1161	/live/hubei/FM89.7-AM1161.html	1 已在本库	0000001011	藏语广播		
+湖北	荆州交通广播	FM90.1	/live/hubei/FM90.1-car.html	1 已在本库	4210001002	荆州交通广播		
+湖北	荆州音乐广播	FM106.8	/live/hubei/FM106.8.html	3 机构在名录、名录未列该频道			荆州广播电视台	音乐
+湖北	荆州综合广播	FM96.3	/live/hubei/FM96.3-jiaotong.html	1 已在本库	4210001001	荆州综合广播		
+湖北	来凤人民广播电台	FM92.8	/live/hubei/FM92.8.html	4 县级机构在名录（名录不列频道）			来凤县融媒体中心	
+湖北	麻城广播电台	FM105.1	/live/hubei/macheng-FM105.1.html	5 总局名录查无此机构				
+湖北	蕲春广播电台	FM92.2	/live/hubei/FM92.2-qichun.html	4 县级机构在名录（名录不列频道）			蕲春县融媒体中心	
+湖北	十堰车城之声广播	FM99.1	/live/hubei/FM99.1-car.html	3 机构在名录、名录未列该频道			十堰广播电视台	车城之声
+湖北	十堰旅游生活广播	FM92.0	/live/hubei/FM920.html	3 机构在名录、名录未列该频道			十堰广播电视台	旅游生活
+湖北	十堰新闻综合广播	FM94.1	/live/hubei/FM941.html	1 已在本库	0000001011	藏语广播		
+湖北	十堰音乐交通广播	FM101.9	/live/hubei/FM101.9-jiaotong.html	3 机构在名录、名录未列该频道			十堰广播电视台	音乐交通
+湖北	松滋交通音乐广播	FM98.0	/live/hubei/FM106.8-car.html	4 县级机构在名录（名录不列频道）			松滋市融媒体中心	
+湖北	随州交通经济广播	FM96.2	/live/hubei/FM96.2-jiaotong.html	1 已在本库	4213001002	随州交通经济广播		
+湖北	随州新闻广播	FM100.8	/live/hubei/sgFM1008.html	1 已在本库	0000001011	藏语广播		
+湖北	随州新闻台	AM1008	/live/hubei/AM1008-xinwen.html	3 机构在名录、名录未列该频道			随州广播电视台	新闻台
+湖北	天门新闻综合广播	FM97.0	/live/hubei/AM1179-xinwen.html	1 已在本库	0000001011	藏语广播		
+湖北	团风综合广播	FM102.2	/live/hubei/FM102.2.html	4 县级机构在名录（名录不列频道）			团风县融媒体中心	
+湖北	武汉交通广播	FM89.6,AM603	/live/hubei/FM89.6-AM603.html	1 已在本库	4201001004	武汉交通广播		
+湖北	武汉经典音乐广播	FM101.8	/live/hubei/FM101.8-Simul-Radio.html	1 已在本库	0000001004	经典音乐广播		
+湖北	武汉女主播电台	FM106.4	/live/hubei/FM1064.html	3 机构在名录、名录未列该频道			武汉广播电视台	女主播电台
+湖北	武汉音乐广播动感936	FM93.6	/live/hubei/FM93.6-shaoer.html	1 已在本库	4201001002	武汉音乐广播		
+湖北	武汉长江经济广播	AM1125,FM100.6	/live/hubei/AM1125-FM100.6.html	3 机构在名录、名录未列该频道			武汉广播电视台	长江经济
+湖北	武汉之声综合广播	AM873,FM88.4	/live/hubei/AM873-FM88.4.html	3 机构在名录、名录未列该频道			武汉广播电视台	之声综合
+湖北	武穴人民广播电台	FM98.0	/live/hubei/wxFM980.html	4 县级机构在名录（名录不列频道）			武穴市融媒体中心	
+湖北	仙桃人民广播电台	FM90.4	/live/hubei/xtFM904.html	4 县级机构在名录（名录不列频道）			仙桃市融媒体中心	
+湖北	咸宁交通音乐广播	FM95.9	/live/hubei/xnFM959.html	1 已在本库	4212001002	咸宁交通音乐广播		
+湖北	咸宁新闻综合广播	FM88.1	/live/hubei/FM881.html	1 已在本库	0000001011	藏语广播		
+湖北	襄阳交通广播	FM89.0	/live/hubei/FM89.0-jiaotong.html	2 名录列了该频道、本库缺			襄阳广播电视台	交通
+湖北	襄阳汽车广播	FM105.3	/live/hubei/FM105.3-car.html	3 机构在名录、名录未列该频道			襄阳广播电视台	汽车
+湖北	襄阳文化教育广播	FM91.8	/live/hubei/FM918.html	1 已在本库	4206001003	襄阳文化教育广播		
+湖北	襄阳新闻广播	FM104	/live/hubei/FM104-xinwen.html	1 已在本库	0000001011	藏语广播		
+湖北	襄州人民广播电台	FM96.5	/live/hubei/xzFM965.html	5 总局名录查无此机构				
+湖北	孝昌人民广播电台	FM96.4	/live/hubei/xcFM964.html	4 县级机构在名录（名录不列频道）			孝昌县融媒体中心	
+湖北	孝感交通音乐广播	FM87.7	/live/hubei/FM877.html	1 已在本库	4209001002	孝感交通音乐广播		
+湖北	孝感新闻综合广播	FM91.8	/live/hubei/xgFM918.html	1 已在本库	0000001011	藏语广播		
+湖北	夷陵私家车音乐广播	FM93	/live/hubei/FM93-ylradio.html	5 总局名录查无此机构				
+湖北	宜昌交通广播	FM105.9	/live/hubei/FM105.9-jiaotong.html	1 已在本库	4205001003	宜昌交通广播		
+湖北	宜昌新闻综合广播	FM95.6,AM621	/live/hubei/FM95.6-AM621.html	1 已在本库	4205001001	宜昌新闻综合广播		
+湖北	宜昌音乐生活广播	FM100.6	/live/hubei/FM100.6-jingji.html	1 已在本库	4205001002	宜昌音乐生活广播		
+湖北	宜都广播电台	FM105.3	/live/hubei/yidu-FM105.3.html	5 总局名录查无此机构				
+湖北	云梦综合广播	FM104.0	/live/hubei/FM104.0.html	4 县级机构在名录（名录不列频道）			云梦县融媒体中心	
+湖北	钟祥广播电台	zxFM98	/live/hubei/zxFM98.html	5 总局名录查无此机构				
+湖南	郴州交通旅游广播	FM102.8	/live/hunan/chenzhou-FM102.8.html	1 已在本库	4310001002	郴州交通广播		
+湖南	郴州汽车音乐电台	FM99.2	/live/hunan/chenzhou-FM99.2.html	3 机构在名录、名录未列该频道			郴州广播电视台	汽车音乐电台
+湖南	凤凰旅游交通广播	FM94.4	/live/hunan/FM944fh.html	5 总局名录查无此机构				
+湖南	衡阳好朋友音乐台	FM105.6	/live/hunan/FM1056.html	3 机构在名录、名录未列该频道			衡阳广播电视台	好朋友音乐台
+湖南	衡阳交通广播	FM101.8	/live/hunan/FM1018.html	2 名录列了该频道、本库缺			衡阳广播电视台	交通
+湖南	衡阳新闻广播	FM98.9	/live/hunan/FM98.9news.html	1 已在本库	0000001011	藏语广播		
+湖南	湖南交通广播	FM91.8,FM100.3	/live/hunan/FM918jt.html	1 已在本库	4300001003	湖南交通广播		
+湖南	湖南金鹰之声	FM95.5	/live/hunan/FM955jy.html	1 已在本库	4300001004	湖南金鹰之声		
+湖南	湖南经济广播	FM90.1	/live/hunan/FM901jj.html	1 已在本库	4300001002	湖南经济广播		
+湖南	湖南旅游广播	FM106.9	/live/hunan/FM1069lvyou.html	3 机构在名录、名录未列该频道			湖南广播电视台	旅游
+湖南	湖南芒果音乐台	FM89.3	/live/hunan/FM983music.html	3 机构在名录、名录未列该频道			湖南广播电视台	芒果音乐台
+湖南	湖南文艺广播	FM97.5	/live/hunan/FM975wenyi.html	3 机构在名录、名录未列该频道			湖南广播电视台	文艺
+湖南	湖南潇湘之声	FM93.8,AM738	/live/hunan/FM938xc.html	3 机构在名录、名录未列该频道			湖南广播电视台	潇湘之声
+湖南	湖南新闻广播	FM102.8,AM93.0	/live/hunan/FM1028news.html	1 已在本库	0000001011	藏语广播		
+湖南	怀化交通文艺广播	FM103.8	/live/hunan/FM103.8.html	1 已在本库	4312001002	怀化交通文艺广播		
+湖南	怀化新闻综合广播	FM97.4	/live/hunan/FM974.html	1 已在本库	0000001011	藏语广播		
+湖南	会同人民广播电台	FM97.8	/live/hunan/huitong.html	5 总局名录查无此机构				
+湖南	吉首综合广播	FM99.1	/live/hunan/FM99.1.html	5 总局名录查无此机构				
+湖南	快乐联盟湘潭1065	FM106.5	/live/hunan/xiangtan-FM106.5.html	5 总局名录查无此机构				
+湖南	冷水江锑都之声广播	FM106.6	/live/hunan/FM1066.html	4 县级机构在名录（名录不列频道）			冷水江市融媒体中心	
+湖南	澧县人民广播电台	FM104.7	/live/hunan/FM1047.html	5 总局名录查无此机构				
+湖南	浏阳交通生活广播	FM95.9	/live/hunan/FM95.9-jiaotong.html	4 县级机构在名录（名录不列频道）			浏阳市融媒体中心	
+湖南	娄底新闻综合广播	FM98.0,FM107.2	/live/hunan/bobo-radio.html	1 已在本库	0000001011	藏语广播		
+湖南	芒果radio湘潭之声	FM98.6	/live/hunan/FM98.6-xiangtan.html	5 总局名录查无此机构				
+湖南	芒果RADIO湘西之声	FM93.0	/live/hunan/xiangxi-FM93.0.html	5 总局名录查无此机构				
+湖南	芒果radio张家界之声	FM93.2,FM102.4	/live/hunan/FM93.2-FM102.4.html	5 总局名录查无此机构				
+湖南	桃源人民广播电台	FM103.8	/live/hunan/FM1038.html	4 县级机构在名录（名录不列频道）			桃源县融媒体中心	
+湖南	湘潭交通广播	FM104.2	/live/hunan/FM1042.html	1 已在本库	4303001002	湘潭交通广播		
+湖南	湘潭年代音乐台	FM92.2	/live/hunan/FM922.html	3 机构在名录、名录未列该频道			湘潭广播电视台	年代音乐台
+湖南	湘潭私家车音乐广播	FM88.2	/live/hunan/FM882.html	3 机构在名录、名录未列该频道			湘潭广播电视台	私家车音乐
+湖南	湘乡人民广播电台	FM94.2	/live/hunan/FM942.html	4 县级机构在名录（名录不列频道）			湘乡市融媒体中心	
+湖南	攸县广播电台	FM99.4,FM104.0	/live/hunan/FM994youxian.html	5 总局名录查无此机构				
+湖南	岳阳交通广播	FM98.1	/live/hunan/FM981.html	1 已在本库	4306001003	岳阳交通广播		
+湖南	岳阳新闻综合广播	FM104.1	/live/hunan/FM104.1-news.html	1 已在本库	0000001011	藏语广播		
+湖南	长沙城市之音	FM101.7	/live/hunan/FM1017cityfm.html	3 机构在名录、名录未列该频道			长沙广播电视台	城市之音
+湖南	长沙交通广播	FM106.1	/live/hunan/FM1061iradio.html	1 已在本库	4301001002	长沙交通广播		
+湖南	长沙亲子智慧广播	FM102.2	/live/hunan/changsha-FM102.2.html	3 机构在名录、名录未列该频道			长沙广播电视台	亲子智慧
+湖南	长沙新闻广播	FM105	/live/hunan/FM105news.html	1 已在本库	4301001001	长沙新闻广播		
+湖南	长沙音乐广播	FM88.6	/live/hunan/FM88.6gou.html	3 机构在名录、名录未列该频道			长沙广播电视台	音乐
+湖南	长沙音乐悦电台	FM92.5	/live/hunan/FM92.5.html	3 机构在名录、名录未列该频道			长沙广播电视台	音乐悦电台
+湖南	中国交通广播（湖南）	FM90.5	/live/hunan/fm905.html	1 已在本库	0000001014	中国交通广播		
+湖南	株洲音乐广播	FM96.1	/live/hunan/fm96.1.html	3 机构在名录、名录未列该频道			株洲广播电视台	音乐
+湖南	资兴人民广播电台	FM100.9	/live/hunan/FM1009.html	5 总局名录查无此机构				
+吉林	白山交通广播	FM95.0	/live/jl/baishan-FM950.html	1 已在本库	2206001003	白山交通广播		
+吉林	白山评书广播	FM94.0	/live/jl/baishan-FM94.0.html	3 机构在名录、名录未列该频道			白山广播电视台	评书
+吉林	白山新闻综合广播	FM107.7,AM657	/live/jl/FM107.7-AM657.html	1 已在本库	0000001011	藏语广播		
+吉林	大安嫩江之声广播	FM97.9	/live/jl/daFM979.html	5 总局名录查无此机构				
+吉林	敦化人民广播电台	FM95.5,AM1269	/live/jl/FM95.5-AM1269.html	5 总局名录查无此机构				
+吉林	扶余人民广播电台	FM103.1	/live/jl/FM103.1.html	5 总局名录查无此机构				
+吉林	公主岭交通之声广播	FM89.2	/live/jl/gzlFM892.html	5 总局名录查无此机构				
+吉林	辉南交通广播	FM92.4	/live/jl/FM92.4.html	5 总局名录查无此机构				
+吉林	吉林故事广播	FM103.3	/live/jl/FM103.3-gushi.html	3 机构在名录、名录未列该频道			吉林广播电视台	故事
+吉林	吉林健康娱乐广播	FM101.9	/live/jl/FM101.9-ent.html	1 已在本库	2200001005	吉林健康娱乐广播		
+吉林	吉林交通广播	FM103.8	/live/jl/FM103.8-jiaotong.html	1 已在本库	2200001004	吉林交通广播		
+吉林	吉林教育广播	FM96.3	/live/jl/FM96.3-edu.html	3 机构在名录、名录未列该频道			吉林广播电视台	教育
+吉林	吉林经济广播	FM95.3,AM846	/live/jl/FM95.3-AM846.html	1 已在本库	2200001002	吉林经济广播		
+吉林	吉林旅游广播	FM103.3	/live/jl/FM103.3.html	1 已在本库	2200001008	吉林旅游广播		
+吉林	吉林市大众生活广播	FM99.8,AM702	/live/jl/FM998.html	1 已在本库	2202001003	吉林市大众生活广播		
+吉林	吉林市交通广播	FM93.9	/live/jl/FM105.3-jiaotong.html	1 已在本库	2202001005	吉林市交通广播		
+吉林	吉林市经济广播电台	FM89.3	/live/jl/FM89.3-lvyou.html	1 已在本库	2202001002	吉林市经济广播		
+吉林	吉林市经济广播都市110	FM90.3,AM927	/live/jl/FM90.3-dushi.html	1 已在本库	2202001002	吉林市经济广播		
+吉林	吉林市新闻广播	FM102.6,AM927	/live/jl/FM102.6-AM927-xinwen.html	1 已在本库	0000001011	藏语广播		
+吉林	吉林市音乐广播	FM105.3	/live/jl/FM105.3.html	1 已在本库	2202001004	吉林市音乐广播		
+吉林	吉林乡村广播	FM97.6	/live/jl/FM97.6-xiangcun.html	1 已在本库	2200001007	吉林乡村广播		
+吉林	吉林新闻综合广播	AM738,FM91.6	/live/jl/AM7380-FM91.6.html	1 已在本库	2200001001	吉林新闻综合广播		
+吉林	吉林音乐广播	FM92.7	/live/jl/FM92.7-music.html	1 已在本库	2200001003	吉林音乐广播		
+吉林	吉林资讯广播	FM100.1	/live/jl/FM100.1-zixun.html	1 已在本库	2200001006	吉林资讯广播		
+吉林	集安之声	FM104.0	/live/jl/FM104.0.html	5 总局名录查无此机构				
+吉林	梨树北方交通之声	FM102.4	/live/jl/FM102.4.html	5 总局名录查无此机构				
+吉林	梨树北方音乐之声	FM97.0	/live/jl/FM97.0.html	1 已在本库	0000001003	音乐之声		
+吉林	辽源综合文艺广播	&#8203;FM90.1	/live/jl/lyFM901.html	3 机构在名录、名录未列该频道			辽源广播电视台	综合文艺
+吉林	梅河口城市之声	FM95.7AM1584	/live/jl/FM95.7.html	5 总局名录查无此机构				
+吉林	四平交通文艺广播	FM93.9	/live/jl/spFM939.html	1 已在本库	2203001002	四平交通文艺广播		
+吉林	四平综合广播	FM93.4,AM666	/live/jl/spFM934.html	1 已在本库	2203001001	四平综合广播		
+吉林	松原交通文艺广播	FM100	/live/jl/FM100-wenyi.html	1 已在本库	2207001002	松原交通文艺广播		
+吉林	松原生活广播	FM98.6	/live/jl/FM98.6-shenghuo.html	2 名录列了该频道、本库缺			松原广播电视台	生活
+吉林	松原新闻综合广播	FM89.9,AM1431	/live/jl/FM89.9-AM1431.html	1 已在本库	2207001001	松原新闻综合广播		
+吉林	通化交通广播	FM104.7	/live/jl/FM93.8-jiaotong.html	2 名录列了该频道、本库缺			通化广播电视台	交通
+吉林	通化生活广播	FM97.9	/live/jl/FM97.9-pingshu.html	2 名录列了该频道、本库缺			通化广播电视台	生活
+吉林	通化新闻广播	FM102.8,AM909	/live/jl/FM90.9-AM909-news.html	1 已在本库	0000001011	藏语广播		
+吉林	延边朝鲜语广播		/live/jl/yanbian-AM.html	1 已在本库	2224001002	延边朝鲜语新闻综合广播		
+吉林	延边朝鲜语文艺生活广播	FM102.3	/live/jl/ybFM1023.html	1 已在本库	2224001005	延边朝鲜语文艺生活广播		
+吉林	延边朝鲜语新闻综合广播	FM94.9,AM1206	/live/jl/fbFM949.html	1 已在本库	2224001002	延边朝鲜语新闻综合广播		
+吉林	延边交通文艺广播	FM105.9	/live/jl/FM105.9-jiaotong.html	1 已在本库	2224001003	延边交通文艺广播		
+吉林	延边旅游广播	FM104.6	/live/jl/FM1046.html	1 已在本库	2224001004	延边旅游广播		
+吉林	延边新闻综合广播	FM98.3	/live/jl/FM98.3-xinwen.html	1 已在本库	0000001011	藏语广播		
+吉林	延边长白山旅游交通之声	FM105	/live/jl/FM105-lvyou.html	5 总局名录查无此机构				
+吉林	延吉阿里郎之声	AM900,FM88	/live/jl/AM900-FM88.html	5 总局名录查无此机构				
+吉林	延吉交通之声	FM93.5	/live/jl/FM93.5-jiaotong.html	5 总局名录查无此机构				
+吉林	伊通人民广播电台	FM105.5	/live/jl/FM105.5.html	5 总局名录查无此机构				
+吉林	永吉娱乐广播	FM100.8	/live/jl/FM100.8.html	1 已在本库	0000001009	文艺之声		
+吉林	长春城市生活广播	FM106.3	/live/jl/FM106.4-music.html	1 已在本库	2201001004	长春城市生活广播		
+吉林	长春交通之声	FM96.8	/live/jl/FM96.8-jiaotong.html	1 已在本库	2201001003	长春交通之声		
+吉林	长春经济广播	FM99.6	/live/jl/FM90.0-AM1332.html	1 已在本库	2201001002	长春经济广播		
+吉林	长春摩登900潮流音乐	FM90.0	/live/jl/FM90.9-dushi.html	3 机构在名录、名录未列该频道			长春广播电视台	摩登900潮流音乐
+吉林	长春评书故事广播	FM99.6	/live/jl/FM99.6-story.html	3 机构在名录、名录未列该频道			长春广播电视台	评书故事
+吉林	长春少儿老年广播	FM105.3,AM648	/live/jl/FM105.3-AM648.html	3 机构在名录、名录未列该频道			长春广播电视台	少儿老年
+吉林	长春时尚音乐调频	FM88.0	/live/jl/My-FM88.0.html	3 机构在名录、名录未列该频道			长春广播电视台	时尚音乐调频
+吉林	长春乡村戏曲广播	FM90.0	/live/jl/FM88.0-AM900.html	3 机构在名录、名录未列该频道			长春广播电视台	乡村戏曲
+吉林	长春新闻综合广播	FM88.9,AM585	/live/jl/FM88.9-AM585.html	1 已在本库	2201001001	长春新闻综合广播		
+江苏	宝应人民广播电台	FM88.9	/live/js/byFM889.html	4 县级机构在名录（名录不列频道）			宝应县融媒体中心	
+江苏	滨海交通广播	FM102.9	/live/js/bhFM1029.html	4 县级机构在名录（名录不列频道）			滨海县融媒体中心	
+江苏	常熟交通音乐广播	FM100.8,AM747	/live/js/FM1008.html	4 县级机构在名录（名录不列频道）			常熟市融媒体中心	
+江苏	常熟琴川音乐广播	FM91.9,AM927	/live/js/AM927.html	4 县级机构在名录（名录不列频道）			常熟市融媒体中心	
+江苏	常熟新闻综合广播	AM1116	/live/js/AM1116.html	1 已在本库	0000001011	藏语广播		
+江苏	常州交通广播	FM90	/live/js/FM90.html	1 已在本库	3204001003	常州交通广播		
+江苏	常州经济广播	FM105.2	/live/js/FM1052.html	1 已在本库	3204001002	常州经济广播		
+江苏	常州经济生活频率	AM1143	/live/js/AM1143.html	1 已在本库	3204001002	常州经济广播		
+江苏	常州汽车频率	FM100.1	/live/js/FM100.1.html	3 机构在名录、名录未列该频道			常州广播电视台	汽车
+江苏	常州新闻综合广播	FM103.4,AM846	/live/js/FM1034.html	1 已在本库	3204001001	常州新闻综合广播		
+江苏	常州新闻综合频率	AM846	/live/js/NewsAM846.html	1 已在本库	3204001001	常州新闻综合广播		
+江苏	常州音乐广播	FM93.5,AM927	/live/js/MusicAM927.html	1 已在本库	3204001004	常州音乐广播		
+江苏	大丰人民广播电台	FM95.1	/live/js/FM951.html	5 总局名录查无此机构				
+江苏	丹阳人民广播电台	FM97.9	/live/js/FM97.9-xinwen.html	4 县级机构在名录（名录不列频道）			丹阳市融媒体中心	
+江苏	东台人民广播电台	FM96.3	/live/js/dhFM963.html	4 县级机构在名录（名录不列频道）			东台市融媒体中心	
+江苏	阜宁人民广播电台	FM95.6	/live/js/FM956.html	4 县级机构在名录（名录不列频道）			阜宁县融媒体中心	
+江苏	高邮人民广播电台	FM92.4	/live/js/FM92.4.html	4 县级机构在名录（名录不列频道）			高邮市融媒体中心	
+江苏	海门交通音乐广播	FM100.6	/live/js/FM1006.html	5 总局名录查无此机构				
+江苏	淮安交通文艺广播	FM94.9,AM1521	/live/js/FM949-AM1521.html	1 已在本库	3208001003	淮安交通文艺广播		
+江苏	淮安经典音乐广播	FM99.2	/live/js/FM992-music.html	1 已在本库	0000001004	经典音乐广播		
+江苏	淮安经济生活广播	FM105,AM1251	/live/js/FM105-AM1251.html	1 已在本库	3208001002	淮安经济广播		
+江苏	淮安汽车音乐广播	FM104.2	/live/js/FM1042.html	3 机构在名录、名录未列该频道			淮安广播电视台	汽车音乐
+江苏	淮安私家车广播	FM100.6	/live/js/FM1006.html	3 机构在名录、名录未列该频道			淮安广播电视台	私家车
+江苏	淮安新闻综合广播	FM94.1,AM801	/live/js/FM941-AM801.html	1 已在本库	0000001011	藏语广播		
+江苏	江宁人民广播电台	FM88.5	/live/js/FM885.html	5 总局名录查无此机构				
+江苏	江苏财经广播	FM95.2,AM1206	/live/js/AM1206.html	1 已在本库	3200001010	江苏财经广播		
+江苏	江苏故事广播	FM104.9,AM585	/live/js/AM585.html	1 已在本库	3200001007	江苏故事广播		
+江苏	江苏健康广播	FM100.5,AM846	/live/js/AM846.html	1 已在本库	3200001008	江苏健康广播		
+江苏	江苏交通广播	FM101.1	/live/js/FM1011.html	1 已在本库	3200001004	江苏交通广播网		
+江苏	江苏金陵之声	FM99.7	/live/js/FM997.html	1 已在本库	3200001003	江苏金陵之声		
+江苏	江苏经典流行音乐广播	FM97.5	/live/js/FM975.html	1 已在本库	3200001005	江苏经典流行音乐广播		
+江苏	江苏文艺广播	AM1053,FM91.4	/live/js/AM1053.html	1 已在本库	3200001009	江苏文艺广播		
+江苏	江苏新闻广播	FM93.7	/live/js/FM937.html	1 已在本库	3200001002	江苏新闻广播		
+江苏	江苏新闻综合广播	AM702	/live/js/AM702.html	1 已在本库	3200001002	江苏新闻广播		
+江苏	江苏音乐广播	FM89.7	/live/js/catfm-FM106.6.html	1 已在本库	3200001006	江苏音乐广播		
+江苏	江阴汽车电台	FM907	/live/js/FM907.html	4 县级机构在名录（名录不列频道）			江阴市融媒体中心	
+江苏	金湖人民广播电台	FM92.6	/live/js/FM92.6.html	4 县级机构在名录（名录不列频道）			金湖县融媒体中心	
+江苏	金坛广播电台	FM89.0	/live/js/jintan-FM89.0.html	5 总局名录查无此机构				
+江苏	靖江交通音乐广播	FM102.4	/live/js/FM102.4-music.html	1 已在本库	3604001002	九江交通音乐广播		
+江苏	句容人民广播电台	FM91.7	/live/js/FM91.7.html	4 县级机构在名录（名录不列频道）			句容市融媒体中心	
+江苏	昆山人民广播电台	FM88.9	/live/js/kunshan-FM88.9.html	4 县级机构在名录（名录不列频道）			昆山市融媒体中心	
+江苏	连云港交通广播	FM92.7	/live/js/FM92.7-jiaotong.html	1 已在本库	3207001002	连云港交通广播		
+江苏	连云港音乐广播	FM90.2,AM1251	/live/js/FM902.html	3 机构在名录、名录未列该频道			连云港广播电视台	音乐
+江苏	连云港综合广播	FM102.1,AM1458	/live/js/FM1021.html	1 已在本库	3207001001	连云港综合广播		
+江苏	涟水人民广播电台	FM89.6	/live/js/lianshui-FM89.6.html	4 县级机构在名录（名录不列频道）			涟水县融媒体中心	
+江苏	南京城市管理广播	FM96.6	/live/js/FM966city.html	3 机构在名录、名录未列该频道			南京人民广播电台	城市管理
+江苏	南京活力广播	FM101.7	/live/js/FM1017jj.html	3 机构在名录、名录未列该频道			南京人民广播电台	活力
+江苏	南京活力广播FM1017	FM101.7,AM1170	/live/js/AM1170city.html	3 机构在名录、名录未列该频道			南京人民广播电台	活力广播FM1017
+江苏	南京交通广播	FM102.4	/live/js/FM1024.html	1 已在本库	3201001004	南京交通广播		
+江苏	南京经济广播	FM98.1	/live/js/nanjing-FM98.1.html	1 已在本库	3201001002	南京经济广播		
+江苏	南京经济台	AM900	/live/js/AM900.html	1 已在本库	3201001002	南京经济广播		
+江苏	南京体育广播	FM104.3	/live/js/FM1043.html	1 已在本库	3201001003	南京体育广播		
+江苏	南京新闻广播	FM106.9	/live/js/FM106.9.html	1 已在本库	3201001001	南京新闻综合广播		
+江苏	南京新闻台AM1008	FM96.6,AM1008	/live/js/AM1008news.html	3 机构在名录、名录未列该频道			南京人民广播电台	新闻台AM1008
+江苏	南京音乐广播	FM105.8	/live/js/FM1058.html	1 已在本库	3201001005	南京音乐广播		
+江苏	南京MIX流行音乐台	FM103.5	/live/js/FM1035myfm.html	3 机构在名录、名录未列该频道			南京人民广播电台	MIX流行音乐台
+江苏	南京YO!FM923	FM92.3	/live/js/FM92.3.html	3 机构在名录、名录未列该频道			南京人民广播电台	YO!FM923
+江苏	南通交通广播	FM92.9,AM1143	/live/js/FM929.html	1 已在本库	3206001003	南通交通广播		
+江苏	南通经济广播	FM103,AM603	/live/js/FM103.html	1 已在本库	3206001002	南通经济广播		
+江苏	南通生活广播	FM91.8	/live/js/FM91.8.html	1 已在本库	3206001004	南通生活广播		
+江苏	南通私家车广播	FM106.1	/live/js/FM1061.html	3 机构在名录、名录未列该频道			南通广播电视台	私家车
+江苏	南通新闻综合广播	FM97.0,AM1233	/live/js/FM97.html	1 已在本库	0000001011	藏语广播		
+江苏	南通音乐广播	FM91.8	/live/js/FM91.8-music.html	3 机构在名录、名录未列该频道			南通广播电视台	音乐
+江苏	沛县综合广播	FM90.7	/live/js/AM747.html	5 总局名录查无此机构				
+江苏	邳州人民广播电台	FM91.5	/live/js/FM91.5.html	4 县级机构在名录（名录不列频道）			邳州市融媒体中心	
+江苏	如东人民广播电台	FM89.6	/live/js/rudong-FM89.6.html	4 县级机构在名录（名录不列频道）			如东县融媒体中心	
+江苏	如皋汽车广播	FM98.3	/live/js/rugao-FM98.3.html	4 县级机构在名录（名录不列频道）			如皋市融媒体中心	
+江苏	沭阳人民广播电台	FM98.5	/live/js/FM98.5.html	5 总局名录查无此机构				
+江苏	泗阳人民广播电台	FM90.4	/live/js/FM90.4.html	4 县级机构在名录（名录不列频道）			泗阳县融媒体中心	
+江苏	苏州儿童广播	FM95.7	/live/js/FM95.7.html	1 已在本库	3205001003	苏州儿童广播		
+江苏	苏州交通经济广播	FM104.8,AM846	/live/js/FM1048.html	1 已在本库	3205001002	苏州交通经济广播		
+江苏	苏州老年之声	AM1521	/live/js/AM1521.html	1 已在本库	0000001010	老年之声		
+江苏	苏州生活广播	FM96.5	/live/js/FM965.html	1 已在本库	3205001005	苏州生活广播		
+江苏	苏州戏曲广播	AM846	/live/js/MusicAM846.html	3 机构在名录、名录未列该频道			苏州人民广播电台	戏曲
+江苏	苏州新闻广播	FM91.1	/live/js/FM911.html	1 已在本库	0000001011	藏语广播		
+江苏	苏州新闻综合广播	AM1080	/live/js/AM1080.html	1 已在本库	0000001011	藏语广播		
+江苏	苏州音乐广播	FM102.8	/live/js/FM948.html	2 名录列了该频道、本库缺			苏州人民广播电台	音乐
+江苏	宿迁交通音乐广播	FM101.9	/live/js/FM88.5-jiaotong.html	1 已在本库	3213001002	宿迁交通广播		
+江苏	宿迁新闻综合广播	FM92.1	/live/js/suqian-FM92.1.html	1 已在本库	0000001011	藏语广播		
+江苏	宿迁音乐广播	FM105.5	/live/js/FM1055.html	3 机构在名录、名录未列该频道			宿迁人民广播电台	音乐
+江苏	宿豫区人民广播电台	FM106.3	/live/js/suyu.html	5 总局名录查无此机构				
+江苏	睢宁综合广播	FM93.1	/live/js/FM93.1.html	4 县级机构在名录（名录不列频道）			睢宁县融媒体中心	
+江苏	太仓人民广播电台	FM96.7	/live/js/tcFM967.html	4 县级机构在名录（名录不列频道）			太仓市融媒体中心	
+江苏	泰兴新闻综合广播	FM98.1	/live/js/FM98.1-xinwen.html	1 已在本库	0000001011	藏语广播		
+江苏	泰州交通音乐广播	FM92.1	/live/js/tzFM921.html	1 已在本库	3212001003	泰州交通广播		
+江苏	泰州文艺广播	FM97.3,AM927	/live/js/FM973-AM927.html	1 已在本库	3212001002	泰州文艺广播		
+江苏	泰州综合广播	FM103.7	/live/js/FM1037.html	1 已在本库	3212001001	泰州新闻综合广播		
+江苏	通州人民广播电台	FM89.9	/live/js/tzFM899.html	5 总局名录查无此机构				
+江苏	无锡都市生活广播	FM88.1	/live/js/FM98.7-dushi.html	3 机构在名录、名录未列该频道			无锡广播电视台	都市生活
+江苏	无锡故事戏曲广播	AM1008	/live/js/AM1008-story.html	3 机构在名录、名录未列该频道			无锡广播电视台	故事戏曲
+江苏	无锡交通广播	FM106.9,AM1008	/live/js/FM106.9-jiaotong.html	1 已在本库	3202001004	无锡交通广播		
+江苏	无锡经济广播	FM104	/live/js/FM104-jj.html	1 已在本库	3202001002	无锡经济广播		
+江苏	无锡梁溪之声	FM92.6	/live/js/FM92.6-jiangnan.html	3 机构在名录、名录未列该频道			无锡广播电视台	梁溪之声
+江苏	无锡新闻广播	AM1161	/live/js/AM1161-xinwen.html	1 已在本库	3202001001	无锡新闻综合广播		
+江苏	无锡新闻资讯广播	FM93.7	/live/js/FM93.7-news.html	1 已在本库	3202001001	无锡新闻综合广播		
+江苏	无锡音乐广播	FM91.4	/live/js/FM91.4-music.html	1 已在本库	3202001003	无锡音乐广播		
+江苏	吴江新闻综合广播	FM89.1	/live/js/wjFM969.html	1 已在本库	0000001011	藏语广播		
+江苏	武进人民广播电台	FM88.6	/live/js/FM88.6.html	5 总局名录查无此机构				
+江苏	盱眙人民广播电台	FM96.2	/live/js/xuyi-FM96.2.html	4 县级机构在名录（名录不列频道）			盱眙县融媒体中心	
+江苏	徐州电台FM105	FM105	/live/js/FM105.html	3 机构在名录、名录未列该频道			徐州广播电视台	电台FM105
+江苏	徐州都市娱乐广播	FM99.6	/live/js/FM99.6-music.html	1 已在本库	0000001009	文艺之声		
+江苏	徐州交通广播	FM103.3	/live/js/FM103.3-jt.html	1 已在本库	3203001003	徐州交通广播		
+江苏	徐州经典音乐广播	FM94.2	/live/js/FM94.2.html	1 已在本库	0000001004	经典音乐广播		
+江苏	徐州经济生活广播	FM91.6	/live/js/FM91.6-jj.html	1 已在本库	4101001002	郑州经济生活广播		
+江苏	徐州文艺广播	FM89.6,AM1098	/live/js/FM89.6-wenyi.html	3 机构在名录、名录未列该频道			徐州广播电视台	文艺
+江苏	徐州新闻广播	FM93,AM1269	/live/js/FM93-news.html	1 已在本库	3203001001	徐州新闻综合广播		
+江苏	徐州音乐广播	FM91.9	/live/js/FM91.9.html	1 已在本库	3203001002	徐州音乐广播		
+江苏	盐城交通广播	FM105.3,AM747	/live/js/FM105.3-AM747-jiaotong.html	1 已在本库	3209001002	盐城交通广播		
+江苏	盐城经典调频广播	FM88.2,AM900	/live/js/FM882-AM900.html	3 机构在名录、名录未列该频道			盐城广播电视台	经典调频
+江苏	盐城新闻广播	FM91.5,AM1026	/live/js/FM915-xinwen.html	1 已在本库	0000001011	藏语广播		
+江苏	盐城音乐广播	FM98.0	/live/js/ycFM980.html	3 机构在名录、名录未列该频道			盐城广播电视台	音乐
+江苏	扬中人民广播电台	FM94.5	/live/js/yangzhong-FM105.6.html	4 县级机构在名录（名录不列频道）			扬中市融媒体中心	
+江苏	扬州江都广播	FM100.7	/live/js/jiangdu-FM100.7.html	1 已在本库	3210001005	扬州江都广播		
+江苏	扬州交通广播	FM103.5,AM1521	/live/js/FM103.5-jt.html	1 已在本库	3210001003	扬州交通广播		
+江苏	扬州经济音乐广播	FM949,AM801	/live/js/FM94.9-AM801.html	1 已在本库	3210001002	扬州经济音乐广播		
+江苏	扬州私家车广播	FM96.7	/live/js/yzFM967.html	3 机构在名录、名录未列该频道			扬州广播电视台	私家车
+江苏	扬州新闻广播	FM98.5,AM1179	/live/js/FM98.5-news.html	1 已在本库	3210001001	扬州新闻广播		
+江苏	仪征人民广播电台	FM94.3,AM1026	/live/js/FM943.html	5 总局名录查无此机构				
+江苏	宜兴电台交通广播	FM90.9	/live/js/FM90.9-jiaotong.html	4 县级机构在名录（名录不列频道）			宜兴市融媒体中心	
+江苏	宜兴交通广播	FM96.1	/live/js/FM96.1-xinwen.html	4 县级机构在名录（名录不列频道）			宜兴市融媒体中心	
+江苏	张家港交通广播	FM102	/live/js/FM102-jiaotong.html	4 县级机构在名录（名录不列频道）			张家港市融媒体中心	
+江苏	张家港新闻广播	FM95.9,AM1098	/live/js/AM1098-xinwen.html	1 已在本库	0000001011	藏语广播		
+江苏	张家港音乐广播	AM1521	/live/js/AM1521-music.html	4 县级机构在名录（名录不列频道）			张家港市融媒体中心	
+江苏	镇江交通广播	FM88.8,AM900	/live/js/FM88.8-AM900.html	1 已在本库	3211001003	镇江交通广播		
+江苏	镇江经济广播	FM90.5	/live/js/FM90.5-jingji.html	3 机构在名录、名录未列该频道			镇江广播电视台	经济
+江苏	镇江文艺广播	FM96.3	/live/js/FM96.3-music.html	1 已在本库	3211001002	镇江文艺广播		
+江苏	镇江综合广播	FM104,AM1224	/live/js/FM104-AM1224.html	1 已在本库	3211001001	镇江综合广播		
+江西	瓷都交通音乐广播	FM90.7	/live/jx/cidu-FM90.7.html	5 总局名录查无此机构				
+江西	赣江汽车音乐电台	FM92.3	/live/jx/FM92.3-car.html	5 总局名录查无此机构				
+江西	赣州交通广播	FM99.2	/live/jx/FM99.2-jiaotong.html	2 名录列了该频道、本库缺			赣州广播电视台	交通
+江西	赣州新闻综合广播	FM93.7	/live/jx/FM93.7-xinwen.html	1 已在本库	0000001011	藏语广播		
+江西	赣州音乐广播	FM94.5	/live/jx/FM94.5-music.html	2 名录列了该频道、本库缺			赣州广播电视台	音乐
+江西	吉安交通广播	FM100.6,FM94.3	/live/jx/FM100.6-FM94.3.html	3 机构在名录、名录未列该频道			吉安广播电视台	交通
+江西	江西财经广播	FM99.2	/live/jx/FM99.2-caijing.html	1 已在本库	3600001005	江西财经广播		
+江西	江西都市广播	FM106.5	/live/jx/FM106.50-FM99.2.html	3 机构在名录、名录未列该频道			江西广播电视台	都市
+江西	江西故事广播	FM96.9	/live/jx/myfm-FM96.9.html	1 已在本库	3600001006	江西故事广播		
+江西	江西交通广播	FM105.4	/live/jx/FM105.4-jiaotong.html	2 名录列了该频道、本库缺			江西广播电视台	交通
+江西	江西科教农村广播	FM98.5	/live/jx/FM98.5-nongcun.html	3 机构在名录、名录未列该频道			江西广播电视台	科教农村
+江西	江西旅游广播	FM97.4	/live/jx/Fly-FM97.4.html	1 已在本库	3600001004	江西旅游广播		
+江西	江西民生广播	FM101.9	/live/jx/FM101.9-minsheng.html	3 机构在名录、名录未列该频道			江西广播电视台	民生
+江西	江西新闻广播	FM104.4,AM729	/live/jx/FM90.6-music.html	1 已在本库	3600001001	江西综合新闻广播		
+江西	江西音乐广播	FM103.4	/live/jx/FM103.4-music.html	2 名录列了该频道、本库缺			江西广播电视台	音乐
+江西	江西游友之声	FM100.7	/live/jx/FM100.7-lvyou.html	3 机构在名录、名录未列该频道			江西广播电视台	游友之声
+江西	景德镇新闻综合广播	FM96.5	/live/jx/FM96.5.html	1 已在本库	3602001001	景德镇新闻综合广播		
+江西	九江赣北之声	FM94.2	/live/jx/FM93.4-qingshanhu.html	3 机构在名录、名录未列该频道			九江广播电视台	赣北之声
+江西	南昌交通音乐广播	FM95.1	/live/jx/FM95.1-jiaotong.html	1 已在本库	3601001002	南昌交通音乐广播		
+江西	南昌经济生活广播	FM89.7	/live/jx/FM89.7-caifu.html	3 机构在名录、名录未列该频道			南昌广播电视台	经济生活
+江西	南昌新闻综合广播	FM91.7	/live/jx/FM91.7-xinwen.html	1 已在本库	0000001011	藏语广播		
+江西	萍乡交通文艺广播	FM99.3	/live/jx/FM99.3-jiaotong.html	3 机构在名录、名录未列该频道			萍乡广播电视台	交通文艺
+江西	萍乡新闻综合广播	FM106.8,FM96.8,	/live/jx/FM96.8-FM106.8.html	1 已在本库	3603001001	萍乡新闻综合广播		
+江西	新余交通广播	FM96.2	/live/jx/FM96.2-jiaotong.html	2 名录列了该频道、本库缺			新余广播电视台	交通
+江西	新余新闻广播	FM94.0,AM585	/live/jx/FM94.0-AM585-xinwen.html	1 已在本库	0000001011	藏语广播		
+江西	宜春交通音乐广播	FM101.1	/live/jx/FM87.9.html	1 已在本库	3609001002	宜春交通音乐广播		
+江西	宜春新闻综合广播	FM101.1	/live/jx/FM1011.html	1 已在本库	3609001001	宜春新闻综合广播		
+江西	鹰潭交通音乐广播	FM103.2	/live/jx/FM1032.html	1 已在本库	3606001002	鹰潭交通音乐广播		
+江西	鹰潭综合广播	FM104.8	/live/jx/FM1048.html	1 已在本库	3606001001	鹰潭综合广播		
+辽宁	本溪交通经济广播	FM107.4,AM900	/live/ln/benxi-FM107.4.html	3 机构在名录、名录未列该频道			本溪广播电视台	交通经济
+辽宁	本溪评书故事广播	FM104.1	/live/ln/benxi-FM104.1.html	3 机构在名录、名录未列该频道			本溪广播电视台	评书故事
+辽宁	本溪生活娱乐广播	FM96.4	/live/ln/benxi-FM96.4.html	1 已在本库	2105001003	本溪生活广播		
+辽宁	本溪新闻综合广播	AM1296,FM94.0	/live/ln/benxi-FM94.0.html	1 已在本库	0000001011	藏语广播		
+辽宁	朝阳交通娱乐广播	FM96.6,FM103.1	/live/ln/FM93.8-yule.html	1 已在本库	2113001002	朝阳交通广播		
+辽宁	朝阳经济广播	FM106.5,AM648	/live/ln/FM106.5-jingji.html	3 机构在名录、名录未列该频道			朝阳广播电视台	经济
+辽宁	朝阳县人民广播电台	FM104	/live/ln/FM104.html	3 机构在名录、名录未列该频道			朝阳广播电视台	县人民广播电台
+辽宁	朝阳新闻综合广播	FM96.1,AM1585	/live/ln/FM96.1-AM1585.html	1 已在本库	0000001011	藏语广播		
+辽宁	大连财经广播	FM93.1,AM1152	/live/ln/FM101.8-AM900.html	3 机构在名录、名录未列该频道			大连广播电视台	财经
+辽宁	大连彩虹网络电台		/live/ln/FM99.5-xinnongcun.html	3 机构在名录、名录未列该频道			大连广播电视台	彩虹网络电台
+辽宁	大连彩虹网络电台	FM100.5	/live/ln/caihong-netradio.html	3 机构在名录、名录未列该频道			大连广播电视台	彩虹网络电台
+辽宁	大连都市广播	FM99.1	/live/ln/FM99.1-dushi.html	2 名录列了该频道、本库缺			大连广播电视台	都市
+辽宁	大连活力调频	FM104.3	/live/ln/FM1043.html	3 机构在名录、名录未列该频道			大连广播电视台	活力调频
+辽宁	大连交通广播	FM100.8	/live/ln/FM100.8-jiaotong.html	1 已在本库	2102001004	大连交通广播		
+辽宁	大连少儿广播	FM106.7	/live/ln/FM106.7-shaoer.html	1 已在本库	2102001005	大连少儿广播		
+辽宁	大连体育广播	FM105.7	/live/ln/FM105.7-tiyu.html	1 已在本库	2102001003	大连体育广播		
+辽宁	大连瓦房店新闻综合广播	FM106.5,FM96.4,	/live/ln/FM1065-FM964.html	3 机构在名录、名录未列该频道			大连广播电视台	瓦房店新闻综合
+辽宁	大连新城乡广播	FM95.6	/live/ln/dlFM956.html	3 机构在名录、名录未列该频道			大连广播电视台	新城乡
+辽宁	大连新闻广播	FM103.3,AM882	/live/ln/FM103.3-xinwen.html	1 已在本库	2102001001	大连新闻综合广播		
+辽宁	大连庄河人民广播电台	FM97.0	/live/ln/zhFM970.html	3 机构在名录、名录未列该频道			大连广播电视台	庄河人民广播电台
+辽宁	大连资讯广播	FM90.6	/live/ln/news-FM90.6.html	3 机构在名录、名录未列该频道			大连广播电视台	资讯
+辽宁	丹东交通广播	FM101.7	/live/ln/FM101.7-jiaotong.html	1 已在本库	2106001002	丹东交通广播		
+辽宁	丹东新闻广播	FM103.6,AM1404	/live/ln/FM103.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+辽宁	东港交通生活广播	FM98.0,101.1	/live/ln/donggang-FM98.html	5 总局名录查无此机构				
+辽宁	东港新农村广播	FM107.9	/live/ln/dgFM1079.html	5 总局名录查无此机构				
+辽宁	东港新闻综合广播	FM93.3,FM94.3	/live/ln/donggang-FM93.3.html	1 已在本库	0000001011	藏语广播		
+辽宁	凤城人民广播电台	FM100.9	/live/ln/fcFM1009.html	5 总局名录查无此机构				
+辽宁	抚顺交通广播	FM106.1	/live/ln/FM106.1-jiaotong.html	2 名录列了该频道、本库缺			抚顺广播电视台	交通
+辽宁	抚顺新闻广播	AM684,FM93.0	/live/ln/AM684-FM93.0-xinwen.html	1 已在本库	0000001011	藏语广播		
+辽宁	抚顺音乐广播	FM100.6	/live/ln/FM100.6-music.html	1 已在本库	2104001003	抚顺音乐广播		
+辽宁	阜新新闻综合广播	AM1287,FM89.3	/live/ln/AM1287-FM89.3.html	1 已在本库	0000001011	藏语广播		
+辽宁	海城交通娱乐广播	FM106.9,AM1350	/live/ln/haicheng-FM106.9.html	1 已在本库	0000001009	文艺之声		
+辽宁	黑山人民广播电台	FM100.5	/live/ln/FM100.5.html	5 总局名录查无此机构				
+辽宁	葫芦岛连山生活娱乐广播	FM106.3	/live/ln/FM106.3-ent.html	3 机构在名录、名录未列该频道			葫芦岛广播电视台	连山生活娱乐
+辽宁	葫芦岛综合广播	FM103.1	/live/ln/FM103.1.html	1 已在本库	2114001001	葫芦岛综合广播		
+辽宁	葫芦岛综合广播	AM1242,FM93.1	/live/ln/FM93.1.html	1 已在本库	2114001001	葫芦岛综合广播		
+辽宁	葫芦岛综合广播	FM89.4	/live/ln/FM89.4.html	1 已在本库	2114001001	葫芦岛综合广播		
+辽宁	建平人民广播电台	FM104.3	/live/ln/jpFM1043.html	5 总局名录查无此机构				
+辽宁	锦州交通广播	FM100.3,AM846	/live/ln/FM100.3.html	1 已在本库	2107001003	锦州交通广播		
+辽宁	锦州经济广播	FM96.6,AM774	/live/ln/FM96.6.html	1 已在本库	2107001002	锦州经济广播		
+辽宁	锦州综合广播	FM92.7,AM666	/live/ln/FM92.7.html	3 机构在名录、名录未列该频道			锦州广播电视台	综合
+辽宁	辽鞍交通生活娱乐广播	FM96.7	/live/ln/FM96.7-jiaotong.html	5 总局名录查无此机构				
+辽宁	辽宁都市广播	FM92.1	/live/ln/FM92.1.html	1 已在本库	2100001004	辽宁都市广播		
+辽宁	辽宁桓仁人民广播电台	FM96.5	/live/ln/FM965.html	3 机构在名录、名录未列该频道			辽宁广播电视台	桓仁人民广播电台
+辽宁	辽宁交通广播	FM97.5	/live/ln/AM1341-FM105.9.html	1 已在本库	2100001007	辽宁交通广播		
+辽宁	辽宁经济广播	FM89.5,AM999	/live/ln/FM89.5-AM999.html	1 已在本库	2100001002	辽宁经济广播		
+辽宁	辽宁生活广播	FM103.4	/live/ln/ln-FM103.4.html	1 已在本库	2100001008	辽宁生活广播		
+辽宁	辽宁文艺广播	FM95.9,AM1053	/live/ln/liaoning-FM95.9.html	3 机构在名录、名录未列该频道			辽宁广播电视台	文艺
+辽宁	辽宁乡村广播	FM96.9,AM927	/live/ln/FM96.9-AM927.html	1 已在本库	2100001003	辽宁乡村广播		
+辽宁	辽宁新闻综合广播	FM102.9,AM1089	/live/ln/liaoning-AM1089.html	1 已在本库	0000001011	藏语广播		
+辽宁	辽宁音乐广播	FM98.6	/live/ln/liaoning-FM98.6.html	1 已在本库	2100001006	辽宁音乐广播		
+辽宁	辽阳交通文艺广播	FM89.2,AM1503	/live/ln/FM107.8-AM1503.html	1 已在本库	2110001003	辽阳交通文艺广播		
+辽宁	辽阳新闻综合广播	AM837	/live/ln/AM837-xinwen.html	1 已在本库	0000001011	藏语广播		
+辽宁	辽源交通文艺广播	FM96.2	/live/ln/liaoyuan-FM96.2.html	1 已在本库	2204001002	辽源交通文艺广播		
+辽宁	凌源综合广播	FM97.8	/live/ln/lyFM978.html	5 总局名录查无此机构				
+辽宁	龙港评书音乐广播	FM90.3	/live/ln/FM90.30music.html	5 总局名录查无此机构				
+辽宁	盘锦交通文艺广播	FM90.1	/live/ln/FM90.1-jiaotong.html	1 已在本库	2111001003	盘锦交通文艺广播		
+辽宁	盘锦经济生活广播	FM97.1	/live/ln/FM97.1-ent.html	1 已在本库	2111001002	盘锦经济生活广播		
+辽宁	盘锦新闻综合广播	FM104.2,AM1485	/live/ln/FM104.2-news.html	1 已在本库	0000001011	藏语广播		
+辽宁	盘山广播电台FM93.9	FM93.9	/live/ln/panshan-FM93.9.html	5 总局名录查无此机构				
+辽宁	盘山评书娱乐广播	FM94.9	/live/ln/FM94.9-ent.html	1 已在本库	0000001009	文艺之声		
+辽宁	普兰店新闻综合广播	FM92.1	/live/ln/FM104.9.html	1 已在本库	0000001011	藏语广播		
+辽宁	沈阳都市广播	FM92.1	/live/ln/FM92.1-dushi.html	3 机构在名录、名录未列该频道			沈阳广播电视台	都市
+辽宁	沈阳交通音乐广播	FM98.6	/live/ln/FM98.6-jiaotong.html	1 已在本库	4113001002	南阳交通音乐广播		
+辽宁	沈阳经济广播	FM904,AM882	/live/ln/FM904-AM882.html	3 机构在名录、名录未列该频道			沈阳广播电视台	经济
+辽宁	沈阳生活广播	FM103.4	/live/ln/FM103.4.html	3 机构在名录、名录未列该频道			沈阳广播电视台	生活
+辽宁	沈阳新闻广播	FM104.5,AM792	/live/ln/FM104.5-AM792.html	1 已在本库	2101001001	沈阳新闻综合广播		
+辽宁	盛京FM105.6	FM105.6	/live/ln/FM1056.html	5 总局名录查无此机构				
+辽宁	绥中综合广播	FM94.7	/live/ln/FM947.html	5 总局名录查无此机构				
+辽宁	新民人民广播电台	FM103.9	/live/ln/FM1039.html	5 总局名录查无此机构				
+辽宁	营口交通文艺广播	AM1143,FM95.1	/live/ln/AM1143-FM95.1.html	1 已在本库	2108001002	营口交通文艺广播		
+辽宁	营口新闻综合广播	FM106.2,AM1026	/live/ln/FM106.2.html	1 已在本库	0000001011	藏语广播		
+辽宁	营口音乐之声广播	FM89.0	/live/ln/ykFM890.html	1 已在本库	2108001003	营口音乐之声广播		
+内蒙古	阿拉善汉语综合广播	FM91.0	/live/nm/FM910.html	3 机构在名录、名录未列该频道			阿拉善盟广播电视台	汉语综合
+内蒙古	阿拉善蒙语综合广播	FM88.8	/live/nm/FM888.html	1 已在本库	1529001002	阿拉善蒙语综合广播		
+内蒙古	阿荣旗综合广播	FM100	/live/nm/FM100.html	4 县级机构在名录（名录不列频道）			阿荣旗融媒体中心	
+内蒙古	巴彦淖尔交通广播	FM95.8	/live/nm/FM958-ent.html	1 已在本库	1508001002	巴彦淖尔交通广播		
+内蒙古	巴彦淖尔文艺生活广播	FM97.7	/live/nm/FM977-wenyi.html	3 机构在名录、名录未列该频道			巴彦淖尔广播电视台	文艺生活
+内蒙古	巴彦淖尔新闻综合广播	FM107,AM1152	/live/nm/FM107-news.html	1 已在本库	1508001001	巴彦淖尔综合广播		
+内蒙古	包头城乡音乐广播	FM100.1	/live/nm/FM100.1-music.html	1 已在本库	1502001004	包头城乡广播		
+内蒙古	包头交通广播	FM89.2	/live/nm/FM89.2.html	1 已在本库	1502001003	包头交通广播		
+内蒙古	包头蒙语广播	FM105.9	/live/nm/FM105.9-life.html	1 已在本库	1502001002	包头蒙语广播		
+内蒙古	包头文艺广播	FM98.1	/live/nm/FM98.1-story.html	3 机构在名录、名录未列该频道			包头广播电视台	文艺
+内蒙古	包头新闻综合广播	FM94.9,AM558	/live/nm/FM94.9-AM558-news.html	1 已在本库	0000001011	藏语广播		
+内蒙古	赤峰汉语综合广播	AM747,FM95.8	/live/nm/FM958-AM747.html	3 机构在名录、名录未列该频道			赤峰广播电视台	汉语综合
+内蒙古	赤峰交通广播	FM102.4	/live/nm/FM1018.html	1 已在本库	1504001003	赤峰交通广播		
+内蒙古	赤峰蒙语综合广播	FM89.4,AM1440	/live/nm/FM89.4-AM1440.html	1 已在本库	1504001002	赤峰蒙语广播		
+内蒙古	赤峰农村牧区文艺广播	FM102.4	/live/nm/FM102.4-wenyi.html	1 已在本库	1504001004	赤峰农村牧区广播		
+内蒙古	敕勒川之声广播	FM103.9	/live/nm/FM103.9-HappyRaio.html	5 总局名录查无此机构				
+内蒙古	鄂尔多斯交通文体广播	FM100.8,FM106.5	/live/nm/FM100.8-jiaotong.html	3 机构在名录、名录未列该频道			鄂尔多斯广播电视台	交通文体
+内蒙古	鄂尔多斯蒙语新闻综合广播	AM945,FM93.5	/live/nm/FM935.html	1 已在本库	1506001001	鄂尔多斯蒙语综合广播		
+内蒙古	鄂尔多斯新闻综合广播	AM936,FM89.6	/live/nm/AM936-FM89.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+内蒙古	鄂尔多斯综艺广播	FM97.3	/live/nm/FM97.3-zongyi.html	3 机构在名录、名录未列该频道			鄂尔多斯广播电视台	综艺
+内蒙古	固阳县人民广播电台	FM88.9,FM90.6	/live/nm/FM906-FM889.html	4 县级机构在名录（名录不列频道）			固阳县融媒体中心	
+内蒙古	和林格尔广播电台	FM107.7	/live/nm/FM1077.html	4 县级机构在名录（名录不列频道）			和林格尔县融媒体中心	
+内蒙古	呼和浩特城市生活广播	FM90.1	/live/nm/FM90.1-life.html	3 机构在名录、名录未列该频道			呼和浩特广播电视台	城市生活
+内蒙古	呼和浩特交通广播	FM107.4	/live/nm/FM107.4-jiaotong.html	1 已在本库	1501001002	呼和浩特交通广播		
+内蒙古	呼和浩特蒙古语广播	FM105.1	/live/nm/FM1051.html	1 已在本库	1501001003	呼和浩特蒙古语综合广播		
+内蒙古	呼和浩特文艺广播	FM99.8	/live/nm/FM99.8-wenyi.html	1 已在本库	1501001001	呼和浩特综合广播		
+内蒙古	呼和浩特新闻综合广播	AM882,FM92.9	/live/nm/FM92.9-news.html	1 已在本库	1501001001	呼和浩特综合广播		
+内蒙古	呼和浩特云中之声广播	FM106.1	/live/nm/FM106.1.html	3 机构在名录、名录未列该频道			呼和浩特广播电视台	云中之声
+内蒙古	呼伦贝尔汉语新闻综合广播	AM603,FM99.9	/live/nm/FM99.9-xinwen.html	1 已在本库	1507001002	呼伦贝尔汉语综合广播		
+内蒙古	呼伦贝尔交通文艺广播	FM104.6	/live/nm/FM104.6-city.html	1 已在本库	1507001003	呼伦贝尔交通文艺广播		
+内蒙古	呼伦贝尔蒙语综合广播	AM954	/live/nm/FM954-zonghe.html	1 已在本库	1507001001	呼伦贝尔蒙语综合广播		
+内蒙古	科左中旗广播电台	FM88.9,FM90.6	/live/nm/kzr.html	5 总局名录查无此机构				
+内蒙古	内蒙古草原之声	FM105	/live/nm/FM105.html	3 机构在名录、名录未列该频道			内蒙古广播电视台	草原之声
+内蒙古	内蒙古汉语新闻综合	FM89,AM675	/live/nm/AM675-hanyu.html	1 已在本库	1500001002	内蒙古汉语新闻综合广播		
+内蒙古	内蒙古交通之声	FM105.6	/live/nm/FM105.6-jiaotong.html	1 已在本库	1500001003	内蒙古交通之声		
+内蒙古	内蒙古经济生活广播	FM101.4	/live/nm/FM101.4-jingji.html	3 机构在名录、名录未列该频道			内蒙古广播电视台	经济生活
+内蒙古	内蒙古绿野之声	FM91.9	/live/nm/FM91.9-lvye.html	3 机构在名录、名录未列该频道			内蒙古广播电视台	绿野之声
+内蒙古	内蒙古蒙古语广播	FM95.9	/live/nm/mengguyu.html	3 机构在名录、名录未列该频道			内蒙古广播电视台	蒙古语
+内蒙古	内蒙古评书曲艺广播	FM102.8	/live/nm/FM102.8-pingshu.html	3 机构在名录、名录未列该频道			内蒙古广播电视台	评书曲艺
+内蒙古	内蒙古新闻广播	FM95	/live/nm/nm-xinwen.html	1 已在本库	0000001011	藏语广播		
+内蒙古	内蒙古音乐之声	FM96.3	/live/nm/FM96.3-music.html	1 已在本库	0000001003	音乐之声		
+内蒙古	清水河旅游之声	FM97.8	/live/nm/qshFM978.html	4 县级机构在名录（名录不列频道）			清水河县融媒体中心	
+内蒙古	通辽汉语综合广播	AM702,FM97.2	/live/nm/tongliao-AM702-FM97.2.html	1 已在本库	1505001001	通辽汉语综合广播		
+内蒙古	通辽交通广播	FM90.4	/live/nm/tongliao-FM90.4.html	2 名录列了该频道、本库缺			通辽广播电视台	交通
+内蒙古	通辽交通文艺广播	AM1233,FM91.3	/live/nm/tongliao-AM1233-FM91.3.html	1 已在本库	1505001003	通辽交通文艺广播		
+内蒙古	通辽蒙古语广播	AM1350,FM93.7	/live/nm/tongliao-AM1350-FM93.7.html	3 机构在名录、名录未列该频道			通辽广播电视台	蒙古语
+内蒙古	乌海交通音乐广播	FM99.2	/live/nm/FM992.html	1 已在本库	1503001002	乌海交通音乐广播		
+内蒙古	乌海蒙语综合广播	FM104.2	/live/nm/FM104.2.html	1 已在本库	1503001003	乌海蒙语综合广播		
+内蒙古	乌海综合广播	FM89.2,AM747	/live/nm/FM892-AM747.html	1 已在本库	1503001001	乌海综合广播		
+内蒙古	乌兰察布汉语新闻综合广播	FM93.3,AM702	/live/nm/FM93.3-AM702.html	1 已在本库	1509001002	乌兰察布汉语综合广播		
+内蒙古	乌兰察布交通文艺广播	FM92.3	/live/nm/FM92.3-wenyi.html	1 已在本库	1509001003	乌兰察布交通文艺广播		
+内蒙古	乌兰察布蒙语综合广播	FM93.3	/live/nm/FM93.html	1 已在本库	1509001001	乌兰察布蒙语综合广播		
+内蒙古	乌兰察布新闻综合广播	FM99.9	/live/nm/FM999.html	1 已在本库	0000001011	藏语广播		
+内蒙古	锡林郭勒汉语综合广播	FM99.4	/live/nm/FM99.4.html	1 已在本库	1525001002	锡林郭勒汉语综合广播		
+内蒙古	锡林郭勒蒙古语广播	FM97.5AM1170	/live/nm/FM97.5.html	3 机构在名录、名录未列该频道			锡林郭勒盟广播电视台	蒙古语
+内蒙古	准格尔广播电台	FM100	/live/nm/zgr.html	4 县级机构在名录（名录不列频道）			准格尔旗融媒体中心	
+宁夏	宁夏都市广播	FM103.7	/live/nx/FM103.7-dushi.html	3 机构在名录、名录未列该频道			宁夏广播电视台	都市
+宁夏	宁夏交通广播	FM98.4	/live/nx/FM98.4-jiaotong.html	1 已在本库	6400001002	宁夏交通广播		
+宁夏	宁夏经济广播	FM92.8,AM747	/live/nx/FM92.8-AM747.html	3 机构在名录、名录未列该频道			宁夏广播电视台	经济
+宁夏	宁夏新闻广播	FM106.1	/live/nx/FM106.1-xinwen.html	1 已在本库	6400001001	宁夏新闻广播		
+宁夏	宁夏音乐广播	FM104.7	/live/nx/FM104.7.html	1 已在本库	6400001003	宁夏音乐广播		
+宁夏	石嘴山综合广播	FM95.4	/live/nx/FM95.4.html	1 已在本库	6402001001	石嘴山综合广播		
+宁夏	银川都市经济广播	FM95.0	/live/nx/FM95.0.html	1 已在本库	6401001003	银川都市经济广播		
+宁夏	银川交通音乐广播	FM100.6	/live/nx/FM100.6.html	1 已在本库	6401001002	银川交通音乐广播		
+宁夏	银川经典音乐广播		/live/nx/ycjdyy.html	1 已在本库	0000001004	经典音乐广播		
+宁夏	银川流行音乐台		/live/nx/popradio.html	3 机构在名录、名录未列该频道			银川广播电视台	流行音乐台
+宁夏	银川新闻综合广播	FM90.5,AM801	/live/nx/FM90.5.html	1 已在本库	0000001011	藏语广播		
+青海	青海藏语广播	FM99.7	/live/qh/FM99.7-zangyu.html	1 已在本库	6300001003	青海藏语广播		
+青海	青海交通音乐广播	FM97.2	/live/qh/FM97.2-music.html	1 已在本库	6300001002	青海交通音乐广播		
+青海	青海经济广播	FM107.5	/live/qh/FM107.5-jingji.html	2 名录列了该频道、本库缺			青海广播电视台	经济
+青海	青海生活广播	FM90.3	/live/qh/FM90.3.html	2 名录列了该频道、本库缺			青海广播电视台	生活
+青海	青海新闻综合广播	FM98.9	/live/qh/FM98.9-xinwen.html	1 已在本库	6300001001	青海新闻综合广播		
+青海	西宁都市生活广播	FM101.3	/live/qh/FM101.3.html	3 机构在名录、名录未列该频道			西宁广播电视台	都市生活
+青海	西宁交通广播	FM104.3	/live/qh/FM104.3.html	2 名录列了该频道、本库缺			西宁广播电视台	交通
+青海	西宁旅游广播	FM102.7	/live/qh/FM102.7.html	3 机构在名录、名录未列该频道			西宁广播电视台	旅游
+青海	西宁新闻综合广播	FM95.6	/live/qh/FM95.6.html	1 已在本库	6301001001	西宁新闻综合广播		
+四川	安岳电台柠都之声	FM98.0	/live/sc/ayFM980.html	5 总局名录查无此机构				
+四川	巴中交通旅游广播	FM94.0	/live/sc/FM941-music.html	1 已在本库	5119001002	巴中交通旅游广播		
+四川	巴中新闻综合广播	FM88.5,FM96.8	/live/sc/FM885-FM968-news.html	1 已在本库	0000001011	藏语广播		
+四川	北川人民广播电台	FM107.8	/live/sc/FM1078.html	5 总局名录查无此机构				
+四川	成都故事广播	FM88.2	/live/sc/FM88.2.html	3 机构在名录、名录未列该频道			成都广播电视台	故事
+四川	成都好伙伴HitFM	FM88.7	/live/sc/HitFM887.html	3 机构在名录、名录未列该频道			成都广播电视台	好伙伴HitFM
+四川	成都怀旧好声音	FM88.9	/live/sc/ndFM889.html	3 机构在名录、名录未列该频道			成都广播电视台	怀旧好声音
+四川	成都交通广播	FM91.4	/live/sc/FM91.4-jiaotong.html	2 名录列了该频道、本库缺			成都广播电视台	交通
+四川	成都经济广播	FM105.6	/live/sc/FM105.6-jingji.html	1 已在本库	5101001002	成都经济广播		
+四川	成都年代怀旧音乐广播	FM103.2	/live/sc/FM103.2-onlyRadio.html	3 机构在名录、名录未列该频道			成都广播电视台	年代怀旧音乐
+四川	成都年代音乐1022	FM102.2	/live/sc/cdFM1022.html	3 机构在名录、名录未列该频道			成都广播电视台	年代音乐1022
+四川	成都双流空港之声	FM100.9	/live/sc/FM100.9.html	3 机构在名录、名录未列该频道			成都广播电视台	双流空港之声
+四川	成都文化休闲广播	FM94.6	/live/sc/FM94.6-feiyang.html	1 已在本库	5101001004	成都文化休闲广播		
+四川	成都新闻广播	FM99.8	/live/sc/FM99.8-news.html	1 已在本库	5101001001	成都新闻广播		
+四川	达州交通音乐广播	FM102.9	/live/sc/dzFM1029.html	1 已在本库	1406001002	朔州交通音乐广播		
+四川	达州综合广播	FM102.2	/live/sc/dzFM1022.html	1 已在本库	5117001001	达州综合广播		
+四川	德阳交通综合广播	FM99.0	/live/sc/FM107.8-deyang.html	3 机构在名录、名录未列该频道			德阳广播电视台	交通综合
+四川	德阳经济生活广播	FM95.9	/live/sc/FM95.9-deyang.html	1 已在本库	5106001002	德阳经济生活广播		
+四川	都江堰旅游广播	FM93.5	/live/sc/FM935.html	4 县级机构在名录（名录不列频道）			都江堰市融媒体中心	
+四川	富顺音乐交通广播	FM94.6	/live/sc/fsFM946.html	5 总局名录查无此机构				
+四川	广安交通音乐广播	FM101.2	/live/sc/FM94.7-jiaotong.html	1 已在本库	3415001002	六安交通音乐广播		
+四川	广安新闻综合广播	FM101.2	/live/sc/FM101.2-xinwen.html	1 已在本库	0000001011	藏语广播		
+四川	广汉综合广播	FM97.4	/live/sc/UFM974.html	5 总局名录查无此机构				
+四川	广元交通旅游广播	FM104.8	/live/sc/FM104.8-jiaotong.html	1 已在本库	5108001002	广元交通旅游广播		
+四川	广元新闻综合频率	FM102.7	/live/sc/FM102.7-xinwen.html	3 机构在名录、名录未列该频道			广元广播电视台	新闻综合
+四川	夹江人民广播电台	FM92.9	/live/sc/jjFM929.html	4 县级机构在名录（名录不列频道）			夹江县融媒体中心	
+四川	犍为茉莉之声	FM99.6	/live/sc/lsFM996.html	4 县级机构在名录（名录不列频道）			犍为县融媒体中心	
+四川	江油阳光调频	FM97.6	/live/sc/myFM976.html	5 总局名录查无此机构				
+四川	旌阳区综合广播	FM102.3	/live/sc/dyFM1023.html	5 总局名录查无此机构				
+四川	阆中人民广播电台	FM104.8	/live/sc/langzhong-FM104.8.html	4 县级机构在名录（名录不列频道）			阆中市融媒体中心	
+四川	乐山新闻综合广播	FM102.8	/live/sc/FM102.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+四川	乐山音乐交通广播	FM100.5	/live/sc/lsFM1005.html	1 已在本库	5111001002	乐山音乐交通广播		
+四川	凉山广播电台	FM95.8,FM101.5,	/live/sc/FM95.8-FM101.5.html	1 已在本库	5134001001	凉山综合广播		
+四川	龙泉人民广播电台	FM99.3	/live/sc/cdFM993.html	5 总局名录查无此机构				
+四川	泸州交通广播	FM104.6	/live/sc/FM104.6.html	2 名录列了该频道、本库缺			泸州广播电视台	交通
+四川	泸州新闻广播	FM97.0	/live/sc/FM97.0.html	1 已在本库	0000001011	藏语广播		
+四川	泸州音乐广播	FM103.8	/live/sc/luzhou-FM103.8.html	2 名录列了该频道、本库缺			泸州广播电视台	音乐
+四川	眉山东坡之声广播	FM102.0	/live/sc/mzFM1020.html	3 机构在名录、名录未列该频道			眉山广播电视台	东坡之声
+四川	眉山交通音乐广播	FM93.1	/live/sc/msFM931.html	1 已在本库	5114001002	眉山交通音乐广播		
+四川	眉山综合广播	FM90.8	/live/sc/meishan-FM90.8.html	1 已在本库	5114001001	眉山综合广播		
+四川	绵阳交通广播	FM103.3	/live/sc/FM1033.html	2 名录列了该频道、本库缺			绵阳广播电视台	交通
+四川	绵阳新闻广播	FM96.7,AM711	/live/sc/FM96.7-AM711.html	1 已在本库	0000001011	藏语广播		
+四川	绵阳音乐广播	FM91.2	/live/sc/myFM912.html	2 名录列了该频道、本库缺			绵阳广播电视台	音乐
+四川	绵竹综合广播	FM105.1	/live/sc/mzFM1051.html	5 总局名录查无此机构				
+四川	南部交通音乐广播	FM99.9	/live/sc/ncFM999.html	4 县级机构在名录（名录不列频道）			南部县融媒体中心	
+四川	南部新闻综合广播	FM95.3	/live/sc/ncFM953.html	1 已在本库	0000001011	藏语广播		
+四川	南充交通音乐广播	FM91.5	/live/sc/ncFM915.html	1 已在本库	5113001002	南充交通音乐广播		
+四川	南充综合广播	FM100.4	/live/sc/FM97.5-FM100.4.html	1 已在本库	5113001001	南充综合广播		
+四川	南江新闻综合广播	FM99.8	/live/sc/bzFM998.html	1 已在本库	0000001011	藏语广播		
+四川	南平新闻综合广播	FM95.1	/live/sc/FM95.1-xinwen.html	1 已在本库	0000001011	藏语广播		
+四川	内江交通广播	FM102.7	/live/sc/njFM1027.html	3 机构在名录、名录未列该频道			内江广播电视台	交通
+四川	内江综合广播	FM93.4	/live/sc/FM93.4.html	1 已在本库	5110001001	内江综合广播		
+四川	年代音乐994	FM99.4	/live/sc/FM97.0-dushi.html	5 总局名录查无此机构				
+四川	攀枝花交通音乐广播	FM91.0,FM87.6	/live/sc/FM91.0-car.html	1 已在本库	5104001002	攀枝花交通音乐广播		
+四川	攀枝花新闻综合频率	FM88.5	/live/sc/FM88.5-news.html	3 机构在名录、名录未列该频道			攀枝花广播电视台	新闻综合
+四川	蓬安新闻综合广播	FM106.2	/live/sc/ncFM1062.html	1 已在本库	0000001011	藏语广播		
+四川	渠县人民广播电台	FM103.4	/live/sc/qxFM1034.html	5 总局名录查无此机构				
+四川	仁寿交通音乐广播	FM90.1	/live/sc/FM90.1.html	5 总局名录查无此机构				
+四川	三台人民广播电台	FM100.1	/live/sc/FM100.1.html	5 总局名录查无此机构				
+四川	什邡人民广播电台	FM92.0	/live/sc/FM92.0-shifang.html	4 县级机构在名录（名录不列频道）			什邡市融媒体中心	
+四川	四川城市之音	FM102.6	/live/sc/cityfm-FM102.6.html	3 机构在名录、名录未列该频道			四川广播电视台	城市之音
+四川	四川交通广播	FM101.7	/live/sc/FM101.7-jiaotong.html	1 已在本库	5100001004	四川交通广播		
+四川	四川经济财富广播	FM94.0	/live/sc/sc-FM94.0.html	3 机构在名录、名录未列该频道			四川广播电视台	经济财富
+四川	四川经济广播	FM89.4	/live/sc/FM89.4-jingji.html	3 机构在名录、名录未列该频道			四川广播电视台	经济
+四川	四川民族广播	AM95.4	/live/sc/AM95.4-minzu.html	1 已在本库	5100001002	四川民族广播		
+四川	四川岷江音乐广播	FM95.5	/live/sc/iRadio-FM95.5.html	3 机构在名录、名录未列该频道			四川广播电视台	岷江音乐
+四川	四川天府之声	FM92.5	/live/sc/sc-FM92.5.html	3 机构在名录、名录未列该频道			四川广播电视台	天府之声
+四川	四川文艺广播	FM90.0	/live/sc/FM90.0-wenyi.html	3 机构在名录、名录未列该频道			四川广播电视台	文艺
+四川	四川新闻广播	FM106.1	/live/sc/FM105.1-yinyue.html	1 已在本库	5100001005	四川新闻广播		
+四川	四川新闻综合广播	FM98.1	/live/sc/FM98.1.html	1 已在本库	5100001005	四川新闻广播		
+四川	遂宁交通旅游广播	FM106.5	/live/sc/snFM1065.html	1 已在本库	5109001002	遂宁交通旅游广播		
+四川	遂宁新闻综合频率	FM99.7,AM1260	/live/sc/FM99.7-AM1260.html	3 机构在名录、名录未列该频道			遂宁广播电视台	新闻综合
+四川	遂宁音乐交通频率	FM87.8	/live/sc/suining-FM87.8.html	3 机构在名录、名录未列该频道			遂宁广播电视台	音乐交通
+四川	威远综合广播	FM92.8	/live/sc/zgFM928.html	4 县级机构在名录（名录不列频道）			威远县融媒体中心	
+四川	温江人民广播电台	FM106.5	/live/sc/FM1065.html	5 总局名录查无此机构				
+四川	西昌都市阳光调频	FM92.9	/live/sc/FM92.9-dushi.html	4 县级机构在名录（名录不列频道）			西昌市融媒体中心	
+四川	雅安熊猫调频	FM104.7	/live/sc/FM87.9-xinwen.html	3 机构在名录、名录未列该频道			雅安广播电视台	熊猫调频
+四川	盐亭人民广播电台	FM96.4	/live/sc/ytFM964.html	4 县级机构在名录（名录不列频道）			盐亭县融媒体中心	
+四川	仪陇综合广播	FM98.7	/live/sc/ncFM987.html	5 总局名录查无此机构				
+四川	宜宾汽车音乐广播	FM94.2	/live/sc/FM94.2.html	3 机构在名录、名录未列该频道			宜宾广播电视台	汽车音乐
+四川	宜宾文化旅游广播	FM105.9	/live/sc/FM105.9-music.html	1 已在本库	5115001002	宜宾文化旅游广播		
+四川	宜宾新闻广播	FM92.8	/live/sc/FM92.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+四川	宜宾音乐广播	FM104.2	/live/sc/FM104.2-story.html	3 机构在名录、名录未列该频道			宜宾广播电视台	音乐
+四川	资阳人民广播电台	FM98.5,FM104.5	/live/sc/FM98.5-FM104.5.html	3 机构在名录、名录未列该频道			资阳广播电视台	人民广播电台
+四川	资中苌弘之声	FM107.3	/live/sc/zzFM1073.html	4 县级机构在名录（名录不列频道）			资中县融媒体中心	
+四川	梓潼人民广播电台	FM104.9	/live/sc/FM1049.html	5 总局名录查无此机构				
+四川	自贡交通广播	FM90.2	/live/sc/zgFM902.html	3 机构在名录、名录未列该频道			自贡广播电视台	交通
+四川	自贡文化旅游广播	FM90.8	/live/sc/zgFM908.html	3 机构在名录、名录未列该频道			自贡广播电视台	文化旅游
+四川	自贡综合广播	FM97.7	/live/sc/zgFM977.html	1 已在本库	5103001001	自贡综合广播		
+四川	AsiaFM成都亚洲音乐台	FM88.7	/live/sc/AsiaFM.html	5 总局名录查无此机构				
+山东	安丘新闻广播	FM92.4	/live/sd/aqFM924.html	1 已在本库	0000001011	藏语广播		
+山东	滨州交通音乐广播	FM93.1	/live/sd/musicFM93.1.html	1 已在本库	3716001002	滨州交通音乐广播		
+山东	滨州私家车广播	FM106.9	/live/sd/FM106.9.html	3 机构在名录、名录未列该频道			滨州广播电视台	私家车
+山东	滨州文艺音乐广播	FM105.7	/live/sd/FM1057.html	1 已在本库	3716001003	滨州文艺广播		
+山东	滨州新闻综合广播	FM88.9,AM864	/live/sd/newsFM99.4.html	1 已在本库	0000001011	藏语广播		
+山东	曹县人民广播电台	FM93.3	/live/sd/cxFM933.html	5 总局名录查无此机构				
+山东	成武人民广播电台	FM103.1	/live/sd/cwFM1031.html	4 县级机构在名录（名录不列频道）			成武县融媒体中心	
+山东	德州交通音乐广播	FM97.9	/live/sd/dzFM979.html	1 已在本库	3714001003	德州交通音乐广播频道		
+山东	德州文艺广播	FM92.9,AM1008	/live/sd/FM929-AM1008.html	1 已在本库	3714001002	德州文艺广播频道		
+山东	德州综合广播	FM104.1,AM1098	/live/sd/FM1041-AM1098.html	1 已在本库	3714001001	德州综合广播频道		
+山东	东营动听978	FM97.8	/live/sd/dyFM978.html	3 机构在名录、名录未列该频道			东营广播电视台	动听978
+山东	东营交通音乐广播	FM98.4	/live/sd/dyFM984.html	1 已在本库	3705001002	东营交通音乐广播		
+山东	东营生活广播	FM96.9,AM1449	/live/sd/dyFM969.html	1 已在本库	3705001003	东营生活广播		
+山东	东营综合广播	FM105.3	/live/sd/dongying-FM105.3.html	1 已在本库	3705001001	东营综合广播		
+山东	肥城悦耳调频	FM105.2	/live/sd/FM105.2.html	4 县级机构在名录（名录不列频道）			肥城市融媒体中心	
+山东	高密凤凰交通音乐广播	FM95.5	/live/sd/gmFM955.html	4 县级机构在名录（名录不列频道）			高密市融媒体中心	
+山东	广饶新闻综合广播	FM103.9	/live/sd/FM1039.html	1 已在本库	0000001011	藏语广播		
+山东	菏泽动感904	FM90.4	/live/sd/FM904.html	3 机构在名录、名录未列该频道			菏泽广播电视台	动感904
+山东	菏泽交通广播	FM94.8	/live/sd/heze-jj.html	1 已在本库	3717001002	菏泽交通广播		
+山东	菏泽牡丹之声	FM104	/live/sd/mdzs.html	3 机构在名录、名录未列该频道			菏泽广播电视台	牡丹之声
+山东	菏泽新闻广播	AM1197,FM87.5	/live/sd/AM1197news.html	1 已在本库	3717001001	菏泽新闻广播		
+山东	菏泽音乐广播	FM91.8	/live/sd/heze-music.html	3 机构在名录、名录未列该频道			菏泽广播电视台	音乐
+山东	桓台广播电台	FM93.7	/live/sd/huantai-FM93.7.html	4 县级机构在名录（名录不列频道）			桓台县融媒体中心	
+山东	即墨新闻交通广播	FM101.7	/live/sd/jimo-FM101.7.html	5 总局名录查无此机构				
+山东	济南都市广播	FM97.4	/live/sd/FM97.4.html	1 已在本库	3701001007	济南都市广播		
+山东	济南故事广播	FM104.3,AM1512	/live/sd/FM1044gushi.html	1 已在本库	3701001006	济南故事广播		
+山东	济南交通广播	FM103.1	/live/sd/FM1031jiaotong.html	1 已在本库	3701001003	济南交通广播		
+山东	济南经济广播	FM90.9	/live/sd/FM909jingji.html	1 已在本库	3701001002	济南经济广播		
+山东	济南历城音乐广播	FM92.8	/live/sd/jnFM928.html	3 机构在名录、名录未列该频道			济南广播电视台	历城音乐
+山东	济南生活广播	FM92.2	/live/sd/FM92.2.html	3 机构在名录、名录未列该频道			济南广播电视台	生活
+山东	济南私家车广播	FM93.6	/live/sd/FM93.6.html	3 机构在名录、名录未列该频道			济南广播电视台	私家车
+山东	济南新闻广播	FM95.0	/live/sd/FM950news.html	1 已在本库	3701001001	济南新闻综合广播		
+山东	济南音乐广播	FM88.7	/live/sd/FM88.7.html	1 已在本库	3701001004	济南音乐广播		
+山东	济宁嘉祥音乐广播	FM91.3	/live/sd/jnFM913.html	3 机构在名录、名录未列该频道			济宁广播电视台	嘉祥音乐
+山东	济宁交通广播	FM104.2	/live/sd/FM1042news.html	2 名录列了该频道、本库缺			济宁广播电视台	交通
+山东	济宁生活广播	FM107,AM1116	/live/sd/jining-FM107-AM1116.html	1 已在本库	3708001003	济宁生活广播		
+山东	济宁新闻广播	FM101.8	/live/sd/FM1018ent.html	1 已在本库	0000001011	藏语广播		
+山东	胶州综合广播	FM87.5	/live/sd/jiaozhou-FM106.8.html	4 县级机构在名录（名录不列频道）			胶州市融媒体中心	
+山东	金乡之声广播	FM100.9	/live/sd/jxFM1009.html	4 县级机构在名录（名录不列频道）			金乡县融媒体中心	
+山东	莒县人民广播电台	FM97	/live/sd/juxian-FM100.4.html	5 总局名录查无此机构				
+山东	垦利岁月如歌940	FM94.0	/live/sd/FM940.html	5 总局名录查无此机构				
+山东	莱芜交通音乐广播	FM92.2	/live/sd/musicFM92.2.html	5 总局名录查无此机构				
+山东	莱芜新闻综合广播	FM97.4	/live/sd/laiwuFM97.4.html	1 已在本库	0000001011	藏语广播		
+山东	莱西之声广播	FM100.7	/live/sd/FM100.7.html	4 县级机构在名录（名录不列频道）			莱西市融媒体中心	
+山东	莱阳人民广播电台	FM107.4	/live/sd/FM1074.html	4 县级机构在名录（名录不列频道）			莱阳市融媒体中心	
+山东	利津广播电台	FM106.2	/live/sd/FM106.2.html	4 县级机构在名录（名录不列频道）			利津县融媒体中心	
+山东	聊城交通广播	FM99.4	/live/sd/lcFM994.html	1 已在本库	3715001003	聊城交通广播频道		
+山东	聊城经济广播	FM92.4	/live/sd/lcFM924.html	1 已在本库	3715001002	聊城经济广播频道		
+山东	聊城新闻综合广播	FM96.8	/live/sd/lcFM968.html	1 已在本库	0000001011	藏语广播		
+山东	临朐新闻综合广播	FM102.3	/live/sd/juye-FM94.1.html	1 已在本库	0000001011	藏语广播		
+山东	临沭人民广播电台	FM107.4	/live/sd/lsFM1074.html	4 县级机构在名录（名录不列频道）			临沭县融媒体中心	
+山东	临沂都市之声广播	FM101,AM747	/live/sd/FM101dushi.html	3 机构在名录、名录未列该频道			临沂广播电视台	都市之声
+山东	临沂交通旅游广播	FM89.9,AM801	/live/sd/FM899music.html	1 已在本库	3713001003	临沂交通旅游广播		
+山东	临沂文艺广播	FM93.2,AM1143	/live/sd/FM932ent.html	3 机构在名录、名录未列该频道			临沂广播电视台	文艺
+山东	临沂新闻综合广播	AM873,FM97.6	/live/sd/AM873news.html	1 已在本库	0000001011	藏语广播		
+山东	临沂音乐广播	FM106,AM1251	/live/sd/FM106.html	3 机构在名录、名录未列该频道			临沂广播电视台	音乐
+山东	临淄新闻综合广播	FM97.3	/live/sd/linziFM97.3.html	1 已在本库	0000001011	藏语广播		
+山东	龙口人民广播电台	FM101.6	/live/sd/FM1016.html	4 县级机构在名录（名录不列频道）			龙口市融媒体中心	
+山东	鲁南之声经典音乐广播	FM93.4	/live/sd/FM93.4.html	1 已在本库	0000001004	经典音乐广播		
+山东	蒙阴人民广播电台	FM105.1	/live/sd/myFM1051.html	4 县级机构在名录（名录不列频道）			蒙阴县融媒体中心	
+山东	蓬莱人民广播电台	FM101.9	/live/sd/plFM1019.html	5 总局名录查无此机构				
+山东	平度胶东之声	FM101.1	/live/sd/FM101.1.html	4 县级机构在名录（名录不列频道）			平度市融媒体中心	
+山东	青岛城阳区电台	FM94.0	/live/sd/FM94.0.html	3 机构在名录、名录未列该频道			青岛广播电视台	城阳区电台
+山东	青岛故事广播	FM95.2,AM1008	/live/sd/qingdao-FM95.2.html	1 已在本库	3702001005	青岛故事广播		
+山东	青岛交通广播	FM89.7,AM900	/live/sd/FM897jiaotong.html	1 已在本库	3702001003	青岛交通广播		
+山东	青岛经济广播	FM102.9,AM1251	/live/sd/FM1007qingdao.html	1 已在本库	3702001002	青岛经济广播		
+山东	青岛崂山电台	FM92.1	/live/sd/qdFM921.html	3 机构在名录、名录未列该频道			青岛广播电视台	崂山电台
+山东	青岛文艺广播	FM96.4	/live/sd/FM964qingdao.html	3 机构在名录、名录未列该频道			青岛广播电视台	文艺
+山东	青岛西海岸交通广播	FM95.7	/live/sd/FM95.7.html	3 机构在名录、名录未列该频道			青岛广播电视台	西海岸交通
+山东	青岛西海岸生活广播	FM92.6	/live/sd/lifeAM1170.html	3 机构在名录、名录未列该频道			青岛广播电视台	西海岸生活
+山东	青岛新闻广播	FM107.6,AM1377	/live/sd/AM1377qingdao.html	1 已在本库	3702001001	青岛新闻综合广播		
+山东	青岛音体广播	FM91.5	/live/sd/FM915simul.html	3 机构在名录、名录未列该频道			青岛广播电视台	音体
+山东	青州人民广播电台	FM95.4	/live/sd/qingzhou-FM95.4.html	4 县级机构在名录（名录不列频道）			青州市融媒体中心	
+山东	庆云人民广播电台	FM89.6	/live/sd/qyFM896.html	4 县级机构在名录（名录不列频道）			庆云县融媒体中心	
+山东	日照交通生活广播	FM87.9	/live/sd/rizhao-life.html	1 已在本库	3711001002	日照交通生活广播		
+山东	日照新闻综合广播	AM1449,FM95	/live/sd/rzFM95news.html	1 已在本库	0000001011	藏语广播		
+山东	日照音乐广播	FM93.4	/live/sd/rzWenti.html	1 已在本库	3711001003	日照音乐广播		
+山东	荣成私家车广播	FM107.5	/live/sd/FM1075.html	4 县级机构在名录（名录不列频道）			荣成市融媒体中心	
+山东	山东交通广播	FM101.1	/live/sd/FM1011jiaotong.html	1 已在本库	3700001005	山东交通广播		
+山东	山东经济广播	FM98.6,AM594	/live/sd/AM594jingji.html	1 已在本库	3700001002	山东经济广播		
+山东	山东经济FM96	FM96	/live/sd/FM96jj.html	1 已在本库	3700001002	山东经济广播		
+山东	山东生活广播	FM105	/live/sd/FM105.html	3 机构在名录、名录未列该频道			山东广播电视台	生活
+山东	山东体育休闲广播	FM102.1	/live/sd/FM1021tiyu.html	3 机构在名录、名录未列该频道			山东广播电视台	体育休闲
+山东	山东文艺广播	FM97.5	/live/sd/FM975ent.html	1 已在本库	3700001003	山东文艺广播		
+山东	山东乡村广播	AM1251,FM91.9	/live/sd/AM1251sd.html	3 机构在名录、名录未列该频道			山东广播电视台	乡村
+山东	山东新闻广播	FM95,AM918	/live/sd/AM918news.html	1 已在本库	0000001011	藏语广播		
+山东	山东音乐动感991	FM99.1	/live/sd/FM936ent.html	3 机构在名录、名录未列该频道			山东广播电视台	音乐动感991
+山东	泰安交通广播	FM91.7	/live/sd/FM91.7.html	1 已在本库	3709001002	泰安交通广播		
+山东	泰安旅游广播	FM90.1	/live/sd/FM90.1.html	3 机构在名录、名录未列该频道			泰安广播电视台	旅游
+山东	泰安综合广播	FM93.4	/live/sd/taFM93.4.html	1 已在本库	3709001001	泰安综合广播		
+山东	滕州新闻综合广播	FM99.8	/live/sd/zzFM998.html	1 已在本库	0000001011	藏语广播		
+山东	威海交通广播	FM95.0,FM102.2,	/live/sd/FM961wenyi.html	1 已在本库	3710001003	威海交通广播		
+山东	威海新闻综合广播	FM105.1,FM107.3	/live/sd/FM1051news.html	1 已在本库	3710001001	威海新闻综合广播		
+山东	威海音乐广播	FM90.7,FM88.3	/live/sd/FM907-FM883.html	1 已在本库	3710001002	威海音乐广播		
+山东	潍坊982音乐广播	FM98.2	/live/sd/FM98.3-ent.html	3 机构在名录、名录未列该频道			潍坊广播电视台	982音乐
+山东	潍坊城市之声	FM107.8	/live/sd/FM1078.html	3 机构在名录、名录未列该频道			潍坊广播电视台	城市之声
+山东	潍坊寒亭音乐广播	FM98.2,FM90.8	/live/sd/FM908music.html	3 机构在名录、名录未列该频道			潍坊广播电视台	寒亭音乐
+山东	潍坊交通广播	FM107,AM846	/live/sd/wfFM107.html	1 已在本库	3707001003	潍坊交通广播		
+山东	潍坊私家车广播	FM93.3	/live/sd/wfFM933.html	3 机构在名录、名录未列该频道			潍坊广播电视台	私家车
+山东	潍坊新闻广播	FM100.2,AM1161	/live/sd/FM002news.html	1 已在本库	3707001001	潍坊新闻广播		
+山东	潍坊音乐广播	FM88.7	/live/sd/FM88.7-Simulradio.html	3 机构在名录、名录未列该频道			潍坊广播电视台	音乐
+山东	潍坊音乐之声广播	FM88.1	/live/sd/wfFM881.html	1 已在本库	0000001003	音乐之声		
+山东	汶上人民广播电台	FM94.5	/live/sd/FM94.5.html	4 县级机构在名录（名录不列频道）			汶上县融媒体中心	
+山东	无棣人民广播电台	FM107.6	/live/sd/FM107.6.html	4 县级机构在名录（名录不列频道）			无棣县融媒体中心	
+山东	武城广播电台	FM105.5	/live/sd/wcFM1055.html	4 县级机构在名录（名录不列频道）			武城县融媒体中心	
+山东	新泰新闻综合广播	FM89.6	/live/sd/xtFM896.html	1 已在本库	0000001011	藏语广播		
+山东	烟台故事广播	FM88.8	/live/sd/ytFM888.html	3 机构在名录、名录未列该频道			烟台广播电视台	故事
+山东	烟台环球资讯广播	FM88.4	/live/sd/FM884ent.html	1 已在本库	0000001017	环球资讯广播		
+山东	烟台交通广播	FM103	/live/sd/FM103jt.html	1 已在本库	3706001003	烟台交通广播		
+山东	烟台经典音乐广播	FM94.8	/live/sd/ytFM948.html	1 已在本库	0000001004	经典音乐广播		
+山东	烟台汽车音乐广播	FM89.8	/live/sd/ytFM898.html	3 机构在名录、名录未列该频道			烟台广播电视台	汽车音乐
+山东	烟台新闻广播	AM1314,FM101	/live/sd/AM1314news.html	1 已在本库	0000001011	藏语广播		
+山东	烟台音乐广播	AM801,FM105.9	/live/sd/AM801jj.html	1 已在本库	3706001002	烟台音乐广播		
+山东	阳谷人民广播电台	FM106.1	/live/sd/ygFM1061.html	4 县级机构在名录（名录不列频道）			阳谷县融媒体中心	
+山东	阳信人民广播电台	FM103.4	/live/sd/yangxin-FM103.4.html	4 县级机构在名录（名录不列频道）			阳信县融媒体中心	
+山东	沂水广播电台	FM91.1	/live/sd/ysFM911.html	4 县级机构在名录（名录不列频道）			沂水县融媒体中心	
+山东	枣庄交通广播	FM90.4	/live/sd/FM1052jiaotong.html	2 名录列了该频道、本库缺			枣庄广播电视台	交通
+山东	枣庄生活娱乐广播	FM101.4,AM603	/live/sd/FM1037life.html	1 已在本库	0000001009	文艺之声		
+山东	枣庄新闻综合广播	FM99.0,AM1170	/live/sd/FM976news.html	1 已在本库	0000001011	藏语广播		
+山东	枣庄音乐广播	FM100.6	/live/sd/zz-FM100.6-music.html	3 机构在名录、名录未列该频道			枣庄广播电视台	音乐
+山东	沾化蓝莓radio	FM104.2	/live/sd/zhFM1042.html	5 总局名录查无此机构				
+山东	章丘新闻综艺广播	FM94.7	/live/sd/zhangqiu-FM94.7.html	5 总局名录查无此机构				
+山东	长岛旅游音乐广播	FM107.2	/live/sd/FM1072.html	5 总局名录查无此机构				
+山东	淄博801金色广播	AM801	/live/sd/AM801.html	3 机构在名录、名录未列该频道			淄博广播电视台	801金色
+山东	淄博交通音乐广播	FM100	/live/sd/FM100wenyi.html	1 已在本库	3703001003	淄博交通音乐广播		
+山东	淄博私家车广播	AM801,FM106.7	/live/sd/AM801jj.html	3 机构在名录、名录未列该频道			淄博广播电视台	私家车
+山东	淄博新闻广播	FM89.0	/live/sd/FM890news.html	1 已在本库	0000001011	藏语广播		
+山东	淄博淄川电台	FM105.5	/live/sd/FM1055.html	3 机构在名录、名录未列该频道			淄博广播电视台	淄川电台
+山东	淄博AM1143	AM1143	/live/sd/AM1143.html	3 机构在名录、名录未列该频道			淄博广播电视台	AM1143
+山东	淄博AM900健康生活广播	AM900	/live/sd/AM900.html	3 机构在名录、名录未列该频道			淄博广播电视台	AM900健康生活
+山东	淄川村村响广播	FM94.0	/live/sd/ccx.html	5 总局名录查无此机构				
+山东	邹城人民广播电台	FM96.1	/live/sd/FM96.1.html	4 县级机构在名录（名录不列频道）			邹城市融媒体中心	
+山东	邹平故事音乐广播	FM103.4	/live/sd/FM1034zouping.html	4 县级机构在名录（名录不列频道）			邹平市融媒体中心	
+山东	邹平新闻综合广播	FM91.1	/live/sd/FM957news.html	1 已在本库	0000001011	藏语广播		
+上海	东上海之声广播	FM106.5	/live/sh/dsh.html	5 总局名录查无此机构				
+上海	金山人民广播电台	FM105.1	/live/sh/jinshan-FM105.1.html	5 总局名录查无此机构				
+上海	上海爱乐数字音乐广播	KFM981	/live/sh/KFM981.html	3 机构在名录、名录未列该频道			上海广播电视台	爱乐数字音乐
+上海	上海崇明绿岛之声	FM100.9	/live/sh/congming.html	3 机构在名录、名录未列该频道			上海广播电视台	崇明绿岛之声
+上海	上海第一财经	FM97.7,AM1422	/live/sh/FM97.7.html	1 已在本库	3100001008	上海第一财经广播		
+上海	上海东广新闻台	AM1296,FM90.9	/live/sh/sh-AM1296.html	3 机构在名录、名录未列该频道			上海广播电视台	东广新闻台
+上海	上海沸点音乐广播	FM95.9	/live/sh/mix.html	3 机构在名录、名录未列该频道			上海广播电视台	沸点音乐
+上海	上海奉贤阳光959	FM95.9	/live/sh/sh-fengxian.html	3 机构在名录、名录未列该频道			上海广播电视台	奉贤阳光959
+上海	上海故事广播	FM107.2	/live/sh/sh-gushi.html	3 机构在名录、名录未列该频道			上海广播电视台	故事
+上海	上海嘉定广播	FM100.3	/live/sh/sh-jiadingFM1003.html	3 机构在名录、名录未列该频道			上海广播电视台	嘉定
+上海	上海交通广播	FM105.7,AM648	/live/sh/sh-jiaotong.html	1 已在本库	3100001002	上海交通广播频道		
+上海	上海经典广播	FM94.7	/live/sh/sh-FM947.html	2 名录列了该频道、本库缺			上海广播电视台	经典
+上海	上海闵行广播电台	FM102.7	/live/sh/minhang.html	3 机构在名录、名录未列该频道			上海广播电视台	闵行广播电台
+上海	上海浦江之声	AM1422	/live/sh/AM1422.html	3 机构在名录、名录未列该频道			上海广播电视台	浦江之声
+上海	上海五星体育广播	FM94.0	/live/sh/sh-FM94.html	3 机构在名录、名录未列该频道			上海广播电视台	五星体育
+上海	上海戏曲广播	AM1197,FM97.2	/live/sh/sh-quyi.html	3 机构在名录、名录未列该频道			上海广播电视台	戏曲
+上海	上海新闻广播	AM990,FM93.4	/live/sh/sh-news.html	1 已在本库	3100001001	上海新闻广播频道		
+上海	上海音乐广播	FM101.7	/live/sh/sh-101music.html	2 名录列了该频道、本库缺			上海广播电视台	音乐
+上海	上海长三角之声	AM792,FM89.9	/live/sh/sh-dushi-FM792.html	1 已在本库	3100001004	上海长三角之声广播频道		
+上海	上海LoveRadio	FM103.7	/live/sh/sh-LoveRadio.html	3 机构在名录、名录未列该频道			上海广播电视台	LoveRadio
+上海	松江广播FM100.9	FM100.9	/live/sh/songjiang.html	5 总局名录查无此机构				
+山西	大同大眼睛电台	FM104.3	/live/sx/FM1043.html	3 机构在名录、名录未列该频道			大同广播电视台	大眼睛电台
+山西	大同交通广播	FM99.6	/live/sx/datong-FM99.6.html	1 已在本库	1402001003	大同交通广播		
+山西	大同经济文艺广播	FM98.7	/live/sx/FM98.7-zongyi.html	1 已在本库	1402001002	大同经济文艺广播		
+山西	大同时光音乐广播	FM98.1	/live/sx/dtFM981.html	3 机构在名录、名录未列该频道			大同广播电视台	时光音乐
+山西	大同新闻综合广播	FM103.8,AM900	/live/sx/FM103.8-AM900.html	1 已在本库	1402001001	大同新闻综合广播		
+山西	大同音乐广播	FM91.1	/live/sx/datong-FM91.1.html	3 机构在名录、名录未列该频道			大同广播电视台	音乐
+山西	定襄人民广播电台	FM91.5	/live/sx/dxFM915.html	4 县级机构在名录（名录不列频道）			定襄县融媒体中心	
+山西	浑源北岳之声	FM104.1	/live/sx/FM104.1.html	4 县级机构在名录（名录不列频道）			浑源县融媒体中心	
+山西	金荔枝经典流行音乐广播	FM102.7	/live/sx/ycFM1027.html	5 总局名录查无此机构				
+山西	晋城都市广播	FM106.3	/live/sx/FM106.3-jincheng.html	3 机构在名录、名录未列该频道			晋城广播电视台	都市
+山西	晋城交通广播	FM93.5	/live/sx/FM93.5-jiaotong.html	1 已在本库	1405001002	晋城交通广播		
+山西	晋城新闻综合广播	FM107.2,AM585	/live/sx/FM89.8-xinwen.html	1 已在本库	0000001011	藏语广播		
+山西	晋城音乐广播	FM102.1	/live/sx/jcFM1021.html	3 机构在名录、名录未列该频道			晋城广播电视台	音乐
+山西	晋中交通文艺广播	FM92.1	/live/sx/jzFM921.html	1 已在本库	1407001002	晋中交通文艺广播		
+山西	晋中新闻综合广播	FM103.4	/live/sx/FM1034.html	1 已在本库	0000001011	藏语广播		
+山西	临汾交通文艺广播	FM88.9	/live/sx/linfen-FM88.9.html	1 已在本库	1410001002	临汾交通文艺广播		
+山西	临汾新闻综合广播	FM95.1	/live/sx/linefn-FM95.1.html	1 已在本库	0000001011	藏语广播		
+山西	临汾音乐广播	FM94.6	/live/sx/FM94.6.html	1 已在本库	1410001003	临汾音乐广播		
+山西	吕梁交通广播	FM90.5	/live/sx/lvliang-jiaotong.html	1 已在本库	1411001002	吕梁交通广播		
+山西	吕梁新闻综合广播	FM105.8	/live/sx/lvliang-xinwen.html	1 已在本库	0000001011	藏语广播		
+山西	山西故事广播	FM88.6	/live/sx/FM88.6.html	1 已在本库	1400001008	山西故事广播		
+山西	山西健康之声广播	FM105.9	/live/sx/FM105.9-jiankang.html	1 已在本库	1400001005	山西健康之声		
+山西	山西交通广播	FM88	/live/sx/FM88-jiaotong.html	1 已在本库	1400001004	山西交通广播		
+山西	山西经济广播	FM95.8	/live/sx/FM95.8-jingji.html	1 已在本库	1400001002	山西经济广播		
+山西	山西农村广播	AM603	/live/sx/AM603-nongcun.html	1 已在本库	1400001006	山西农村广播		
+山西	山西文艺广播	FM101.5	/live/sx/FM101.5.html	1 已在本库	1400001003	山西文艺广播		
+山西	山西新闻综合广播	FM90.4,AM819	/live/sx/AM819-xinwen.html	1 已在本库	0000001011	藏语广播		
+山西	山西音乐广播	FM94.0	/live/sx/FM94.0-music.html	1 已在本库	1400001007	山西音乐广播		
+山西	寿阳人民广播电台	FM105.6	/live/sx/FM1056.html	4 县级机构在名录（名录不列频道）			寿阳县融媒体中心	
+山西	朔州交通音乐广播	FM93.7	/live/sx/FM93.7sz.html	1 已在本库	1406001002	朔州交通音乐广播		
+山西	朔州农村广播	FM95.7	/live/sx/FM957sz.html	1 已在本库	1406001003	朔州农村广播		
+山西	朔州新闻综合广播	FM100.9	/live/sx/FM1009.html	1 已在本库	0000001011	藏语广播		
+山西	太原交通广播	FM107	/live/sx/FM107-jiaotong.html	1 已在本库	1401001002	太原交通广播		
+山西	太原老年之声广播	FM97.5	/live/sx/tyFM975.html	1 已在本库	1401001005	太原老年之声		
+山西	太原私家车广播	FM104.4	/live/sx/FM104.4-car.html	3 机构在名录、名录未列该频道			太原广播电视台	私家车
+山西	太原新闻综合广播	FM91.2	/live/sx/taiyuan-FM91.2.html	1 已在本库	0000001011	藏语广播		
+山西	太原音乐广播	FM102.6	/live/sx/iRadio-FM102.6.html	1 已在本库	1401001004	太原音乐广播		
+山西	屯留人民广播电台	FM98.0	/live/sx/FM980.html	5 总局名录查无此机构				
+山西	忻州交通广播	FM96.1	/live/sx/FM961.html	1 已在本库	1409001002	忻州交通广播		
+山西	阳泉顶尖音乐广播	FM100.6	/live/sx/FM1006yq.html	3 机构在名录、名录未列该频道			阳泉广播电视台	顶尖音乐
+山西	阳泉交通广播	FM90.1	/live/sx/FM901yq.html	1 已在本库	1403001003	阳泉交通广播		
+山西	阳泉声动调频1011	FM101.1	/live/sx/FM1011.html	3 机构在名录、名录未列该频道			阳泉广播电视台	声动调频1011
+山西	阳泉音乐广播	FM93.1	/live/sx/FM931yq.html	3 机构在名录、名录未列该频道			阳泉广播电视台	音乐
+山西	阳泉综合广播	FM102.7,AM1485	/live/sx/FM1027.html	1 已在本库	1403001001	阳泉综合广播		
+山西	垣曲人民广播电台	FM88.7	/live/sx/FM887.html	4 县级机构在名录（名录不列频道）			垣曲县融媒体中心	
+山西	云州区喜人乐播	FM96.1	/live/sx/dtFM961.html	5 总局名录查无此机构				
+山西	运城交通文艺广播	FM101.9	/live/sx/FM101.9-jiatong.html	1 已在本库	2208001002	白城交通文艺广播		
+山西	运城新闻综合广播	FM93.2	/live/sx/FM93.2-xinwen.html	1 已在本库	0000001011	藏语广播		
+山西	长治顶尖音乐广播	FM90.6	/live/sx/FM906.html	3 机构在名录、名录未列该频道			长治广播电视台	顶尖音乐
+山西	长治交通广播	FM104.1	/live/sx/FM1041.html	1 已在本库	1404001002	长治交通广播		
+山西	长治综合广播	FM94.9,FM101.1	/live/sx/FM94.9-FM101.1.html	1 已在本库	1404001001	长治综合广播		
+山西	左云人民广播电台	FM102.1	/live/sx/pingyao-FM94.2.html	4 县级机构在名录（名录不列频道）			左云县融媒体中心	
+陕西	安康交通广播	FM95.9	/live/sxi/FM959-music.html	2 名录列了该频道、本库缺			安康广播电视台	交通
+陕西	安康新闻广播	FM89.7	/live/sxi/FM897-news.html	1 已在本库	0000001011	藏语广播		
+陕西	宝鸡交通旅游广播	FM99.7	/live/sxi/FM997.html	1 已在本库	6103001002	宝鸡交通旅游广播		
+陕西	宝鸡经济广播	FM102.8,AM900	/live/sxi/baoji-FM102.8.html	3 机构在名录、名录未列该频道			宝鸡广播电视台	经济
+陕西	宝鸡新闻综合广播	FM93.4,AM1071	/live/sxi/baoji-AM1071.html	1 已在本库	0000001011	藏语广播		
+陕西	宝鸡音乐广播	FM105.3	/live/sxi/baoji-FM105.3.html	3 机构在名录、名录未列该频道			宝鸡广播电视台	音乐
+陕西	彬州人民广播电台	FM87.9,FM100.0	/live/sxi/FM879.html	5 总局名录查无此机构				
+陕西	韩城交通音乐广播	FM105.2	/live/sxi/FM105.2.html	5 总局名录查无此机构				
+陕西	汉中交通旅游广播	FM101.8,FM94.3	/live/sxi/FM101.8-jiaotong.html	1 已在本库	6107001002	汉中交通旅游广播		
+陕西	汉中新闻广播	FM95.6	/live/sxi/FM95.6-xinwen.html	1 已在本库	0000001011	藏语广播		
+陕西	汉中音乐广播	FM97.1	/live/sxi/FM97.1-music.html	3 机构在名录、名录未列该频道			汉中广播电视台	音乐
+陕西	陕西都市广播	FM101.8,AM603	/live/sxi/FM101.8-dushi.html	3 机构在名录、名录未列该频道			陕西广播电视台	都市
+陕西	陕西故事广播	FM87.8,AM603	/live/sxi/AM603-story.html	3 机构在名录、名录未列该频道			陕西广播电视台	故事
+陕西	陕西交通广播	FM91.6,AM1323	/live/sxi/FM91.6-AM1323.html	1 已在本库	6100001003	陕西交通广播		
+陕西	陕西经济广播	FM89.6	/live/sxi/FM89.6-jingji.html	1 已在本库	6100001002	陕西经济广播		
+陕西	陕西农村广播	AM900	/live/sxi/AM900-nongcun.html	1 已在本库	6100001005	陕西农村广播		
+陕西	陕西汽车调频896	FM89.6	/live/sxi/car-FM89.6.html	3 机构在名录、名录未列该频道			陕西广播电视台	汽车调频896
+陕西	陕西秦腔广播	FM101.1	/live/sxi/FM101.1-qinqiang.html	3 机构在名录、名录未列该频道			陕西广播电视台	秦腔
+陕西	陕西青少广播	FM105.5	/live/sxi/FM105.5-qingchun.html	1 已在本库	6100001006	陕西青少广播		
+陕西	陕西戏曲广播	FM107.8,AM747	/live/sxi/AM747-xiqu.html	3 机构在名录、名录未列该频道			陕西广播电视台	戏曲
+陕西	陕西新闻广播	FM106.6,AM693	/live/sxi/FM106.6-xinwen.html	1 已在本库	6100001001	陕西新闻广播		
+陕西	陕西音乐广播	FM98.8	/live/sxi/FM98.8-music.html	1 已在本库	6100001004	陕西音乐广播		
+陕西	商洛人民广播电台		/live/sxi/1237.html	3 机构在名录、名录未列该频道			商洛广播电视台	人民广播电台
+陕西	铜川音乐交通广播	FM101.5	/live/sxi/FM1015.html	3 机构在名录、名录未列该频道			铜川广播电视台	音乐交通
+陕西	未央人民广播电台	FM105.3	/live/sxi/weiyang-FM105.3.html	5 总局名录查无此机构				
+陕西	渭南交通广播	FM90.9	/live/sxi/weinan-FM90.9.html	3 机构在名录、名录未列该频道			渭南广播电视台	交通
+陕西	渭南新闻广播	FM102.6	/live/sxi/weinan-FM102.6.html	1 已在本库	0000001011	藏语广播		
+陕西	渭南音乐广播	FM101.3	/live/sxi/weinan-FM101.3.html	1 已在本库	6105001002	渭南音乐广播		
+陕西	西安交通旅游广播	FM104.3	/live/sxi/FM104.3-jiaotong.html	1 已在本库	6101001002	西安交通旅游广播		
+陕西	西安蓝田广播电台	FM100.2	/live/sxi/ltFM1002.html	3 机构在名录、名录未列该频道			西安广播电视台	蓝田广播电台
+陕西	西安新闻广播	AM810	/live/sxi/AM810-xinwen.html	1 已在本库	6101001001	西安新闻广播		
+陕西	西安音乐广播	FM93.1	/live/sxi/FM93.1-music.html	1 已在本库	6101001003	西安音乐广播		
+陕西	西安资讯广播	FM106.1	/live/sxi/FM106.1-city.html	3 机构在名录、名录未列该频道			西安广播电视台	资讯
+陕西	西安综艺广播	FM102.4	/live/sxi/FM102.4-zongyi.html	1 已在本库	6101001004	西安综艺广播		
+陕西	咸阳人民广播电台	FM100.7	/live/sxi/FM1007.html	3 机构在名录、名录未列该频道			咸阳广播电视台	人民广播电台
+西藏	拉萨人民广播电台	FM91.4	/live/tibet/FM91.4.html	3 机构在名录、名录未列该频道			拉萨广播电视台	人民广播电台
+西藏	西藏藏语广播	FM101.6	/live/tibet/tbtnews.html	1 已在本库	5400001002	西藏藏语广播		
+西藏	西藏藏语科教广播	FM106.3	/live/tibet/FM106.3.html	1 已在本库	5400001002	西藏藏语广播		
+西藏	西藏都市生活广播	FM98.0	/live/tibet/FM98.0-dushi.html	3 机构在名录、名录未列该频道			西藏广播电视台	都市生活
+西藏	西藏汉语综合广播	FM93.3,AM999	/live/tibet/tibetancn.html	1 已在本库	5400001001	西藏汉语广播		
+西藏	西藏康巴语广播	FM103.0	/live/tibet/kangba.html	1 已在本库	5400001004	西藏康巴语广播		
+天津	静海综合广播	FM100.8	/live/tj/FM100.8.html	5 总局名录查无此机构				
+天津	天津滨海文艺广播	FM101.7	/live/tj/FM101.7.html	1 已在本库	1200001007	天津滨海广播		
+天津	天津滨海之声	FM100.1	/live/tj/FM100.1.html	1 已在本库	1200001007	天津滨海广播		
+天津	天津交通广播	FM106.8	/live/tj/tj-jiaotong.html	1 已在本库	1200001004	天津交通广播		
+天津	天津经典音乐广播	FM88.5	/live/tj/FM88.5.html	1 已在本库	1200001010	天津经典音乐广播		
+天津	天津经济广播	FM101.4	/live/tj/tj-jingji.html	1 已在本库	1200001002	天津经济广播		
+天津	天津生活广播	FM91.1,AM1386	/live/tj/tj-shenghuo.html	1 已在本库	1200001006	天津生活广播		
+天津	天津私家车广播	FM87.8,AM747	/live/tj/tj-binhai.html	3 机构在名录、名录未列该频道			天津广播电视台	私家车
+天津	天津文艺广播	FM104.6	/live/tj/tj-wenyi.html	1 已在本库	1200001003	天津文艺广播		
+天津	天津相声广播	FM92.1,AM567	/live/tj/tj-xiangsheng.html	1 已在本库	1200001008	天津相声广播		
+天津	天津小说广播	AM666	/live/tj/tj-AM666.html	1 已在本库	1200001009	天津小说广播		
+天津	天津新闻广播	FM97.2,AM909,FM	/live/tj/tj-news.html	1 已在本库	1200001001	天津新闻广播		
+天津	天津新闻中波		/live/tj/tjNewsAm.html	1 已在本库	1200001001	天津新闻广播		
+天津	天津音乐广播	FM99	/live/tj/tjFM99.html	1 已在本库	1200001005	天津音乐广播		
+天津	天津TIKIFM1005	FM100.5	/live/tj/tj-kaixian.html	3 机构在名录、名录未列该频道			天津广播电视台	TIKIFM1005
+新疆	阿克苏汉语综合广播	FM94.0	/live/xj/FM94.0.html	1 已在本库	6529001001	阿克苏汉语综合广播		
+新疆	阿克苏交通广播	FM102.9	/live/xj/FM102.9.html	3 机构在名录、名录未列该频道			阿克苏地区广播电视台	交通
+新疆	阿克苏维语综合广播	FM101.6	/live/xj/FM101.6.html	1 已在本库	6529001002	阿克苏维语综合广播		
+新疆	巴州汉语综合广播	FM96.6	/live/xj/FM96.6.html	5 总局名录查无此机构				
+新疆	巴州交通文艺广播	FM107.7	/live/xj/FM1077.html	1 已在本库	3305001002	湖州交通文艺广播		
+新疆	巴州蒙古语综合广播	FM89.7	/live/xj/FM89.7.html	5 总局名录查无此机构				
+新疆	巴州维语综合广播	FM98.3	/live/xj/FM98.3.html	1 已在本库	0000001012	维吾尔语广播		
+新疆	兵团二师广播	FM88.5	/live/xj/FM885.html	5 总局名录查无此机构				
+新疆	兵团七师综合广播	FM90.0	/live/xj/FM900.html	5 总局名录查无此机构				
+新疆	兵团十三师广播	FM106.5	/live/xj/FM1065.html	5 总局名录查无此机构				
+新疆	兵团一师阿拉尔综合广播	FM96.0	/live/xj/FM96.0.html	5 总局名录查无此机构				
+新疆	兵团之声广播	FM88.2	/live/xj/FM88.2.html	5 总局名录查无此机构				
+新疆	博尔塔拉汉语综合广播	FM99.7	/live/xj/FM99.7.html	1 已在本库	6527001001	博尔塔拉汉语综合广播		
+新疆	博尔塔拉蒙语综合广播	FM103.2	/live/xj/FM103.2.html	1 已在本库	6527001002	博尔塔拉蒙语综合广播		
+新疆	昌吉交通广播	FM103.3	/live/xj/FM1033.html	4 县级机构在名录（名录不列频道）			昌吉市融媒体中心	
+新疆	额敏交通音乐广播	FM105.0	/live/xj/FM105.0.html	4 县级机构在名录（名录不列频道）			额敏县融媒体中心	
+新疆	阜康旅游交通广播	FM102.5	/live/xj/FM102.5.html	4 县级机构在名录（名录不列频道）			阜康市融媒体中心	
+新疆	哈密汉语综合广播	FM103.5	/live/xj/FM103.5-xinwen.html	1 已在本库	6505001001	哈密汉语综合广播		
+新疆	哈密交通音乐广播	FM98.1	/live/xj/FM98.1-music.html	3 机构在名录、名录未列该频道			哈密广播电视台	交通音乐
+新疆	哈密维语综合广播	FM107.9	/live/xj/FM107.9-weiyu.html	1 已在本库	0000001012	维吾尔语广播		
+新疆	呼图壁人民广播电台	FM104.3	/live/xj/FM104.3.html	4 县级机构在名录（名录不列频道）			呼图壁县融媒体中心	
+新疆	喀什文旅交通广播	FM103	/live/xj/FM103.html	3 机构在名录、名录未列该频道			喀什地区广播电视台	文旅交通
+新疆	喀什综合广播	FM105.2	/live/xj/FM105.2.html	1 已在本库	6531001001	喀什综合广播		
+新疆	克拉玛依都市广播	FM92.6	/live/xj/FM92.6-dushi.html	3 机构在名录、名录未列该频道			克拉玛依广播电视台	都市
+新疆	克拉玛依维语广播	AM882	/live/xj/AM882-weiyu.html	1 已在本库	0000001012	维吾尔语广播		
+新疆	克拉玛依新闻综合广播	AM1179	/live/xj/AM1179-news.html	1 已在本库	0000001011	藏语广播		
+新疆	库尔勒梨城之声广播	,FM105.3	/live/xj/ FM1053.html	4 县级机构在名录（名录不列频道）			库尔勒市融媒体中心	
+新疆	奎屯综合广播	FM101.9AM1485	/live/xj/Touch-Radio-FM99.9.html	4 县级机构在名录（名录不列频道）			奎屯市融媒体中心	
+新疆	轮台之音广播	FM93.3	/live/xj/FM933.html	4 县级机构在名录（名录不列频道）			轮台县融媒体中心	
+新疆	米东音乐广播	FM99.0	/live/xj/FM99.0-xinwen.html	5 总局名录查无此机构				
+新疆	三师图木舒克广播	FM89.9	/live/xj/FM89.9.html	5 总局名录查无此机构				
+新疆	沙湾人民广播电台	FM94.3	/live/xj/FM94.3.html	4 县级机构在名录（名录不列频道）			沙湾市融媒体中心	
+新疆	石河子交通音乐广播	AM603,FM91.5	/live/xj/shzjt.html	5 总局名录查无此机构				
+新疆	石河子热爱音乐台	FM103.5	/live/xj/lovefm103.5.html	5 总局名录查无此机构				
+新疆	石河子综合广播	FM89.3	/live/xj/shzzh.html	5 总局名录查无此机构				
+新疆	双河之声广播	FM100.6	/live/xj/FM1006.html	5 总局名录查无此机构				
+新疆	塔城汉语综合广播	FM97.6	/live/xj/FM97.6.html	1 已在本库	6542001001	塔城汉语综合广播		
+新疆	塔城旅游音乐广播	FM104.2	/live/xj/FM1042.html	3 机构在名录、名录未列该频道			塔城地区广播电视台	旅游音乐
+新疆	温宿托峰明珠交通音乐广播	FM98.6	/live/xj/wxFM986.html	4 县级机构在名录（名录不列频道）			温宿县融媒体中心	
+新疆	乌鲁木齐交通广播	FM97.4	/live/xj/FM97.4-jiaotong.html	1 已在本库	6501001002	乌鲁木齐交通广播		
+新疆	乌鲁木齐维语综合广播	AM1071,FM104.6	/live/xj/AM1071-FM104.6.html	1 已在本库	6501001001	乌鲁木齐综合广播		
+新疆	乌鲁木齐新闻广播	FM100.7	/live/xj/FM100.7-xinwen.html	1 已在本库	6501001005	乌鲁木齐新闻广播		
+新疆	乌鲁木齐音乐广播	FM106.5	/live/xj/FM106.5-music.html	1 已在本库	6501001001	乌鲁木齐综合广播		
+新疆	五家渠生活广播	FM102.1	/live/xj/FM1021.html	5 总局名录查无此机构				
+新疆	新疆故事广播	FM102.8	/live/xj/FM102.8-story.html	3 机构在名录、名录未列该频道			新疆广播电视台	故事
+新疆	新疆哈萨克语广播	FM98.2,AM1107	/live/xj/hasake.html	1 已在本库	0000001016	哈萨克语广播		
+新疆	新疆汉语新闻广播	FM961	/live/xj/FM96.1-xinwen.html	1 已在本库	6500001001	新疆汉语综合广播		
+新疆	新疆交通广播	FM94.9	/live/xj/FM94.9-jiaotong.html	1 已在本库	6500001005	新疆交通广播		
+新疆	新疆柯语广播	AM1233	/live/xj/mky.html	1 已在本库	6500001010	新疆柯语综合广播		
+新疆	新疆蒙语广播	AM1233	/live/xj/AM1233-mengyu.html	1 已在本库	6500001004	新疆蒙语综合广播		
+新疆	新疆民生广播	FM92.4	/live/xj/FM92.4.html	3 机构在名录、名录未列该频道			新疆广播电视台	民生
+新疆	新疆维语文艺广播	FM107.4	/live/xj/FM107.4.html	1 已在本库	6500001002	新疆维语综合广播		
+新疆	新疆维语综合广播	FM101.7	/live/xj/FM101.7.html	1 已在本库	6500001002	新疆维语综合广播		
+新疆	新疆文化旅游广播	FM92.9	/live/xj/FM92.9-city.html	1 已在本库	6500001006	新疆文化旅游广播		
+新疆	新疆音乐广播	FM103.9	/live/xj/FM103.9-music.html	1 已在本库	6500001009	新疆音乐广播		
+新疆	新疆综合绿色广播	AM738,FM89.5	/live/xj/AM738-zonghe.html	3 机构在名录、名录未列该频道			新疆广播电视台	综合绿色
+新疆	新丝路之声		/live/xj/xinsilu.html	5 总局名录查无此机构				
+新疆	伊犁城市音乐广播	FM99.5	/live/xj/FM995.html	5 总局名录查无此机构				
+新疆	伊犁哈语新闻综合广播	FM88.4	/live/xj/FM88.4-xinwen.html	1 已在本库	6540001002	伊犁哈语综合广播		
+新疆	伊犁交通音乐广播	FM105.9	/live/xj/FM105.9-jiaotong.html	1 已在本库	6540001004	伊犁交通音乐广播		
+新疆	伊犁经济广播	FM89.1	/live/xj/FM89.1-jingji.html	5 总局名录查无此机构				
+新疆	伊犁维语新闻综合广播	FM95.3	/live/xj/FM93.4-weihu.html	1 已在本库	6540001003	伊犁维语综合广播		
+新疆	伊犁新闻综合广播	FM90.5	/live/xj/FM90.5-xinwen.html	1 已在本库	0000001011	藏语广播		
+新疆	伊犁之声汽车音乐电台	FM89.7	/live/xj/FM897.html	5 总局名录查无此机构				
+云南	保山综合广播	FM98.7	/live/yn/baoshan-FM98.7.html	1 已在本库	5305001001	保山综合广播		
+云南	楚雄新闻广播	FM106.1,AM1287	/live/yn/FM106.1-xinwen.html	1 已在本库	0000001011	藏语广播		
+云南	楚雄音乐广播	FM96.3,FM90.6	/live/yn/FM96.3-FM90.6.html	4 县级机构在名录（名录不列频道）			楚雄市融媒体中心	
+云南	大理苍洱广播电台	FM99.9,AM1044	/live/yn/FM99.9-AM1044.html	4 县级机构在名录（名录不列频道）			大理市融媒体中心	
+云南	大理州旅游文化广播	FM90.2	/live/yn/FM902.html	4 县级机构在名录（名录不列频道）			大理市融媒体中心	
+云南	大理州综合广播	FM102.7	/live/yn/FM1027.html	4 县级机构在名录（名录不列频道）			大理市融媒体中心	
+云南	德宏交通旅游广播	FM91.0	/live/yn/dhFM910.html	5 总局名录查无此机构				
+云南	德宏交通旅游广播	FM105.1	/live/yn/honghe-minzu.html	5 总局名录查无此机构				
+云南	德宏民语广播	AM900	/live/yn/AM900-minyu.html	5 总局名录查无此机构				
+云南	德宏综合广播	FM104.3,AM900	/live/yn/FM1043.html	1 已在本库	5331001001	德宏综合广播		
+云南	迪庆综合广播	FM104.7	/live/yn/FM978.html	1 已在本库	5334001001	迪庆综合广播		
+云南	个旧金湖之声	FM102.7	/live/yn/gejiu-FM102.7.html	4 县级机构在名录（名录不列频道）			个旧市融媒体中心	
+云南	红河交通广播	FM101.9	/live/yn/AM1242-nongcun.html	4 县级机构在名录（名录不列频道）			红河县融媒体中心	
+云南	红河新闻综合广播	FM101.4	/live/yn/honghe-xinwen.html	1 已在本库	0000001011	藏语广播		
+云南	开远人民广播电台	FM96.5	/live/yn/FM965.html	4 县级机构在名录（名录不列频道）			开远市融媒体中心	
+云南	昆明城市生活广播	FM105	/live/yn/FM105-laonian.html	3 机构在名录、名录未列该频道			昆明广播电视台	城市生活
+云南	昆明汽车音乐广播	FM95.4	/live/yn/FM95.4-car.html	3 机构在名录、名录未列该频道			昆明广播电视台	汽车音乐
+云南	昆明文艺旅游广播	FM102.8	/live/yn/FM102.8-dushi.html	3 机构在名录、名录未列该频道			昆明广播电视台	文艺旅游
+云南	昆明新闻综合广播	FM100.8,AM1350	/live/yn/FM100.8-AM1350.html	1 已在本库	0000001011	藏语广播		
+云南	丽江旅游交通广播	FM97.7	/live/yn/FM977.html	1 已在本库	5307001002	丽江旅游交通广播		
+云南	丽江新闻综合广播	FM106.2	/live/yn/lijiang-FM106.html	1 已在本库	5307001001	丽江新闻综合广播		
+云南	蒙自人民广播电台	FM98.4	/live/yn/mengzi-FM98.4.html	4 县级机构在名录（名录不列频道）			蒙自市融媒体中心	
+云南	弥勒人民广播电台	FM103.3	/live/yn/FM1033.html	4 县级机构在名录（名录不列频道）			弥勒市融媒体中心	
+云南	怒江综合广播	FM105.6	/live/yn/FM1056.html	1 已在本库	5333001001	怒江综合广播		
+云南	屏边大围山之声	FM92.7	/live/yn/FM92.7.html	5 总局名录查无此机构				
+云南	屏边人民广播电台	FM92.7	/live/yn/pingbian-FM92.7.html	5 总局名录查无此机构				
+云南	普洱交通旅游广播	FM102.5	/live/yn/FM1025.html	3 机构在名录、名录未列该频道			普洱广播电视台	交通旅游
+云南	普洱新闻综合广播茶城之声	FM93.1	/live/yn/FM93.1-xinwen.html	2 名录列了该频道、本库缺			普洱广播电视台	新闻综合广播茶城之声
+云南	巧家人民广播电台	FM104.1	/live/yn/FM104.1.html	4 县级机构在名录（名录不列频道）			巧家县融媒体中心	
+云南	曲靖交通之声	FM91.0,FM96.3	/live/yn/qujing-FM96.3.html	3 机构在名录、名录未列该频道			曲靖广播电视台	交通之声
+云南	曲靖新闻综合广播	FM104	/live/yn/qujing-FM104.html	1 已在本库	0000001011	藏语广播		
+云南	文山交通广播	FM100.6	/live/yn/FM1006.html	1 已在本库	5326001002	文山交通广播		
+云南	文山新闻广播	FM97.2	/live/yn/FM97.2.html	1 已在本库	0000001011	藏语广播		
+云南	西双版纳民族语广播	FM90.6	/live/yn/FM906.html	5 总局名录查无此机构				
+云南	西双版纳综合广播	FM101.4	/live/yn/FM1014.html	1 已在本库	5328001002	西双版纳综合广播		
+云南	玉溪交通旅游广播	FM87.7	/live/yn/FM877.html	1 已在本库	5304001002	玉溪交通旅游广播		
+云南	玉溪新闻综合广播	FM102.4	/live/yn/FM1024.html	1 已在本库	5304001001	玉溪新闻综合广播		
+云南	云南国际广播	SW6035	/live/yn/yn-SW6035.html	1 已在本库	5300001003	云南国际广播		
+云南	云南交通之声广播	FM91.8	/live/yn/FM91.8-jiaotong.html	1 已在本库	5300001005	云南交通之声		
+云南	云南教育广播	FM100	/live/yn/FM100-edu.html	3 机构在名录、名录未列该频道			云南广播电视台	教育
+云南	云南经济广播	FM88.7	/live/yn/FM88.7-jingji.html	1 已在本库	5300001002	云南经济广播		
+云南	云南旅游广播香格里拉之声	FM99	/live/yn/FM99-lvyou.html	3 机构在名录、名录未列该频道			云南广播电视台	旅游广播香格里拉之声
+云南	云南民族广播		/live/yn/yunnan-minzu.html	1 已在本库	5300001006	云南民族广播		
+云南	云南少儿广播	FM101.7	/live/yn/FM101.7-ent.html	3 机构在名录、名录未列该频道			云南广播电视台	少儿
+云南	云南新闻广播	AM576,FM105.8	/live/yn/AM576-FM105.8.html	1 已在本库	5300001001	云南新闻广播		
+云南	云南音乐广播	FM97	/live/yn/FM97-music.html	1 已在本库	5300001004	云南音乐广播		
+云南	昭通交通旅游广播	FM94.1	/live/yn/FM94.1-xinwen.html	3 机构在名录、名录未列该频道			昭通广播电视台	交通旅游
+云南	昭通新闻综合广播	FM97.5	/live/yn/FM97.5.html	1 已在本库	5306001001	昭通新闻综合广播		
+云南	镇雄人民广播电台	FM92.9	/live/yn/FM929.html	4 县级机构在名录（名录不列频道）			镇雄县融媒体中心	
+浙江	安吉人民广播电台	FM100.1	/live/zj/anji-FM100.1.html	4 县级机构在名录（名录不列频道）			安吉县融媒体中心	
+浙江	北仑可乐汽车电台	FM100.8	/live/zj/FM1008.html	5 总局名录查无此机构				
+浙江	淳安新闻广播	FM101	/live/zj/FM101news.html	1 已在本库	0000001011	藏语广播		
+浙江	慈溪经典车电台	FM106.4	/live/zj/cixi-FM106.4.html	5 总局名录查无此机构				
+浙江	德清之声广播	FM106.5	/live/zj/FM1065.html	4 县级机构在名录（名录不列频道）			德清县广播电视台	
+浙江	东阳广播电台	FM100.2	/live/zj/dongyang-FM100.2.html	4 县级机构在名录（名录不列频道）			东阳市融媒体中心	
+浙江	奉化广播电台	FM99.4	/live/zj/FM994fh.html	5 总局名录查无此机构				
+浙江	富阳人民广播电台	FM100.4	/live/zj/fuyang-FM100.4.html	5 总局名录查无此机构				
+浙江	海宁大潮之声广播	FM96.0	/live/zj/FM960.html	4 县级机构在名录（名录不列频道）			海宁市广播电视台	
+浙江	杭州华语之声广播	FM96.0	/live/zj/HY960.html	3 机构在名录、名录未列该频道			杭州广播电视台	华语之声
+浙江	杭州交通经济广播	FM91.8	/live/zj/FM918hz.html	1 已在本库	3301001003	杭州交通经济广播		
+浙江	杭州老朋友广播	AM954	/live/zj/AM954news.html	3 机构在名录、名录未列该频道			杭州广播电视台	老朋友
+浙江	杭州西湖之声电台	FM105.4	/live/zj/FM1054xihu.html	1 已在本库	3301001002	杭州西湖之声		
+浙江	杭州新闻广播	FM89	/live/zj/FM89news.html	1 已在本库	0000001011	藏语广播		
+浙江	杭州MIX城市资讯广播	FM90.7	/live/zj/FM907.html	3 机构在名录、名录未列该频道			杭州广播电视台	MIX城市资讯
+浙江	湖州经济广播	FM103.5	/live/zj/FM1035jt.html	1 已在本库	3305001003	湖州经济广播		
+浙江	湖州新闻综合广播	FM105,AM873	/live/zj/FM105news.html	1 已在本库	0000001011	藏语广播		
+浙江	湖州音乐广播	FM98.5,AM1251	/live/zj/FM985city.html	3 机构在名录、名录未列该频道			湖州广播电视台	音乐
+浙江	嘉兴交通经济频率	FM92.2,AM657	/live/zj/FM922jt.html	1 已在本库	3304001002	嘉兴交通经济广播		
+浙江	嘉兴新闻综合频率	FM104.1,AM1107	/live/zj/FM1041news.html	3 机构在名录、名录未列该频道			嘉兴广播电视台	新闻综合
+浙江	嘉兴音乐生活频率	FM88.2	/live/zj/FM882life.html	3 机构在名录、名录未列该频道			嘉兴广播电视台	音乐生活
+浙江	金华交通音乐广播	FM94.2	/live/zj/FM942music.html	1 已在本库	3307001002	金华交通音乐广播		
+浙江	金华新闻广播	FM104.4,AM576	/live/zj/FM1044news.html	1 已在本库	0000001011	藏语广播		
+浙江	金华阳光调频	FM102.2,AM1053	/live/zj/jinhua-FM102.2.html	3 机构在名录、名录未列该频道			金华广播电视台	阳光调频
+浙江	金华音乐广播	FM101.4	/live/zj/FM1014jj.html	2 名录列了该频道、本库缺			金华广播电视台	音乐
+浙江	柯桥经典汽车广播	FM106	/live/zj/FM106car.html	5 总局名录查无此机构				
+浙江	柯桥经典汽车广播	FM106.8	/live/zj/FM1068.html	5 总局名录查无此机构				
+浙江	兰溪电台兰江之声	FM90.8	/live/zj/FM948lanxi.html	4 县级机构在名录（名录不列频道）			兰溪市融媒体中心	
+浙江	乐清广播电台	FM99.5	/live/zj/FM995leqing.html	5 总局名录查无此机构				
+浙江	丽水广播新农村广播	FM88.3	/live/zj/lishui-FM88.3.html	3 机构在名录、名录未列该频道			丽水广播电视台	广播新农村
+浙江	丽水交通音乐频率	FM106.9	/live/zj/FM1069music.html	1 已在本库	3311001002	丽水交通音乐广播		
+浙江	丽水新闻综合广播	FM94	/live/zj/FM94news.html	1 已在本库	0000001011	藏语广播		
+浙江	临安广播电台	FM96.4	/live/zj/FM964linan.html	5 总局名录查无此机构				
+浙江	临海私家车广播	FM89.8	/live/zj/FM898.html	4 县级机构在名录（名录不列频道）			临海市广播电视台	
+浙江	龙游私家车广播	FM95.4	/live/zj/lyFM954.html	4 县级机构在名录（名录不列频道）			龙游县广播电视台	
+浙江	宁波动感105私家车	FM105.2	/live/zj/FM1052.html	3 机构在名录、名录未列该频道			宁波人民广播电台	动感105私家车
+浙江	宁波交通广播	FM93.9,AM603	/live/zj/FM939music.html	1 已在本库	3302001003	宁波交通广播		
+浙江	宁波经济广播	FM102.9,AM747	/live/zj/FM1029jj.html	1 已在本库	3302001002	宁波经济广播		
+浙江	宁波老少广播	FM90.4	/live/zj/FM904laonian.html	3 机构在名录、名录未列该频道			宁波人民广播电台	老少
+浙江	宁波绿风网络广播	FM93.8	/live/zj/lvfeng.html	3 机构在名录、名录未列该频道			宁波人民广播电台	绿风网络
+浙江	宁波私家车音乐台	FM104.7	/live/zj/FM1047music.html	3 机构在名录、名录未列该频道			宁波人民广播电台	私家车音乐台
+浙江	宁波闻综合广播	AM1323,FM92.0	/live/zj/AM1323news.html	3 机构在名录、名录未列该频道			宁波人民广播电台	闻综合
+浙江	宁波音乐广播	FM98.6,FM93.9	/live/zj/FM986jiaotong.html	1 已在本库	3302001004	宁波音乐广播		
+浙江	宁海新闻综合广播	FM98.9	/live/zj/ninghai-FM98.9.html	1 已在本库	0000001011	藏语广播		
+浙江	派FM1001	FM100.1	/live/zj/playfm.html	5 总局名录查无此机构				
+浙江	平湖人民广播电台	FM90.6	/live/zj/pinghu-FM90.6.html	4 县级机构在名录（名录不列频道）			平湖市广播电视台	
+浙江	平阳人民广播电台	FM105.0	/live/zj/FM1050.html	5 总局名录查无此机构				
+浙江	浦江人民广播电台	FM105.8	/live/zj/FM1058.html	4 县级机构在名录（名录不列频道）			浦江县融媒体中心	
+浙江	普陀广播电台	FM933	/live/zj/FM933putuo.html	5 总局名录查无此机构				
+浙江	青田人民广播电台	FM107.4	/live/zj/FM1074qingtian.html	4 县级机构在名录（名录不列频道）			青田县广播电视台	
+浙江	衢州交通音乐广播	FM97.5	/live/zj/FM975.html	1 已在本库	3308001002	衢州交通音乐广播		
+浙江	衢州新闻广播	FM105.3	/live/zj/FM1053.html	1 已在本库	0000001011	藏语广播		
+浙江	瑞安广播电台	FM910	/live/zj/FM910ruian.html	5 总局名录查无此机构				
+浙江	三门人民广播电台	FM104.6	/live/zj/FM1046.html	4 县级机构在名录（名录不列频道）			三门县广播电视台	
+浙江	绍兴交通广播	FM94.1,AM1251	/live/zj/FM94.1-AM1251.html	1 已在本库	3306001002	绍兴交通广播		
+浙江	绍兴戏曲广播	FM103.5	/live/zj/FM103.5-imusic.html	1 已在本库	3306001003	绍兴戏曲广播		
+浙江	绍兴新闻综合广播	FM93.6,AM738	/live/zj/FM93.6-AM738.html	1 已在本库	0000001011	藏语广播		
+浙江	嵊州交通娱乐广播	FM100.3	/live/zj/FM1003.html	1 已在本库	0000001009	文艺之声		
+浙江	台州交通广播	FM102.7	/live/zj/FM1027jiaotong.html	1 已在本库	3310001003	台州交通广播		
+浙江	台州新闻综合广播	FM98.7,FM88,FM90	/live/zj/FM987news.html	1 已在本库	0000001011	藏语广播		
+浙江	台州音乐广播	FM100.1	/live/zj/FM1001EasyRadio.html	1 已在本库	3310001002	台州音乐广播		
+浙江	天台广播电台	FM91.1	/live/zj/FM911.html	4 县级机构在名录（名录不列频道）			天台县广播电视台	
+浙江	桐乡旅游之声广播	FM97.1	/live/zj/FM971.html	4 县级机构在名录（名录不列频道）			桐乡市广播电视台	
+浙江	温岭人民广播电台	FM103.6	/live/zj/wenling-FM103.6.html	5 总局名录查无此机构				
+浙江	温州对农广播	FM93.8	/live/zj/FM93.8-lvye.html	1 已在本库	3303001005	温州对农广播		
+浙江	温州交通广播	FM103.9	/live/zj/FM1039jiaotong.html	1 已在本库	3303001004	温州交通广播		
+浙江	温州经济广播	FM88.8,AM801	/live/zj/FM888jingji.html	1 已在本库	3303001002	温州经济广播		
+浙江	温州新闻综合广播	FM94.9,AM666	/live/zj/FM949news.html	1 已在本库	0000001011	藏语广播		
+浙江	温州音乐之声	FM100.3	/live/zj/FM1003music.html	1 已在本库	3303001003	温州音乐之声		
+浙江	武义广播电台	FM87.7	/live/zj/FM877wuyi.html	4 县级机构在名录（名录不列频道）			武义县融媒体中心	
+浙江	仙居私家车广播	FM101	/live/zj/FM101.html	4 县级机构在名录（名录不列频道）			仙居县广播电视台	
+浙江	象山人民广播电台	FM107.3,FM103.9	/live/zj/FM1073xs.html	4 县级机构在名录（名录不列频道）			象山县广播电视台	
+浙江	萧山人民广播电台	FM107.9	/live/zj/FM1079xiaoshan.html	5 总局名录查无此机构				
+浙江	萧山有线广播	FM100.1	/live/zj/xiangshan.html	5 总局名录查无此机构				
+浙江	新昌人民广播电台	FM98.9	/live/zj/xinchang.html	4 县级机构在名录（名录不列频道）			新昌县融媒体中心	
+浙江	义乌交通广播	FM95.5	/live/zj/FM95.5-jt.html	5 总局名录查无此机构				
+浙江	义乌新闻广播	FM106.2	/live/zj/FM1062yiwu.html	1 已在本库	0000001011	藏语广播		
+浙江	永嘉人民广播电台	FM102.2	/live/zj/FM1022.html	5 总局名录查无此机构				
+浙江	甬江之声城市广播	FM100.1	/live/zj/yjFM1001.html	5 总局名录查无此机构				
+浙江	余杭丽人广播	FM102.1	/live/zj/FM1021iren.html	5 总局名录查无此机构				
+浙江	玉环人民广播电台	FM91.3	/live/zj/FM913yuhuan.html	4 县级机构在名录（名录不列频道）			玉环市广播电视台	
+浙江	长兴太湖之声	FM97.3	/live/zj/changxing-FM97.3.html	4 县级机构在名录（名录不列频道）			长兴县融媒体中心	
+浙江	浙江城市之声	FM107	/live/zj/ifm107.html	1 已在本库	3300001006	浙江城市之声		
+浙江	浙江交通之声	FM93	/live/zj/FM93jiaotong.html	1 已在本库	3300001005	浙江交通之声		
+浙江	浙江经济广播	FM95	/live/zj/FM95jj.html	1 已在本库	3300001002	浙江经济广播		
+浙江	浙江旅游之声	FM104.5	/live/zj/FM1045car.html	1 已在本库	3300001007	浙江旅游之声		
+浙江	浙江民生广播	FM996	/live/zj/FM996.html	2 名录列了该频道、本库缺			浙江人民广播电台	民生
+浙江	浙江女主播电台	FM104.5	/live/zj/FM1045.html	3 机构在名录、名录未列该频道			浙江人民广播电台	女主播电台
+浙江	浙江新闻广播	FM98.8	/live/zj/FM98.8.html	1 已在本库	3300001008	浙江新闻广播		
+浙江	浙江音乐调频动听968	FM96.8	/live/zj/FM96.8music.html	1 已在本库	3300001004	浙江音乐调频		
+浙江	浙江悦动之音	FM95.4	/live/zj/FM95.4.html	3 机构在名录、名录未列该频道			浙江人民广播电台	悦动之音
+浙江	浙江之声广播	FM88,FM101.6,AM	/live/zj/AM810news.html	2 名录列了该频道、本库缺			浙江人民广播电台	之声
+浙江	镇海广播电台	FM100.1	/live/zj/FM1001zhenhai.html	5 总局名录查无此机构				
+浙江	舟山交通经济广播	AM1098,FM97	/live/zj/zhoushanjiaotong.html	3 机构在名录、名录未列该频道			舟山广播电视台	交通经济
+浙江	舟山汽车音乐广播	FM91.0	/live/zj/zsFM910.html	3 机构在名录、名录未列该频道			舟山广播电视台	汽车音乐
+浙江	舟山新闻综合广播	FM99.8,AM684	/live/zj/FM99.8-zsNews.html	1 已在本库	3309001001	舟山新闻综合广播		
+浙江	诸暨广播电台	FM98.2	/live/zj/FM982zhuji.html	4 县级机构在名录（名录不列频道）			诸暨市融媒体中心	

@@ -1,0 +1,733 @@
+{
+  "schema": "cnrtinfos/regulations/v1",
+  "source": "国家广播电视总局",
+  "fetchedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
+  "scope": "reference",
+  "count": 27,
+  "items": [
+    {
+      "id": "总局令第1号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第1号：《广播电视设备器材入网认定管理办法》",
+      "publishedAt": "2019-04-26",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2019/4/26/art_1588_43958.html",
+      "pdf": "pdf/总局令第1号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第1号.md",
+      "pdfBytes": 273582,
+      "pdfSha256": "06845a31324d40a06d9f2c30e5909489961f008022fd0c62de361f0681813a35",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "2018年总局令第1号；2021-10-08总局令第9号第三批修改，附件为修订后全文",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第35号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "广播电视视频点播业务管理办法",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43696.html",
+      "pdf": "pdf/广电总局令第35号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第35号.md",
+      "pdfBytes": 152634,
+      "pdfSha256": "6f67c3fc77184f9703b65203d257e1cd2f25131623aa967351d3aa588836c844",
+      "topics": [],
+      "needs": [
+        "1",
+        "2"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "2004年总局令第35号；2015-08-28修订；2021-10-08总局令第9号第三批修改",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第27号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "境外卫星电视频道落地管理办法",
+      "publishedAt": "2015-05-21",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43682.html",
+      "pdf": "pdf/广电总局令第27号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第27号.md",
+      "pdfBytes": 123258,
+      "pdfSha256": "e0fa2f916c9c0f0773e4a5f931960dae4aa7475f7550c2ae940fa5c274ef3988",
+      "topics": [
+        "卫星"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "2004年总局令第27号；2020年总局令第7号第一批修改（部门名称）",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "GY-T-346-2021",
+      "category": "行业技术标准",
+      "group": "standard",
+      "title": "GY/T 346-2021 IPTV集成播控平台与传输系统用户“双认证、双计费”接口规范",
+      "publishedAt": "2021-03-02",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2021/3/2/art_3715_55240.html",
+      "pdf": "pdf/GY-T-346-2021.pdf",
+      "pdfOrigin": "original",
+      "md": "md/GY-T-346-2021.md",
+      "pdfBytes": 691340,
+      "pdfSha256": "9203afced85d180b05da723881f0dbac6009e8fcb0e0625bd4fe258146199e06",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2",
+        "3"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "GY/T 346-2021，2021年发布实施",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "GY-T-374-2023",
+      "category": "行业技术标准",
+      "group": "standard",
+      "title": "GY/T 374-2023 IPTV监测设备技术要求和测量方法",
+      "publishedAt": "2023-08-30",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2023/8/30/art_3715_65406.html",
+      "pdf": "pdf/GY-T-374-2023.pdf",
+      "pdfOrigin": "original",
+      "md": "md/GY-T-374-2023.md",
+      "pdfBytes": 392725,
+      "pdfSha256": "c8903d0f640868d8948af3490706641a0e15f2d8cca77be00eca8b1ff454e9c7",
+      "topics": [
+        "IPTV"
+      ],
+      "needs": [
+        "2",
+        "3"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "GY/T 374-2023，2023年发布实施",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "新广电发〔2016〕22号",
+      "category": "规范性文件",
+      "group": "normative",
+      "title": "国家新闻出版广电总局关于印发《卫星广播电视地球站技术验收规范》的通知",
+      "publishedAt": "2018-05-04",
+      "status": "现行有效",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2018/5/4/art_2062_36647.html",
+      "pdf": "pdf/新广电发〔2016〕22号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/新广电发〔2016〕22号.md",
+      "pdfBytes": 60986,
+      "pdfSha256": "6f539cd0a4c9db168fc48f469fcba6c5b802bdcb08b422b046c6dc5ab8d4aefe",
+      "topics": [
+        "卫星"
+      ],
+      "needs": [
+        "1",
+        "3"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "boundary",
+      "referenceNote": "用户相关但主体偏机构/技术/准入，默认不进主库",
+      "statusBasis": "新广电发〔2016〕22号，2016年发布；未见废止",
+      "movedAt": "2026-12-03",
+      "statusCheckedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第7号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第7号：《国家广播电视总局关于第一批废止和修改的部门规章的决定》",
+      "publishedAt": "2020-11-10",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2020/11/10/art_1588_53743.html",
+      "pdf": "pdf/总局令第7号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第7号.md",
+      "pdfBytes": 95967,
+      "pdfSha256": "6da76c332c710775de87cacba14d254077913b1980344435f8384dd214828db5",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第8号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第8号：《国家广播电视总局关于第二批修改的部门规章的决定》",
+      "publishedAt": "2021-04-09",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2021/4/9/art_1588_55722.html",
+      "pdf": "pdf/总局令第8号.pdf",
+      "pdfOrigin": "original",
+      "md": "md/总局令第8号.md",
+      "pdfBytes": 191049,
+      "pdfSha256": "6648a04ba23cbac8f0fbcd631a39e5bb12a180312607b581e655ee7f6e89f15e",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第9号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第9号： 《国家广播电视总局关于第三批修改的部门规章的决定》",
+      "publishedAt": "2021-10-18",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2021/10/18/art_1588_58215.html",
+      "pdf": "pdf/总局令第9号.pdf",
+      "pdfOrigin": "original",
+      "md": "md/总局令第9号.md",
+      "pdfBytes": 249985,
+      "pdfSha256": "d661f74a0f21bf4cd870c240450eb7a0c0764d4fd859f17b763dd9371abc9e38",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第10号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第10号：《国家广播电视总局关于第四批修改的部门规章的决定》",
+      "publishedAt": "2021-10-18",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2021/10/18/art_1588_58190.html",
+      "pdf": "pdf/总局令第10号.pdf",
+      "pdfOrigin": "original",
+      "md": "md/总局令第10号.md",
+      "pdfBytes": 159222,
+      "pdfSha256": "54f5938f187148c653654a9156dda3b4eb3083622e574ed29fb49f76d708d1da",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第48号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于废止部分法规性文件的决定",
+      "publishedAt": "2015-07-14",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/7/14/art_1588_43728.html",
+      "pdf": "pdf/广电总局令第48号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第48号.md",
+      "pdfBytes": 101570,
+      "pdfSha256": "fe5f6a23f034ed59ba9eef79b360e62381c64d8e8788be6bccf1ff1ae19e102b",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第55号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于废止部分广播影视规章的决定",
+      "publishedAt": "2007-11-27",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2007/11/27/art_1588_59388.html",
+      "pdf": "pdf/广电总局令第55号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第55号.md",
+      "pdfBytes": 50975,
+      "pdfSha256": "ef21fc20481c9f9cdd3ba1e803e18cb6e6468d90f98720787606661da41ae70d",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第58号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于废止部分广播影视规章和规范性文件的决定",
+      "publishedAt": "2015-07-03",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/7/3/art_1588_43778.html",
+      "pdf": "pdf/广电总局令第58号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第58号.md",
+      "pdfBytes": 131122,
+      "pdfSha256": "32cfb130579f78feab8c6fc5121da5f1a6c05913f6c413b73808456de6771f0a",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第59号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于废止《中外合资、合作广播电视节目制作经营企业管理暂行规定》的决定",
+      "publishedAt": "2009-02-06",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2009/2/6/art_1588_43780.html",
+      "pdf": "pdf/广电总局令第59号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第59号.md",
+      "pdfBytes": 56317,
+      "pdfSha256": "ab4784c0c518ef7b851185bb4b35d4cac572a243c645ba567e2ed98374199207",
+      "topics": [
+        "节目管理"
+      ],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第65号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于废止部分广播影视部门规章和规范性文件的决定",
+      "publishedAt": "2010-11-16",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2010/11/16/art_1588_59390.html",
+      "pdf": "pdf/广电总局令第65号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第65号.md",
+      "pdfBytes": 192072,
+      "pdfSha256": "d6abfeab086fc88fdc958b4e978910ddaf4426cff0303644b87152757edbdf61",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "新闻出版广电总局令第3号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "关于修订部分规章和规范性文件的决定",
+      "publishedAt": "2015-09-11",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/9/11/art_1588_43888.html",
+      "pdf": "pdf/新闻出版广电总局令第3号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/新闻出版广电总局令第3号.md",
+      "pdfBytes": 142442,
+      "pdfSha256": "c9cd1767667d076880680c663e7ee8e7c3dce620fd53d15d9a67eafd89ff5588",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "新闻出版广电总局令第13号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家新闻出版广电总局关于废止、修改和宣布失效部分规章、规范性文件的决定",
+      "publishedAt": "2017-12-27",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2017/12/27/art_1588_43950.html",
+      "pdf": "pdf/新闻出版广电总局令第13号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/新闻出版广电总局令第13号.md",
+      "pdfBytes": 114766,
+      "pdfSha256": "0f5813b98cf31ce2ea0b80f890617b5e3cf4ebb7c4e4857164d2da56c78a7b61",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "国务院令第638号",
+      "category": "国务院文件",
+      "group": "statecouncil",
+      "title": "国务院关于废止和修改部分行政法规的决定 （节选）",
+      "publishedAt": "2015-05-21",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_3745_43874.html",
+      "pdf": "pdf/国务院令第638号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第638号.md",
+      "pdfBytes": 70434,
+      "pdfSha256": "93807405d8d8d794071cd97b6d1dc00ce6a92962275ba3914ff89d51ff851052",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "国务院令第645号",
+      "category": "国务院文件",
+      "group": "statecouncil",
+      "title": "国务院关于修改部分行政法规的决定 （节选）",
+      "publishedAt": "2015-05-21",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_3745_43872.html",
+      "pdf": "pdf/国务院令第645号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第645号.md",
+      "pdfBytes": 68139,
+      "pdfSha256": "9d8a292354e271153016a37be1a546a13b9c02cc4bda270e3bc9c2274a93c382",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "国务院令第671号",
+      "category": "国务院文件",
+      "group": "statecouncil",
+      "title": "国务院关于修改《国务院对确需保留的行政审批项目设定行政许可的决定》的决定",
+      "publishedAt": "2016-09-27",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2016/9/27/art_3745_43942.html",
+      "pdf": "pdf/国务院令第671号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/国务院令第671号.md",
+      "pdfBytes": 61133,
+      "pdfSha256": "cec117255df423679304f97d09da889ca818e0ae3d1dcbefa2ecc1490e9bfec6",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第2号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第2号：《国家广播电视总局关于取消部分规章和规范性文件设定的证明事项材料的决定》",
+      "publishedAt": "2019-04-26",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2019/4/26/art_1588_43960.html",
+      "pdf": "pdf/总局令第2号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第2号.md",
+      "pdfBytes": 101815,
+      "pdfSha256": "3936c8b3b0cd87fba72b4263ef59c2cc4a08f4c13f10f9b1c197aef0ba5a69ba",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第4号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第4号：《国家广播电视总局立法工作规定》",
+      "publishedAt": "2020-02-06",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2020/2/6/art_1588_49840.html",
+      "pdf": "pdf/总局令第4号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第4号.md",
+      "pdfBytes": 194670,
+      "pdfSha256": "7b17aff369a35edb6157569762c80c6e185b85b93ddd55f1fbc569868def2bd2",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第5号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第5号：《国家广播电视总局行政规范性文件管理规定》",
+      "publishedAt": "2020-02-06",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2020/2/6/art_1588_49842.html",
+      "pdf": "pdf/总局令第5号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第5号.md",
+      "pdfBytes": 170019,
+      "pdfSha256": "68baeeddd3d153e0a257efb527990a10e419728ad8dee7857ceb9e14f7c842a8",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第6号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第6号：《广播电视行业统计管理规定》",
+      "publishedAt": "2020-04-13",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2020/4/13/art_1588_50689.html",
+      "pdf": "pdf/总局令第6号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第6号.md",
+      "pdfBytes": 144869,
+      "pdfSha256": "5a297838b37c82e378f047b3f07b1d12054eedc1ee693cf87db0e7ecf0eb0ab0",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第11号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第11号：《广播电视行政处罚程序规定》",
+      "publishedAt": "2021-12-15",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2021/12/15/art_1588_58907.html",
+      "pdf": "pdf/总局令第11号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第11号.md",
+      "pdfBytes": 200613,
+      "pdfSha256": "216b91673990804835623fcaad6cd9be3614a704c8f1a1fb6b2cf7b6b9817b34",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "总局令第14号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电视总局令第14号：关于废止《广播电影电视行政复议办法》的决定",
+      "publishedAt": "2024-03-11",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2024/3/11/art_1588_66920.html",
+      "pdf": "pdf/总局令第14号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/总局令第14号.md",
+      "pdfBytes": 52380,
+      "pdfSha256": "0a3c310d6561449af18d1014cc779d50c3cc2c154cf6b77f90ef9069bcc71924",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    },
+    {
+      "id": "广电总局令第24号",
+      "category": "部门规章",
+      "group": "rule",
+      "title": "国家广播电影电视总局行政许可实施检查监督暂行办法",
+      "publishedAt": "2015-05-21",
+      "status": "待核",
+      "sourceUrl": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43678.html",
+      "pdf": "pdf/广电总局令第24号.pdf",
+      "pdfOrigin": "converted",
+      "md": "md/广电总局令第24号.md",
+      "pdfBytes": 154319,
+      "pdfSha256": "86c7dcb41b69068bbdf17ef92d65019f48df3f02b55e2828bc26b136441a8a6e",
+      "topics": [],
+      "needs": [
+        "1"
+      ],
+      "audience": "reference",
+      "scope": [
+        "reference"
+      ],
+      "referenceReason": "legal",
+      "referenceNote": "法务/行政/废止决定，仅作版本与时效底账",
+      "statusBasis": "参考档：仅作版本/时效底账，未逐条核",
+      "movedAt": "2026-12-03"
+    }
+  ]
+}
