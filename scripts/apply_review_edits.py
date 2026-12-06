@@ -341,7 +341,7 @@ def main() -> int:
             if ok:
                 changed.append((ROOT / "data" / "devices" / "brands.json", brands_doc))
         elif kind == "alt":
-            path = ROOT / "images" / "channels" / "alternates" / "meta.tsv"
+            path = ROOT / "images" / "channels" / "doubt" / "meta.tsv"
             backup(path)
             ok = apply_alt(edits, ident, path)
             if ok:

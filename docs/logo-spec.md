@@ -5,11 +5,12 @@
 | 目录 | 状态 | 规格 |
 |---|---|---|
 | `images/channels/raw/` | ✅ 已发布 1,601 张 | 原始尺寸，**PNG / SVG 均可，优先 SVG**；文件名 `<台号>.png` 或 `<台号>.svg` |
-| `images/channels/refine/` | 🚧 待生成 | 去背景 + 规范尺寸：RGBA 透明图，裁掉透明边，最长边 ≤1024px（暂定） |
-| `images/channels/final/` | 🚧 待生成（依赖 refine） | 成品：512×512 透明画布，内容居中，四周留白 ≤5%（24px；尺寸暂定） |
-| `images/channels/x256/` | 🚧 待生成 | 256×256 **透明底** PNG，内容居中，四周留白 **5px**；优先从 raw SVG 直接转换 |
+| `images/channels/refine/` | 🔧 仅存**调整过**的图 | 从 raw 改过（去背/换图/裁边）的版本；与 raw 完全相同的不再重复存放 |
+| `images/channels/matrix/` | ✅ 只放雪碧图 | 按 `电视/广播` + 台号首位分组、每行 16 格、格 256px；输出无损 `.png` + `.webp` 与 `index.json` |
+| `images/channels/x256/` | ✅ 已生成 | 256×256 透明底，等比缩放、居中、四周留 **10px**；每张同时输出 **PNG（无损）+ WebP** |
 
-| `images/channels/alternates/` | 🚧 候选池 | **候选台标**：`<台号>--<站点>.png`，另有 `meta.tsv` 记来源/尺寸/理由；在审核页并排展示、可直接选图，选定后由 `apply_logo_alternates.py` 落进 `raw/` |
+| `images/channels/doubt/` | 🚧 存疑池 | **只放「存疑」标记的备选图**：`<台号>--<站点>.png`，另有 `meta.tsv` 记来源/尺寸/理由；已审核的候选一律删除，目录不分级 |
+| `images/channels/refining/` | 🔧 临时目录 | 人工处理图片的工作区，不是发布产物 |
 
 命名规则：**文件名 = 台号**（国内 / 港澳台 10 位），无前缀无后缀，例如 `0000000001.svg`（优先）或 `0000000001.png`。
 

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""台标状态生成：raw → refine（去背景 / 规范尺寸） → final（成品）/ x256（方块图）。
+"""台标状态生成：raw → refine（去背景 / 规范尺寸） → matrix（雪碧图单元）/ x256（方块图）。
 
 用法：
     python scripts/build_logos.py refine                  # raw → refine（去背景 + 规范尺寸）
     python scripts/build_logos.py refine --only 1100001001,3202000002
-    python scripts/build_logos.py final                   # refine → final（512×512 透明成品）
+    python scripts/build_logos.py matrix                  # refine → matrix（512×512 透明单元，用于雪碧图）
     python scripts/build_logos.py x256                    # raw SVG 优先 → x256（256×256 透明底，留边 5px）
-    python scripts/build_logos.py verify                  # 校验 refine/final/x256 规格
+    python scripts/build_logos.py verify                  # 校验 refine/matrix/x256 规格
     python scripts/build_logos.py sheet --src images/channels/refine --out /tmp/sheet.png --start 0 --count 35
 
 抠图算法（numpy + scipy）：
@@ -35,13 +35,13 @@ from scipy import ndimage
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "images" / "channels" / "raw"
 REFINE = ROOT / "images" / "channels" / "refine"
-FINAL = ROOT / "images" / "channels" / "final"
+MATRIX = ROOT / "images" / "channels" / "matrix"
 X256 = ROOT / "images" / "channels" / "x256"
 OVERRIDES = ROOT / "images" / "channels" / "refine-overrides.tsv"
 REPORT = ROOT / "images" / "channels" / "refine-report.tsv"
 REFINE_MAX = 1024           # 暂定：refine 最长边上限
-FINAL_CANVAS, FINAL_PAD = 512, 24  # 暂定：final 画布与留白
-CANVAS, PAD = 256, 5
+MATRIX_CANVAS, MATRIX_PAD = 512, 24  # 暂定：雪碧图单元画布与留白
+CANVAS, PAD = 256, 10  # 四周留 10px 透明边
 
 TOL = 16            # 调色板距离（背景判定）
 RESCUE_D = 48       # 渐变扩展的宽松距离
@@ -172,11 +172,28 @@ def load_image(src: Path) -> Image.Image:
         except ImportError:  # 只有 raw 里有 SVG 时才需要；PNG 流程与 verify 不依赖它
             raise SystemExit(
                 "处理 SVG 需要 resvg-py：pip install -r requirements.txt（其中已含 resvg-py）。\n"
-                "缺它时仍可跑 verify / 仅 PNG 的 refine、final、x256。"
+                "缺它时仍可跑 verify / 仅 PNG 的 refine、matrix、x256。"
             )
         data = resvg_py.svg_to_bytes(svg_path=str(src), width=2048, background=None)
         return Image.open(io.BytesIO(data)).convert("RGBA")
     return Image.open(src).convert("RGBA")
+
+
+def edge_color(im: Image.Image):
+    """取原图边缘背景色，用于 5% 留边延展；边缘全透明则返回 None（延展透明）。"""
+    w, h = im.size
+    px = im.load()
+    ring = []
+    sx, sy = max(1, w // 16), max(1, h // 16)
+    for x in range(0, w, sx):
+        ring.append(px[x, 0]); ring.append(px[x, h - 1])
+    for y in range(0, h, sy):
+        ring.append(px[0, y]); ring.append(px[w - 1, y])
+    cols = [(r, g, b) for (r, g, b, a) in ring if a >= 24]
+    if not cols:
+        return None
+    n = len(cols)
+    return (sum(c[0] for c in cols) // n, sum(c[1] for c in cols) // n, sum(c[2] for c in cols) // n)
 
 
 def canvas_one(src: Path, dst: Path, canvas: int, pad: int, background) -> str:
@@ -192,15 +209,19 @@ def canvas_one(src: Path, dst: Path, canvas: int, pad: int, background) -> str:
     ratio = min(inner / content.width, inner / content.height)
     size = (max(1, round(content.width * ratio)), max(1, round(content.height * ratio)))
     content = content.resize(size, Image.LANCZOS)
-    out = Image.new("RGB", (canvas, canvas), background) if background else Image.new("RGBA", (canvas, canvas), (0, 0, 0, 0))
+    if background:
+        out = Image.new("RGB", (canvas, canvas), background)
+    else:
+        out = Image.new("RGBA", (canvas, canvas), (0, 0, 0, 0))
     out.paste(content, ((canvas - size[0]) // 2, (canvas - size[1]) // 2), content)
     dst.parent.mkdir(parents=True, exist_ok=True)
-    out.save(dst, "PNG", optimize=True)
+    out.save(dst, "PNG", optimize=True, compress_level=9)
+    out.save(dst.with_suffix(".webp"), "WEBP", quality=92, method=4)
     return "ok"
 
 
-def final_one(src: Path, dst: Path) -> str:
-    return canvas_one(src, dst, FINAL_CANVAS, FINAL_PAD, None)
+def matrix_one(src: Path, dst: Path) -> str:
+    return canvas_one(src, dst, MATRIX_CANVAS, MATRIX_PAD, None)
 
 
 def x256_one(src: Path, dst: Path) -> str:
@@ -273,7 +294,7 @@ def stage_sources() -> list[tuple[str, Path]]:
     return [(s, raw_svg.get(s) or refine.get(s) or raw_png[s]) for s in stems]
 
 
-def run_final(only=None, limit=0, skip_existing=False) -> int:
+def run_matrix(only=None, limit=0, skip_existing=False) -> int:
     files = list(stage_sources())
     if only:
         want = {x.strip() for x in only.split(",")}
@@ -282,12 +303,12 @@ def run_final(only=None, limit=0, skip_existing=False) -> int:
         files = files[:limit]
     stats = Counter()
     for stem, p in files:
-        dst = FINAL / f"{stem}.png"
+        dst = MATRIX / f"{stem}.png"
         if skip_existing and dst.exists():
             stats["skipped"] += 1
             continue
-        stats[final_one(p, dst)] += 1
-    print("final:", len(files), "张", dict(stats))
+        stats[matrix_one(p, dst)] += 1
+    print("matrix:", len(files), "张", dict(stats))
     return 0
 
 
@@ -309,6 +330,39 @@ def run_x256(only=None, limit=0, skip_existing=False) -> int:
     return 0
 
 
+def run_sprite(src_dir: Path = None, cols=16, cell=256) -> int:
+    """台标雪碧图：按台号首位分组、每行 16 个，输出 matrix/ 与 index.json。"""
+    import json
+    src = src_dir or X256
+    _ch = json.loads((ROOT / "data" / "channels" / "channels.json").read_text(encoding="utf-8"))
+    media = {c["number"]: ("radio" if c.get("mediaType") == "radio" else "tv") for c in _ch["channels"]}
+    files = sorted(src.glob("*.png"))
+    groups = {}
+    for p in files:
+        groups.setdefault(media.get(p.stem, "tv") + "-" + p.stem[0], []).append(p)
+    index = {"schema": "cnrtinfos/sprite/v1", "cell": cell, "cols": cols, "groups": {}}
+    for lead, items in sorted(groups.items()):
+        rows = (len(items) + cols - 1) // cols
+        sheet = Image.new("RGBA", (cols * cell, rows * cell), (0, 0, 0, 0))
+        pos = {}
+        for i, p in enumerate(items):
+            im = Image.open(p).convert("RGBA")
+            if im.size != (cell, cell):
+                im = im.resize((cell, cell), Image.LANCZOS)
+            x, y = (i % cols) * cell, (i // cols) * cell
+            sheet.alpha_composite(im, (x, y))
+            pos[p.stem] = {"x": x, "y": y, "w": cell, "h": cell}
+        out = MATRIX / ("sprite-" + lead + ".png")
+        sheet.save(out, "PNG", optimize=True, compress_level=9)
+        sheet.save(out.with_suffix(".webp"), "WEBP", quality=92, method=4)
+        index["groups"][lead] = {"file": "images/channels/matrix/" + out.name,
+                                 "webp": "images/channels/matrix/" + out.with_suffix(".webp").name,
+                                 "cols": cols, "rows": rows, "count": len(items), "tiles": pos}
+        print("sprite:", out.name, len(items), "tiles")
+    (MATRIX / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return 0
+
+
 def verify() -> int:
     errors = []
     stems = sorted({p.stem for p in RAW.glob("*.png")} | {p.stem for p in RAW.glob("*.svg")})
@@ -320,11 +374,11 @@ def verify() -> int:
                 errors.append(f"{stem}: refine 无 alpha")
             if max(c.size) > REFINE_MAX:
                 errors.append(f"{stem}: refine 尺寸 {c.size} 超过 {REFINE_MAX}px")
-        fin = FINAL / f"{stem}.png"
+        fin = MATRIX / f"{stem}.png"
         if fin.exists():
             f = Image.open(fin)
-            if f.size != (FINAL_CANVAS, FINAL_CANVAS):
-                errors.append(f"{stem}: final 尺寸 {f.size}")
+            if f.size != (MATRIX_CANVAS, MATRIX_CANVAS):
+                errors.append(f"{stem}: matrix 尺寸 {f.size}")
         x = X256 / f"{stem}.png"
         if x.exists():
             s = Image.open(x).convert("RGBA")
@@ -340,7 +394,7 @@ def verify() -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["refine", "final", "x256", "verify", "sheet"])
+    ap.add_argument("stage", choices=["refine", "matrix", "x256", "sprite", "verify", "sheet"])
     ap.add_argument("--only")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--skip-existing", action="store_true")
@@ -351,10 +405,12 @@ def main() -> int:
     args = ap.parse_args()
     if args.stage == "refine":
         return run_refine(args.only, args.limit, args.skip_existing)
-    if args.stage == "final":
-        return run_final(args.only, args.limit, args.skip_existing)
+    if args.stage == "matrix":
+        return run_matrix(args.only, args.limit, args.skip_existing)
     if args.stage == "x256":
         return run_x256(args.only, args.limit, args.skip_existing)
+    if args.stage == "sprite":
+        return run_sprite(Path(args.src) if args.src else None)
     if args.stage == "verify":
         return verify()
     make_sheet(Path(args.src or REFINE), Path(args.out or (ROOT / "images" / "channels" / "sheet.png")),

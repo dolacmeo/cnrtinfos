@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """采纳台标候选图：审核页选定的图标（state.json 的 pick）由本脚本落地。
 
-候选图来自 images/channels/alternates/<台号>--<站点>.png，元数据在同目录 meta.tsv；
+候选图来自 images/channels/doubt/<台号>--<站点>.png，元数据在同目录 meta.tsv；
 审核页 tools/review.html 把现有图与候选并排显示，可直接选图：
 
     「用这张」 → 该条 state=replace 并记下 pick=<站点>（写进 data/review/state.json）
@@ -35,7 +35,7 @@ if str(SCRIPT_DIR) not in sys.path:
 import apply_review  # noqa: E402  (同目录脚本)
 
 RAW = ROOT / "images" / "channels" / "raw"
-ALT = ROOT / "images" / "channels" / "alternates"
+ALT = ROOT / "images" / "channels" / "doubt"
 META = ALT / "meta.tsv"
 CHANNELS = ROOT / "data" / "channels" / "channels.json"
 STATE = ROOT / "data" / "review" / "state.json"
@@ -147,6 +147,10 @@ def adopt_picks(state_path=STATE, by="dolacmeo", ids=None, regen=True):
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(alt["path"], target)
         alt["path"].unlink()
+        # 图标已确定：同台号其余未选中的候选图一并移除
+        for stale in ALT.glob(num + "--*.png"):
+            if stale.is_file():
+                stale.unlink()
         adopted.append(num)
         ch = by_number.get(num)
         if ch is not None and alt["source"].startswith("http"):
@@ -181,17 +185,55 @@ def adopt_picks(state_path=STATE, by="dolacmeo", ids=None, regen=True):
     return {"adopted": adopted, "skipped": skipped}
 
 
+def prune_settled(state_path=STATE):
+    """删除图标已确定（img 条目已审核）的台号的候选图与 meta 行。返回 {channels, files, rows}。"""
+    doc = json.loads(Path(state_path).read_text(encoding="utf-8"))
+    items = doc.get("items") or {}
+    settled = set()
+    for key, rec in items.items():
+        if not key.startswith("img:" + REVIEW_PREFIX):
+            continue
+        if (rec or {}).get("state") == "approved":
+            num = key[len("img:" + REVIEW_PREFIX):]
+            if num.endswith(".png"):
+                num = num[:-4]
+            settled.add(num)
+    rows = read_meta()
+    drop = [r for r in rows if r[0].strip() in settled]
+    if not drop:
+        return {"channels": 0, "files": 0, "rows": 0}
+    kept = [r for r in rows if r[0].strip() not in settled]
+    nums = {r[0].strip() for r in drop}
+    files = 0
+    for num in nums:
+        for p in ALT.glob(num + "--*.png"):
+            p.unlink()
+            files += 1
+    header = [l for l in META.read_text(encoding="utf-8").splitlines() if l.startswith("#")]
+    body = ["\t".join(r) for r in kept]
+    META.write_text("\n".join(header + [META_COLS] + body) + "\n", encoding="utf-8")
+    return {"channels": len(nums), "files": files, "rows": len(drop)}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="采纳审核页选定的台标候选图")
     ap.add_argument("--write", action="store_true", help="实际采纳（默认只报告）")
     ap.add_argument("--ids", help="只处理这些台号（逗号分隔）")
     ap.add_argument("--no-regen", action="store_true", help="不重新生成审核页")
+    ap.add_argument("--prune", action="store_true", help="删除图标已确定台号的候选图")
     ap.add_argument("--by", default="dolacmeo", help="审核人，写进 state.json")
     ap.add_argument("--state", default=str(STATE), help="状态文件路径（默认 data/review/state.json）")
     args = ap.parse_args()
 
+    if args.prune:
+        res = prune_settled(Path(args.state))
+        print("清理候选：%d 个台号 / %d 个文件 / %d 行 meta" % (res["channels"], res["files"], res["rows"]))
+        if not args.no_regen:
+            subprocess.run([sys.executable, str(GEN)], check=False)
+            print("已重新生成 tools/review.html")
+        return 0
     if not candidates():
-        print("没有候选台标（images/channels/alternates/meta.tsv 不存在或为空）")
+        print("没有候选台标（images/channels/doubt/meta.tsv 不存在或为空）")
         return 0
     targets, skipped = plan_picks(Path(args.state), args.ids)
     for s in skipped:

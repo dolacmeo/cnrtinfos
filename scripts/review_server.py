@@ -322,6 +322,7 @@ class ReviewHandler(BaseHTTPRequestHandler):
         self._send_json(200, {
             "ok": True,
             "summary": summary,
+            "dataBase": self._data_base()[0],
             "base": new_base,
             "updated": state.get("updated", ""),
             "items": state.get("items", {}),

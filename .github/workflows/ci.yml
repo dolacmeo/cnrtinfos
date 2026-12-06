@@ -27,6 +27,10 @@ jobs:
         run: python scripts/gen_nrta_code.py --check
       - name: Build artifacts are reproducible
         run: python scripts/build.py --check
+      - name: Web artifacts are reproducible
+        run: python scripts/build_web.py --check
+      - name: Minified artifacts are valid
+        run: python -m unittest tests.test_minified_artifacts -v
       - name: Validate artifacts
         run: python scripts/validate.py
       - name: Review catalog matches data sources

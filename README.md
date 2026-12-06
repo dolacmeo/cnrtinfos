@@ -5,22 +5,24 @@
 >
 > 数据基准：国家广播电视总局《地级以上广播电视播出机构及频道频率名录》等 5 份名录**截至 2026-11-30**、
 > 《经批准可使用频率频道表》FM/MW（**表内更新至 2016-09-30**）、《信息网络传播视听节目许可证》持证机构目录（2025-07-28）。
-> 原件连同 sha256 留档在 `data/cnnrta/raw/2026-11/`（2026-09 版同时保留），本仓库数据最后更新于 **2026-12-04**。
+> 原件连同 sha256 留档在 `data/cnnrta/raw/2026-11/`（2026-09 版同时保留）。
 > 频道条目逐条依据的名录月份见各自的 `refs.nrta`（多数为 2026-09）。
 > **权威口径**：中国的播出机构、频道频率、网络视听持证都是行政许可事项，凡总局已公布的数据
 > 一律以其为**最终依据**；台站官网、省局公示、百科、聚合站、社区库只能补总局未覆盖的字段，不得推翻。
+>
+> 当前版本 **20261206**（版本号即发布日，格式 `YYYYMMDD`）。
 
 ## 是什么
 
 - 2,124 条频道记录（电视 1,114 + 广播 1,010），每条一个台号（国内 / 港澳台 10 位）+ 一个永不改变的字符串 ID
 - 港澳台频道：`name` / `group` 保留繁体，`nameHans` / `groupHans` 提供简体，便于检索与展示
-- 1,371 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
+- 1,387 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
 - 台标原始版 1,601 张（按台号命名，PNG / SVG）；另有 523 个频道暂无台标，缺口允许长期空缺（口径见 [docs/decisions.md](docs/decisions.md)）
 - 广播频率 2,508 条，覆盖 943 个广播频道（来源含总局《经批准可使用频率频道表》、江苏省局 2024 年在播频率名录，以及百科、聚合站等参考来源；逐条带来源与来源层级）
 - 播出机构名录（411 家持证台：持证号、电视/广播频道数）与广电总局原始名录快照：地级以上 386 家、教育台 25 家、付费频道 72 条、移动数字电视 32 条、县级机构 2,097 家、FM/MW 发射记录 9,683 条、《信息网络传播视听节目许可证》持证机构 403 家
-- 中国移动 / 中国电信 / 中国联通 / 中国广电 品牌标识
-- 24 张设备商 LOGO（`images/vendors/`）；`data/devices/models.json` 收录 25 个品牌、290 个机型的详细信息（型号、归属运营商、发布/量产周期、系统版本、硬件规格与产品图片）
+- 中国移动 / 中国电信 / 中国联通 / 中国广电 品牌标识；24 张设备商 LOGO；`data/devices/models.json` 收录 25 个品牌、290 个机型
 - 用户端法规 17 份（服务 / 设备 / 播出频段 / 监督 / 公共服务），另有参考档 27 份（边界 6 + 法务 21，不进主库）；用户指南见 [docs/regulations-user.md](docs/regulations-user.md)
+- **可直接嵌入网页**的分媒体数据、台标索引、样式表与页面脚本，用法见 [docs/web-assets.md](docs/web-assets.md)
 
 ## 不是什么
 
@@ -28,7 +30,125 @@
 - ❌ 不提供抓取工具或破解手段
 - ❌ 不保证台标为最新官方版本
 
-## 快速开始
+## 文件结构
+
+```
+.
+├── dist/                     发布产物（全部由脚本生成，不手改）
+│   ├── cnrtinfos.json        全量：频道 + 播出机构 + 运营商 + 来源
+│   ├── channels.min.json     精简列表
+│   ├── schema.json           JSON Schema
+│   ├── tv.json               电视频道 1,114 条（含 stats / sources）
+│   ├── radio.json            广播频道 1,010 条（含 stats / sources）
+│   ├── logos-tv.json         电视台标索引（raw / x256 / 雪碧图坐标 + missing）
+│   ├── logos-radio.json      广播台标索引
+│   ├── cnrtinfos.css         样式表：台标 / 图标 / 网站 / 厂商 / 运营商
+│   └── cnrtinfos.js          页面脚本：自动挂载、按需加载
+├── images/                   全部图片资产
+│   ├── channels/
+│   │   ├── raw/<台号>.png|.svg      台标原图（1,601）
+│   │   ├── x256/<台号>.png|.webp    256 方块图（1,601）
+│   │   ├── matrix/sprite-*.png|.webp  雪碧图（18 张，每张 .png + .webp）
+│   │   ├── matrix/index.json        雪碧图坐标索引
+│   │   ├── refine/                  人工调整过的图（当前为空）
+│   │   └── doubt/                   台标存疑池
+│   ├── carriers/             运营商标志（浅色 + 深色，SVG + PNG）
+│   ├── vendors/              设备商 LOGO（24）
+│   ├── websites/             网站图标
+│   ├── icons/tabler-icons/   图标（outline 86 / filled 29）
+│   └── devices/              设备实物照片
+├── data/                     数据真源（改数据改这里）
+│   ├── channels/channels.json        频道真源
+│   ├── channels/broadcasters.json    播出机构
+│   ├── channels/history.json         频道沿革
+│   ├── cnnrta/                       总局名录快照 + raw/ 原始表
+│   ├── provider/carriers.json        运营商
+│   ├── devices/brands.json           设备品牌
+│   ├── devices/models.json           机型详情
+│   ├── websites/websites.json        网站目录
+│   └── regulations/                  法规
+├── web/                      Web 资源源文件
+│   ├── cnrtinfos.base.css            样式表基础（类名与占位图）
+│   └── cnrtinfos.js                  页面脚本源
+├── docs/                     规格、口径、来源与使用说明
+├── scripts/                  构建、生成、校验、打包
+├── tests/                    单元测试
+├── tools/                    审核台
+└── tmp/                      临时目录（不入库）
+```
+
+各类文件放哪里、怎么命名、是不是产物，见 [docs/structure.md](docs/structure.md)。
+
+## 静态文件使用
+
+本仓库的 `dist/` 与 `images/` 是**可直接静态托管**的普通文件，不依赖服务端、不依赖构建工具。
+有三种拿法：
+
+### 方式一：jsDelivr（推荐，免下载）
+
+```html
+<!-- 最新版：指向 dist 分支，随发布更新 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.css">
+<script src="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.js" defer></script>
+
+<!-- 需要可读的源码就换 full/；锁定版本用日期标签 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/full/cnrtinfos.css">
+```
+
+- 产物**只以标签发布**，仓库不保留产物分支：自包含静态目录（约 128 MB / 3,523 个文件），
+  含数据、样式表、脚本与全部图片；
+- 根下并列 **`full/`（带缩进 JSON + 未压缩 CSS / JS）与 `min/`（紧凑 JSON + 压缩 CSS / JS）**，
+  文件名相同，换目录名即可切换；两版共用 `images/`，样式表用相对路径 `../images/…`，
+  因此**单独引用这一个 CSS 就能显示全部台标**；
+- 滚动标签 `latest` 指向最新一版，日期标签 `20261206` 锁定该版且不可变；
+- 更新后刷新缓存：`curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest`。
+
+### 方式二：下载 Release 压缩包
+
+从 [Releases](https://github.com/dolacmeo/cnrtinfos/releases/latest) 下载后解压，保持目录结构即可：
+
+```
+cnrtinfos-20261206.zip         数据 + 样式表 + 脚本 + 雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标（约 125 MB）
+cnrtinfos-logos-20261206.zip   README + 台标原图 images/channels/raw/（约 165 MB）
+SHA256SUMS.txt                 两个 zip 的 sha256
+```
+
+解压后目录与仓库一致（`dist/` 与 `images/` 同级），直接引 `dist/cnrtinfos.css`（完整版）或
+`dist/cnrtinfos.min.css`（压缩版）即可。
+
+### 方式三：克隆仓库本地引用
+
+```bash
+git clone https://github.com/dolacmeo/cnrtinfos.git
+```
+
+```html
+<!-- 完整版；压缩版把文件名换成 cnrtinfos.min.css / cnrtinfos.min.js -->
+<link rel="stylesheet" href="./cnrtinfos/dist/cnrtinfos.css">
+<script src="./cnrtinfos/dist/cnrtinfos.js" defer></script>
+
+<!-- 台标：写台号即可 -->
+<i class="cnrt-logo cnrt-ch-0000000001 cnrt-logo--lg"></i>
+
+<!-- 或交给脚本挂载 -->
+<span data-cnrt-logo="0000000001" data-cnrt-size="lg"></span>
+<span data-cnrt-channel="cctv1.cn" data-cnrt-label="name"></span>
+```
+
+**关键约束**：样式表里的图片路径是相对 `dist/` 的 `../images/…`，所以
+`dist/` 与 `images/` **必须保持同级**。只想复制一个 `cnrtinfos.css` 而不带 `images/` 时，
+台标会回落到透明底灰线占位图，图标与品牌标志也会缺图。
+
+用 `fetch` 加载 JSON 需要 HTTP(S) 环境，直接双击 `file://` 打开会因同源策略失败，
+本地预览请用任意静态服务器：
+
+```bash
+python -m http.server 8000   # 然后访问 http://127.0.0.1:8000/
+```
+
+完整的类名、尺寸、JS API 与事件见 **[docs/web-assets.md](docs/web-assets.md)**。
+
+## 快速开始（构建与校验）
 
 ```bash
 # 依赖（构建/校验脚本）
@@ -37,32 +157,30 @@ pip install -r requirements.txt
 # 全量元信息
 jq '.stats' dist/cnrtinfos.json
 
-# IPTV 机型详情库统计
-jq '.stats' data/devices/models.json
-
 # 精简列表
 jq -r '.channels[] | [.number, .name] | @tsv' dist/channels.min.json | head
-
-
-# 别名生成/校验（derived + curated）
-python scripts/gen_aliases.py --report
-
-# 总局表 → 快照 → 播出机构表（改源表后重建；--check 只比对）
-python scripts/gen_cnnrta.py --month 2026-11
-python scripts/gen_broadcasters.py
 
 # 改完数据后重建 dist（dist 是产物，不要手改）
 python scripts/build.py
 
-# 审核台（生成后双击 tools/review.html；直写模式用 tools/review-server.cmd）
-python scripts/gen_review.py
+# 分媒体数据 + 台标索引 + 样式表 + 页面脚本（需先跑 build.py）
+python scripts/build_web.py
+python scripts/build_web.py --check
 
 # 校验（贡献前必跑，CI 同款）
 python scripts/validate.py
 
-
 # 单元测试
 python -m unittest discover -s tests -p "test_*.py"
+```
+
+发布相关（维护者）：
+
+```bash
+python scripts/package_release.py --version 20261206    # 打 zip + SHA256SUMS + Release 正文
+python scripts/build_cdn.py --version 20261206 --ref main --push       # 推送日期标签与 latest
+python scripts/publish_github.py --tag 20261206 --use-git-credential \
+  --assets tmp/release/cnrtinfos-20261206.zip
 ```
 
 ## 目录
@@ -72,17 +190,15 @@ python -m unittest discover -s tests -p "test_*.py"
 | `data/cnnrta/` | 广电总局名录：解析快照 `YYYY-MM.json`；`raw/<月>/` 存原始表（字节原样）与 `manifest.tsv`（sha256 / 发布页 / 自述日期） |
 | `data/channels/channels.json` | 频道表**真源**（改数据改这里，不要手改 dist） |
 | `data/channels/broadcasters.json` | 清洗后的播出机构表（prefecture / county / mobile） |
-| `dist/` | 发布产物：全量 JSON / 精简 JSON / JSON Schema，由 `scripts/build.py` 生成，不手改 |
-| `images/channels/raw/`、`refine/`、`final/`、`x256/` | 台标四态：原始（SVG 优先 / PNG）/ 去背景规范尺寸 / 512 成品 / 256 透明方块图，文件名 = 台号 |
+| `dist/` | 发布产物：全量 / 精简 / Schema、分媒体 `tv.json` / `radio.json`、台标索引 `logos-*.json`、`cnrtinfos.css` / `cnrtinfos.js`。全部由脚本生成 |
+| `images/channels/raw/`、`x256/`、`matrix/` | 台标状态：原始（SVG 优先 / PNG）/ 256 透明方块图（PNG+WebP）/ 雪碧图（PNG+WebP） |
 | `data/provider/carriers.json` | 运营商元信息；品牌标识存 `images/carriers/` |
-| `data/devices/` | IPTV 设备品牌库（24 品牌）与机型详情库（25 品牌 / 290 机型 / 271 张产品图） |
-| `data/websites/websites.json` | 在线视频 / 音频 / 直播网站目录（名称、域名、公司、简介、图标） |
-| `images/` | 统一图片库：`channels/` 频道 LOGO、`carriers/` 运营商 LOGO、`vendors/` 设备商 LOGO、`devices/` 设备照片、`icons/` 图标、`websites/` 网站图标 |
-| `data/provider/` | 服务商数据：运营商 carriers.json 与说明 |
-| `docs/` | **目录与存放规范**、ID 规则、数据模型、台标规格、数据来源、口径与决策（[decisions.md](docs/decisions.md)） |
-| `scripts/` | 构建、台号生成、别名生成、名称匹配、台标校验、全量校验 |
-
-各类文件放哪里、怎么命名、是不是产物，见 [docs/structure.md](docs/structure.md)。
+| `data/devices/` | IPTV 设备品牌库（24 品牌）与机型详情库（25 品牌 / 290 机型 / 279 张产品图） |
+| `data/websites/websites.json` | 在线视频 / 音频 / 直播网站目录（88 个站点） |
+| `images/` | 统一图片库：`channels/` 台标、`carriers/` 运营商、`vendors/` 设备商、`websites/` 网站、`icons/` 图标、`devices/` 设备照片 |
+| `web/` | Web 资源**源文件**：`cnrtinfos.base.css`、`cnrtinfos.js`，由 `scripts/build_web.py` 写入 `dist/` |
+| `docs/` | 目录规范、ID 规则、数据模型、台标规格、来源、口径与决策、Web 资源说明 |
+| `scripts/` | 构建、台号生成、别名生成、台标校验、全量校验、Web / Release / CDN 打包 |
 
 ## 唯一 ID
 
@@ -94,11 +210,30 @@ python -m unittest discover -s tests -p "test_*.py"
 | `id` | `cctv1.cn` | 永不变 | 外部引用 |
 | `refs.nrtaCode` 国标码 | `3100001001` | 随季度名录变（位置型） | 对接 CVB 等外部系统；仅公共电视频道 |
 
-台号 = `[区划6][类型1][编号3]`。`id` 为域名式小写串（英文简写优先，其次拼音首字母）。两套规则详见 [docs/id-spec.md](docs/id-spec.md)。
+台号 = `[区划6][类型1][编号3]`。`id` 为域名式小写串（英文简写优先，其次拼音首字母）。规则详见 [docs/id-spec.md](docs/id-spec.md)。
 国标码 = `[播出机构许可证7位][节目设置序号3位]`（GY/T 418-2024 附录 A），实测 924 条；与台号同为 10 位数字但**语义不同**，有 56 例同形，不得混用。
 
-
 旧 `id` → 新 `id` 的映射表在 `data/channels/id-migration.tsv`；已对外发布但不符合生成规则的 `id` 固定在 `data/channels/id-pinned.txt`，不再变动。
+
+## 节目数据与 Web 资源
+
+| 产物 | 说明 |
+|---|---|
+| `dist/tv.json` / `dist/radio.json` | 电视 1,114 / 广播 1,010 条，字段与全量产物一致，附 `stats` 与 `sources` |
+| `dist/logos-tv.json` / `logos-radio.json` | 台标文件路径 + 256 方块图 + 雪碧图坐标；`missing` 列出无图台号 |
+| `dist/cnrtinfos.css` | 台标（雪碧图 / 单图 / 空占位）、Tabler 图标、网站 / 厂商 / 运营商标志 |
+| `dist/cnrtinfos.js` | 自动挂载、按需加载频道元信息、自动插入样式表；无第三方依赖 |
+
+覆盖率：台标 1,601 / 2,124（**75.38%**，电视 80.43% / 广播 69.80%）；广播频率 943 / 1,010（**93.37%**）。
+详细口径与缺口说明见 [docs/web-assets.md](docs/web-assets.md)。
+
+## 版本与发布
+
+- 版本号 = 发布日期，格式 `YYYYMMDD`（如 `20261206`），一次发布一个日期版本；
+- 日期标签（`20261206`）与滚动标签 `latest` 都打在 dist 分支的产物提交上；
+- 该提交的提交信息 = Release 正文 = `RELEASE_NOTES.md`，逐条写明「本版内容」与「本版变化」；
+- `dist` 分支是产物分支（无历史、由脚本生成），随每次发布强推更新；根下分 `full/` 与 `min/` 两个版本；
+- Release 附件为 `cnrtinfos-<版本>.zip`（数据 + 资源）与 `cnrtinfos-logos-<版本>.zip`（README + 台标原图），校验和见 `SHA256SUMS.txt`。
 
 ## 授权
 
@@ -112,17 +247,20 @@ python -m unittest discover -s tests -p "test_*.py"
 
 > A **data-only** repository of Chinese broadcast/TV channels: directory, unique IDs, logos, carriers and set-top-box brands.
 > **Contains no live streams, playback URLs or credentials.**
+> Current version **20261206** (version = release date, `YYYYMMDD`).
 
 ## What it is
 
 - 2,124 channels (1,114 TV + 1,010 radio), each with a number (10 digits domestic / HMT) and an immutable string ID
 - 2,508 radio frequencies across 943 radio channels
 - 1,601 original logos named by channel number
+- Split per-media JSON (`dist/tv.json` / `dist/radio.json`), logo indices, a CSS stylesheet and an auto-mount script
 - Broadcaster registry (411 licensed stations) and the NRTA source snapshot (386 prefecture-level stations, 25 education stations, 72 paid channels, 32 mobile DTV channels, 2,097 county-level bodies, 9,683 FM/MW transmitter records, 403 network audio-visual licensees)
-- 17 user-facing regulations (service / devices / broadcast-frequencies / supervision / public service), with 27 reference files (boundary / legal, not in the main set); user guide: [docs/regulations-user.md](docs/regulations-user.md)
-
-> Baseline: NRTA listings **as of 2026-11-30**; the FM/MW transmitter tables state **2016-09-30** internally. Originals with sha256 live in `data/cnnrta/raw/2026-11/` (the 2026-09 set is kept too); data last updated **2026-12-04**.
+- 17 user-facing regulations (service / devices / broadcast-frequencies / supervision / public service), with 27 reference files (boundary / legal, not in the main set)
 - Carrier brand assets (China Mobile / Telecom / Unicom / Broadnet)
+
+> Baseline: NRTA listings **as of 2026-11-30**; the FM/MW transmitter tables state **2016-09-30** internally.
+> Originals with sha256 live in `data/cnnrta/raw/2026-11/` (the 2026-09 set is kept too).
 
 ## What it is not
 
@@ -130,9 +268,24 @@ python -m unittest discover -s tests -p "test_*.py"
 - ❌ No scraping tools or bypass methods
 - ❌ Logos are not guaranteed to be the latest official artwork
 
+## Using the static files
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.css">
+<script src="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.js" defer></script>
+
+<span data-cnrt-logo="0000000001" data-cnrt-size="lg"></span>
+<span data-cnrt-channel="cctv1.cn" data-cnrt-label="name"></span>
+```
+
+Two variants live side by side: `full/` (indented JSON, readable CSS/JS) and `min/` (compact JSON, minified CSS/JS).
+Pin a release with `https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/min/cnrtinfos.css`.
+See [docs/web-assets.md](docs/web-assets.md) for classes, sizes and the JavaScript API.
+
 ## Layout
 
-`data/` published JSON · `images/` all logos and device photos · `data/provider/` service index · `docs/` specs · `scripts/` tooling.
+`data/` source data · `dist/` published artifacts · `images/` all logos and device photos ·
+`web/` stylesheet and script sources · `docs/` specs · `scripts/` tooling.
 
 ## License
 

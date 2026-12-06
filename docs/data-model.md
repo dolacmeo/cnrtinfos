@@ -2,6 +2,9 @@
 
 发布物：`dist/cnrtinfos.json`（全量）、`channels.min.json`（精简）、`schema.json`（JSON Schema）。
 
+分媒体与 Web 产物（20261206 起）：`tv.json` / `radio.json`（分媒体频道数据）、`logos-tv.json` / `logos-radio.json`（台标索引）、
+`cnrtinfos.css` / `cnrtinfos.js`（样式表与页面脚本）。结构与用法见 [web-assets.md](web-assets.md)。
+
 ## 顶层
 
 ```json
@@ -309,11 +312,13 @@
 
 ## 产物与真源
 
-`dist/` 三个文件都是**产物**，由 `scripts/build.py` 从
-`data/channels/channels.json` + `data/channels/broadcasters.json` + `data/provider/carriers.json` + `images/channels/raw/*.png` 生成。
+`dist/` 下的全部文件都是**产物**：`scripts/build.py` 产出全量 / 精简 / Schema 三件，
+`scripts/build_web.py` 从 `web/` 源文件与 `images/` 素材产出分媒体数据、台标索引与 CSS / JS。
 改数据请改 `data/channels/` 下的真源文件，然后：
 
 ```bash
-python scripts/build.py          # 重建 dist
-python scripts/build.py --check  # 只比对，CI 会跑
+python scripts/build.py                 # 重建全量 dist
+python scripts/build_web.py             # 重建分媒体与 Web 资源
+python scripts/build.py --check         # 只比对，CI 会跑
+python scripts/build_web.py --check     # 只比对，CI 会跑
 ```

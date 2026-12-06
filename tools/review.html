@@ -125,8 +125,39 @@ h2{font-size:16px;margin:18px 0 8px}
 .modal-body textarea{width:100%;height:260px;font:12px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px}
 .modal-foot{display:flex;gap:8px;justify-content:flex-end;padding:12px 16px;border-top:1px solid var(--line)}
 .lightbox{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
-.lightbox img{max-width:88vw;max-height:78vh;background:#fff;border-radius:6px}
+.lightbox img{max-width:256px;max-height:256px;width:auto;height:auto;background:#fff;border-radius:6px}
 .lightbox .cap{color:#fff;font-size:13px}
+.thumb:hover,.pick img:hover,.detail-img:hover{background:#111}
+.detail-img{max-width:100%;max-height:240px;object-fit:contain;border-radius:8px;background:#fff}
+.alts{display:flex;align-items:center;gap:4px;margin-top:5px;flex-wrap:wrap}
+.alts .lbl{font-size:11px;color:var(--muted)}
+.alts img{width:30px;height:30px;object-fit:contain;padding:1px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer}
+.altcell{position:relative;width:34px;height:34px;flex:0 0 auto}
+.altcell img.alt{width:34px;height:34px;object-fit:contain;padding:1px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in}
+.altcell img.alt:hover{background:#111}
+.altcell.on img.alt{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-weak)}
+.altcell button{position:absolute;right:-4px;bottom:-4px;width:16px;height:16px;padding:0;line-height:14px;font-size:9px;text-align:center;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--muted);cursor:pointer;opacity:0;transition:opacity .12s}
+.altcell:hover button{opacity:1}
+.altcell button.on{opacity:1;background:var(--ok);border-color:var(--ok);color:#fff;font-size:10px}
+.altcell button:hover{opacity:1;background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}
+.lightbox img.lb-trans{background-color:#fff;background-image:linear-gradient(45deg,#e6e8eb 25%,transparent 25%),linear-gradient(-45deg,#e6e8eb 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e6e8eb 75%),linear-gradient(-45deg,transparent 75%,#e6e8eb 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+.lightbox img.lb-white{background:#fff}
+.lightbox img.lb-black{background:#000}
+.lb-bar{display:flex;gap:6px}
+.lb-bar button{border:1px solid #666;background:rgba(255,255,255,.08);color:#fff;border-radius:6px;padding:3px 12px;font-size:12px;cursor:pointer}
+.lb-bar button.on{background:#fff;color:#111;border-color:#fff}
+.cmp-card{max-width:1180px}
+.cmp-wrap{overflow:auto}
+table.cmp{border-collapse:separate;border-spacing:6px}
+table.cmp th{font-size:12px;color:var(--muted);font-weight:600;text-align:center;padding:2px 4px}
+.cmp-name{min-width:120px;max-width:170px}
+.cmp-name b{font-size:13px}
+.cmp-name .sub{font-size:11px;color:var(--muted);word-break:break-all}
+.cmp-img{width:256px;height:256px;object-fit:contain;border:1px solid var(--line);border-radius:8px;display:block}
+.cmp-cell.bg-trans .cmp-img{background-color:#fff;background-image:linear-gradient(45deg,#e6e8eb 25%,transparent 25%),linear-gradient(-45deg,#e6e8eb 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e6e8eb 75%),linear-gradient(-45deg,transparent 75%,#e6e8eb 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+.cmp-cell.bg-white .cmp-img{background:#fff}
+.cmp-cell.bg-black .cmp-img{background:#000}
+.cmp-img.cmp-cur{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-weak)}
 .pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .pick{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
 .pick img{width:100%;height:110px;object-fit:contain;background:#fff;border-radius:6px;cursor:zoom-in}
@@ -182,7 +213,7 @@ h2{font-size:16px;margin:18px 0 8px}
   <div class="modal-body" id="modalBody"></div>
   <div class="modal-foot" id="modalFoot"></div>
 </div></div>
-<div class="lightbox hidden" id="lightbox"><img id="lbImg" alt=""><div class="cap" id="lbCap"></div></div>
+<div class="lightbox hidden" id="lightbox"><img id="lbImg" alt=""><div class="lb-bar"><button type="button" data-lbbg="trans" class="on">透明</button><button type="button" data-lbbg="white">白色</button><button type="button" data-lbbg="black">黑色</button></div><div class="cap" id="lbCap"></div></div>
 <div class="toast" id="toast"></div>
 <script src="review-data/manifest.js"></script>
 <script>
@@ -197,6 +228,7 @@ var page = 1;
 var pageSize = 50;
 var query = '';
 var onlyFilter = 'all';
+var mediaFilter = 'all';
 var serverMode = false;
 var loading = {};
 var thumbFlags = {};
@@ -210,8 +242,8 @@ window.__REVIEW_ITEMS = function(key, items){ cache[key] = items; };
 var STATE_ORDER = ['', 'doubt', 'replace', 'todo', 'approved'];
 var STATE_TXT = {'': '未审核', approved: '已审核', todo: '待补充', replace: '需更换', doubt: '存疑'};
 var STATE_CLS = {approved: 'ok', todo: 'todo', replace: 'repl', doubt: 'doubt', '': 'idle'};
-var OP_CHAR = {approved: '+', todo: '!', replace: '~', doubt: '?'};
-var FILTER_TXT = {issues: '仅有缺口', locked: '已锁定', alt: '有候选图', picked: '已选候选'};
+var OP_CHAR = {approved: '+', todo: '!', replace: '~', doubt: '?'}; function stateTok(st){ return st || 'idle'; }
+var FILTER_TXT = {issues: '仅有缺口', locked: '已锁定', alt: '有候选图', picked: '已选候选', iconbad: '图标待优化'};
 
 function esc(s){
   return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
@@ -255,6 +287,25 @@ function countsNow(k){
   }
   return c;
 }
+function countsFor(k){
+  var arr = cache[k.key];
+  if (!arr) { var c0 = countsNow(k); c0.pending = c0.total - c0.approved - c0.doubt; return c0; }
+  var want = mediaFilter === 'tv' ? '电视' : '广播';
+  var useMedia = mediaFilter && mediaFilter !== 'all';
+  var c = {approved:0, todo:0, replace:0, doubt:0, idle:0, total:0, pending:0};
+  for (var i=0;i<arr.length;i++){
+    var it = arr[i];
+    if (useMedia){
+      var mt = it.mediaType || (it.fields && it.fields.mediaType) || '';
+      if (mt !== want) continue;
+    }
+    var st = eff(it, k.key);
+    if (c[st] !== undefined) c[st]++; else c.idle++;
+    c.total++;
+    if (!(it.sub === 'logo' && !it.thumb) && st !== 'approved' && st !== 'doubt') c.pending++;
+  }
+  return c;
+}
 function barHtml(c){
   var t = c.total || 1;
   return '<div class="bar">' +
@@ -271,15 +322,26 @@ function toast(msg){
   var t = $('toast'); t.textContent = msg; t.classList.add('show');
   clearTimeout(t._t); t._t = setTimeout(function(){ t.classList.remove('show'); }, 1800);
 }
-function modal(title, bodyHtml, footHtml){
+function modal(title, bodyHtml, footHtml, wide){
   $('modalTitle').textContent = title;
   $('modalBody').innerHTML = bodyHtml;
   $('modalFoot').innerHTML = footHtml || '';
+  var card = $('modal').querySelector('.modal-card');
+  if (card) card.classList.toggle('cmp-card', !!wide);
   $('modal').classList.remove('hidden');
 }
 function closeModal(){ $('modal').classList.add('hidden'); }
+var lbBg = 'trans';
+function setLbBg(mode){
+  lbBg = mode || 'trans';
+  $('lbImg').className = 'lb-' + lbBg;
+  document.querySelectorAll('#lightbox [data-lbbg]').forEach(function(b){ b.classList.toggle('on', b.dataset.lbbg === lbBg); });
+}
 function openLightbox(src, cap){
-  $('lbImg').src = src; $('lbCap').textContent = cap || '';
+  $('lbCap').textContent = cap || '';
+  $('lbImg').onload = function(){ if (this.naturalWidth){ $('lbCap').textContent = (cap ? cap + ' · ' : '') + this.naturalWidth + '×' + this.naturalHeight; } };
+  $('lbImg').src = src;
+  setLbBg(lbBg);
   $('lightbox').classList.remove('hidden');
 }
 
@@ -423,7 +485,7 @@ function openKind(key, st, reset){
   var k = kindBy(key);
   if (!k) return;
   activeKind = key;
-  if (reset !== false){ activeState = st || '__all'; page = 1; query = ''; noteText = ''; onlyFilter = 'all'; sel.clear(); }
+  if (reset !== false){ activeState = (st == null || st === '') ? '__all' : st; page = 1; query = ''; noteText = ''; onlyFilter = 'all'; mediaFilter = 'all'; sel.clear(); }
   $('overview').classList.add('hidden');
   $('kindView').classList.remove('hidden');
   $('kindView').innerHTML = '<div class="empty">载入 ' + esc(k.label) + ' …</div>';
@@ -443,20 +505,21 @@ function openKind(key, st, reset){
 function renderKind(){
   var k = kindBy(activeKind);
   if (!k) return;
-  var c = countsNow(k);
+  var c = countsFor(k);
   var h = '<div class="kind-head"><div class="kh-main"><h1>' + esc(k.label) + '</h1><div class="desc">' + esc(k.desc) +
     ' · 主键 ' + esc(k.idLabel) + '</div></div><div class="kh-side">' + barHtml(c) +
     '<span>' + pct(c.approved, c.total).toFixed(1) + '% · ' + fmt(c.total) + ' 项</span></div></div>';
-  h += '<div class="tabs"><div class="tab' + (activeState === '__all' ? ' active' : '') + '" data-state="__all">全部<span class="c">' + fmt(c.total) + '</span></div>';
+  h += '<div class="tabs"><div class="tab' + (activeState === '__all' ? ' active' : '') + '" data-state="__all" title="待办：未过审、且非存疑的条目">待办<span class="c">' + fmt(c.pending) + '</span></div>';
   STATE_ORDER.forEach(function(st){
-    var n = (st === '') ? c.idle : c[st];
-    h += '<div class="tab' + (activeState === st ? ' active' : '') + '" data-state="' + st + '">' + esc(STATE_TXT[st]) + '<span class="c">' + fmt(n) + '</span></div>';
+    var tok = stateTok(st); var n = (st === '') ? c.idle : c[st];
+    h += '<div class="tab' + (activeState === tok ? ' active' : '') + '" data-state="' + tok + '">' + esc(STATE_TXT[st]) + '<span class="c">' + fmt(n) + '</span></div>';
   });
   h += '</div>';
   h += '<div class="toolbar">' +
     '<input type="search" id="q" placeholder="搜索名称 / ID / 内容…" value="' + esc(query) + '">' +
     '<select id="onlyFilter"><option value="all">全部</option><option value="issues">仅有缺口</option><option value="locked">已锁定</option>' +
-    (k.key === 'img' || k.key === 'alt' ? '<option value="alt">有候选图</option><option value="picked">已选候选</option>' : '') + '</select>' +
+    (k.key === 'img' || k.key === 'alt' ? '<option value="alt">有候选图</option><option value="picked">已选候选</option>' : '') + (k.key === 'site' ? '<option value="iconbad">图标待优化</option>' : '') + '</select>' +
+    (k.key === 'channel' || k.key === 'img' || k.key === 'alt' ? '<select id="mediaFilter" title="电视 / 广播"><option value="all">电视+广播</option><option value="tv">仅电视</option><option value="radio">仅广播</option></select>' : '') +
     '<button class="btn" id="selAll">全选筛选结果</button><button class="btn" id="selNone">清空选择</button>' +
     '<span class="hint" id="selInfo">已选 0</span>' +
     '<span class="push"></span>' +
@@ -474,6 +537,7 @@ function renderKind(){
   h += '<div class="table-wrap"><table class="tbl" id="tbl"></table></div><div class="pager" id="pager"></div>';
   $('kindView').innerHTML = h;
   $('onlyFilter').value = onlyFilter;
+  if ($('mediaFilter')){ $('mediaFilter').value = mediaFilter; $('mediaFilter').addEventListener('change', function(){ mediaFilter = this.value; page = 1; sel.clear(); renderKind(); }); }
   var noteEl = $('note');
   noteEl.value = noteText;
   noteEl.addEventListener('input', function(){ noteText = this.value; });
@@ -499,10 +563,13 @@ function filteredItems(){
   for (var i=0;i<arr.length;i++){
     var it = arr[i];
     var st = eff(it, k.key);
-    if (activeState && activeState !== '__all' && st !== activeState) continue;
+    if (activeState === '__all'){ if (st === 'approved' || st === 'doubt') continue; } else if (stateTok(st) !== activeState) continue;
+    if (activeState === '__all' && it.sub === 'logo' && !it.thumb) continue;
     if (onlyFilter === 'issues' && !(it.issues && it.issues.length)) continue;
     if (onlyFilter === 'locked' && it.lock !== 'locked') continue;
-    if (onlyFilter === 'alt' && !(it.alts && it.alts.length)) continue;
+    if (onlyFilter === 'alt' && (st === 'approved' || !(it.alts && it.alts.length))) continue;
+    if (onlyFilter === 'iconbad' && !(it.iconRank >= 2)) continue;
+    if (mediaFilter !== 'all'){ var _mt = it.mediaType || (it.fields && it.fields.mediaType) || ''; if (_mt !== (mediaFilter === 'tv' ? '电视' : '广播')) continue; }
     if (onlyFilter === 'picked' && !pickOf(it, k.key)) continue;
     if (query){
       var hay = (it.label + ' ' + it.id + ' ' + (it.meta || '') + ' ' + (it.cells || []).join(' ') + ' ' + (it.issues || []).join(' ')).toLowerCase();
@@ -559,8 +626,19 @@ function renderTable(){
     }
     var pend = pending.get(activeKind + ':' + it.id);
     var hasEdits = (pend && pend.edits && Object.keys(pend.edits).length) || (it.edits && Object.keys(it.edits).length);
-    h += '<td class="name"><div><b class="lnk" data-detail="' + esc(it.id) + '">' + esc(it.label) + '</b>' + (it.alts && it.alts.length ? ' <button class="btn" style="padding:0 6px;font-size:11px" data-pick="' + esc(it.id) + '">候选 ' + it.alts.length + '</button>' : '') + (hasEdits ? ' <span class="chip todo">✎ 有修订</span>' : '') + '</div>' +
-      '<div class="sub">' + esc(it.id) + (it.meta ? ' · ' + esc(it.meta) : '') + (note ? ' · 备注：' + esc(note) : '') + '</div></td>';
+    var altHtml = '';
+    if (st !== 'approved' && it.alts && it.alts.length){
+      var curPick = pickOf(it, k.key);
+      var altCell = function(src, zoom, on, use, tip){
+        return '<span class="altcell' + (on ? ' on' : '') + '"><img class="alt" loading="lazy" src="' + esc(src) + '" data-zoom="' + esc(zoom) + '" title="点击放大对比"><button class="altmark' + (on ? ' on' : '') + '" data-use="' + esc(use) + '" title="' + esc(tip) + '">' + (on ? '✓' : '选') + '</button></span>';
+      };
+      altHtml = '<div class="alts"><span class="lbl">候选</span>' +
+        altCell(it.thumb, it.url || it.thumb, curPick === '', it.id + '|', '用当前图') +
+        it.alts.map(function(a){ return altCell(a.thumb, a.url, curPick === a.site, it.id + '|' + a.site, '采用 ' + a.site); }).join('') +
+        '</div>';
+    }
+    h += '<td class="name"><div><b class="lnk" data-detail="' + esc(it.id) + '">' + esc(it.label) + '</b>' + (st !== 'approved' && it.alts && it.alts.length ? ' <button class="btn" style="padding:0 6px;font-size:11px" data-pick="' + esc(it.id) + '">候选 ' + it.alts.length + '</button>' : '') + (hasEdits ? ' <span class="chip todo">✎ 有修订</span>' : '') + '</div>' +
+      '<div class="sub">' + esc(it.id) + (it.meta ? ' · ' + esc(it.meta) : '') + (note ? ' · 备注：' + esc(note) : '') + '</div>' + altHtml + '</td>';
     (it.cells || []).forEach(function(cell, i){
       if (i === 0 && skipFirst) return;
       var v = String(cell == null ? '' : cell);
@@ -597,14 +675,15 @@ function renderTable(){
     };
   });
   tbl.querySelectorAll('[data-zoom]').forEach(function(img){
-    img.onclick = function(){ openLightbox(this.dataset.zoom, this.closest('tr').querySelector('.name b').textContent); };
+    img.onclick = function(){ var tr = this.closest('tr'); openCompare(tr ? tr.dataset.id : ''); };
   });
   tbl.querySelectorAll('[data-pick]').forEach(function(btn){
-    btn.onclick = function(e){ e.stopPropagation(); openPicker(this.dataset.pick); };
+    btn.onclick = function(e){ e.stopPropagation(); openCompare(this.dataset.pick); };
   });
   tbl.querySelectorAll('[data-detail]').forEach(function(el){
     el.onclick = function(e){ e.stopPropagation(); openDetail(this.dataset.detail); };
   });
+    tbl.querySelectorAll('[data-use]').forEach(function(btn){ btn.onclick = function(e){ e.stopPropagation(); var seg = String(this.dataset.use).split('|'); chooseImage(seg.shift(), seg.join('|')); }; });
   var cf = $('clearFilter');
   if (cf) cf.onclick = function(){ onlyFilter = 'all'; page = 1; sel.clear(); renderKind(); };
   $('selInfo').textContent = '已选 ' + selCount() + ' 项';
@@ -669,7 +748,7 @@ function mark(st){
     pending.set(key, rec);
     counts++;
   });
-  toast('已标记 ' + counts + ' 项，记得提交');
+  sel.clear(); toast('已标记 ' + counts + ' 项，记得提交');
   renderKind();
 }
 function pickCount(){
@@ -768,31 +847,47 @@ function openDetail(id){
   };
 }
 
-function openPicker(id){
+function chooseImage(id, site){
   var it = (cache[activeKind] || []).filter(function(x){ return x.id === id; })[0];
   if (!it) return;
-  var st = eff(it, activeKind);
-  var h = '<div class="pick-grid">';
-  h += '<div class="pick"><img src="' + esc(it.thumb) + '" data-zoom="' + esc(it.url) + '"><div class="meta">当前 · ' + esc((it.cells || [])[0] || '') + '</div>' +
-    '<button class="btn" data-cur="1">用当前</button></div>';
-  (it.alts || []).forEach(function(a){
-    h += '<div class="pick"><img src="' + esc(a.thumb) + '" data-zoom="' + esc(a.url) + '"><div class="meta">候选 · ' + esc(a.site) + ' · ' + esc((a.cells || [])[1] || '') + '</div>' +
-      '<button class="btn primary" data-alt="' + esc(a.site) + '">用这张</button></div>';
-  });
-  h += '</div>';
-  modal('选择台标 · ' + it.label, h, '');
-  $('modalBody').querySelectorAll('[data-zoom]').forEach(function(img){ img.onclick = function(){ openLightbox(this.dataset.zoom, it.label); }; });
-  $('modalBody').querySelector('[data-cur]').onclick = function(){
-    var next = (st === 'replace' || st === '') ? 'approved' : st;
+  if (!site){
+    var st0 = eff(it, activeKind);
+    var next = (st0 === 'replace' || st0 === '') ? 'approved' : st0;
     pending.set(activeKind + ':' + id, {state: next, note: noteOf(it, activeKind), pick: ''});
-    closeModal(); renderKind();
-  };
-  $('modalBody').querySelectorAll('[data-alt]').forEach(function(b){
-    b.onclick = function(){
-      pending.set(activeKind + ':' + it.id, {state: 'replace', note: noteOf(it, activeKind), pick: this.dataset.alt});
-      toast('已选候选：提交后再点「应用已选图标」');
-      closeModal(); renderKind();
-    };
+    toast('已切回当前图');
+  } else {
+    pending.set(activeKind + ':' + id, {state: 'replace', note: noteOf(it, activeKind), pick: site});
+    toast('已选候选 ' + site + '，提交后点「应用已选图标」');
+  }
+  closeModal();
+  renderKind();
+}
+/* 对比表：当前图与全部候选同屏并列，每行给出 透明 / 白色 / 黑色 三种背景 */
+function openCompare(id){
+  var k = kindBy(activeKind);
+  var it = (cache[activeKind] || []).filter(function(x){ return x.id === id; })[0];
+  if (!k || !it) return;
+  var st = eff(it, k.key);
+  var curPick = pickOf(it, k.key);
+  var rows = [{site: '', label: '当前图', thumb: it.thumb, cells: it.cells || []}];
+  if (st !== 'approved'){
+    (it.alts || []).forEach(function(a){ rows.push({site: a.site, label: '候选 · ' + a.site, thumb: a.thumb, cells: a.cells || []}); });
+  }
+  if (!rows[0].thumb) rows.shift();
+  var bgs = [['trans', '透明'], ['white', '白色'], ['black', '黑色']];
+  var h = '<div class="cmp-wrap"><table class="cmp"><thead><tr><th>图</th>' +
+    bgs.map(function(b){ return '<th>' + b[1] + '</th>'; }).join('') + '<th>操作</th></tr></thead><tbody>';
+  rows.forEach(function(r){
+    var on = r.site ? curPick === r.site : !curPick;
+    var bits = [r.cells[0], r.cells[1], r.cells[2]].filter(Boolean).join(' · ');
+    h += '<tr><td class="cmp-name"><b>' + esc(r.label) + '</b><div class="sub">' + esc(bits || it.id) + '</div></td>' +
+      bgs.map(function(b){ return '<td class="cmp-cell bg-' + b[0] + '"><img class="cmp-img' + (on ? ' cmp-cur' : '') + '" loading="lazy" src="' + esc(r.thumb) + '" alt="' + b[1] + '"></td>'; }).join('') +
+      '<td><button class="btn' + (on ? ' primary' : '') + '" data-cmpuse="' + esc(it.id) + '|' + esc(r.site) + '">' + (on ? '已选' : (r.site ? '采用' : '用当前')) + '</button></td></tr>';
+  });
+  h += '</tbody></table></div>';
+  modal('背景对比 · ' + it.label, h, '<button class="btn" data-close="1">关闭</button>', true);
+  $('modalBody').querySelectorAll('[data-cmpuse]').forEach(function(b){
+    b.onclick = function(){ var seg = String(this.dataset.cmpuse).split('|'); chooseImage(seg.shift(), seg.join('|')); };
   });
 }
 
@@ -818,19 +913,30 @@ function submitPending(){
   var ops = pendingOps();
   if (!ops.length){ toast('没有待提交的标记'); return; }
   if (!serverMode){ showBatch(ops); return; }
+  sendOps(ops, 0);
+}
+/* 提交带基线自愈：409（页面数据/基线过期）时同步基线并自动重试，避免整批标记被静默丢弃 */
+function sendOps(ops, attempt){
   var body = JSON.stringify({base: serverBase || M.base, dataBase: M.dataBase || '', ops: ops});
-  var btn = $('submit'); btn.disabled = true;
+  var btn = $('submit'); if (btn) btn.disabled = true;
   fetch('/api/apply', {method:'POST', headers:{'Content-Type':'application/json'}, body: body})
     .then(function(r){ return r.json(); })
     .then(function(d){
-      btn.disabled = false;
+      if (btn) btn.disabled = false;
       if (!d.ok){
-        if (d.error === 'baseline'){ serverBase = d.currentBase || serverBase; toast('页面已过期：已同步最新基线，请再次提交'); }
-        else if (d.error === 'data_baseline'){ toast('数据已重新生成：请刷新页面后再提交'); }
-        else toast('写入失败：' + (d.message || d.error || '未知错误'));
+        if (d.error === 'baseline' || d.error === 'data_baseline'){
+          if (d.currentBase) serverBase = d.currentBase;
+          if (d.currentDataBase) M.dataBase = d.currentDataBase;
+          if (attempt < 3){ toast('页面数据已更新，正在自动重试…'); return sendOps(ops, attempt + 1); }
+          alert('提交未成功：页面与服务端基线始终不一致。请按 Ctrl+F5 刷新后再提交（当前标记只在本页，刷新会丢失）。');
+          return;
+        }
+        alert('写入失败：' + (d.message || d.error || '未知错误') + '\n（本次标记仍保留在页面上，可重试）');
         return;
       }
       if (d.base) serverBase = d.base;
+      if (d.dataBase) M.dataBase = d.dataBase;
+      if (d.items){ serverState = d.items; Object.keys(cache).forEach(function(k){ mergeServerState(k); }); }
       ops.forEach(function(o){
         var arr = cache[o.kind];
         if (!arr) return;
@@ -849,7 +955,7 @@ function submitPending(){
       thumbFlags = {};
       renderKind();
     })
-    .catch(function(e){ btn.disabled = false; toast('请求失败：' + e); });
+    .catch(function(e){ if (btn) btn.disabled = false; alert('请求失败：' + e); });
 }
 function showBatch(ops){
   var lines = ['=== CNRT-REVIEW v2 ===', '生成时间: ' + M.generatedAt, '基线: ' + M.base, '条数: ' + ops.length,
@@ -930,6 +1036,8 @@ function testLinks(){
 document.addEventListener('click', function(e){
   var t = e.target;
   if (!t.closest) return;
+  var lbBtn = t.closest('[data-lbbg]');
+  if (lbBtn){ setLbBg(lbBtn.dataset.lbbg); return; }
   var ov = t.closest('[data-overview]');
   if (ov){ location.hash = ''; renderOverview(); return; }
   var nk = t.closest('.nav-kind');

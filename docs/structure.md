@@ -8,9 +8,10 @@
 |---|---|---|---|
 | `data/` | 数据真源：频道、总局名录快照、设备（品牌/机型）、服务商、网站目录 | ✅ | 人工 + 脚本 |
 | `images/` | 全部图片资产：频道台标、运营商与设备商 LOGO、设备实物照 | ✅ | 人工收集 |
-| `dist/` | 发布产物：`cnrtinfos.json` / `channels.min.json` / `schema.json` | ✅（必须可复现） | `scripts/build.py` |
+| `dist/` | 发布产物：`cnrtinfos.json` / `channels.min.json` / `schema.json`；分媒体 `tv.json` / `radio.json`、台标索引 `logos-*.json`、`cnrtinfos.css` / `cnrtinfos.js` | ✅（必须可复现） | `scripts/build.py`、`scripts/build_web.py` |
 | `docs/` | 规格、口径、来源、变更记录、本规范 | ✅ | 人工 |
-| `scripts/` | 生成器与校验器 | ✅ | 人工 |
+| `scripts/` | 生成器与校验器（含 Web / Release / CDN 打包） | ✅ | 人工 |
+| `web/` | Web 资源源文件：`cnrtinfos.base.css`、`cnrtinfos.js` | ✅ | 人工 |
 | `tests/` | 单测与离线夹具 | ✅ | 人工 |
 | `tools/` | 审核台：`review.html` 单页外壳 + `review-data/`（按类目懒加载的条目数据），均由 `scripts/gen_review.py` 生成；另有直写启动器 `review-server.cmd` | ✅ | 脚本生成 + 人工 |
 | `tmp/` | 采集缓存、探测脚本、一次性草稿 | ❌ `.gitignore` 排除 | 人工 |
@@ -54,10 +55,11 @@
 | 子目录 | 内容 | 命名 |
 |---|---|---|
 | `images/channels/raw/` | 频道台标原图（PNG，宽度 ≥100px） | `<台号>.png` |
-| `images/channels/alternates/` | 台标**候选池**（审核页并排显示并直接选图，`apply_logo_alternates.py` 按 `pick` 采纳） | `<台号>--<站点>.png` + `meta.tsv` |
-| `images/channels/refine/` | 去背景 + 规范尺寸后的透明图（依赖 raw 定稿） | `<台号>.png` |
-| `images/channels/final/` | 成品：512×512 透明画布（依赖 refine） | `<台号>.png` |
-| `images/channels/x256/` | 256×256 白底方块图（依赖 refine） | `<台号>.png` |
+| `images/channels/doubt/` | 台标**存疑池**（只放存疑标记的备选图，审核页并排显示并直接选图，`apply_logo_alternates.py` 按 `pick` 采纳） | `<台号>--<站点>.png` + `meta.tsv` |
+| `images/channels/refine/` | **只放从 raw 调整过的图**（与 raw 相同的不重复存放） | `<台号>.png` |
+| `images/channels/matrix/` | **雪碧图**：按电视/广播 + 台号首位分组，每行 16 格 | `sprite-<tv\|radio>-<首位>.png` / `.webp` + `index.json` |
+| `images/channels/x256/` | 256×256 透明方块图（四周 10px 透明边），PNG（无损）+ WebP | `<台号>.png` / `<台号>.webp` |
+| `images/channels/refining/` | 人工处理图片的临时工作区 | — |
 | `images/channels/refine-overrides.tsv` | 抠图难例的人工覆盖表（可选） | 台号 + 模式 |
 | `images/carriers/` | 运营商标识 | `<carrier-code>.png` 或 `.svg`（`cm`/`ct`/`cu`/`cbn`） |
 | `images/vendors/` | 设备商品牌 LOGO（透明底优先） | `<brand-code>.png` |
@@ -73,7 +75,7 @@
 ## 四、docs/
 
 - 一个主题一篇，**不在子目录放 README.md**，目录说明统一写在本文件；
-- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）。
+- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）、`web-assets.md`（分媒体节目数据、频道图索引、样式表 / 脚本、jsDelivr 与覆盖率）。
 
 ## 五、不该入库的东西
 

@@ -1,7 +1,604 @@
 {
   "schema": "cnrtinfos/review/v1",
-  "updated": "2026-12-02 00:12",
+  "updated": "2026-12-06 15:53",
   "items": {
+    "alias:0000000012|CCTV-12法制": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000023|CCTV-4中文国际 欧": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000034|8K超高清": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000034|8K超高清频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000034|CCTV-8K": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000034|CCTV8K": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000000034|央视8K": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:0000001007|粤港澳大湾区之声": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000002|BTV文艺": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000003|BTV体育": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000004|BTV影视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000005|BTV财经": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000008|BTV卡酷少儿": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000008|北京KAKU少儿": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000008|卡酷动画": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000008|卡酷少儿": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000008|卡酷少儿频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000800|爱家购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000901|优优宝贝频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000902|四海钓鱼频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100000903|环球旅游频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1100001006|京津冀之声": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1200000800|三佳购物": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1200000800|三佳购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:1400000002|黄河电视台": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:2100000800|宜佳购物": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:2100000800|宜佳购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:2200000007|长影频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:2200000008|延边卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000003|东方影视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000003|东方影视频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000004|第一财经": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000004|第一财经频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000005|五星体育": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000005|五星体育频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000007|哈哈炫动": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000800|东方购物": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000900|东方财经·浦东频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000901|动漫秀场频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000902|乐游频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000903|法治天地频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000904|劲爆体育频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000905|都市剧场频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000906|多彩文体频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000907|金色学堂频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000907|金色频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3100000909|新视觉HD频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3200000007|优漫卡通": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3200000007|优漫卡通频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3200000800|好享购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3300000002|钱江都市": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3300000002|钱江都市频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3300000004|教科影视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3300000005|民生休闲": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3300000900|之江纪录频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3500000002|东南卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3500000006|海峡卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3600000900|陶瓷频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3700000002|齐鲁": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3700000002|齐鲁频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3700000800|居家购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:3700000900|中医药频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4100000800|欢腾购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4100000900|梨园频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4100000901|武术世界频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4100000902|文物宝库频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4100000903|国学频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4200000005|垄上频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4200001004|楚天交通广播": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000002|经视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000004|金鹰纪实": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000004|金鹰纪实频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000009|金鹰卡通": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000009|金鹰卡通频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300000900|快乐垂钓频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4300001004|金鹰之声": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400000002|珠江频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400000005|嘉佳卡通": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400000008|大湾区卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400000800|南方购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400000900|岭南戏曲频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400001004|南方生活广播": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4400001008|珠江之声": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4500000800|乐思购": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4500000800|乐思购频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4500001006|北部湾之声": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:4600000001|旅游卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5000000900|汽摩频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5100000008|峨眉电影": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5100000008|峨眉电影频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5100000009|康巴卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5100000009|康巴藏语卫视": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5100000800|星空购物频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:5200000900|天元围棋频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "alias:6200000900|证券服务频道": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:41"
+    },
+    "brand:changhong": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:cmterminal": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:coship": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:fiberhome": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:gci": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:gosbell": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:guangdianhuijia": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:hisense": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:huawei": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:inspur": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:jiuzhou": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:konka": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:mobaihe": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:newland": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:nokia": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:skyworth": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:sumavision": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:sunniwell": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:tianyi": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：官网页眉完整版 LOGO 340×61"
+    },
+    "brand:unionman": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:utstarcom": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:youhua": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "brand:zhaoneng": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：官方旧版彩色 LOGO 461×85（Wayback 2019）"
+    },
+    "brand:zte": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
     "img:images/channels/raw/0000000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -172,6 +769,11 @@
       "by": "dolacmeo",
       "at": "2026-12-01 19:49"
     },
+    "img:images/channels/raw/0000000035.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
     "img:images/channels/raw/0000000800.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -282,6 +884,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 19:49"
     },
+    "img:images/channels/raw/0000000919.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（180x180）"
+    },
     "img:images/channels/raw/0000000920.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -312,6 +920,11 @@
       "by": "dolacmeo",
       "at": "2026-12-01 19:49"
     },
+    "img:images/channels/raw/0000000926.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
     "img:images/channels/raw/0000000927.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -336,6 +949,16 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
+    },
+    "img:images/channels/raw/0000000933.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/0000000936.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
     },
     "img:images/channels/raw/0000001001.png": {
       "state": "approved",
@@ -462,6 +1085,17 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
     },
+    "img:images/channels/raw/1100000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（540x540）"
+    },
+    "img:images/channels/raw/1100000010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
     "img:images/channels/raw/1100000900.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -482,10 +1116,90 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
     },
+    "img:images/channels/raw/1100000904.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000905.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000906.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/1100000907.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000908.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000909.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000910.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000911.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000912.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000913.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100000914.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1100001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
     "img:images/channels/raw/1100001004.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1100001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 11:59"
+    },
+    "img:images/channels/raw/1100001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/1100001900.png": {
       "state": "doubt",
@@ -538,10 +1252,30 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
     },
+    "img:images/channels/raw/1200001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/1200001003.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
+    },
+    "img:images/channels/raw/1200001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1200001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1200001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/1300000001.png": {
       "state": "approved",
@@ -588,6 +1322,17 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
     },
+    "img:images/channels/raw/1300001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1301000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（320x200）"
+    },
     "img:images/channels/raw/1301001002.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -597,6 +1342,17 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
+    },
+    "img:images/channels/raw/1302000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/1302000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（235x147）"
     },
     "img:images/channels/raw/1302001001.png": {
       "state": "approved",
@@ -654,10 +1410,50 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1305000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/1305001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/1305001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1306000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
     "img:images/channels/raw/1306001001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1306001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1307000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/1307000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
     },
     "img:images/channels/raw/1308000001.png": {
       "state": "approved",
@@ -746,6 +1542,16 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1401001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1401001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/1402000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -801,6 +1607,22 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1405000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1405000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（302x187）"
+    },
+    "img:images/channels/raw/1405001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:52"
+    },
     "img:images/channels/raw/1405001002.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -816,6 +1638,11 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1407000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
     "img:images/channels/raw/1408000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -826,6 +1653,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1408000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
     "img:images/channels/raw/1408001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -835,6 +1668,22 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1409000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/1410000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1410000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（996x996）"
     },
     "img:images/channels/raw/1411001001.png": {
       "state": "approved",
@@ -876,6 +1725,17 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1500000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1500000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（318x197）"
+    },
     "img:images/channels/raw/1500001003.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -911,10 +1771,36 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1502000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1502000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1502001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（170x157）"
+    },
     "img:images/channels/raw/1502001003.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1503000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1503000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
     },
     "img:images/channels/raw/1503001001.png": {
       "state": "approved",
@@ -925,6 +1811,12 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1503001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（800x800）"
     },
     "img:images/channels/raw/1504000001.png": {
       "state": "approved",
@@ -996,6 +1888,26 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/1507000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1507000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1508000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1508000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
     "img:images/channels/raw/1508001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -1005,6 +1917,32 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/1509000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1509000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（350x350）"
+    },
+    "img:images/channels/raw/1509001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/1529000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/1529001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/1529001002.png": {
       "state": "approved",
@@ -1076,10 +2014,21 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/2100001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（800x800）"
+    },
     "img:images/channels/raw/2100001007.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/2100001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/2101000001.png": {
       "state": "approved",
@@ -1133,6 +2082,16 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/2103000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/2103001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/2104000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -1149,10 +2108,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2105001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「本溪电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2106000001.png": {
       "state": "approved",
@@ -1179,16 +2137,21 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/2107001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（1080x1080）"
+    },
     "img:images/channels/raw/2108000001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2108001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「营口电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2108001002.png": {
       "state": "approved",
@@ -1206,10 +2169,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2109001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「阜新电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2110000001.png": {
       "state": "approved",
@@ -1217,10 +2179,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2110001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「辽阳电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2110001003.png": {
       "state": "approved",
@@ -1233,10 +2194,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2111001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「盘锦电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2111001002.png": {
       "state": "approved",
@@ -1259,10 +2219,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2113001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「朝阳电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2113001002.png": {
       "state": "approved",
@@ -1275,10 +2234,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2114001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「葫芦岛电视」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2200000001.png": {
       "state": "approved",
@@ -1294,6 +2252,12 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/2200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（319x200）"
     },
     "img:images/channels/raw/2200000005.png": {
       "state": "approved",
@@ -1390,6 +2354,11 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/2201001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/2202000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -1446,10 +2415,9 @@
       "at": "2026-12-01 20:52"
     },
     "img:images/channels/raw/2205001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「通化电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2205001002.png": {
       "state": "approved",
@@ -1486,10 +2454,38 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
     },
+    "img:images/channels/raw/2208000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（800x800）"
+    },
+    "img:images/channels/raw/2224000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（308x191）"
+    },
     "img:images/channels/raw/2224000002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 20:52"
+    },
+    "img:images/channels/raw/2224001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/2224001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/2224001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/2300000001.png": {
       "state": "approved",
@@ -1672,10 +2668,9 @@
       "at": "2026-12-01 22:13"
     },
     "img:images/channels/raw/2307001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「伊春电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2308000001.png": {
       "state": "approved",
@@ -1683,20 +2678,34 @@
       "at": "2026-12-01 22:13"
     },
     "img:images/channels/raw/2308001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「佳木斯电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/2309000001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/2310000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/2310001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
     "img:images/channels/raw/2310001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/2311000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
     },
     "img:images/channels/raw/2327000001.png": {
       "state": "approved",
@@ -1707,6 +2716,17 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3100000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（338x211）"
+    },
+    "img:images/channels/raw/3100000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
     },
     "img:images/channels/raw/3100000003.png": {
       "state": "approved",
@@ -1727,6 +2747,11 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3100000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
     },
     "img:images/channels/raw/3100000008.png": {
       "state": "approved",
@@ -1783,10 +2808,68 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3100000908.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（1595x1080）"
+    },
     "img:images/channels/raw/3100000909.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3100000910.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000911.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（480x360）"
+    },
+    "img:images/channels/raw/3100000912.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000913.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000914.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000918.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（150x150）"
+    },
+    "img:images/channels/raw/3100000919.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000921.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000922.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3100000923.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
     },
     "img:images/channels/raw/3100001001.png": {
       "state": "approved",
@@ -1797,6 +2880,152 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3100001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3100001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3100001008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（320x199）"
+    },
+    "img:images/channels/raw/3200000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3200001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3200001010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3201000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3201000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3201000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3201000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:22"
+    },
+    "img:images/channels/raw/3201001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3201001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/3202000001.png": {
       "state": "approved",
@@ -1823,6 +3052,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3202000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（320x198）"
+    },
     "img:images/channels/raw/3202001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -1832,6 +3067,92 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3202001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3203000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（1080x741）"
+    },
+    "img:images/channels/raw/3203000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x125）"
+    },
+    "img:images/channels/raw/3204000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（319x200）"
+    },
+    "img:images/channels/raw/3204000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3204000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3204001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（191x120）"
+    },
+    "img:images/channels/raw/3204001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（298x300）"
+    },
+    "img:images/channels/raw/3204001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3205000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（240x150）"
+    },
+    "img:images/channels/raw/3205001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3205001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3205001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3206000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3206000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3206000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
     },
     "img:images/channels/raw/3206001003.png": {
       "state": "approved",
@@ -1848,16 +3169,20 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3207000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
     "img:images/channels/raw/3207001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
     "img:images/channels/raw/3208001001.png": {
-      "state": "doubt",
+      "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 23:27",
-      "note": "图上是「淮安电视台」"
+      "at": "2026-12-06 15:52"
     },
     "img:images/channels/raw/3208001002.png": {
       "state": "approved",
@@ -1884,15 +3209,47 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3210000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（302x187）"
+    },
     "img:images/channels/raw/3210001001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3210001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/3210001003.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3210001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3211000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3212000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3212001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（158x109）"
     },
     "img:images/channels/raw/3213000001.png": {
       "state": "approved",
@@ -1903,6 +3260,11 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3213001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
     },
     "img:images/channels/raw/3300000001.png": {
       "state": "approved",
@@ -1949,6 +3311,26 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3300001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/3300001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3300001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3300001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/3301000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -1973,6 +3355,21 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3301000902.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3301000904.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3301000905.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
     },
     "img:images/channels/raw/3301001001.png": {
       "state": "approved",
@@ -2009,6 +3406,21 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3302001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3302001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3302001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/3303000001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -2029,6 +3441,11 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3303001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/3303001003.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -2038,6 +3455,22 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3304000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3304000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（319x200）"
+    },
+    "img:images/channels/raw/3304000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
     },
     "img:images/channels/raw/3304001001.png": {
       "state": "approved",
@@ -2049,20 +3482,97 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3305000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3305000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3305000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
     "img:images/channels/raw/3305001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3306000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3306000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3306001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
     },
     "img:images/channels/raw/3306001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3307000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x300）"
+    },
+    "img:images/channels/raw/3307000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x300）"
+    },
+    "img:images/channels/raw/3307000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:29"
+    },
+    "img:images/channels/raw/3308000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:40"
+    },
+    "img:images/channels/raw/3308000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:40"
+    },
+    "img:images/channels/raw/3308001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（175x86）"
+    },
     "img:images/channels/raw/3308001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3309000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（318x200）"
+    },
+    "img:images/channels/raw/3309000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（318x200）"
     },
     "img:images/channels/raw/3309001001.png": {
       "state": "approved",
@@ -2078,6 +3588,16 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3310001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3311000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:40"
     },
     "img:images/channels/raw/3400000001.png": {
       "state": "approved",
@@ -2109,6 +3629,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3400000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（305x189）"
+    },
     "img:images/channels/raw/3400001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -2133,6 +3659,17 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3400001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3401000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（240x150）"
     },
     "img:images/channels/raw/3401001001.png": {
       "state": "approved",
@@ -2174,10 +3711,41 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3403000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:40"
+    },
     "img:images/channels/raw/3403001001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3403001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3404000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:40"
+    },
+    "img:images/channels/raw/3404001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3405001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3406000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（303x188）"
     },
     "img:images/channels/raw/3406001001.png": {
       "state": "approved",
@@ -2189,6 +3757,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3407000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
     "img:images/channels/raw/3407001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -2199,15 +3773,60 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3408000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（305x189）"
+    },
+    "img:images/channels/raw/3408000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3408001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3410000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（600x600）"
+    },
     "img:images/channels/raw/3410001001.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3410001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3412000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（320x200）"
+    },
+    "img:images/channels/raw/3412001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
     "img:images/channels/raw/3412001003.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3413000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（304x188）"
     },
     "img:images/channels/raw/3413001001.png": {
       "state": "approved",
@@ -2219,6 +3838,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3416000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
     "img:images/channels/raw/3416001001.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -2228,6 +3853,12 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
+    },
+    "img:images/channels/raw/3417000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（311x193）"
     },
     "img:images/channels/raw/3418001001.png": {
       "state": "approved",
@@ -2239,11 +3870,1211 @@
       "by": "dolacmeo",
       "at": "2026-12-01 22:13"
     },
+    "img:images/channels/raw/3500000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（319x200）"
+    },
+    "img:images/channels/raw/3500000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3500001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3500001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3500001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3501000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3501000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3501000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3501001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（170x184）"
+    },
+    "img:images/channels/raw/3502000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3502000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3502000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3502001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3502001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3502001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3503000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3503001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（176x170）"
+    },
+    "img:images/channels/raw/3504000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3505000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3505000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3505001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（152x162）"
+    },
+    "img:images/channels/raw/3505001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3506000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x180）"
+    },
+    "img:images/channels/raw/3506001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3506001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3507000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3507001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（126x205）"
+    },
+    "img:images/channels/raw/3508000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3508001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（178x175）"
+    },
+    "img:images/channels/raw/3509000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3509001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（135x176）"
+    },
+    "img:images/channels/raw/3600000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3600000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3600000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（242x150）"
+    },
+    "img:images/channels/raw/3600000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3600000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3600000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3600001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（202x202）"
+    },
+    "img:images/channels/raw/3601000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3603001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3604000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3604000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3604000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3605000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3606001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3607000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3607000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3607001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（210x186）"
+    },
+    "img:images/channels/raw/3607001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3608000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3608000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3610000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:42"
+    },
+    "img:images/channels/raw/3610001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3611000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · guangbomi（280x173）"
+    },
+    "img:images/channels/raw/3611000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（280x173）"
+    },
+    "img:images/channels/raw/3611001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（156x151）"
+    },
+    "img:images/channels/raw/3700000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3700000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3700000010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3700000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（242x150）"
+    },
+    "img:images/channels/raw/3701000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3701000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3701000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3701001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x82）"
+    },
+    "img:images/channels/raw/3701001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3701001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3701001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（996x996）"
+    },
+    "img:images/channels/raw/3701001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3701001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3702000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（320x200）"
+    },
+    "img:images/channels/raw/3702001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/3703000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3703000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3703000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3703000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3704000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（300x186）"
+    },
+    "img:images/channels/raw/3704000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3704001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3705000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:00",
+      "note": "采用候选 · guangbomi（300x186）"
+    },
+    "img:images/channels/raw/3705000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3705000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3705001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3706000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3706000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3706000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3706000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/3706001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3706001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3706001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3707000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（280x168）"
+    },
+    "img:images/channels/raw/3707000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3707001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（2204x783）"
+    },
+    "img:images/channels/raw/3707001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3707001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3708000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3708001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3710000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3710000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（600x600）"
+    },
+    "img:images/channels/raw/3710001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3710001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3711001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3713000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3713001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（152x164）"
+    },
+    "img:images/channels/raw/3715000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3716000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3716001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3716001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3716001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3717000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/3717001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/3717001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4100000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（319x200）"
+    },
+    "img:images/channels/raw/4100000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000901.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000902.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4100000903.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
     "img:images/channels/raw/4100001004.png": {
       "state": "doubt",
       "by": "dolacmeo",
       "at": "2026-12-01 23:27",
       "note": "图上是「河南 HD 河南戏曲」"
+    },
+    "img:images/channels/raw/4100001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4101000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:44"
+    },
+    "img:images/channels/raw/4101001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/4102000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4102000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4102001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（252x200）"
+    },
+    "img:images/channels/raw/4103000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（296x183）"
+    },
+    "img:images/channels/raw/4103000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（297x184）"
+    },
+    "img:images/channels/raw/4103000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4103001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4104000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4104000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4104001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（246x200）"
+    },
+    "img:images/channels/raw/4105000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4105000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4105001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/4106000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4106001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（189x200）"
+    },
+    "img:images/channels/raw/4107000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4107001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（579x156）"
+    },
+    "img:images/channels/raw/4108000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4108000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（265x164）"
+    },
+    "img:images/channels/raw/4109001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（209x200）"
+    },
+    "img:images/channels/raw/4110000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4110001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4111000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4111001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（220x200）"
+    },
+    "img:images/channels/raw/4112000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4112001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（225x200）"
+    },
+    "img:images/channels/raw/4113000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（279x173）"
+    },
+    "img:images/channels/raw/4113000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（279x173）"
+    },
+    "img:images/channels/raw/4113001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（236x200）"
+    },
+    "img:images/channels/raw/4113001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4114000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4114001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（226x200）"
+    },
+    "img:images/channels/raw/4115000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4115001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（453x200）"
+    },
+    "img:images/channels/raw/4115001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4116000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（277x172）"
+    },
+    "img:images/channels/raw/4117000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4117000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4117001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（247x200）"
+    },
+    "img:images/channels/raw/4200000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（304x188）"
+    },
+    "img:images/channels/raw/4200000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4200001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（131x92）"
+    },
+    "img:images/channels/raw/4200001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4201000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4201000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4201000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4202000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4202000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4203000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（242x150）"
+    },
+    "img:images/channels/raw/4203000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4205000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4205001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4205001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4205001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4206000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（302x187）"
+    },
+    "img:images/channels/raw/4206000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（306x190）"
+    },
+    "img:images/channels/raw/4206001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4206001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4207000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x180）"
+    },
+    "img:images/channels/raw/4208000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（305x189）"
+    },
+    "img:images/channels/raw/4208001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4209000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/4209000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · guangbomi（400x400）"
+    },
+    "img:images/channels/raw/4209001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4210000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4210000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4211000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4212000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4212000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4212001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4212001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4213000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4213000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4213001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4228000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4228000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4228001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4300000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000011.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4300001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（210x210）"
     },
     "img:images/channels/raw/4300001002.png": {
       "state": "approved",
@@ -2251,11 +5082,2221 @@
       "at": "2026-12-02 00:12",
       "note": "台标为「湖南经广 90.1」，频率已入库（人工确认）"
     },
+    "img:images/channels/raw/4301001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/4303000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（269x167）"
+    },
+    "img:images/channels/raw/4303001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4304000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（240x150）"
+    },
+    "img:images/channels/raw/4304001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4306001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:46"
+    },
+    "img:images/channels/raw/4308000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4309000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4310000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（397x397）"
+    },
+    "img:images/channels/raw/4310001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4313000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（244x144）"
+    },
     "img:images/channels/raw/4313001002.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-02 00:12",
       "note": "台标为「M96.3 娄底交通频道」，频率已入库（人工确认）"
+    },
+    "img:images/channels/raw/4400000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400000011.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（320x200）"
+    },
+    "img:images/channels/raw/4400000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4400001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4400001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4401000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4401000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4403000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4403000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4403000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4403000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4403001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4403001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4403001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4405000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4405000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4406001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4407000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4407001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4407001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4413000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（640x397）"
+    },
+    "img:images/channels/raw/4413001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（77x108）"
+    },
+    "img:images/channels/raw/4414000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4417000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4418000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4418001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（78x74）"
+    },
+    "img:images/channels/raw/4419000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4419001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/4451000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（319x200）"
+    },
+    "img:images/channels/raw/4451001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（162x189）"
+    },
+    "img:images/channels/raw/4451001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4451001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4500000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（312x194）"
+    },
+    "img:images/channels/raw/4500000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4500001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/4500001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4501000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4501000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4501000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4502000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:44"
+    },
+    "img:images/channels/raw/4502000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4502001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4502001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4504000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4504000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4505000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（281x174）"
+    },
+    "img:images/channels/raw/4505001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4507001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4509001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4600000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4600000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/4600000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4600000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4600000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4600000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4600001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/4600001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/4601000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4601000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/4603000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5000000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（240x150）"
+    },
+    "img:images/channels/raw/5000000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5000001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5000001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5001010001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5100000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（304x191）"
+    },
+    "img:images/channels/raw/5100000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5100001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5100001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5101000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5101000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5101000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5101000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5101000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5101001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5101001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x180）"
+    },
+    "img:images/channels/raw/5103000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5103000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5104000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5104001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5105000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5105000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5105001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5106000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5107000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（300x186）"
+    },
+    "img:images/channels/raw/5108000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5110000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5110000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5111000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:50"
+    },
+    "img:images/channels/raw/5111001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5111001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5113000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（255x158）"
+    },
+    "img:images/channels/raw/5114001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5115000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5116000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5116000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5117000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5117000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5118000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5118000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5119000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5119001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5120000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（289x179）"
+    },
+    "img:images/channels/raw/5134000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5134000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5200000800.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（321x200）"
+    },
+    "img:images/channels/raw/5200000900.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5201001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（198x192）"
+    },
+    "img:images/channels/raw/5204001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（210x210）"
+    },
+    "img:images/channels/raw/5205000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5223000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/5223001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5226001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（252x105）"
+    },
+    "img:images/channels/raw/5300000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5300001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（223x223）"
+    },
+    "img:images/channels/raw/5301000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5301000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5301000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5301000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5301000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5303000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（350x350）"
+    },
+    "img:images/channels/raw/5305000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5305001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（1949x1955）"
+    },
+    "img:images/channels/raw/5306000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5308000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5308001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（100x100）"
+    },
+    "img:images/channels/raw/5309000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5325000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5325001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/5326000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5328000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:53",
+      "note": "采用候选 · guangbomi（260x161）"
+    },
+    "img:images/channels/raw/5328001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（640x640）"
+    },
+    "img:images/channels/raw/5328001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（640x640）"
+    },
+    "img:images/channels/raw/5329000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5329001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/5331000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5333000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5334000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5334000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5400000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5400000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5400000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/5400001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x180）"
+    },
+    "img:images/channels/raw/5401000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5401000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/5401001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（194x153）"
+    },
+    "img:images/channels/raw/6100000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6100000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6101000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6101000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6101001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（180x180）"
+    },
+    "img:images/channels/raw/6102000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6102001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6103001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（108x147）"
+    },
+    "img:images/channels/raw/6104000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6104001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（197x174）"
+    },
+    "img:images/channels/raw/6105000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6105001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（210x210）"
+    },
+    "img:images/channels/raw/6106001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（210x210）"
+    },
+    "img:images/channels/raw/6107000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6107001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（166x176）"
+    },
+    "img:images/channels/raw/6108000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6108000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6108001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（114x128）"
+    },
+    "img:images/channels/raw/6109001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（136x136）"
+    },
+    "img:images/channels/raw/6110000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6110001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（156x135）"
+    },
+    "img:images/channels/raw/6200000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6200000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6200000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6200001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6200001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6200001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6201001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6201001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6205000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/6205001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/6209000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（1080x1080）"
+    },
+    "img:images/channels/raw/6230000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x400）"
+    },
+    "img:images/channels/raw/6230000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x400）"
+    },
+    "img:images/channels/raw/6301001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/6301001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6325000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（280x174）"
+    },
+    "img:images/channels/raw/6400000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6400000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/6400001003.png": {
+      "state": "doubt",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/6401000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6401000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6401000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6401001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/6401001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6402001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6500000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（300x186）"
+    },
+    "img:images/channels/raw/6500000008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500000009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:53"
+    },
+    "img:images/channels/raw/6500001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6500001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6500001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6501000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（312x193）"
+    },
+    "img:images/channels/raw/6501000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（305x189）"
+    },
+    "img:images/channels/raw/6501001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（200x200）"
+    },
+    "img:images/channels/raw/6523001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6528001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6528001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6528001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6529000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/6529000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/6529001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6529001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6540000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x400）"
+    },
+    "img:images/channels/raw/6540000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x400）"
+    },
+    "img:images/channels/raw/6540000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（400x400）"
+    },
+    "img:images/channels/raw/6540001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6540001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6542001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6542001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/6590000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/6590001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/7100000001.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000002.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000003.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（180x180）"
+    },
+    "img:images/channels/raw/7100000011.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000012.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/7100000013.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（152x152）"
+    },
+    "img:images/channels/raw/7100000014.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（500x500）"
+    },
+    "img:images/channels/raw/7100000015.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000016.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（180x180）"
+    },
+    "img:images/channels/raw/7100000017.svg": {
+      "state": "replace",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/7100000018.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:53",
+      "note": "采用候选 · refined（512x512）"
+    },
+    "img:images/channels/raw/7100000019.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100000020.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/7100001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001011.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001012.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001013.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001014.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001015.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001016.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001017.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001018.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/7100001019.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001020.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001021.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/7100001022.png": {
+      "state": "replace",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/7100001023.svg": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/8100000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8100000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8100000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8100001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/8100001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "img:images/channels/raw/8100001004.svg": {
+      "state": "doubt",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/8100001005.svg": {
+      "state": "doubt",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/8100001006.svg": {
+      "state": "doubt",
+      "by": "dolacmeo",
+      "at": "2026-12-06 15:48"
+    },
+    "img:images/channels/raw/8100001007.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001008.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001009.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001010.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001011.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001012.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001013.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8100001014.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8200000001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200000002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200000003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200000004.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200000005.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200000006.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:55"
+    },
+    "img:images/channels/raw/8200001001.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:27"
+    },
+    "img:images/channels/raw/8200001002.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:03"
+    },
+    "site:1905": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:acfun": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:ahtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:bestv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：百视TV-HK 官方 App 图标 1024→512（东方明珠新媒体）"
+    },
+    "site:bilibili": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:btime": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:cbn": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:cctv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:centv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:changba": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:china": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:chinadaily": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:chinanews": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:cnr": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:cnwest": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：起点新闻官方 App 图标 1024→512（陕西广电融媒体）"
+    },
+    "site:cri": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:cztv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:dedao": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:douyin": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:douyu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:fanqiechangting": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:fanshu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:fjtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:funshion": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:gdtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:gmw": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:gstv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:gxtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:gzstv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:haokan": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:hebtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:hema": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:hnntv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:hntv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:hongguo": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:huajiao": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:huya": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:iqilu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:iqiyi": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:itouchtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:ixigua": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:jlntv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:jstv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:jxntv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kaishu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:kankanews": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kk": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:koudai": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kuaishou": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kugou": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kuke": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:kuwo": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:lanren": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:le": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:57"
+    },
+    "site:lizhi": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:06"
+    },
+    "site:maiduidui": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：埋堆堆官方 App 图标 1024→512"
+    },
+    "site:maoer": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:mgtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:miguvideo": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:netease-music": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:nmtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:nxtv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 13:56",
+      "note": "已更换：黄河云视官方 App 图标 1024→512（宁夏广播电视台）"
+    },
+    "site:people": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:pptv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:qimao": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:qingting": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:qqmusic": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:qstheory": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:sctv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:sdxw": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:shidian": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:sohu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:tencentvideo": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:tudou": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:tv189": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:v1": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:vcinema": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:wasu": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:xiaoyuzhou": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:ximalaya": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:xinhua": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:xjtvs": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:yangshipin": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:yntv": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:youku": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:youth": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:yunting": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
+    },
+    "site:yy": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-06 12:59"
     }
   }
 }

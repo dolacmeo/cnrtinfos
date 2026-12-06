@@ -316,8 +316,8 @@ def attach_state(state, kinds):
     for k in kinds:
         for it in k["items"]:
             saved = state.get(k["key"] + ":" + it["id"]) or {}
-            if saved.get("state"):
-                it["state"] = saved["state"]
+            if saved:
+                it["state"] = saved.get("state") or ""
             if saved.get("note"):
                 it["note"] = saved["note"]
             if saved.get("pick"):
@@ -444,6 +444,28 @@ def build():
     kinds.append(kind_obj("freq", "ch", "广播频率", "frequencies.tsv：每个频道每条频率一行，来源与层级逐条可查", "台号 | 波段 | 频率",
                           ["台号", "频道", "波段", "频率", "城市", "层级", "更新", "来源域名"], freq_items))
 
+    # 可靠信源直接过审：层级 1（总局）/ 2（持证台官网、省局公示）/ 3（百科、商业站点、
+    # 台标图面）只要带来源 URL 都视为可靠；只有完全无来源的条目才留人工。
+    for it in freq_items:
+        fld = it.get("fields") or {}
+        _tier = (fld.get("sourceTier") or "").strip()
+        _src = (fld.get("source") or "").strip()
+        _note = fld.get("note") or ""
+        if not _src:
+            continue
+        if _tier in ("1", "2"):
+            it["state"] = "approved"
+            it["note"] = "自动过审：官方来源（层级 %s）" % _tier
+        elif _tier == "3" and "台标" in _note:
+            it["state"] = "approved"
+            it["note"] = "自动过审：台标图面（频道标志）"
+        elif _tier == "3":
+            it["state"] = "approved"
+            it["note"] = "自动过审：百科 / 商业站点（层级 3）"
+        else:
+            it["state"] = "approved"
+            it["note"] = "自动过审：有来源 URL（未标层级）"
+
     # ---------- 频率官方来源清单 ----------
     fsrc_items = []
     fsrc_used = set()
@@ -485,15 +507,15 @@ def build():
     kinds.append(kind_obj("broadcaster", "ch", "播出机构", "broadcasters.json：地级以上 411 + 县级 + 移动数字电视，含持证号与频道数", "持证号 / 名称",
                           ["层级", "省", "名称", "许可证", "电视数", "广播数"], bc_items))
 
-    # ---------- 图片（台标 / 运营商 / 供应商 / 设备照片 / 候选） ----------
+    # ---------- 图片（台标 / 运营商 / 供应商 / 候选） ----------
     img_items = []
     alts_map = {}
-    ah, arows = read_tsv(IMG / "channels" / "alternates" / "meta.tsv")
+    ah, arows = read_tsv(IMG / "channels" / "doubt" / "meta.tsv")
     for row in arows:
         d = dict(zip(ah, row))
         num = d.get("number", "")
         site = d.get("site", "")
-        rel_alt = "images/channels/alternates/%s--%s.png" % (num, site)
+        rel_alt = "images/channels/doubt/%s--%s.png" % (num, site)
         if not site or not (ROOT / rel_alt).is_file():
             continue
         alts_map.setdefault(num, []).append({
@@ -516,6 +538,29 @@ def build():
             dup_of.setdefault(logo_hashes[digest], stem)
         else:
             logo_hashes[digest] = stem
+
+    # 广播台标的视觉识别文字：用来排除图上印着 TV / 电视台 的非广播台标
+    _radio_text = {}
+    _vt = ROOT / "data" / "channels" / "candidates" / "radio-logo-vision.tsv"
+    if _vt.exists():
+        for _line in _vt.read_text(encoding="utf-8").splitlines():
+            _p = _line.split("\t")
+            if len(_p) >= 9 and _p[0].strip() and _p[0].strip() != "number":
+                _radio_text[_p[0].strip()] = _p[8]
+
+    def _size_ok(w, h):
+        # 长边 ≥256、短边 ≥128 即视为够清晰
+        return max(w, h) >= 256 and min(w, h) >= 128
+
+    def _radio_text_ok(stem):
+        txt = _radio_text.get(stem)
+        if txt is None:
+            return False
+        low = txt.lower()
+        # 只禁 TV 与「广播电视台」；出现 广播 / 电台 / 频率 / 频点 都是合格广播台标
+        if ("tv" in low) or ("广播电视台" in txt):
+            return False
+        return True
 
     def channel_meta(ch):
         if not ch:
@@ -546,13 +591,25 @@ def build():
             issues.append("与 %s 重复" % dup_of[stem])
         if not src:
             issues.append("缺来源")
+        _auto = ""
+        _radio_ok = (ch.get("mediaType") != "radio") or _radio_text_ok(stem)
+        if size and _size_ok(w, h) and has_alpha(path) and src and not alts_map.get(stem) and _radio_ok:
+            _auto = "自动过审：%d×%d 透明 PNG，来源 %s" % (w, h, domain_of(src) or "已标注")
+        elif (ch.get("mediaType") == "radio" and size and _size_ok(w, h) and src
+              and stem not in dup_of and _radio_ok):
+            _auto = "自动过审：广播台标 %d×%d，图上无 TV/电视台，来源 %s" % (w, h, domain_of(src) or "已标注")
         cells = ["%d×%d" % (w, h) if size else "—", human_bytes(path.stat().st_size),
                  (dup_of.get(stem) or "—"), domain_of(src) or "—"]
         item = mk(rel, ch.get("name") or stem, cells, issues,
                   thumb=PREFIX + rel + "?v=" + digest_of[stem][:8], url=PREFIX + rel,
-                  lock=lock_of(rel, digest_of[stem]), src=src, meta=channel_meta(ch), sub="logo",
+                  lock=lock_of(rel, digest_of[stem]), src=src, meta=channel_meta(ch), sub="logo", default_state=("approved" if _auto else ""),
                   fields={"source": src})
+        if _auto:
+            item["note"] = _auto
         alts = alts_map.get(stem)
+        _mt = "电视" if ch.get("mediaType") == "tv" else ("广播" if ch.get("mediaType") == "radio" else "")
+        if _mt:
+            item["mediaType"] = _mt
         if alts:
             item["alts"] = alts
             item["alt"] = alts[0]
@@ -568,6 +625,15 @@ def build():
                             ["缺图：raw 目录没有这个文件"], meta=channel_meta(c), sub="logo",
                             fields={"source": ""}))
 
+    # 缺图站位不进「待办」，统一归「待补充」
+    for _it in img_items:
+        if _it.get("sub") == "logo" and not _it.get("thumb"):
+            _it["state"] = "todo"
+            _it["note"] = _it.get("note") or "缺图：待补充"
+            _mc = by_number.get(_it["id"].rsplit("/", 1)[-1][:-4]) or {}
+            _mmt = "电视" if _mc.get("mediaType") == "tv" else ("广播" if _mc.get("mediaType") == "radio" else "")
+            if _mmt:
+                _it["mediaType"] = _mmt
     carrier_names = {"cm": "中国移动", "ct": "中国电信", "cu": "中国联通", "cbn": "中国广电"}
     for path in sorted((IMG / "carriers").glob("*.png")):
         stem = path.stem
@@ -617,19 +683,34 @@ def build():
                             thumb=PREFIX + rel, url=PREFIX + rel, lock=lock_of(rel),
                             src=photo_src.get(rel, ""), meta="设备照片", sub="photo",
                             fields={"source": photo_src.get(rel, "")}))
-    kinds.append(kind_obj("img", "img", "图片资源", "台标 raw（含 635 个缺图站位）、运营商 LOGO、供应商 LOGO、设备照片", "文件（images/ 下）",
+    # 设备照片归「机型」类目复核，不混进台标审核
+    img_items = [x for x in img_items if x.get("sub") not in ("photo", "carrier", "vendor")]
+    kinds.append(kind_obj("img", "img", "台标", "台标 raw：缺图站位归待补充；运营商 / 供应商 / 设备照片不在这里", "台号（images/channels/raw）",
                           ["尺寸", "大小", "内容重复", "来源域名 / 类型"], img_items))
 
+    # 图标一旦确定（img 条目已审核），该台号其余候选不再进入审核列表
+    _settled = {
+        key.split(":", 1)[1].rsplit("/", 1)[-1][:-4]
+        for key, rec in state.items()
+        if key.startswith("img:images/channels/raw/") and (rec or {}).get("state") == "approved"
+    }
     alt_items = []
     for stem, alts in alts_map.items():
+        if stem in _settled:
+            continue
         ch = by_number.get(stem) or {}
         for a in alts:
             alt_items.append(mk(stem + "|" + a["site"], (ch.get("name") or stem) + " · 候选 " + a["site"],
                                 [a["cells"][0], a["cells"][1], a["cells"][2], a["reason"]],
                                 thumb=a["thumb"], url=a["url"], src=a["source"], meta="候选台标",
                                 fields={"source": a["source"], "reason": a["reason"]}))
-    kinds.append(kind_obj("alt", "img", "候选台标", "alternates/ + meta.tsv：分辨率更大的备选台标，采纳后覆盖 raw/", "台号 | 站点",
+    kinds.append(kind_obj("alt", "img", "候选台标", "doubt/ + meta.tsv：存疑台标的备选图，采纳后覆盖 raw/", "台号 | 站点",
                           ["现有尺寸", "候选尺寸", "来源域名", "理由"], alt_items))
+    for _it in alt_items:
+        _ch = by_number.get(_it["id"].split("|")[0]) or {}
+        _mt2 = "电视" if _ch.get("mediaType") == "tv" else ("广播" if _ch.get("mediaType") == "radio" else "")
+        if _mt2:
+            _it["mediaType"] = _mt2
 
     # ---------- 设备 ----------
     model_items = []
@@ -693,9 +774,38 @@ def build():
     # ---------- 网站 ----------
     sites_doc = json.loads((ROOT / "data" / "websites" / "websites.json").read_text(encoding="utf-8"))
     site_items = []
+    icon_rank_of = {}
     for s in sites_doc.get("sites") or []:
         lic = s.get("networkLicense") or {}
         logo = s.get("logo") or ""
+        fmt = (s.get("logoFormat") or "").lower()
+        if not fmt and logo:
+            fmt = Path(logo).suffix.lstrip(".").lower()
+        logo_path = (ROOT / logo) if logo else None
+        alpha = fmt == "svg"
+        if fmt == "png" and logo_path is not None and logo_path.is_file():
+            alpha = has_alpha(logo_path)
+        if fmt == "svg":
+            icon_rank = 0
+        elif fmt == "png" and alpha:
+            icon_rank = 1
+        elif fmt == "png":
+            icon_rank = 2
+        elif fmt in ("jpg", "jpeg"):
+            icon_rank = 3
+        else:
+            icon_rank = 4
+        if not logo:
+            icon_txt = "缺"
+        elif s.get("logoWidth"):
+            icon_txt = "%d×%d·%s" % (s["logoWidth"], s.get("logoHeight") or 0, fmt or "?")
+        else:
+            icon_txt = (fmt or "?").upper()
+        if logo and fmt == "png":
+            icon_txt += "·透明" if alpha else "·不透明"
+        _ls = (s.get("logoSource") or "").lower()
+        if logo and any(t in _ls for t in ("appicon", "mzstatic", "apple", "googleusercontent", "play-lh")):
+            icon_txt += "·App图标"
         issues = []
         if not lic.get("no"):
             issues.append("无网络视听许可证")
@@ -705,18 +815,31 @@ def build():
             issues.append("图标文件缺失")
         if s.get("logoWidth") and s.get("logoWidth") < 64:
             issues.append("图标宽度 %dpx < 64" % s["logoWidth"])
+        if logo and fmt in ("jpg", "jpeg"):
+            issues.append("JPG 图标（优先 SVG / 透明 PNG）")
+        elif logo and fmt == "png" and not alpha:
+            issues.append("PNG 不透明（优先 SVG / 透明 PNG）")
+        elif logo and fmt and fmt not in ("svg", "png"):
+            issues.append("图标格式 %s（优先 SVG / 透明 PNG）" % fmt)
+        if logo and s.get("logoWidth") and s.get("logoHeight"):
+            _w, _h = s["logoWidth"], s["logoHeight"]
+            if max(_w, _h) and abs(_w - _h) > max(4, 0.12 * max(_w, _h)):
+                issues.append("非方形 %d×%d（App 图标通常 1:1）" % (_w, _h))
         cells = [s.get("id", ""), s.get("name", ""), s.get("domain", ""), "/".join(s.get("types") or []),
                  lic.get("no") or "缺", s.get("ownership") or "—",
-                 ("%d×%d" % (s.get("logoWidth"), s.get("logoHeight"))) if s.get("logoWidth") else "缺"]
+                 icon_txt]
         site_fields = {"name": s.get("name", ""), "domain": s.get("domain", ""), "url": s.get("url", ""),
                        "company": s.get("company", ""), "types": "/".join(s.get("types") or []),
                        "description": s.get("description", ""), "ownership": s.get("ownership") or "",
                        "license": lic.get("no") or "", "logoSource": s.get("logoSource", "")}
+        icon_rank_of[s.get("id", "")] = icon_rank
         site_items.append(mk(s.get("id", ""), s.get("name", ""), cells, issues,
                              thumb=PREFIX + logo if logo else "", url=s.get("url", ""), src=s.get("logoSource", ""),
                              meta=s.get("company", ""), fields=site_fields))
-    kinds.append(kind_obj("site", "site", "网站目录", "data/websites/websites.json：在线视频 / 音频 / 直播网站与图标、许可证", "site id",
+    kinds.append(kind_obj("site", "site", "网站目录", "data/websites/websites.json：网站与图标、许可证；图标优先 SVG > 透明 PNG > JPG，采用官方 App 图标（图标上不得有广告）", "site id",
                           ["id", "名称", "域名", "类型", "许可证", "所有制", "图标"], site_items))
+    for _it in site_items:
+        _it["iconRank"] = icon_rank_of.get(_it["id"], 4)
 
     # ---------- 法规 ----------
     reg_doc = json.loads((ROOT / "data" / "regulations" / "index.json").read_text(encoding="utf-8"))
@@ -872,7 +995,7 @@ def build():
 
     domains = [
         {"key": "ch", "label": "频道库", "desc": "频道、别名、频率、播出机构"},
-        {"key": "img", "label": "台标与图片", "desc": "台标 raw / 候选 / 运营商 / 供应商 / 设备照片"},
+        {"key": "img", "label": "台标", "desc": "台标 raw 与候选图"},
         {"key": "dev", "label": "设备库", "desc": "机型、品牌"},
         {"key": "site", "label": "网站目录", "desc": "在线视频 / 音频 / 直播网站"},
         {"key": "reg", "label": "法规政策", "desc": "总局政策法规与行业标准"},

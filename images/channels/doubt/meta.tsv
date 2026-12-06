@@ -1,0 +1,15 @@
+# 台标候选：现存台标可用、但广播迷版本分辨率/画幅更大，留待人工审核决定是否替换（2026-12-02）
+# ours/gbm = 现有与候选的像素尺寸；候选图存于 images/channels/alternates/<台号>--guangbomi.png
+# 审核页 tools/review.html 会在该频道下并排显示候选；标「需更换」即采纳候选
+number	name	site	sourceUrl	oursSize	altSize	reason	fetchedAt
+1100001900	戏曲	refined		300x180	300x180	refining 处理版	2026-12-06
+1400001001	山西综合广播	refined		300x180	300x180	refining 处理版	2026-12-06
+1400001002	山西经济广播	refined		300x180	300x180	refining 处理版	2026-12-06
+1403001001	阳泉综合广播	refined		252x93	252x93	refining 处理版	2026-12-06
+1501000900	足球	refined		300x180	300x180	refining 处理版	2026-12-06
+2102001001	大连新闻综合广播	refined		284x134	284x134	refining 处理版	2026-12-06
+2102001005	大连少儿广播	refined		300x180	300x180	refining 处理版	2026-12-06
+2301001006	哈尔滨古典音乐广播	refined		367x367	367x367	refining 处理版	2026-12-06
+2302000002	齐齐哈尔经济·法治频道	refined		300x180	300x180	refining 处理版	2026-12-06
+4100001004	河南戏曲广播频道	refined		200x200	200x200	refining 处理版	2026-12-06
+6400001003	宁夏音乐广播	refined		227x227	227x227	refining 处理版	2026-12-06

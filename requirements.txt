@@ -6,3 +6,5 @@ numpy>=2.0
 scipy>=1.10
 pillow>=10.0
 resvg-py>=0.5
+# 仅发布 Release 时需要（scripts/publish_github.py）；缺省不影响构建与校验
+requests>=2.31
