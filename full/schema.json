@@ -1,0 +1,1077 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/dolacmeo/cnrtinfos/main/dist/schema.json",
+  "title": "CNRTINFOS",
+  "type": "object",
+  "required": [
+    "schema",
+    "generatedAt",
+    "channels"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cnrtinfos/v1"
+    },
+    "generatedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "fetchedAt": {
+            "type": "string"
+          },
+          "publishedAt": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "channels": {
+          "type": "integer"
+        },
+        "tv": {
+          "type": "integer"
+        },
+        "radio": {
+          "type": "integer"
+        },
+        "logos": {
+          "type": "integer"
+        }
+      }
+    },
+    "idRule": {
+      "type": "string"
+    },
+    "broadcasters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "province": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tvCount": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "radioCount": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "carriers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "shortName": {
+            "type": "string"
+          },
+          "logo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "number",
+          "name",
+          "mediaType",
+          "category",
+          "level",
+          "status",
+          "region"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z]{2,5}$"
+          },
+          "number": {
+            "type": "string",
+            "pattern": "^[0-9]{10}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nameHans": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "groupHans": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mediaType": {
+            "enum": [
+              "tv",
+              "radio"
+            ]
+          },
+          "category": {
+            "type": "string"
+          },
+          "level": {
+            "enum": [
+              "central",
+              "province",
+              "city",
+              "county"
+            ]
+          },
+          "status": {
+            "enum": [
+              "active",
+              "closed"
+            ]
+          },
+          "region": {
+            "type": "object",
+            "required": [
+              "province",
+              "gb"
+            ],
+            "properties": {
+              "province": {
+                "type": "string"
+              },
+              "gb": {
+                "type": "string",
+                "pattern": "^[0-9]{6}$"
+              }
+            }
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quality": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "max": {
+                "enum": [
+                  "SD",
+                  "HD",
+                  "4K",
+                  "8K"
+                ]
+              },
+              "variants": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "SD",
+                    "HD",
+                    "4K",
+                    "8K"
+                  ]
+                }
+              },
+              "simulcast": {
+                "type": "boolean"
+              }
+            }
+          },
+          "frequencies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "band",
+                "value"
+              ],
+              "properties": {
+                "band": {
+                  "enum": [
+                    "FM",
+                    "AM",
+                    "MW",
+                    "SW",
+                    "DAB"
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "city": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "refs": {
+            "type": "object"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "mediaType": {
+                  "const": "tv"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "general",
+                    "news",
+                    "sports",
+                    "movie",
+                    "kids",
+                    "education",
+                    "business",
+                    "science",
+                    "culture",
+                    "agriculture",
+                    "shopping",
+                    "paid",
+                    "other"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "mediaType": {
+                  "const": "radio"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "category": {
+                  "enum": [
+                    "general",
+                    "news",
+                    "traffic",
+                    "music",
+                    "business",
+                    "culture",
+                    "life",
+                    "agriculture",
+                    "education",
+                    "sports",
+                    "elder",
+                    "ethnic",
+                    "paid",
+                    "other"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "devices": {
+      "type": "object",
+      "required": [
+        "schema",
+        "generatedAt",
+        "brands",
+        "carriers",
+        "models",
+        "sources"
+      ],
+      "properties": {
+        "schema": {
+          "const": "cnrtinfos/devices/v1"
+        },
+        "generatedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "updatedAt": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "evidenceDoc": {
+          "type": "string"
+        },
+        "logoSpec": {
+          "type": "object"
+        },
+        "stats": {
+          "type": "object"
+        },
+        "carriers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "code",
+              "name"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "boxBrand": {
+                "type": "string"
+              },
+              "formerBoxBrand": {
+                "type": "string"
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "brands": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "code",
+              "name",
+              "type"
+            ],
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "nameEn": {
+                "type": "string"
+              },
+              "fullName": {
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "vendor",
+                  "operator"
+                ]
+              },
+              "carrier": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "website": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "logo": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "logoSource": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "status": {
+                "type": "string"
+              },
+              "evidenceLevel": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidenceRefs": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "models": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "brand",
+              "model"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "brand": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "series": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "cpu": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "carriers": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "cm",
+                    "ct",
+                    "cu",
+                    "cbn",
+                    "other"
+                  ]
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "carrierModels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "carrier",
+              "model"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "carrier": {
+                "type": "string"
+              },
+              "model": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "vendors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "vendorCodes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "notes": {
+                "type": "string"
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "detail": {
+          "type": "object",
+          "required": [
+            "schema",
+            "brands",
+            "models"
+          ],
+          "properties": {
+            "schema": {
+              "const": "cnrtinfos/devices/models/v1"
+            },
+            "updatedAt": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "fieldNotes": {
+              "type": "object"
+            },
+            "stats": {
+              "type": "object"
+            },
+            "brands": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "code",
+                  "name"
+                ],
+                "properties": {
+                  "code": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "nameEn": {
+                    "type": "string"
+                  },
+                  "fullName": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "enum": [
+                      "vendor",
+                      "operator"
+                    ]
+                  },
+                  "carrier": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "website": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "logo": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "modelCount": {
+                    "type": "integer"
+                  }
+                }
+              }
+            },
+            "models": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "brand",
+                  "model"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "brand": {
+                    "type": "string"
+                  },
+                  "brandName": {
+                    "type": "string"
+                  },
+                  "brandEn": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "aliases": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "series": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "carrierNote": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "type": {
+                    "enum": [
+                      "iptv",
+                      "ott",
+                      "cable",
+                      "converter"
+                    ]
+                  },
+                  "carriers": {
+                    "type": "array",
+                    "items": {
+                      "enum": [
+                        "cm",
+                        "ct",
+                        "cu",
+                        "cbn",
+                        "other"
+                      ]
+                    }
+                  },
+                  "releaseDate": {
+                    "type": [
+                      "string",
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "productionPeriod": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "status": {
+                    "enum": [
+                      "active",
+                      "legacy",
+                      "unknown"
+                    ]
+                  },
+                  "system": {
+                    "type": "object"
+                  },
+                  "hardware": {
+                    "type": "object",
+                    "properties": {
+                      "cpu": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "cpuCores": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "gpu": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "ram": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "rom": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "wifi": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "ethernet": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "ports": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "resolution": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "videoDecode": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  },
+                  "images": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "path"
+                      ],
+                      "properties": {
+                        "path": {
+                          "type": "string"
+                        },
+                        "sourceUrl": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "pageUrl": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "caption": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "kind": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "notes": {
+                    "type": "string"
+                  },
+                  "evidenceLevel": {
+                    "enum": [
+                      "A",
+                      "B",
+                      "C"
+                    ]
+                  },
+                  "confidence": {
+                    "enum": [
+                      "high",
+                      "medium",
+                      "low"
+                    ]
+                  },
+                  "dataCompleteness": {
+                    "type": "number"
+                  },
+                  "variants": {
+                    "type": "array",
+                    "items": {
+                      "type": "object"
+                    }
+                  },
+                  "refs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "title"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "websites": {
+      "type": "object",
+      "required": [
+        "schema",
+        "generatedAt",
+        "sites"
+      ],
+      "properties": {
+        "schema": {
+          "const": "cnrtinfos/websites/v1"
+        },
+        "generatedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "updatedAt": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "licenseNote": {
+          "type": "string"
+        },
+        "stats": {
+          "type": "object",
+          "properties": {
+            "sites": {
+              "type": "integer"
+            },
+            "withLogo": {
+              "type": "integer"
+            },
+            "types": {
+              "type": "object"
+            }
+          }
+        },
+        "sites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "domain",
+              "url",
+              "types",
+              "logo"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "domain": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "company": {
+                "type": "string"
+              },
+              "types": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "video",
+                    "audio",
+                    "live"
+                  ]
+                }
+              },
+              "description": {
+                "type": "string"
+              },
+              "logo": {
+                "type": "string"
+              },
+              "logoFormat": {
+                "enum": [
+                  "png",
+                  "svg"
+                ]
+              },
+              "logoWidth": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "logoHeight": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "logoSource": {
+                "type": "string"
+              },
+              "logoNote": {
+                "type": "string"
+              },
+              "networkLicense": {
+                "type": "object"
+              },
+              "ownership": {
+                "enum": [
+                  "state",
+                  "state-invested",
+                  "private"
+                ]
+              },
+              "ownershipNote": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

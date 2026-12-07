@@ -1,0 +1,37 @@
+{
+  "schema": "cnrtinfos/dist/v1",
+  "version": "20261207",
+  "assetRef": "main",
+  "repo": "dolacmeo/cnrtinfos",
+  "generatedAt": "2026-12-07",
+  "base": "https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/",
+  "variants": {
+    "full": "https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/full/",
+    "min": "https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/"
+  },
+  "tagged": {
+    "full": "https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/full/",
+    "min": "https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/"
+  },
+  "images": true,
+  "stats": {
+    "tv": 1114,
+    "radio": 1010,
+    "logos": 1601,
+    "logoMissing": 523,
+    "imageFiles": 3780
+  },
+  "files": [
+    "cnrtinfos.json",
+    "channels.min.json",
+    "schema.json",
+    "tv.json",
+    "radio.json",
+    "logos-tv.json",
+    "logos-radio.json",
+    "devices.json",
+    "websites.json",
+    "cnrtinfos.css",
+    "cnrtinfos.js"
+  ]
+}
