@@ -1,4 +1,4 @@
-# 节目数据与 Web 资源（20261206）
+# 节目数据与 Web 资源（20261207）
 
 > 本文说明 `dist/` 下**分媒体节目数据**、**频道图（台标）索引**、**样式表**、**页面脚本**的生成物、
 > 用法、当前数据规模与覆盖率，以及 jsDelivr 在线调用与版本发布方式。
@@ -18,12 +18,14 @@
 | `dist/cnrtinfos.js` | 自动挂载脚本 | 源文件 `web/cnrtinfos.js` |
 | `dist/cnrtinfos.json` | 全量合并数据（原有） | `scripts/build.py` |
 | `dist/channels.min.json` | 精简列表（原有） | `scripts/build.py` |
-| `dist/schema.json` | JSON Schema（原有） | `scripts/build.py` |
+| `dist/schema.json` | JSON Schema（原有；`definitions` 段另含 devices / websites 定义） | `scripts/build.py` |
+| `dist/devices.json` | 设备库：品牌 / LOGO 目录 + 机型详情（2026-12 新增） | `scripts/build.py` |
+| `dist/websites.json` | 网站目录：名称、域名、图标路径与来源（2026-12 新增） | `scripts/build.py` |
 
 构建顺序固定：
 
 ```bash
-python scripts/build.py --date 2026-12-06   # 先重建全量 dist
+python scripts/build.py --date 2026-12-07   # 先重建全量 dist
 python scripts/build_web.py                 # 再生成分媒体数据与 Web 资源
 python scripts/build_web.py --check         # 只比对（CI 同款）
 ```
@@ -36,7 +38,7 @@ python scripts/build_web.py --check         # 只比对（CI 同款）
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "tv",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "stats": {
     "channels": 1114,
     "active": 1113,
@@ -92,7 +94,7 @@ images/channels/matrix/index.json     雪碧图坐标索引
 {
   "schema": "cnrtinfos/logos/v1",
   "mediaType": "radio",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "stats": { "channels": 1010, "withLogo": 705, "missing": 305, "spriteTiles": 705, "sprites": 9 },
   "sprite": {
     "cell": 256,
@@ -271,9 +273,9 @@ document.addEventListener("cnrt:channel", function (e) { console.log(e.detail.na
 
 ## 六、jsDelivr 在线调用
 
-产物**只以标签发布**，远端不保留产物分支。每次发布生成一份自包含的静态站点目录（约 128 MB / 3,523 个文件），
+产物**只以标签发布**，远端不保留产物分支。每次发布生成一份自包含的静态站点目录（约 149 MB / 约 3,800 个文件），
 包含全部成品——数据 JSON、样式表、脚本，以及样式表引用的所有图片，
-由日期标签（如 `20261206`）与滚动标签 `latest` 共同引用。
+由日期标签（如 `20261207`）与滚动标签 `latest` 共同引用。
 
 ### 1. 两个版本
 
@@ -284,7 +286,7 @@ document.addEventListener("cnrt:channel", function (e) { console.log(e.detail.na
 | `full/` | 带缩进（可读、便于 diff） | 未压缩（带注释、可调试） |
 | `min/` | 紧凑单行 | 压缩版（去注释、折叠空白） |
 
-体积对比（20261206）：
+体积对比（20261207）：
 
 | 文件 | full | min | 压缩率 |
 |---|---:|---:|---:|
@@ -293,10 +295,13 @@ document.addEventListener("cnrt:channel", function (e) { console.log(e.detail.na
 | cnrtinfos.json | 2247.0 KB | 1399.1 KB | 62% |
 | logos-tv.json | 253.1 KB | 153.0 KB | 60% |
 | logos-radio.json | 202.6 KB | 122.9 KB | 61% |
+| devices.json | 597.6 KB | 374.8 KB | 63% |
+| websites.json | 74.2 KB | 56.7 KB | 76% |
 | cnrtinfos.css | 467.3 KB | 452.2 KB | 97% |
-| cnrtinfos.js | 9.8 KB | 6.5 KB | 67% |
+| cnrtinfos.js | 9.8 KB | 6.5 KB | 66% |
 
 CSS 本就逐条规则紧凑，压缩收益有限；JSON 与 JS 收益明显。两版渲染结果逐像素一致（已实测）。
+体积按**工作区字节**计（Windows 检出为 CRLF）；仓库内容与 CDN 返回为 LF，数值约小 3–4%，以 Release 附件与 CDN 实际大小为准。
 
 ### 2. 三个入口
 
@@ -309,10 +314,10 @@ https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/full/cnrtinfos.css
 https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.css
 
 # 日期标签（不可变，锁定该次发布）
-https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/min/cnrtinfos.css
+https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css
 ```
 
-`@latest` 随发布移动，`@20261206` 永远不变。
+`@latest` 随发布移动，`@20261207` 永远不变。
 
 ### 3. 分支目录结构
 
@@ -321,12 +326,14 @@ https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/min/cnrtinfos.css
 ├── full/                             完整版
 │   ├── cnrtinfos.css / cnrtinfos.js
 │   ├── tv.json / radio.json / logos-*.json
+│   ├── devices.json / websites.json
 │   └── cnrtinfos.json / channels.min.json / schema.json
 ├── min/                              压缩版（同名文件）
 ├── images/                           两个版本共用的图片
 │   ├── channels/matrix/*.png|.webp   雪碧图（默认模式）
+│   ├── channels/matrix/index.json    雪碧图坐标索引（与 Release 包一致）
 │   ├── channels/x256/*.png|.webp     256 方块图（--x256，也是 --file 的回落）
-│   └── carriers/  vendors/  websites/  icons/
+│   └── carriers/  vendors/  websites/  icons/  devices/
 ├── version.json                      版本、统计、两版地址
 ├── README.md
 └── LICENSE / DISCLAIMER.md
@@ -342,8 +349,8 @@ https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/min/cnrtinfos.css
 ### 4. 发布流程与提交信息
 
 ```bash
-python scripts/package_release.py --version 20261206
-python scripts/build_cdn.py --version 20261206 --ref main --push
+python scripts/package_release.py --version 20261207
+python scripts/build_cdn.py --version 20261207 --ref main --push
 ```
 
 `build_cdn.py` 会：
@@ -351,7 +358,7 @@ python scripts/build_cdn.py --version 20261206 --ref main --push
 1. 生成自包含产物目录（full/ 与 min/ 两套数据与样式表 + 共用图片）；
 2. 用 `scripts/release_notes.py` 生成发布说明，**同时**写进产物提交信息、`RELEASE_NOTES.md` 与 Release 正文——
    三者内容一致，提交信息里写明「本版内容」与「本版变化」；
-3. 在产物提交上打 `20261206` 与 `latest` 两个标签并推送。
+3. 在产物提交上打 `20261207` 与 `latest` 两个标签并推送。
 
 ### 5. 缓存刷新
 
@@ -361,7 +368,7 @@ python scripts/build_cdn.py --version 20261206 --ref main --push
 curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 ```
 
-标签 `@20261206` 不可变，不需要刷新。
+标签 `@20261207` 不可变，不需要刷新。
 
 ### 4. 最小示例
 
@@ -377,7 +384,7 @@ curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 > 注意：`fetch` 需要 HTTP(S) 环境，直接双击本地 `file://` 打开会因同源策略读不到 JSON；
 > 本地预览请用任意静态服务器（如 `python -m http.server`）。
 
-### 5. 已发布地址（20261206）
+### 5. 已发布地址（20261207）
 
 | 用途 | 地址 |
 |---|---|
@@ -385,26 +392,31 @@ curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 | 样式表（最新，完整版） | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/full/cnrtinfos.css> |
 | 页面脚本（最新，压缩版） | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.js> |
 | 版本元信息 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/version.json> |
-| 锁定版本样式表 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261206/min/cnrtinfos.css> |
-| Release 页面 | <https://github.com/dolacmeo/cnrtinfos/releases/tag/20261206> |
+| 锁定版本样式表 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css> |
+| Release 页面 | <https://github.com/dolacmeo/cnrtinfos/releases/tag/20261207> |
 
-Release 附件（2026-12-06 发布，均已上传）：
+Release 附件（2026-12-07 包；大小由 `package_release.py` 现算，发布后即为本版附件）：
 
 | 附件 | 大小 | 内容 |
 |---|---:|---|
-| `cnrtinfos-20261206.zip` | 125.0 MB | 数据、样式表、脚本，以及雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标资源 |
-| `cnrtinfos-logos-20261206.zip` | 164.9 MB | README + 台标原图 `images/channels/raw/` 1,601 张 |
-| `SHA256SUMS.txt` | 184 B | 两个 zip 的 sha256，下载后请自行核对 |
+| `cnrtinfos-20261207.zip` | 138.4 MB | 数据、样式表、脚本，以及雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标 / 设备照片资源 |
+| `cnrtinfos-logos-20261207.zip` | 156.4 MB | README + 台标原图 `images/channels/raw/` 1,601 张 |
+| `SHA256SUMS.txt` | 272 B | 两个 zip 与嵌入清单的 sha256，下载后请自行核对 |
+| `EMBED-MANIFEST.txt` | 0.4 MB | 最小嵌入清单的逐文件 sha256（3,795 行），`sha256sum -c` 可直接校验 |
 
 校验和以 Release 附带的 `SHA256SUMS.txt` 为准（每次重新打包会变，不在文档里写死）。
+`EMBED-MANIFEST.txt` 的哈希按 **Release 包内字节**计算：`dist/cnrtinfos.css`、`dist/cnrtinfos.min.css`、
+`dist/logos-tv.json`、`dist/logos-radio.json` 在打包时已把 raw 改写成 x256，对 main / 日期标签直接校验会不一致；
+`scripts/validate.py` 不在包里，需从 main 取。
 
-`dist` 分支由脚本生成并推送（7 个文件 / 约 3.5 MB，具体提交号见分支历史）。
-jsDelivr 对 `@latest` 与 `@20261206` 的样式表、脚本、分媒体数据与台标图片均返回 200，
-已在 Chromium 中实测渲染正常。
+产物快照由脚本生成并推送为标签（full/ 与 min/ 各 11 个文件 + images/ 约 3,780 个文件，约 149 MB；只留标签，不留远端分支）。
+对 `@latest` 与 `@20261207` 抽样 20 个路径（样式表、脚本、分媒体数据、设备库 / 网站目录、台标 / 图标 / 设备图）：
+18 个 200；`images/channels/matrix/index.json` 未随快照发布（404，属预期）；另一个图标文件偶发 403（未命中边缘缓存）。
+样式表规则与 20261206 版逐条一致（只改生成日期与新增产物），渲染沿用该版实测结果。
 
 ## 七、当前数据规模与覆盖率
 
-数据基准：总局名录截至 **2026-11-30**，产物生成日 **2026-12-06**。权威口径见 [sources.md](sources.md)。
+数据基准：总局名录截至 **2026-11-30**，产物生成日 **2026-12-07**。权威口径见 [sources.md](sources.md)。
 
 ### 7.1 频道
 
@@ -449,6 +461,7 @@ jsDelivr 对 `@latest` 与 `@20261206` 的样式表、脚本、分媒体数据�
 | 资源 | 规模 |
 |---|---|
 | 网站目录 | 88 个站点；`images/websites/` 共 106 个图标文件（86 个站点用 PNG、2 个用 SVG，另有同站点多版本副本） |
+| 设备库 | 24 个品牌 / 63 个型号（含 LOGO，`dist/devices.json`）；机型详情 25 品牌 / 290 机型 / 279 张实物图 |
 | 设备商 LOGO | 24 个品牌 |
 | 运营商 LOGO | 4 家（移动 / 电信 / 联通 / 广电），浅色 + 深色共 16 个文件 |
 | Tabler 图标 | 线性 86 + 实心 29 = 115 条 CSS 规则 |
@@ -456,16 +469,19 @@ jsDelivr 对 `@latest` 与 `@20261206` 的样式表、脚本、分媒体数据�
 | 来源登记 | 15 项（总局快照与原始表） |
 | 样式表规则 | 台标 1,601 + 图标 115 + 网站 88 + 厂商 24 + 运营商 4 |
 
-生成物体积（2026-12-06）：
+生成物体积（2026-12-07，工作区字节；git / CDN 为 LF 时会略小）：
 
 | 文件 | 大小 |
 |---|---:|
-| `tv.json` | 939.5 KB |
-| `radio.json` | 1,155.5 KB |
-| `logos-tv.json` | 286.9 KB |
-| `logos-radio.json` | 229.1 KB |
-| `cnrtinfos.css` | 464.0 KB |
-| `cnrtinfos.js` | 9.5 KB |
+| `tv.json` | 974.5 KB |
+| `radio.json` | 1,203.9 KB |
+| `cnrtinfos.json` | 2,247.0 KB |
+| `logos-tv.json` | 298.6 KB |
+| `logos-radio.json` | 238.4 KB |
+| `devices.json` | 597.6 KB |
+| `websites.json` | 74.2 KB |
+| `cnrtinfos.css` | 465.7 KB |
+| `cnrtinfos.js` | 9.8 KB |
 
 ### 7.4 覆盖率口径
 
@@ -482,39 +498,76 @@ jsDelivr 对 `@latest` 与 `@20261206` 的样式表、脚本、分媒体数据�
 
 ```bash
 # 1. 重建数据与 Web 产物
-python scripts/build.py --date 2026-12-06
+python scripts/build.py --date 2026-12-07
 python scripts/build_web.py
 
 # 2. 校验（CI 同款）
 python scripts/build_web.py --check
 python scripts/validate.py
 
-# 3. 打包（生成 release 用 zip 与 SHA256SUMS）
-python scripts/package_release.py --version 20261206
+# 3. 打包（生成 release 用 zip、SHA256SUMS 与 EMBED-MANIFEST.txt）
+python scripts/package_release.py --version 20261207
 
 # 4. 生成产物并推送标签（默认只写 tmp/payload，加 --push 才推远端）
-python scripts/build_cdn.py --version 20261206 --ref main
-python scripts/build_cdn.py --version 20261206 --ref main --push
+python scripts/build_cdn.py --version 20261207 --ref main
+python scripts/build_cdn.py --version 20261207 --ref main --push
 
 # 5. 发布 GitHub Release（需 GITHUB_TOKEN 或 --use-git-credential）
-python scripts/publish_github.py --tag 20261206 --assets tmp/release/*.zip
+python scripts/publish_github.py --tag 20261207 --assets tmp/release/*.zip \
+  tmp/release/SHA256SUMS.txt tmp/release/EMBED-MANIFEST.txt
 ```
 
 发布约定：
 
-- 版本号 = 发布日期（`YYYYMMDD`，如 `20261206`），同名 git 标签内是**完整**目录（dist + images + web 源）；
+- 版本号 = 发布日期（`YYYYMMDD`，如 `20261207`），同名 git 标签内是**完整**目录（dist + images + web 源）；
 - 另有滚动标签 `latest` 指向最新一次发布，供不关心具体版本的引用方使用；
-- `dist` 分支只是入口镜像，永远由脚本生成，不手改、不合并回主干；
-- Release 附件为 `cnrtinfos-20261206.zip`（数据、样式表、脚本与图片资源）与
-  `cnrtinfos-logos-20261206.zip`（README + 台标原图 `images/channels/raw/`）；校验和见 `SHA256SUMS.txt`。
+- 产物快照由 `scripts/build_cdn.py` 生成，只以日期标签与 `latest` 引用，不手改、不合并回主干；
+- Release 附件为 `cnrtinfos-20261207.zip`（数据、样式表、脚本与图片资源）与
+  `cnrtinfos-logos-20261207.zip`（README + 台标原图 `images/channels/raw/`）；另有 `SHA256SUMS.txt`
+  与 `EMBED-MANIFEST.txt`（最小嵌入清单的逐文件 sha256，可解压后 `sha256sum -c`）。
 
-## 九、限制与注意
+## 九、设备库与网站目录（2026-12 新增）
+
+`dist/devices.json` 与 `dist/websites.json` 供嵌入方做「机顶盒品牌选择」与「平台 LOGO」，结构与字段见 [data-model.md](data-model.md)。
+
+| 文件 | 规模 | schema |
+|---|---|---|
+| `dist/devices.json` | 24 个品牌 / 63 个型号（含 LOGO）+ 机型详情 25 品牌 / 290 机型 / 279 张实物图 | `cnrtinfos/devices/v1`（详情库 `cnrtinfos/devices/models/v1`） |
+| `dist/websites.json` | 88 个站点：名称 / 域名 / 图标路径 / 来源 | `cnrtinfos/websites/v1` |
+
+- 路径相对仓库根：`brands[].logo` → `images/vendors/<code>.png`、`sites[].logo` → `images/websites/<id>.<png|svg>`、
+  `detail.models[].images[].path` → `images/devices/<model-id>.jpg`；`dist/` 与 `images/` 必须同级；
+- 样式表已为每个品牌 / 站点写好取图规则：`.cnrt-vendor-<code>`、`.cnrt-site-<id>`，
+  尺寸变量 `--cnrt-vendor-width/height`、`--cnrt-site-size`；
+- `cnrtinfos.js` **不加载**这两份 JSON：要按品牌 / 平台渲染列表时，页面自行 `fetch`，图标路径直接从记录里取；
+- 两份产物随 `scripts/build.py` 生成，`scripts/validate.py` 校验 schema、引用与图标存在。
+
+```html
+<!-- 品牌 LOGO / 平台 LOGO：class + 数据里的 code / id -->
+<span class="cnrt-vendor cnrt-vendor-huawei"></span>
+<span class="cnrt-site cnrt-site-bilibili"></span>
+```
+
+```js
+// 品牌选择器：直接读产物，不依赖 JS 库
+fetch("/dist/devices.json").then(function (r) { return r.json(); }).then(function (doc) {
+  doc.brands.forEach(function (brand) {   // 24 个品牌，logo 是相对仓库根的路径
+    console.log(brand.code, brand.name, brand.logo);
+  });
+});
+```
+
+## 十、限制与注意
 
 - 本仓库**不含**任何播放地址、m3u/m3u8、鉴权参数；本样式表与脚本只解决“数据 + 图标”展示。
 - 台标、网站图标、厂商与运营商标志的版权归各自权利人，仅用于识别与链接展示（见 [DISCLAIMER.md](../DISCLAIMER.md)）。
 - 台标缺口 523 个是**已知且允许**的长期状态，不生成假图；新图先进候选池再审核。
-- `dist/` 全部是产物；不要手改 `cnrtinfos.css` / `cnrtinfos.js` / 分媒体 JSON，改 `web/` 或数据源后重跑脚本。
+- `dist/` 全部是产物；不要手改 `cnrtinfos.css` / `cnrtinfos.js` / 分媒体 JSON / `devices.json` / `websites.json`，改 `web/` 或数据源后重跑脚本。
+- 兼容承诺（同 schema 版本只增字段、文件名稳定、日期标签不可变、`dist/` 与 `images/` 同级）见 [decisions.md](decisions.md) §9；
+  下游校验用 `python scripts/validate.py`（退出码 0 = 可用）。
 - 样式表依赖仓库目录结构（`dist/` 与 `images/` 同级）；单独拿走 `cnrtinfos.css` 而不带 `images/` 时，
   台标会回落到占位图，图标/网站/厂商/运营商也会缺图。
 - 浏览器支持：CSS 变量、`mask-image`、`IntersectionObserver` 为现代浏览器基线；
   `fetch` 为必需（旧版 IE 不支持）。
+- jsDelivr 对单仓库有 **50 MB 包体上限**，本产物快照约 149 MB：未命中边缘缓存的个别文件可能偶发 403；
+  需要全量稳定访问时以 Release 包、GitHub raw 或自托管为准。

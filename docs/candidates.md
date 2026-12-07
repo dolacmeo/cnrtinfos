@@ -1,6 +1,7 @@
 # 候选池（data/channels/candidates/）
 
 > 这里是**候选线索**，不是频道数据：不参与构建、不进 `dist`、不进任何统计。
+> 本文件里标「当时」的数字记录的是那一次批处理的结果；**当前规模以 `python scripts/doc_stats.py` 为准**。
 > 每条候选都必须回到官方源（广电总局/省局/台官网/播出机构公告）核验后才能转成正式记录。
 
 ## 一、来源与快照
@@ -26,13 +27,13 @@
 | `logo-source-backfill.tsv` | 49 | 同上（无 `note`） | 有台标但缺来源 URL 的 28 个频道的候选来源 |
 | `hmt-candidates.tsv` | 271 | `name` `key` `region` `repos` `groups` | 港澳台频道名候选（CCSH `主频道/港澳台.txt` 为主） |
 | `local-candidates.tsv` | 4,267 | `name` `key` `province` `repos` `groups` `tag` | 地方台/县级台候选，2,527 条带省归属；**不是持证名录** |
-| `guangbomi-tv.tsv` | 1,014 | `prov` `name` `logo` `href` | 广播迷电视列表全量快照（33 个地区入口 + 分页，**每条都带台标 URL**）。站点自报 2,182 台，实际只抓到 1,014 条（其分页与计数不可靠，已记录在 [guangbomi.md](guangbomi.md)） |
+| `guangbomi-tv.tsv` | 1,022 | `prov` `name` `logo` `href` | 广播迷电视列表全量快照（33 个地区入口 + 分页，**每条都带台标 URL**）。站点自报 2,182 台，实际只抓到 1,022 条（其分页与计数不可靠，已记录在 [guangbomi.md](guangbomi.md)） |
 | `guangbomi-tv-vs-nrta.tsv` | 1,006 | `prov` `name` `logo` `href` `verdict` `matchNumber` `matchName` `nrtaInstitution` `inLibNoLogo` | 电视条目逐条回溯：`1` 已在本库 752 / `2` 名录列了该频道、本库缺 **1**（新疆影视频道，实为本库「新疆汉语影视频道」，同频道不同叫法）/ `3` 机构在册但名录未列该频道 138 / `4` 总局查无此机构 115。**结论：电视也零新增** |
 | `logo-gap-guangbomi.tsv` | 95 | `number` `name` `gbmName` `logoUrl` | 本库无台标的电视频道中、广播迷有图可作占位的清单。**注意**：广播迷图是白底 JPG（实测 400×400 / 288×180，无 alpha），不满足 `images/channels/raw/` 的「真 PNG」要求，须去背转 PNG 才能入库；且无授权、图床无 HTTPS 且要 Referer |
 | `guangbomi-vs-nrta.tsv` | 1,684 | `prov` `name` `freq` `href` `verdict` `matchNumber` `matchName` `nrtaInstitution` `program` | 广播迷条目逐条回溯广电总局名录的判定：`1` 已在本库 808 / `2` 名录列了该频道、本库缺 43（经同频比对 33 条是**别名**，非缺台）/ `3` 机构在册但名录未列该频道 429 / `4` 县级机构在册但名录不列频道名 165 / `5` 总局查无此机构 239。**只有 1、2 之内能确认的才补，3/4/5 按「总局没有就不补」处理**，原始数据仍留在 `guangbomi-radio.tsv` |
 | `guangbomi-radio.tsv` | 1,890 | `prov` `name` `freq` `title` `href` | 广播迷 guangbomi.com 广播列表全量快照（37 个地区入口 + 分页）：站点自报 2,122 台，去重后 1,890 条，其中 1,774 条带频率串。**层级 3**，判档与使用边界见 [guangbomi.md](guangbomi.md) |
 | `guangbomi-changes.tsv` | 86 | `eventDate` `publishDate` `type` `channel` `newName` `number` `name` `mediaType` `province` `gbmName` `gbmHref` `broadcaster` `evidence` `url` | 广播迷 /news/radio（频道资讯）+ /news/jiemu（节目资讯）里抽出的**频道级变动事件**：停播 2 / 更名 5 / 复播 3 / 改版 28 / 开播 45 / 频率调整 3，年份 2011 15 / 2012 39 / 2013 27 / 2023 5；29 条能对上本库台号。**层级 3，只作沿革线索**（P2-4 底稿），见 [guangbomi.md](guangbomi.md) §十 |
-| `frequency-need-verify.tsv` | 261 | `number` `name` `level` `province` `freqCount` `sourceTier` `issue` `action` `sources` | 已有频率但**来源一般**的频道：126 个缺来源日期、其中 122 个只靠层级 3（百科 / 聚合站 / 台标图面）。数据**照常发布不下架**；`action=补日期` 补日期，`action=等更优来源替换` 只在出现层级 1/2 且带公告日期的来源时才替换 |
+| `frequency-need-verify.tsv` | 284 | `number` `name` `level` `province` `freqCount` `sourceTier` `issue` `action` `sources` | 已有频率但**来源一般**的频道：261 条缺来源日期（其中 257 条同时只靠层级 3：百科 / 聚合站 / 台标图面），4 条只缺日期，23 条等更优来源替换。数据**照常发布不下架**；`action=补日期` 补日期，`action=等更优来源替换` 只在出现层级 1/2 且带公告日期的来源时才替换 |
 
 ## 三、使用纪律
 

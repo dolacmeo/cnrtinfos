@@ -11,9 +11,9 @@ full/ 与 min/ 同在分支根下一层，样式表里的 ../images/ 因此可�
 两个版本的样式表内容除压缩外完全一致。
 
 用法：
-    python scripts/build_cdn.py --ref 20261206            # 只生成 tmp/dist
-    python scripts/build_cdn.py --ref 20261206 --push     # 生成并强推 origin dist
-    python scripts/build_cdn.py --ref 20261206 --no-images --push   # 只放数据与样式表
+    python scripts/build_cdn.py --ref 20261207            # 只生成 tmp/payload
+    python scripts/build_cdn.py --ref 20261207 --push     # 生成并推送日期标签与 latest
+    python scripts/build_cdn.py --ref 20261207 --no-images --push   # 只放数据与样式表
 """
 import argparse
 import json
@@ -31,15 +31,16 @@ DIST = ROOT / "dist"
 CDN_ROOT = "https://cdn.jsdelivr.net/gh/{}@{}/"
 
 JSON_FILES = ["cnrtinfos.json", "channels.min.json", "schema.json",
-              "tv.json", "radio.json", "logos-tv.json", "logos-radio.json"]
+              "tv.json", "radio.json", "logos-tv.json", "logos-radio.json",
+              "devices.json", "websites.json"]
 
 # 图片：PNG 与 WebP 双份都发布；raw 原图 159 MB 太大，留在 main 与 Release
 IMAGE_GLOBS = [
-    "images/channels/matrix/*.png",
-    "images/channels/matrix/*.webp",
+    "images/channels/matrix/*",          # 雪碧图 + index.json（目录哈希与 Release 包一致）
     "images/channels/x256/*.png",
     "images/channels/x256/*.webp",
     "images/carriers/*",
+    "images/devices/*",
     "images/vendors/*",
     "images/websites/*",
     "images/icons/**/*",
@@ -116,6 +117,8 @@ def branch_readme(version: str, ref: str, repo: str, branch: str, with_images: b
         "| cnrtinfos.js | 自动挂载脚本，数据文件与本文件同级 |",
         "| tv.json / radio.json | 1,114 / 1,010 条分媒体频道数据 |",
         "| logos-tv.json / logos-radio.json | 台标索引（x256 / 雪碧图坐标） |",
+        "| devices.json | 设备库：品牌 / LOGO 目录 + 机型详情（含实物图路径） |",
+        "| websites.json | 网站目录：名称、域名、图标路径与来源 |",
         "| cnrtinfos.json / channels.min.json / schema.json | 全量、精简与 JSON Schema |",
         "",
     ]
@@ -128,6 +131,7 @@ def branch_readme(version: str, ref: str, repo: str, branch: str, with_images: b
             "- images/channels/matrix/ 雪碧图（PNG + WebP）",
             "- images/channels/x256/ 256 方块图（PNG + WebP，也是 --file 模式的回落）",
             "- images/carriers/、images/vendors/、images/websites/、images/icons/",
+            "- images/devices/ 设备机型实物图（devices.json 的 detail.models[].images[] 指向这里）",
             "",
         ]
     else:
@@ -236,10 +240,10 @@ def build_payload(out: Path, version: str, ref: str, repo: str,
     return version_doc
 
 
-def commit_message(version: str, ref: str) -> str:
+def commit_message(version: str, ref: str, since: str | None = None) -> str:
     try:
         import release_notes
-        body = release_notes.build(version)
+        body = release_notes.build(version, since)
     except Exception as exc:
         return "dist: %s\n\n说明生成失败：%s\n" % (version, exc)
     lines = []
@@ -274,7 +278,8 @@ def remote_branches(origin: str) -> list:
     return out
 
 
-def push_tags(out: Path, version: str, ref: str, local_branch: str = "payload") -> None:
+def push_tags(out: Path, version: str, ref: str, local_branch: str = "payload",
+              since: str | None = None) -> None:
     """只推标签，不留远端分支：产物提交由日期标签与 latest 引用即可。"""
     run = lambda args: subprocess.run(args, cwd=out, check=True)
     if not (out / ".git").is_dir():
@@ -284,7 +289,7 @@ def push_tags(out: Path, version: str, ref: str, local_branch: str = "payload") 
     run(["git", "config", "core.compression", "9"])
     run(["git", "add", "-A"])
     message_file = out.parent / ("%s-commit-message.txt" % out.name)
-    message_file.write_text(commit_message(version, ref), encoding="utf-8")
+    message_file.write_text(commit_message(version, ref, since), encoding="utf-8")
     run(["git", "commit", "-q", "-F", str(message_file)])
 
     origin = remote_url()
@@ -314,12 +319,13 @@ def push_tags(out: Path, version: str, ref: str, local_branch: str = "payload") 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default="20261206")
+    ap.add_argument("--version", default="20261207")
     ap.add_argument("--ref", default="main", help="提供版本快照的 git 标签或分支")
     ap.add_argument("--repo", default="dolacmeo/cnrtinfos")
     ap.add_argument("--out", default="tmp/payload")
     ap.add_argument("--no-images", action="store_true", help="不把图片放进分支")
     ap.add_argument("--push", action="store_true")
+    ap.add_argument("--since", default=None, help="上一版 main 提交；交给 release_notes 列出「本版变化」")
     args = ap.parse_args()
 
     if not (DIST / "cnrtinfos.css").exists():
@@ -335,7 +341,7 @@ def main() -> int:
         out.relative_to(ROOT).as_posix(), len(files), total / 1024 / 1024,
         doc["stats"]["imageFiles"], doc.pop("_imageBytes", 0) / 1024 / 1024))
     if args.push:
-        push_tags(out, args.version, args.ref)
+        push_tags(out, args.version, args.ref, since=args.since)
     return 0
 
 

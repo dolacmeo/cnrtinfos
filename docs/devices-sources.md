@@ -2,6 +2,10 @@
 
 本文件记录 `data/devices/brands.json` 中全部品牌的来源与证据。名单不是任何单一官方总名录，而是按公开资料整理，并逐品牌标明证据级别；后续新增品牌按同一口径维护。
 
+> 2026-12 起品牌 / LOGO 目录与机型详情随发布物发布为 `dist/devices.json`（顶层 `cnrtinfos/devices/v1`，
+> 机型详情内嵌在 `detail` 段，schema `cnrtinfos/devices/models/v1`）；字段与真源一致，只补 `generatedAt`。
+> 结构见 [data-model.md](data-model.md)，校验见 `scripts/validate.py`。
+
 ## 证据级别
 
 - **A 级**：运营商集团集采 / 中标公示直接点名（最硬证据）。
@@ -76,8 +80,8 @@
 `data/devices/models.json` 是以**机型**为单位的详细资料库，与 `data/devices/brands.json`（品牌/LOGO 库）分离维护。当前版本：
 
 - **25 个品牌 / 290 个机型**：含华为、中兴、创维、烽火、海信、天邑、九联、兆能、朝歌、数码视讯、长虹、九州、诺基亚贝尔、UT斯达康、杰赛、新大陆、浪潮、友华、同洲、康佳、高斯贝尔、TCL、银河、魔百和、歌华；
-- **271 个机型有产品图**（`images/devices/<model-id>.jpg`，来源 URL 与所在页面记录在每条 `images[]`）；
-- **248 条来源**（official / procurement / forum / ecommerce / wiki / media），每条机型都带 `refs` 指向 `sources[]`；
+- **279 个机型有产品图**（`images/devices/<model-id>.jpg`，来源 URL 与所在页面记录在每条 `images[]`）；
+- **258 条来源**（official / procurement / forum / ecommerce / wiki / media），每条机型都带 `refs` 指向 `sources[]`；
 - 字段口径：`brand / model / aliases / series / type / carriers / carrierNote / releaseDate / productionPeriod / status / system / hardware / images / notes / evidenceLevel / confidence / dataCompleteness`。
 
 ### 证据分级

@@ -4,8 +4,9 @@
 
 - 图标目录：`images/websites/`
 - 元信息：`data/websites/websites.json`
+- 发布物：`dist/websites.json`（`cnrtinfos/websites/v1`，由 `scripts/build.py` 生成：站点记录原样发布，只补 `generatedAt` 与 `stats`）
 - 许可证补充记录：`docs/websites-license.md`
-- 图标格式：PNG 或 SVG；文件名 `<site-id>.png` / `<site-id>.svg`。
+- 图标格式：PNG 或 SVG；文件名 `<site-id>.png` / `<site-id>.svg`；`sites[].logo` 写这个路径（相对仓库根）。
 
 ## 字段
 
@@ -39,4 +40,4 @@
 
 所有制分布：国有 / 国有控股 45 个、国有参股 1 个（风行视频）、民营 42 个。
 
-图标优先取 LogosFind / LogoHub / Worldvectorlogo / 维基共享资源的矢量 Logo、官网页眉标与应用商店高清图标；当前 20 个 SVG + 68 个 PNG，PNG 多为 256×256 或 512×512。`logoNote` 记录裁剪或来源说明。图标与商标版权归各网站及公司所有，仅作目录识别与链接展示，权利人提出异议即删除。
+图标优先取 LogosFind / LogoHub / Worldvectorlogo / 维基共享资源的矢量 Logo、官网页眉标与应用商店高清图标；当前 2 个 SVG + 86 个 PNG，PNG 多为 256×256 或 512×512。`logoNote` 记录裁剪或来源说明。图标与商标版权归各网站及公司所有，仅作目录识别与链接展示，权利人提出异议即删除。

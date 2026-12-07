@@ -5,6 +5,9 @@
     data/channels/channels.json      频道表
     data/channels/broadcasters.json  播出机构（取 prefecture 段）
     data/provider/carriers.json     运营商
+    data/devices/brands.json         设备品牌 / LOGO 目录（品牌与型号）
+    data/devices/models.json         设备机型详情库
+    data/websites/websites.json      网站目录（名称、域名、图标路径与来源）
     images/channels/raw/*.png|*.svg  台标（文件名 = 台号，10 位；SVG 优先）
     data/cnnrta/*.json                 总局名录快照（仅登记来源）
 
@@ -12,6 +15,8 @@
     dist/cnrtinfos.json    全量
     dist/channels.min.json 精简
     dist/schema.json       JSON Schema
+    dist/devices.json      设备库（品牌 / LOGO 目录 + 机型详情）
+    dist/websites.json     网站目录（供嵌入方取平台 LOGO）
 
 用法：
     python scripts/build.py                 # 重建
@@ -29,9 +34,14 @@ NORM = ROOT / "data" / "channels"
 DIST = ROOT / "dist"
 RAW = ROOT / "data" / "cnnrta"
 CARRIERS = ROOT / "data" / "provider" / "carriers.json"
+DEVICES = ROOT / "data" / "devices"
+WEBSITES = ROOT / "data" / "websites" / "websites.json"
 LOGO_RAW = ROOT / "images" / "channels" / "raw"
 
 SCHEMA_ID = "cnrtinfos/v1"
+SCHEMA_DEVICES = "cnrtinfos/devices/v1"
+SCHEMA_DEVICE_MODELS = "cnrtinfos/devices/models/v1"
+SCHEMA_WEBSITES = "cnrtinfos/websites/v1"
 TV_CATEGORIES = ["general", "news", "sports", "movie", "kids", "education", "business",
                  "science", "culture", "agriculture", "shopping", "paid", "other"]
 RADIO_CATEGORIES = ["general", "news", "traffic", "music", "business", "culture", "life",
@@ -145,6 +155,219 @@ def build_min(doc: dict) -> dict:
             "count": len(channels), "channels": channels}
 
 
+def build_devices(date: str) -> dict:
+    """设备库发布物：品牌 / LOGO 目录（brands.json）+ 机型详情库（models.json）。
+
+    两段各自保留源 schema（brands.json 为 cnrtinfos/devices/v1，models.json 为
+    cnrtinfos/devices/models/v1），原样组装、不改字段；只补 generatedAt 与顶层排序。
+    """
+    brands = json.loads((DEVICES / "brands.json").read_text(encoding="utf-8"))
+    models = json.loads((DEVICES / "models.json").read_text(encoding="utf-8"))
+    return {
+        "schema": SCHEMA_DEVICES,
+        "generatedAt": date,
+        "updatedAt": brands.get("updatedAt"),
+        "note": brands.get("note"),
+        "evidenceDoc": brands.get("evidenceDoc"),
+        "logoSpec": brands.get("logoSpec"),
+        "stats": brands.get("stats"),
+        "carriers": brands.get("carriers", []),
+        "brands": brands.get("brands", []),
+        "models": brands.get("models", []),
+        "carrierModels": brands.get("carrierModels", []),
+        "sources": brands.get("sources", []),
+        "detail": {
+            "schema": models.get("schema"),
+            "updatedAt": models.get("updatedAt"),
+            "description": models.get("description"),
+            "fieldNotes": models.get("fieldNotes"),
+            "stats": models.get("stats"),
+            "brands": models.get("brands", []),
+            "models": models.get("models", []),
+            "sources": models.get("sources", []),
+        },
+    }
+
+
+def build_websites(date: str) -> dict:
+    """网站目录发布物：名称、域名、图标路径与来源，站点记录原样发布。"""
+    doc = json.loads(WEBSITES.read_text(encoding="utf-8"))
+    sites = doc.get("sites", [])
+    types: dict = {}
+    for site in sites:
+        for kind in site.get("types") or []:
+            types[kind] = types.get(kind, 0) + 1
+    return {
+        "schema": SCHEMA_WEBSITES,
+        "generatedAt": date,
+        "updatedAt": doc.get("updatedAt"),
+        "note": doc.get("note"),
+        "licenseNote": doc.get("licenseNote"),
+        "stats": {
+            "sites": len(sites),
+            "withLogo": sum(1 for site in sites if site.get("logo")),
+            "types": {kind: types[kind] for kind in sorted(types)},
+        },
+        "sites": sites,
+    }
+
+
+def source_schema() -> dict:
+    return {"type": "object", "required": ["id", "title"],
+            "properties": {"id": {"type": "string"}, "title": {"type": "string"},
+                           "url": {"type": "string"}, "type": {"type": "string"}}}
+
+
+def device_models_schema() -> dict:
+    """机型详情库（data/devices/models.json）的片段定义。"""
+    hardware = {"type": "object", "properties": {
+        "cpu": {"type": ["string", "null"]}, "cpuCores": {"type": ["string", "null"]},
+        "gpu": {"type": ["string", "null"]}, "ram": {"type": ["string", "null"]},
+        "rom": {"type": ["string", "null"]}, "wifi": {"type": ["string", "null"]},
+        "ethernet": {"type": ["string", "null"]},
+        "ports": {"type": "array", "items": {"type": "string"}},
+        "resolution": {"type": ["string", "null"]},
+        "videoDecode": {"type": ["string", "null"]}}}
+    image = {"type": "object", "required": ["path"], "properties": {
+        "path": {"type": "string"}, "sourceUrl": {"type": ["string", "null"]},
+        "pageUrl": {"type": ["string", "null"]}, "caption": {"type": ["string", "null"]},
+        "kind": {"type": ["string", "null"]}}}
+    model = {"type": "object", "required": ["id", "brand", "model"], "properties": {
+        "id": {"type": "string"}, "brand": {"type": "string"},
+        "brandName": {"type": "string"}, "brandEn": {"type": "string"},
+        "model": {"type": "string"},
+        "aliases": {"type": "array", "items": {"type": "string"}},
+        "series": {"type": ["string", "null"]},
+        "carrierNote": {"type": ["string", "null"]},
+        "type": {"enum": ["iptv", "ott", "cable", "converter"]},
+        "carriers": {"type": "array",
+                     "items": {"enum": ["cm", "ct", "cu", "cbn", "other"]}},
+        "releaseDate": {"type": ["string", "integer", "null"]},
+        "productionPeriod": {"type": ["string", "null"]},
+        "status": {"enum": ["active", "legacy", "unknown"]},
+        "system": {"type": "object"},
+        "hardware": hardware,
+        "images": {"type": "array", "items": image},
+        "notes": {"type": "string"},
+        "evidenceLevel": {"enum": ["A", "B", "C"]},
+        "confidence": {"enum": ["high", "medium", "low"]},
+        "dataCompleteness": {"type": "number"},
+        "variants": {"type": "array", "items": {"type": "object"}},
+        "refs": {"type": "array", "items": {"type": "string"}}}}
+    brand = {"type": "object", "required": ["code", "name"], "properties": {
+        "code": {"type": "string"}, "name": {"type": "string"},
+        "nameEn": {"type": "string"}, "fullName": {"type": "string"},
+        "type": {"enum": ["vendor", "operator"]},
+        "carrier": {"type": ["string", "null"]},
+        "website": {"type": ["string", "null"]},
+        "logo": {"type": ["string", "null"]},
+        "modelCount": {"type": "integer"}}}
+    return {
+        "type": "object",
+        "required": ["schema", "brands", "models"],
+        "properties": {
+            "schema": {"const": SCHEMA_DEVICE_MODELS},
+            "updatedAt": {"type": "string"},
+            "description": {"type": "string"},
+            "fieldNotes": {"type": "object"},
+            "stats": {"type": "object"},
+            "brands": {"type": "array", "items": brand},
+            "models": {"type": "array", "items": model},
+            "sources": {"type": "array", "items": source_schema()},
+        },
+    }
+
+
+def devices_schema() -> dict:
+    """dist/devices.json（cnrtinfos/devices/v1）的完整定义。"""
+    brand = {"type": "object", "required": ["code", "name", "type"], "properties": {
+        "code": {"type": "string"}, "name": {"type": "string"},
+        "nameEn": {"type": "string"}, "fullName": {"type": "string"},
+        "type": {"enum": ["vendor", "operator"]},
+        "carrier": {"type": ["string", "null"]},
+        "website": {"type": ["string", "null"]},
+        "logo": {"type": ["string", "null"]},
+        "logoSource": {"type": ["string", "null"]},
+        "status": {"type": "string"},
+        "evidenceLevel": {"type": ["string", "null"]},
+        "evidenceRefs": {"type": ["array", "null"], "items": {"type": "string"}}}}
+    carrier = {"type": "object", "required": ["code", "name"], "properties": {
+        "code": {"type": "string"}, "name": {"type": "string"},
+        "boxBrand": {"type": "string"}, "formerBoxBrand": {"type": "string"},
+        "aliases": {"type": "array", "items": {"type": "string"}}}}
+    model = {"type": "object", "required": ["id", "brand", "model"], "properties": {
+        "id": {"type": "string"}, "brand": {"type": "string"},
+        "model": {"type": "string"}, "series": {"type": ["string", "null"]},
+        "cpu": {"type": ["string", "null"]},
+        "carriers": {"type": "array",
+                     "items": {"enum": ["cm", "ct", "cu", "cbn", "other"]}},
+        "notes": {"type": ["string", "null"]},
+        "refs": {"type": "array", "items": {"type": "string"}}}}
+    carrier_model = {"type": "object", "required": ["id", "carrier", "model"], "properties": {
+        "id": {"type": "string"}, "carrier": {"type": "string"},
+        "model": {"type": "string"}, "name": {"type": "string"},
+        "vendors": {"type": "array", "items": {"type": "string"}},
+        "vendorCodes": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "string"}, "refs": {"type": "array", "items": {"type": "string"}}}}
+    return {
+        "type": "object",
+        "required": ["schema", "generatedAt", "brands", "carriers", "models", "sources"],
+        "properties": {
+            "schema": {"const": SCHEMA_DEVICES},
+            "generatedAt": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}$"},
+            "updatedAt": {"type": "string"},
+            "note": {"type": "string"},
+            "evidenceDoc": {"type": "string"},
+            "logoSpec": {"type": "object"},
+            "stats": {"type": "object"},
+            "carriers": {"type": "array", "items": carrier},
+            "brands": {"type": "array", "items": brand},
+            "models": {"type": "array", "items": model},
+            "carrierModels": {"type": "array", "items": carrier_model},
+            "sources": {"type": "array", "items": source_schema()},
+            "detail": device_models_schema(),
+        },
+    }
+
+
+def websites_schema() -> dict:
+    """dist/websites.json（cnrtinfos/websites/v1）的完整定义。"""
+    site = {"type": "object",
+            "required": ["id", "name", "domain", "url", "types", "logo"],
+            "properties": {
+                "id": {"type": "string"}, "name": {"type": "string"},
+                "domain": {"type": "string"}, "url": {"type": "string"},
+                "company": {"type": "string"},
+                "types": {"type": "array", "minItems": 1,
+                          "items": {"enum": ["video", "audio", "live"]}},
+                "description": {"type": "string"},
+                "logo": {"type": "string"},
+                "logoFormat": {"enum": ["png", "svg"]},
+                "logoWidth": {"type": ["integer", "null"]},
+                "logoHeight": {"type": ["integer", "null"]},
+                "logoSource": {"type": "string"},
+                "logoNote": {"type": "string"},
+                "networkLicense": {"type": "object"},
+                "ownership": {"enum": ["state", "state-invested", "private"]},
+                "ownershipNote": {"type": "string"}}}
+    return {
+        "type": "object",
+        "required": ["schema", "generatedAt", "sites"],
+        "properties": {
+            "schema": {"const": SCHEMA_WEBSITES},
+            "generatedAt": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}$"},
+            "updatedAt": {"type": "string"},
+            "note": {"type": "string"},
+            "licenseNote": {"type": "string"},
+            "stats": {"type": "object", "properties": {
+                "sites": {"type": "integer"},
+                "withLogo": {"type": "integer"},
+                "types": {"type": "object"}}},
+            "sites": {"type": "array", "items": site},
+        },
+    }
+
+
 def channel_schema() -> dict:
     props = {
         "id": {"type": "string", "pattern": r"^[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z]{2,5}$"},
@@ -224,6 +447,12 @@ def build_schema() -> dict:
                                "logo": {"type": ["string", "null"]}}}},
             "channels": {"type": "array", "items": channel_schema()},
         },
+        # 只增：同版本的 devices.json / websites.json 定义放在 definitions 里，
+        # 根节点仍是 cnrtinfos.json 的 schema，互不影响。
+        "definitions": {
+            "devices": devices_schema(),
+            "websites": websites_schema(),
+        },
     }
 
 
@@ -233,7 +462,8 @@ def dump(obj) -> str:
 
 def targets(date: str) -> dict:
     doc = build_document(date)
-    return {"cnrtinfos.json": doc, "channels.min.json": build_min(doc), "schema.json": build_schema()}
+    return {"cnrtinfos.json": doc, "channels.min.json": build_min(doc), "schema.json": build_schema(),
+            "devices.json": build_devices(date), "websites.json": build_websites(date)}
 
 
 def diff_summary(committed: dict, fresh: dict) -> list:

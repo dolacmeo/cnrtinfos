@@ -16,9 +16,11 @@
 - 一批相关改动做完、自检通过后再一次性提交。自检至少跑：
 
 ```bash
-python scripts/build.py --check     # dist 可复现
-python scripts/validate.py          # 契约校验 0 ERROR
-python scripts/check_verified.py    # 已核验文件未被越权改动
+python scripts/build.py --check      # dist 可复现（全量 / 精简 / Schema / devices / websites）
+python scripts/build_web.py --check   # 分媒体、台标索引、CSS / JS 可复现
+python scripts/validate.py            # 契约校验 0 ERROR（退出码 0 = 产物可用）
+python scripts/check_verified.py      # 已核验文件未被越权改动
+python -m unittest discover -s tests -p "test_*.py"   # 单测 + 发布产物 / 文档数字比对
 ```
 
 - 提交消息按现有风格写清「改了什么 / 依据是什么 / 哪些统计变了」。
@@ -39,7 +41,7 @@ python scripts/check_verified.py --report                          # 看已锁�
 ### 3.3 审核台（全类目进度入口）
 
 - 生成：`python scripts/gen_review.py` → `tools/review.html`（外壳）+ `tools/review-data/`（按类目懒加载的数据）。
-  页面是单页应用，覆盖 10 个可审核类目 / 7,538 条；总览看领域与类目的完成率，侧栏切换类目，表格分页（50 / 100 / 200）。
+  页面是单页应用，覆盖 8 个可审核类目 / 7,264 条；总览看领域与类目的完成率，侧栏切换类目，表格分页（50 / 100 / 200）。
 - 两种打开方式：
   - **静态**：双击 `tools/review.html`，单文件外壳、按需加载数据、不写回文件；「提交」只生成可复制批次。
   - **直写（推荐）**：双击 `tools/review-server.cmd`（等价 `python scripts/review_server.py --open`），

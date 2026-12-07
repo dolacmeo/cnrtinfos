@@ -5,7 +5,8 @@
     cnrtinfos-<版本>.zip          数据 / 样式表 / 脚本 / 雪碧图 / 台标 / 品牌图标
     cnrtinfos-logos-<版本>.zip    README + 台标原图 images/channels/raw/
     RELEASE_NOTES.md              Release 正文
-    SHA256SUMS.txt                校验和
+    SHA256SUMS.txt                校验和（两个 zip + 最小嵌入清单）
+    EMBED-MANIFEST.txt            最小嵌入清单的逐文件 sha256（sha256sum -c 可直接校验）
 
 用法：
     python scripts/package_release.py --version 1.0.0
@@ -22,6 +23,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 RELEASE = ROOT / "tmp" / "release"
 
+sys.path.insert(0, str(ROOT / "scripts"))
+import release_notes as notes_module  # noqa: E402  （同目录模块；确定性文本改写与清单共用）
+
 WEB_FILES = [
     "dist/cnrtinfos.json",
     "dist/channels.min.json",
@@ -30,6 +34,8 @@ WEB_FILES = [
     "dist/radio.json",
     "dist/logos-tv.json",
     "dist/logos-radio.json",
+    "dist/devices.json",
+    "dist/websites.json",
     "dist/cnrtinfos.css",
     "dist/cnrtinfos.js",
     "dist/cnrtinfos.min.css",
@@ -40,6 +46,10 @@ WEB_FILES = [
     "docs/data-model.md",
     "docs/id-spec.md",
     "docs/logo-spec.md",
+    "docs/devices-sources.md",
+    "docs/websites.md",
+    "docs/scripts.md",
+    "docs/decisions.md",
     "README.md",
     "LICENSE",
     "DISCLAIMER.md",
@@ -49,6 +59,7 @@ WEB_DIRS = [
     "images/channels/matrix",
     "images/channels/x256",
     "images/carriers",
+    "images/devices",
     "images/vendors",
     "images/websites",
     "images/icons",
@@ -62,15 +73,6 @@ LOGO_DIRS = [
 LOGO_FILES = [
     "README.md",
 ]
-
-
-RAW_RE = re.compile(r"images/channels/raw/(\d{10})\.(?:png|svg)")
-
-
-def localise(text: str) -> str:
-    """Web 包不带 raw 原图（159 MB）：raw 引用一律改指 256 方块图，本地解压后可直接用。"""
-    return RAW_RE.sub(r"images/channels/x256/\1.png", text)
-
 
 def add_file(zf: zipfile.ZipFile, path: Path) -> None:
     if path.exists() and path.is_file():
@@ -86,12 +88,6 @@ def add_dir(zf: zipfile.ZipFile, rel: str) -> None:
             zf.write(path, path.relative_to(ROOT).as_posix())
 
 
-REWRITE = {
-    "dist/cnrtinfos.css", "dist/cnrtinfos.min.css",
-    "dist/logos-tv.json", "dist/logos-radio.json",
-}
-
-
 def build_zip(target: Path, files: list, dirs: list) -> int:
     count = 0
     with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1) as zf:
@@ -99,8 +95,8 @@ def build_zip(target: Path, files: list, dirs: list) -> int:
             path = ROOT / rel
             if not (path.exists() and path.is_file()):
                 continue
-            if rel in REWRITE:
-                zf.writestr(rel, localise(path.read_text(encoding="utf-8")))
+            if rel in notes_module.PACKED_TEXT_FILES:
+                zf.writestr(rel, notes_module.localise(path.read_text(encoding="utf-8")))
             else:
                 zf.write(path, rel)
             count += 1
@@ -131,6 +127,21 @@ def verify_web_zip(target: Path) -> list:
                 for key in ("raw", "x256"):
                     if key in item and item[key] not in names:
                         problems.append("%s %s %s" % (name, number, key))
+        devices = json.loads(zf.read("dist/devices.json"))
+        for brand in devices.get("brands") or []:
+            logo = brand.get("logo")
+            if logo and logo not in names:
+                problems.append("devices: %s" % logo)
+        for model in (devices.get("detail") or {}).get("models") or []:
+            for image in model.get("images") or []:
+                path = image.get("path")
+                if path and path not in names:
+                    problems.append("devices: %s %s" % (model.get("id"), path))
+        websites = json.loads(zf.read("dist/websites.json"))
+        for site in websites.get("sites") or []:
+            logo = site.get("logo")
+            if logo and logo not in names:
+                problems.append("websites: %s" % logo)
     return problems
 
 
@@ -198,7 +209,7 @@ def legacy_release_notes(version: str, tv: dict, radio: dict, logos_tv: dict, lo
             radio["frequencies"], radio["frequencies"] * 100.0 / radio["channels"],
             radio["frequencyEntries"]),
         "",
-        "详细口径与用法见 docs/web-assets.md。数据基准：总局名录截至 2026-11-30，生成日 2026-12-06。",
+        "详细口径与用法见 docs/web-assets.md。数据基准：总局名录截至 2026-11-30，生成日 2026-12-07。",
         "",
         "## 已知缺口",
         "",
@@ -211,8 +222,9 @@ def legacy_release_notes(version: str, tv: dict, radio: dict, logos_tv: dict, lo
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default="20261206")
+    ap.add_argument("--version", default="20261207")
     ap.add_argument("--out", default="tmp/release")
+    ap.add_argument("--since", default=None, help="上一版 main 提交；给出后「本版变化」列出自该提交以来的 main 提交")
     args = ap.parse_args()
 
     for name in ("tv.json", "radio.json", "logos-tv.json", "logos-radio.json"):
@@ -235,8 +247,6 @@ def main() -> int:
     logos_count = build_zip(logos_zip, LOGO_FILES, LOGO_DIRS)
     targets[logos_zip.name] = (logos_count, logos_zip)
 
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import release_notes as notes_module
     problems = verify_web_zip(web_zip)
     if problems:
         print("压缩包自洽性检查失败（%d 处），前 10 条：" % len(problems), file=sys.stderr)
@@ -245,13 +255,20 @@ def main() -> int:
         return 1
     print("压缩包自洽性：样式表与台标索引的路径全部可解析")
 
-    notes = notes_module.build(args.version)
+    notes = notes_module.build(args.version, args.since)
     (out / "RELEASE_NOTES.md").write_text(notes, encoding="utf-8")
+    manifest_path = out / "EMBED-MANIFEST.txt"
+    manifest_path.write_text(notes_module.embed_manifest_text(), encoding="utf-8")
 
     lines = []
     for name, (count, path) in targets.items():
         lines.append("%s  %s" % (sha256(path), name))
         print("wrote %s (%d files, %s)" % (path.relative_to(ROOT).as_posix(), count, human(path.stat().st_size)))
+    lines.append("%s  %s" % (sha256(manifest_path), manifest_path.name))
+    manifest_lines = len(manifest_path.read_text(encoding="utf-8").splitlines())
+    print("wrote %s (%d files, %s)" % (manifest_path.relative_to(ROOT).as_posix(),
+                                       manifest_lines,
+                                       human(manifest_path.stat().st_size)))
     (out / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("release notes: %s" % (out / "RELEASE_NOTES.md").relative_to(ROOT).as_posix())
     return 0

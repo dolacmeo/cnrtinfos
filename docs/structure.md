@@ -8,7 +8,7 @@
 |---|---|---|---|
 | `data/` | 数据真源：频道、总局名录快照、设备（品牌/机型）、服务商、网站目录 | ✅ | 人工 + 脚本 |
 | `images/` | 全部图片资产：频道台标、运营商与设备商 LOGO、设备实物照 | ✅ | 人工收集 |
-| `dist/` | 发布产物：`cnrtinfos.json` / `channels.min.json` / `schema.json`；分媒体 `tv.json` / `radio.json`、台标索引 `logos-*.json`、`cnrtinfos.css` / `cnrtinfos.js` | ✅（必须可复现） | `scripts/build.py`、`scripts/build_web.py` |
+| `dist/` | 发布产物：`cnrtinfos.json` / `channels.min.json` / `schema.json`、设备库 `devices.json`、网站目录 `websites.json`；分媒体 `tv.json` / `radio.json`、台标索引 `logos-*.json`、`cnrtinfos.css` / `cnrtinfos.js` | ✅（必须可复现） | `scripts/build.py`、`scripts/build_web.py` |
 | `docs/` | 规格、口径、来源、变更记录、本规范 | ✅ | 人工 |
 | `scripts/` | 生成器与校验器（含 Web / Release / CDN 打包） | ✅ | 人工 |
 | `web/` | Web 资源源文件：`cnrtinfos.base.css`、`cnrtinfos.js` | ✅ | 人工 |
@@ -33,16 +33,17 @@
 | `data/cnnrta/` | 广电总局名录快照：解析产物 `YYYY-MM.json`（`scripts/gen_cnnrta.py` 生成） | `YYYY-MM.json` |
 | `data/cnnrta/raw/<月>/` | 总局原始表，一份一个 `.xlsx`（下发的 `.xls` 入库时一次性转换，不留重复副本）；`manifest.tsv` 记归档与原始文件双份 sha256 / 原文件名 / 发布页 / 自述日期 | 见 [sources.md](sources.md) |
 | `data/regulations/` | 用户端法规主库：`pdf/<文号>.pdf`（发布方原件或网页正文转 PDF）、`md/<文号>.md`、`index.json`、`manifest.tsv`；边界 6 + 法务 21 存 `_reference/`；**文件名只用文号，不带标题** | 见 [regulations.md](regulations.md) / [regulations-user.md](regulations-user.md) |
-| `data/devices/brands.json` | 设备品牌库（品牌、LOGO 来源、logoSpec） | 固定文件名 |
-| `data/devices/models.json` | 机型详情库（型号、代工尾缀、运营商、规格、产品图与证据） | 固定文件名 |
+| `data/devices/brands.json` | 设备品牌库（品牌、LOGO 来源、logoSpec）；由 `build.py` 发布为 `dist/devices.json` | 固定文件名 |
+| `data/devices/models.json` | 机型详情库（型号、代工尾缀、运营商、规格、产品图与证据）；发布在 `dist/devices.json` 的 `detail` 段 | 固定文件名 |
 | `data/provider/carriers.json` | 四大运营商元信息（`logo` 指向 `images/carriers/`） | 固定文件名 |
-| `data/websites/websites.json` | 在线视频 / 音频 / 直播网站目录（名称、域名、公司、简介、图标路径与来源） | 固定文件名 |
+| `data/websites/websites.json` | 在线视频 / 音频 / 直播网站目录（名称、域名、公司、简介、图标路径与来源）；由 `build.py` 发布为 `dist/websites.json` | 固定文件名 |
 | `data/channels/candidates/` | 候选池：别名 / 台标缺口 / 来源补注 / 港澳台 / 地方台，**未经核验、不进构建** | 见 [candidates.md](candidates.md) |
 | `data/devices/candidates/` | 设备库缺口清单（缺图 / 缺 CPU / 证据 C），**待核验、不进构建** | `model-gaps.tsv` |
 
 约定：
 
-- `dist/` 是**产物**，永远由 `python scripts/build.py` 重建，不手改；
+- `dist/` 是**产物**，永远由 `python scripts/build.py` 重建（含 `devices.json` / `websites.json`），不手改；
+- 产物兼容规则（同一 schema 版本只增字段、文件名稳定、日期标签不可变、`dist/` 与 `images/` 同级）见 [decisions.md](decisions.md) §9；
 - 数据 JSON 统一 2 空格缩进、UTF-8，生成器保持键顺序；
 - 来源一律记进对应记录的 `refs`（如 `refs.logoSource`、`refs.aliasRefs`、`refs.frequencySources`），不为单个字段另建清单文件；
 - `data/cnnrta/raw/<月>/` 下的原表**只读**：归档只做格式统一（`.xls` → `.xlsx`，为的是 `openpyxl` 能读）与改名，不改单元格内容；解析产物另存为 `data/cnnrta/<月>.json`，不再保留转换副本；
@@ -69,13 +70,16 @@
 
 - 台标来源 URL 记在 `data/channels/channels.json` 的 `channels[].refs.logoSource`；
 - 设备照片来源 URL 记在 `data/devices/models.json` 的 `images[]`；
-- **发布物不写图片路径**：按上面的目录与命名约定直接取文件（文件在不在 = 有没有该态台标）。
+- **频道台标不进频道记录**：按上面的目录与命名约定直接取文件（文件在不在 = 有没有该态台标），
+  路径只由台标索引 `dist/logos-*.json` 给出；
+- 例外是两份额外的发布物：`dist/devices.json` 的 `brands[].logo` 与 `detail.models[].images[].path`、
+  `dist/websites.json` 的 `sites[].logo` 都写仓库根相对路径，路径与文件一致性由 `validate.py` 校验。
 
 
 ## 四、docs/
 
 - 一个主题一篇，**不在子目录放 README.md**，目录说明统一写在本文件；
-- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）、`web-assets.md`（分媒体节目数据、频道图索引、样式表 / 脚本、jsDelivr 与覆盖率）。
+- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策，含产物兼容承诺）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）、`web-assets.md`（分媒体节目数据、频道图索引、样式表 / 脚本、jsDelivr 与覆盖率）、`scripts.md`（脚本 CLI 契约：输入、输出、退出码、是否写盘）。
 
 ## 五、不该入库的东西
 

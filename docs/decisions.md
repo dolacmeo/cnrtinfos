@@ -57,3 +57,25 @@
 
 - `releaseDate`（发布 / 上市年份）与 `productionPeriod`（量产 / 销售周期）是两个独立字段，不记统一的「生产日期」。
 - 规格必须有来源，证据等级：A 官网、B 集采公告或拆机帖、C 单一弱来源；详见 [devices-sources.md](devices-sources.md)。
+
+## 9. 产物兼容承诺
+
+`dist/` 与 `images/` 已被三个下游直接读取：cnepg（`dist/cnrtinfos.json` 与 `min/`）、
+cnstream（Release 包作离线锚点）、doplayer（静态嵌入 `dist/` + `images/` + `scripts/validate.py`）。
+因此发布物按下面的规则维护，**只增不改**：
+
+1. **同一 schema 版本内只增字段，不改、不删。** `cnrtinfos/v1`、`cnrtinfos/channel-set/v1`、
+   `cnrtinfos/logos/v1`、`cnrtinfos/devices/v1`、`cnrtinfos/devices/models/v1`、
+   `cnrtinfos/websites/v1` 都按版本号承诺；新增字段可以直接加，语义变化必须换新字段。
+2. **破坏性变更升 schema 版本**（`…/v2`），并在新版本发布后**保留上一版本一个发布周期**
+   （上一个日期标签里的旧文件继续可用），旧版本文件至少保留到下一版发布。
+3. **`dist/` 的文件名与路径稳定**；新增产物只加文件（如 2026-12 新增 `devices.json`、`websites.json`），
+   不改既有文件名。CDN **日期标签不可变**，构建链路一律用日期标签（cnepg `collector/anchor.py` 已依赖）；
+   `latest` 是可移动别名，不用于锁定版本。
+4. **`dist/` 与 `images/` 必须同级。** 样式表与索引里的资源路径是相对 `dist/` 的 `../images/…`；
+   只复制 `dist/` 而不带 `images/` 时台标与图标会回落到占位图。
+
+产物可用性以 `scripts/validate.py` 的退出码为准（0 = 可用；只读、不联网、不写盘）；
+逐文件校验和与最小嵌入清单见 Release 说明与 `EMBED-MANIFEST.txt`。脚本契约见 [scripts.md](scripts.md)。
+嵌入目录（只有 `dist/` + `images/` + `scripts/`、没有 `data/`）里运行时会自动进入仅产物模式，
+跳过真源一致性检查，只校验产物自身。

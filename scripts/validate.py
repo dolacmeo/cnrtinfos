@@ -6,6 +6,8 @@
 检查项（ERROR）：
     - 任何文件不得出现 m3u8/flv/ts 流地址；
     - dist 必须通过 dist/schema.json 的 JSON Schema 校验；
+    - dist/devices.json 与 dist/websites.json 必须通过 schema.json 的
+      definitions.devices / definitions.websites 校验，且图标引用存在；
     - 台号 10 位（中央 / 大陆 / 港澳台），全局唯一；
       前 6 位区划合法且与号段一致（号段 ↔ 区划），第 7 位类型位与 mediaType 一致；
     - id 为域名式小写串且全局唯一；
@@ -18,6 +20,11 @@
 检查项（WARN）：
     - 台标宽度 < 100px、内容重复、未被引用的多余 PNG；
     - 台标来源清单缺失 URL。
+
+仅产物模式：目录里没有 `data/` 时（下游只嵌入 dist/ + images/ + scripts/），
+自动跳过与真源的一致性检查（快照、沿革、设备 / 网站真源），只校验产物自身；
+并核对最小嵌入清单里的 images/channels/x256 与雪碧图文件是否齐备。
+CI 与仓库内运行时 `data/` 都在，行为不变。
 """
 import hashlib
 import json
@@ -28,13 +35,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
+DATA = ROOT / "data"
 FULL = DIST / "cnrtinfos.json"
 MIN = DIST / "channels.min.json"
 SCHEMA = DIST / "schema.json"
 LOGO_DIR = ROOT / "images" / "channels" / "raw"
+X256 = ROOT / "images" / "channels" / "x256"
+MATRIX = ROOT / "images" / "channels" / "matrix"
 BOXES = ROOT / "data" / "devices" / "brands.json"
 BOXES_MODELS = ROOT / "data" / "devices" / "models.json"
 WEBSITES = ROOT / "data" / "websites" / "websites.json"
+PUB_DEVICES = DIST / "devices.json"
+PUB_WEBSITES = DIST / "websites.json"
 HISTORY = ROOT / "data" / "channels" / "history.json"
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 MIN_WIDTH = 100
@@ -91,6 +103,152 @@ def check_schema(doc: dict) -> None:
     except jsonschema.ValidationError as e:
         where = "/".join(str(p) for p in e.absolute_path) or "(root)"
         err(f"schema 校验失败 @ {where}: {e.message}")
+
+
+def check_published(name: str, schema_key: str) -> None:
+    """校验 dist/devices.json / dist/websites.json 与 schema.json 的 definitions 段。"""
+    path = DIST / name
+    if not path.exists():
+        err(f"缺少 dist/{name}，先跑 python scripts/build.py")
+        return
+    try:
+        doc = load(path)
+    except json.JSONDecodeError as exc:
+        err(f"dist/{name} 不是合法 JSON: {exc}")
+        return
+    schema = load(SCHEMA).get("definitions", {}).get(schema_key)
+    if schema is None:
+        err(f"dist/schema.json 缺少 definitions.{schema_key}")
+        return
+    try:
+        import jsonschema
+    except ModuleNotFoundError:
+        warn("未安装 jsonschema，跳过 dist/%s 校验（CI 会装）" % name)
+        return
+    try:
+        jsonschema.validate(doc, schema)
+    except jsonschema.ValidationError as e:
+        where = "/".join(str(p) for p in e.absolute_path) or "(root)"
+        err(f"dist/{name} schema 校验失败 @ {where}: {e.message}")
+
+
+def check_published_devices() -> None:
+    """dist/devices.json：品牌 / 型号引用、LOGO 与机型图片路径。"""
+    check_published("devices.json", "devices")
+    if not PUB_DEVICES.exists():
+        return
+    try:
+        doc = load(PUB_DEVICES)
+    except json.JSONDecodeError:
+        return
+    brands = doc.get("brands") or []
+    codes = [b.get("code") for b in brands]
+    if len(codes) != len(set(codes)):
+        err("dist/devices.json: brand code 重复")
+    code_set = set(codes)
+    for b in brands:
+        logo = b.get("logo")
+        if logo and not (ROOT / logo).is_file():
+            err(f"dist/devices.json: 品牌 LOGO 不存在 {logo}")
+    models = doc.get("models") or []
+    if len({m.get("id") for m in models}) != len(models):
+        err("dist/devices.json: model id 重复")
+    for m in models:
+        if m.get("brand") not in code_set:
+            err(f"dist/devices.json: model {m.get('id')} 的 brand 无效")
+    stats = doc.get("stats") or {}
+    if stats.get("brands") != len(brands) or stats.get("models") != len(models):
+        err("dist/devices.json: stats.brands / stats.models 与条目数不一致")
+    detail = doc.get("detail") or {}
+    if detail.get("schema") != "cnrtinfos/devices/models/v1":
+        err(f"dist/devices.json: detail.schema 标识错误 {detail.get('schema')!r}")
+    detail_brands = detail.get("brands") or []
+    detail_models = detail.get("models") or []
+    detail_codes = {b.get("code") for b in detail_brands}
+    if len({m.get("id") for m in detail_models}) != len(detail_models):
+        err("dist/devices.json: detail model id 重复")
+    for m in detail_models:
+        if m.get("brand") not in detail_codes:
+            err(f"dist/devices.json: detail model {m.get('id')} 的 brand 无效")
+        for img in m.get("images") or []:
+            path = img.get("path")
+            if path and not (ROOT / path).is_file():
+                err(f"dist/devices.json: detail model {m.get('id')} 的图片不存在 {path}")
+    detail_stats = detail.get("stats") or {}
+    if detail_stats.get("models") != len(detail_models):
+        err("dist/devices.json: detail.stats.models 与机型数不一致")
+
+
+def check_published_websites() -> None:
+    """dist/websites.json：站点唯一性、图标引用与 stats。"""
+    check_published("websites.json", "websites")
+    if not PUB_WEBSITES.exists():
+        return
+    try:
+        doc = load(PUB_WEBSITES)
+    except json.JSONDecodeError:
+        return
+    sites = doc.get("sites") or []
+    ids = [s.get("id") for s in sites]
+    domains = [s.get("domain") for s in sites]
+    if len(ids) != len(set(ids)):
+        err("dist/websites.json: id 重复")
+    if len(domains) != len(set(domains)):
+        err("dist/websites.json: domain 重复")
+    for s in sites:
+        logo = s.get("logo")
+        if not logo:
+            err(f"dist/websites.json: {s.get('id')} 缺 logo")
+            continue
+        path = ROOT / logo
+        if not path.is_file():
+            err(f"dist/websites.json: {s.get('id')} 的图标不存在 {logo}")
+        elif path.suffix.lower() not in (".png", ".svg"):
+            err(f"dist/websites.json: {s.get('id')} 图标格式不合法 {logo}")
+    stats = doc.get("stats") or {}
+    if stats.get("sites") != len(sites):
+        err("dist/websites.json: stats.sites 与站点数不一致")
+    if WEBSITES.exists():
+        source = load(WEBSITES).get("sites") or []
+        if len(source) != len(sites):
+            err("dist/websites.json 与 data/websites/websites.json 站点数不一致")
+
+
+def has_jsonschema() -> bool:
+    try:
+        import jsonschema  # noqa: F401
+        return True
+    except ModuleNotFoundError:
+        return False
+
+
+def check_media_assets() -> None:
+    """仅产物模式：核对最小嵌入清单里的 x256 图与雪碧图文件存在。"""
+    if not X256.is_dir():
+        warn("缺少 images/channels/x256/（最小嵌入清单要求）")
+    if not MATRIX.is_dir():
+        warn("缺少 images/channels/matrix/（最小嵌入清单要求）")
+    elif not (MATRIX / "index.json").is_file():
+        warn("缺少 images/channels/matrix/index.json（雪碧图坐标索引）")
+    for name in ("logos-tv.json", "logos-radio.json"):
+        path = DIST / name
+        if not path.is_file():
+            err(f"缺少 dist/{name}")
+            continue
+        doc = load(path)
+        for number, item in (doc.get("logos") or {}).items():
+            if X256.is_dir():
+                rel = item.get("x256")
+                if rel and not (ROOT / rel).is_file():
+                    err(f"{name} {number}: x256 文件缺失 {rel}")
+            if MATRIX.is_dir():
+                sprite = item.get("sprite") or {}
+                group = ((doc.get("sprite") or {}).get("groups") or {}).get(sprite.get("group"))
+                if group:
+                    for key in ("file", "webp"):
+                        rel = group.get(key)
+                        if rel and not (ROOT / rel).is_file():
+                            err(f"{name} 分组 {sprite.get('group')}: 缺少 {rel}")
 
 
 def level_of(gb: str) -> str:
@@ -530,14 +688,22 @@ def main() -> int:
         err(f"schema 标识错误: {doc.get('schema')!r}")
     check_schema(doc)
     check_channels(doc)
-    check_history(doc)
     check_frequencies(doc)
     check_min(doc)
-    check_refs(doc)
     check_logos(doc)
-    check_devices()
-    check_models()
-    check_websites()
+    check_published_devices()
+    check_published_websites()
+    if DATA.is_dir():
+        check_history(doc)
+        check_refs(doc)
+        check_devices()
+        check_models()
+        check_websites()
+    else:
+        warn("未找到 data/：按仅产物模式校验（跳过快照 / 沿革 / 真源一致性检查）")
+        if not has_jsonschema():
+            warn("仅产物模式未安装 jsonschema：schema 校验已跳过，退出码 0 不代表 schema 通过")
+        check_media_assets()
     return report()
 
 

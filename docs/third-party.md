@@ -23,6 +23,7 @@
 | 台标来源 | 各播出机构、百科、聚合仓库 | 版权归原权利人 | `channels[].refs.logoSource` |
 | Tabler Icons | <https://github.com/tabler/tabler-icons>，提交 `61253b19` | MIT | `images/icons/tabler-icons/`、`manifest.json` |
 | 网站图标 | LogosFind、LogoHub、Worldvectorlogo SVG，各网站官网与应用商店高清图标 | 版权归各网站及公司所有，仅作目录识别 | `images/websites/`、`data/websites/websites.json` |
+| 设备实物照 | 厂商官网、运营商集采页、论坛拆机帖、电商商品页 | 版权归原权利人 | `images/devices/`、`data/devices/models.json` 的 `images[].sourceUrl` / `pageUrl` |
 
 ## 商标与标识
 

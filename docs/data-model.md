@@ -1,6 +1,7 @@
 # 数据模型
 
-发布物：`dist/cnrtinfos.json`（全量）、`channels.min.json`（精简）、`schema.json`（JSON Schema）。
+发布物：`dist/cnrtinfos.json`（全量）、`channels.min.json`（精简）、`schema.json`（JSON Schema，`definitions` 段另含 devices / websites 两份定义）、
+`devices.json`（设备库）、`websites.json`（网站目录）。
 
 分媒体与 Web 产物（20261206 起）：`tv.json` / `radio.json`（分媒体频道数据）、`logos-tv.json` / `logos-radio.json`（台标索引）、
 `cnrtinfos.css` / `cnrtinfos.js`（样式表与页面脚本）。结构与用法见 [web-assets.md](web-assets.md)。
@@ -17,7 +18,7 @@
       "url": "https://www.nrta.gov.cn/art/2026/10/14/art_69_74218.html",
       "fetchedAt": "2026-09-30", "publishedAt": "2026-10-14", "path": "data/cnnrta/raw/2026-09/prefecture.xlsx" }
   ],
-  "stats": { "channels": 1988, "tv": 1017, "radio": 971, "logos": 1275 },
+  "stats": { "channels": 2124, "tv": 1114, "radio": 1010, "logos": 1601 },
   "idRule": "台号 10 位 = [区划6][类型1][编号3] …",
   "broadcasters": [],
   "carriers": [],
@@ -155,7 +156,7 @@
 
 映射：`高标清同播` → `max: HD, simulcast: true`；`4K` → `max: 4K`。
 
-**名录未标注 → `quality: null`，表示「未证实」，不臆测为标清。** 目前 1,738 条为 `null`，234 条 HD，14 条 4K，2 条 8K。
+**名录未标注 → `quality: null`，表示「未证实」，不臆测为标清。** 目前 1,874 条为 `null`，234 条 HD，14 条 4K，2 条 8K。
 
 ## 关于码率（不收录）
 
@@ -176,9 +177,10 @@
 
 | 来源 | 层级 | 覆盖 | 说明 |
 |---|---|---|---|
-| 总局《经批准可使用频率频道表》FM / MW | 1 | 原本无频率的 597 个频道 | 源表自述更新至 **2016-09-30**；`band` 记 `MW`（中波表）以区分来源；每个「波段 × 地级市」只保留功率最大的一座发射台，发射台名与功率留在 `frequencies.tsv` 的 `note` 列 |
-| 持证台官网（央广网「全国收听」页等）、省局公示 | 2 | 4 个频道 | 一城一频，`band` 记 `FM` 或 `AM` |
-| 百科、聚合站、台标图面文字（视觉识别） | 3 | 125 个频道 | **仅参考**：存量保留、不下架，等更优来源（层级 1 / 2 且带公告日期）出现时替换；清单见 `candidates/frequency-need-verify.tsv` |
+| 总局《经批准可使用频率频道表》FM / MW | 1 | 594 个频道 | 源表自述更新至 **2016-09-30**；`band` 记 `MW`（中波表）以区分来源；每个「波段 × 地级市」只保留功率最大的一座发射台，发射台名与功率留在 `frequencies.tsv` 的 `note` 列 |
+| 总局《地级以上广播电视播出机构及频道频率名录》（2026-11） | 1 | 5 个频道 | 表内覆盖至 **2026-09-30**，发布页 2026-10-14（武汉、黄冈、长沙、张家界、黔江各 1 条） |
+| 持证台官网（央广网「全国收听」页等）、省局公示、台站页 | 2 | 65 个频道 | 一城一频，`band` 记 `FM` 或 `AM`；含江苏省局 2024-05-20 表 59 条 |
+| 百科、聚合站、广播迷、台标图面文字（视觉识别） | 3 | 279 个频道 | **仅参考**：存量保留、不下架，等更优来源（层级 1 / 2 且带公告日期）出现时替换；清单见 `candidates/frequency-need-verify.tsv` |
 
 ### 来源日期（`updatedAt` / `refs.frequencyUpdatedAt`）
 
@@ -189,25 +191,25 @@
 
 | `frequencySourceTier` | 含义 | 频道数 |
 |---|---|---:|
-| `1` | 总局《经批准可使用频率频道表》（最终依据） | 555 |
-| `2` | 持证台官网 / 省局公示（2026-12 起含江苏 2024 省局表） | 63 |
-| `3` | 百科、聚合站、广播迷、台标图面（仅参考；**只在我们没有任何频率时采用**，出处写来源站） | 257 |
+| `1` | 总局频率表（2016-09-30 表 + 2026-11 名录，最终依据） | 599 |
+| `2` | 持证台官网 / 省局公示 / 台站页（2026-12 起含江苏 2024 省局表） | 65 |
+| `3` | 百科、聚合站、广播迷、台标图面（仅参考；**只在我们没有任何频率时采用**，出处写来源站） | 279 |
 
 | 频道情况 | 条数 | `refs.frequencyUpdatedAt` |
 |---|---:|---|
-| 取自总局频率表（层级 1） | 555 | `2016-09-30`（该表自述更新日期，即总局这一版的发布时间） |
-| 取自省局在播频率名录（层级 2） | 59 | `2024-05-20`（江苏省局表内更新日期） |
-| 早期采自持证台官网（层级 2） | 4 | 缺，只需补日期 |
-| 早期采自百科 / 聚合站 / 台标图面（层级 3） | 122 | 缺；层级不足但**保留**，等更优来源替换 |
-| 2026-12 按「我们没有才用」补自广播迷（层级 3） | 135 | 缺（站点无日期），已标注来源 URL |
+| 取自总局频率表（层级 1） | 594 | `2016-09-30`（该表自述更新日期，即总局这一版的发布时间） |
+| 取自总局 2026-11 名录（层级 1） | 5 | `2026-09-30`（表内覆盖日，发布页 2026-10-14） |
+| 取自江苏省局在播频率名录（层级 2） | 59 | `2024-05-20`（表内更新日期） |
+| 早期采自持证台官网 / 台站页（层级 2） | 6 | 1 条 `2024-12-19`，5 条缺（只需补日期） |
+| 采自百科 / 聚合站 / 广播迷 / 台标图面（层级 3） | 279 | 缺（站点无日期），已标来源 URL；层级不足但**保留**，等更优来源替换 |
 
-261 个待改进频道的清单见 `data/channels/candidates/frequency-need-verify.tsv`（`action` 列区分「补日期」与「等更优来源替换」；两者都**不影响现有数据继续发布**）。
+284 行待改进记录见 `data/channels/candidates/frequency-need-verify.tsv`（`action` 列区分「补日期」与「等更优来源替换」；两者都**不影响现有数据继续发布**）。
 
 总局这两张表的发布时间另在 `dist/cnrtinfos.json` 的 `sources` 段逐份标注：
 `fetchedAt` 记数据覆盖/自述截止日，`publishedAt` 记总局页面发布日，`url` 记发布页。
 
-现状：**875 个频道 / 2,403 条**频率，其中 618 个频道带来源日期；
-仍无频率的 96 个广播频道主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
+现状：**943 个频道 / 2,508 条**频率，其中 659 个频道带来源日期；
+仍无频率的 67 个广播频道（港澳台 39 + 大陆 28；按层级：省级 42、市级 24、中央 1），主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
 
 ## 分类（category）
 
@@ -299,7 +301,8 @@
 
 ## IPTV 设备库（data/devices/brands.json）
 
-独立于 dist 发布物，不进入 `dist/`，schema 为 `cnrtinfos/devices/v1`：
+2026-12 起**随发布物发布**为 `dist/devices.json`（由 `scripts/build.py` 组装），顶层 schema 为 `cnrtinfos/devices/v1`；
+字段与真源一致，只补 `generatedAt`，并把机型详情库原样内嵌在 `detail` 段（schema `cnrtinfos/devices/models/v1`）：
 
 | 字段 | 说明 |
 |---|---|
@@ -309,12 +312,86 @@
 | `carrierModels[]` | 运营商贴牌型号（如魔百和 M301H），`vendors` / `vendorCodes` 为代工厂与代工尾缀 |
 | `sources[]` | 型号资料来源清单 |
 
+`dist/devices.json` 的片段（品牌目录 + 内嵌详情，省略部分字段）：
+
+```json
+{
+  "schema": "cnrtinfos/devices/v1",
+  "generatedAt": "2026-12-07",
+  "updatedAt": "2026-12-01",
+  "stats": { "brands": 24, "models": 63, "carrierModels": 2, "logos": 24 },
+  "carriers": [ { "code": "cm", "name": "中国移动", "boxBrand": "移动高清", "aliases": ["魔百和"] } ],
+  "brands": [ { "code": "huawei", "name": "华为", "type": "vendor",
+               "logo": "images/vendors/huawei.png", "logoSource": "https://…", "evidenceLevel": "A" } ],
+  "models": [ { "id": "huawei-ec6108v8", "brand": "huawei", "model": "EC6108V8",
+               "series": "华为 EC6108", "carriers": ["ct", "cu"], "refs": ["jd-ec6108"] } ],
+  "carrierModels": [ { "id": "cm-m301h", "carrier": "cm", "model": "M301H", "vendors": ["skyworth"] } ],
+  "sources": [ { "id": "znds-m301h", "title": "…", "url": "https://…" } ],
+  "detail": {
+    "schema": "cnrtinfos/devices/models/v1",
+    "stats": { "models": 290, "brands": 25, "withImages": 279 },
+    "brands": [ { "code": "huawei", "name": "华为", "logo": "images/vendors/huawei.png", "modelCount": 23 } ],
+    "models": [ { "id": "huawei-ec6106-v1", "brand": "huawei", "model": "EC6106V1",
+                  "images": [ { "path": "images/devices/huawei-ec6106-v1.jpg", "sourceUrl": "https://…" } ] } ],
+    "sources": []
+  }
+}
+```
+
+| 顶层字段 | 说明 |
+|---|---|
+| `schema` / `generatedAt` / `updatedAt` | 版本标识、生成日（与 `cnrtinfos.json` 同日）、品牌库更新日 |
+| `note` / `evidenceDoc` / `logoSpec` | 品牌库元信息（原样） |
+| `stats` | 品牌目录统计：`brands` / `models` / `carrierModels` / `logos`；与 `detail.stats`（详情库统计）分开 |
+| `carriers[]` | 运营商贴牌品牌名（移动高清 / 天翼高清 / 沃家电视 / 广电慧家） |
+| `brands[]` | 品牌：`code` `name` `nameEn` `fullName` `type` `carrier` `website` `logo` `logoSource` `status` `evidenceLevel` `evidenceRefs` |
+| `models[]` | 品牌目录里的型号：`id` `brand` `model` `series` `cpu` `carriers` `notes` `refs` |
+| `carrierModels[]` | 运营商贴牌型号：`id` `carrier` `model` `name` `vendors` `vendorCodes` `notes` `refs` |
+| `sources[]` | 品牌目录来源（`id` / `title` / `url`） |
+| `detail` | 机型详情库原样内嵌：`schema` / `updatedAt` / `stats` / `brands` / `models` / `sources`；机型字段见 [devices-sources.md](devices-sources.md) |
+
+路径一律相对仓库根：`brands[].logo` → `images/vendors/<code>.png`，
+`detail.models[].images[].path` → `images/devices/<model-id>.jpg`。schema 定义在 `dist/schema.json#/definitions/devices`。
+
+## 网站目录（data/websites/websites.json）
+
+2026-12 起随发布物发布为 `dist/websites.json`（schema `cnrtinfos/websites/v1`，由 `scripts/build.py` 生成）：
+
+```json
+{
+  "schema": "cnrtinfos/websites/v1",
+  "generatedAt": "2026-12-07",
+  "updatedAt": "2026-12-02",
+  "note": "…",
+  "licenseNote": "…",
+  "stats": { "sites": 88, "withLogo": 88, "types": { "audio": 21, "live": 44, "video": 63 } },
+  "sites": [
+    { "id": "bilibili", "name": "哔哩哔哩", "domain": "bilibili.com",
+      "url": "https://www.bilibili.com/", "types": ["video", "live"],
+      "logo": "images/websites/bilibili.svg", "logoFormat": "svg",
+      "ownership": "private" }
+  ]
+}
+```
+
+| 字段 | 说明 |
+|---|---|
+| `schema` / `generatedAt` / `updatedAt` | 版本标识、生成日（与 `cnrtinfos.json` 同日）、目录更新日 |
+| `note` / `licenseNote` | 版权与许可证口径说明（原样） |
+| `stats` | `sites` 站点数、`withLogo` 有图标站点数、`types` 各类型站点数 |
+| `sites[].id` / `name` / `domain` / `url` | 站点标识、名称、主域名、首页 |
+| `sites[].types` | `video` / `audio` / `live` 的组合 |
+| `sites[].logo` / `logoFormat` / `logoWidth` / `logoHeight` / `logoSource` / `logoNote` | 图标路径（相对仓库根）、格式与尺寸、下载来源 |
+| `sites[].company` / `description` / `ownership` / `ownershipNote` / `networkLicense` | 公司、简介、所有制与网络视听持证信息；字段口径见 [websites.md](websites.md) |
+
+图标路径相对仓库根（`images/websites/<id>.<ext>`），嵌入时与 `dist/` 同级取文件；schema 定义在
+`dist/schema.json#/definitions/websites`，`scripts/validate.py` 校验 `id` / `domain` 唯一、图标存在且后缀与 `logoFormat` 一致。
 
 ## 产物与真源
 
-`dist/` 下的全部文件都是**产物**：`scripts/build.py` 产出全量 / 精简 / Schema 三件，
-`scripts/build_web.py` 从 `web/` 源文件与 `images/` 素材产出分媒体数据、台标索引与 CSS / JS。
-改数据请改 `data/channels/` 下的真源文件，然后：
+`dist/` 下的全部文件都是**产物**：`scripts/build.py` 产出全量 / 精简 / Schema，以及 2026-12 新增的
+`devices.json` / `websites.json`；`scripts/build_web.py` 从 `web/` 源文件与 `images/` 素材产出分媒体数据、台标索引与 CSS / JS。
+改数据请改 `data/channels/`、`data/devices/`、`data/websites/` 下的真源文件，然后：
 
 ```bash
 python scripts/build.py                 # 重建全量 dist

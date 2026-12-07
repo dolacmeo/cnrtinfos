@@ -223,14 +223,16 @@ def fmt(value: float) -> str:
 
 
 def css_header(full: dict) -> str:
+    # 版本号 = 产物生成日（YYYYMMDD），与 README 的版本号规则一致
+    version = str(full.get("generatedAt") or "").replace("-", "")
     return (
         "/*!\n"
-        " * CNRTINFOS 图标与频道台标样式表 20261206\n"
+        " * CNRTINFOS 图标与频道台标样式表 %s\n"
         " * 由 scripts/build_web.py 生成，请勿手改；源文件在 web/。\n"
         " * 数据日期：%s；频道台标 %d 张（电视 %d / 广播 %d）。\n"
         " * 资源路径相对本文件：../images/…\n"
         " */\n\n"
-    ) % (full.get("generatedAt"), full["stats"].get("logos", 0),
+    ) % (version, full.get("generatedAt"), full["stats"].get("logos", 0),
          full["stats"].get("tv", 0), full["stats"].get("radio", 0))
 
 

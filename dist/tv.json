@@ -1,7 +1,7 @@
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "tv",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "stats": {
     "channels": 1114,
     "active": 1113,

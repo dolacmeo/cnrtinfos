@@ -129,8 +129,8 @@ def point_tag(repo: str, tag: str, target_tag: str, headers: dict) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", default="dolacmeo/cnrtinfos")
-    ap.add_argument("--tag", default="20261206")
-    ap.add_argument("--version", default="20261206")
+    ap.add_argument("--tag", default="20261207")
+    ap.add_argument("--version", default="20261207")
     ap.add_argument("--name", default=None)
     ap.add_argument("--body-file", default="tmp/release/RELEASE_NOTES.md")
     ap.add_argument("--assets", nargs="*", default=[])
