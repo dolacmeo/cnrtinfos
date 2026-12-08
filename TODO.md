@@ -8,14 +8,14 @@
 
 | 指标 | 现值 | 缺口 |
 |---|---|---|
-| 频道记录 | 2,124（电视 1,114 + 广播 1,010） | 国内 2,044 + 港澳台 80（香港 29 / 澳门 8 / 台湾 43） |
-| 台标 raw | 1,601 张（电视 896 / 广播 705） | 523 个频道无台标（电视 218 / 广播 305；市 451 / 省 58 / 央 7 / 县 7） |
+| 频道记录 | 4,433（电视 2,662 + 广播 1,771） | 国内 4,310 + 港澳台 123（香港 40 / 澳门 12 / 台湾 71） |
+| 台标 raw | 1,773 张（电视 1,058 / 广播 715） | 2,660 个频道无台标（电视 1,604 / 广播 1,056；市 733 / 省 510 / 县 1,365 / 央 52） |
 | 台标覆盖率 | 75.38%（电视 80.43% / 广播 69.80%） | 同上 |
-| 台标 x256 / 雪碧图 | 1,601 / 1,601（18 张雪碧图） | — |
-| 台标来源 | 有图 1,601 张中 1,546 张已写 `refs.logoSource` | 55 张有图缺来源；另 23 条记录有来源但无图 |
+| 台标 x256 / 雪碧图 | 1,773 / 1,773（18 张雪碧图） | — |
+| 台标来源 | 有图 1,773 张中 1,718 张已写 `refs.logoSource` | 55 张有图缺来源；另 23 条记录有来源但无图 |
 | 台标质量 | — | 17 张内容宽 <100px（画布 <100 的 5 张）；23 组内容重复；HOY 3 张内容宽 72 |
 | 台标存疑池 | `images/channels/doubt/` 15 张 | 待判定采纳或删除 |
-| 广播频率 | 943 个频道 / 2,508 条 | 67 个频道无频率（大陆 28 + 港澳台 39） |
+| 广播频率 | 1,143 个频道 / 2,884 条 | 628 个频道无频率（县级 326 / 省级 198 / 市级 89 / 中央 15） |
 | 设备库 | 25 品牌 / 290 机型 / 279 图 / 250 有 CPU | 11 无图；40 无 CPU；证据 C 64 条 |
 | 网站目录 | 88 个站点 | — |
 | 供应商 LOGO | 24 张 | 3 张偏小（guangdianhuijia / tianyi / zhaoneng） |
@@ -39,11 +39,11 @@
 
 ### 2.2 频率
 
-- [ ] **L2-06 · 广播频率补 67 个频道** —— 大陆 28 个 + 港澳台 39 个（分母口径见 D-02）。总局表停更在 2016-09-30，增量靠省局 / 通管局公示与台站官网，按 [docs/frequency-sources.md](docs/frequency-sources.md) 的排名做。补数口径见 [docs/decisions.md](docs/decisions.md) §2；逐条记 `source` / `updatedAt` / `sourceTier`，同步 `refs.frequencyUpdatedAt`。
+- [ ] **L2-06 · 广播频率补 628 个频道** —— 2026-12 已补 200 个（总局 2016 表 84 个 + 广播迷 116 个），仍缺 628（县级 326 / 省级 198 / 市级 89 / 中央 15）。总局表停更在 2016-09-30，增量靠省局 / 通管局公示与台站官网，按 [docs/frequency-sources.md](docs/frequency-sources.md) 的排名做。补数口径见 [docs/decisions.md](docs/decisions.md) §2；逐条记 `source` / `updatedAt` / `sourceTier`，同步 `refs.frequencyUpdatedAt`。
 
 ### 2.3 频道 / 地区
 
-- [ ] **L2-08 · 县级频道** —— 总局《县级广播电视播出机构名录》2,097 家已入快照（只有机构、无频道清单）；频道名从 `data/channels/candidates/local-candidates.tsv` 4,267 条（2,527 带省归属）逐条核验，先用现有 8 条县级频道做模板试点；判定归 L4-05。
+- [x] **L2-08 · 县级频道** —— 2026-12 已并入 1,083 条县级频道（含 854 条机构在册的 `county-channels`、135 条回查到机构的 `county-not-in-nrta`），口径见 `docs/decisions.md` §10；机构在册只证明机构，频道名仍未逐条官方核验，`refs.evidenceTier` / `refs.evidenceBasis` 已分级。
 
 ### 2.4 设备 / 沿革
 
@@ -54,7 +54,7 @@
 
 - [ ] **L3-01 · 台标 refine 定稿** —— `images/channels/refine/` 目前 0 张；人工跑 `python scripts/build_logos.py refine` 并抽查，难例写 `refine-overrides.tsv`。SVG raw 不走 refine。
 - [ ] **L3-02 · `final/` 512×512 成品** —— 依赖 L3-01；`python scripts/build_logos.py final`。
-- [x] **L3-03 · `x256/` 256 方块图** —— 已生成 1,601 张（PNG + WebP，四周留白 10px），`build_logos.py x256` 可重建。
+- [x] **L3-03 · `x256/` 256 方块图** —— 已生成 1,773 张（PNG + WebP，四周留白 10px），`build_logos.py x256` 可重建。
 - [x] **L3-04 · 台标雪碧图** —— 按 `电视/广播` + 台号首位分组、每行 16 格，输出 `images/channels/matrix/sprite-*.png/.webp` 与 `index.json`（`build_logos.py sprite`）。
 - [x] **L3-05 · 文档数字回填** —— README / docs 里的统计数字统一以 `python scripts/doc_stats.py` + `dist/cnrtinfos.json` 重算；2026-12 已回填 README / TODO / data-model / web-assets / logo-spec / devices-sources / websites / review。
 - [ ] **L3-06 · 候选池收敛** —— 依赖 L2-01 / L4-05；`doubt/` 采纳后清未选图与 `meta.tsv` 行；港澳台 / 地方台候选判定后移出或标 `rejected`。
@@ -65,7 +65,7 @@
 - [ ] **L4-02 · 频率弱来源 284 行** —— `data/channels/candidates/frequency-need-verify.tsv`（280 条只靠层级 3、4 条缺来源日期）；数据保留、只标注层级，有层级 1/2 且带公告日期才替换。
 - [ ] **L4-03 · 设备证据 C→B 64 条** —— 给 `models.json` 的规格补第二来源；验收 `validate.py` 通过且 `stats` 同步。
 - [ ] **L4-04 · 台标内容复核** —— 23 组重复判「共用 / 待替换」；抽查非台标；`doubt/` 15 张逐张判定。现有校验只查 PNG / SVG 格式与 viewBox，查不了语义内容。
-- [ ] **L4-05 · 县级候选判定** —— 4,267 条候选待判，理由入 `data/channels/candidates/`，结果落 `data/review/state.json`。
+- [ ] **L4-05 · 县级候选判定** —— 补充批次 1,841 条已按两条腿并入（`refs.evidence` 分级），候选池 4,267 条仍待判；本轮未并入的 2 条同名重复与 4 条「机构待核实」需单独复核。
 - [ ] **L4-06 · 核验标记运营** —— 推广 `data/verified/manifest.tsv` 与 [docs/review.md](docs/review.md) 工作流；每条人工核验数据有 `verified_by` / `verified_at`。
 
 ## 5. L5 人工处理
@@ -85,7 +85,7 @@
 
 ## 7. 待决策 / 待核实
 
-- [ ] **D-02 · 频率口径统一** —— 明确「无频率」分母是否含港澳台 / 付费；当前 67 个是「大陆 28 + 港澳台 39」。
+- [ ] **D-02 · 频率口径统一** —— 明确「无频率」分母是否含港澳台 / 付费；当前 628 个（2026-12 补 200 后）。
 - [ ] **D-03 · 是否新立缺项模块** —— ① IPTV 同播统一序号映射（广电办发〔2026〕125 号指南已收；已决议不在本项目做，由 IPTV 侧对齐，见 [docs/doplayer-fixlist.md](docs/doplayer-fixlist.md) R-3）② 省级有线网络公司名录。
 - [ ] `0000000919`「体育赛事」（付费）在总局付费名录中归属机构为空，与 CCTV-5+ 体育赛事频道是否同一服务未证实；付费名录另有 40 条同样缺归属机构，暂按序号归属。
 - [ ] CCTV-4 系列、CCTV-5 / CCTV-5+ 的既有别名归一化后同名（8 组），同媒体内无法精确区分，待人工拆分。

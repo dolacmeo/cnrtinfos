@@ -38,9 +38,9 @@
 ## 三、使用纪律
 
 1. **候选 ≠ 数据**：任何一条都要有官方来源 URL 才能进 `channels.json` / `aliases.curated.tsv`；
-2. **台标要回源重取**：`logo-gap.tsv` 的 URL 是社区二手图，按 [logo-spec.md](logo-spec.md) 只当线索，回官方/百科取原图再把 URL 写进 `channels[].refs.logoSource`；
+2. **台标默认回源重取**：`logo-gap.tsv` 的 URL 是社区二手图，按 [logo-spec.md](logo-spec.md) 先当线索、回官方/百科取原图再写 `channels[].refs.logoSource`。**例外**：2026-12 补充批次直接下载了源清单里的台标，条件是「原样下载 + 校验为真图片 + 内容宽 ≥100px」，来源记 `refs.logoSource`（`logoSourceTier = 3`，聚合站二手图），未达门槛的源图记在 `tmp/supp/logo-too-small.tsv`；
 3. **广播台标高风险**：IPTV 仓库的台标基本是电视台标，同名电台常被「借用」，`logo-gap.tsv` 的 `note` 已标 40 个广播频道，入库前须确认是电台自己的图；
-4. **地方台/港澳台不能直接入库**：运营商上线目录 ≠ 广电持证名录，港澳台需找监管机构或电视台官方频道表核验；
+4. **地方台/港澳台默认不入库，例外走 [decisions.md](decisions.md) §10**：运营商上线目录 ≠ 广电持证名录。2026-12 的补充批次按「机构在册 + 源清单多源一致」两条腿收录并逐条标 `refs.evidenceTier`；此后新增的地方台仍先走官方来源核验；
 5. 候选文件不参与构建：`scripts/build.py`、`scripts/validate.py` 都不读这个目录；
 6. **频率返工清单单独成表**：`frequency-need-verify.tsv` 不是候选频道，而是「数据已在库、来源一般」的改进清单——
    补日期以公告/页面自身的时间为准，不拿抓取时间凑数；**层级不足只是标注，不是下架理由**。

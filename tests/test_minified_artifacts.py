@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """压缩产物一致性测试：min CSS / JS 与完整版等价，且 JS 语法有效。"""
+import json
 import re
 import subprocess
 import unittest
@@ -29,7 +30,13 @@ class MinifiedArtifactsTest(unittest.TestCase):
         full = set(re.findall(r"\.cnrt-ch-(\d{10})\{", self.css.read_text(encoding="utf-8")))
         mini = set(re.findall(r"\.cnrt-ch-(\d{10})\{", self.min_css.read_text(encoding="utf-8")))
         self.assertEqual(full, mini)
-        self.assertEqual(1601, len(mini))
+        # 期望条数由台标索引现算，避免数据变动后写死常量过期。
+        expected = 0
+        for name in ("logos-tv.json", "logos-radio.json"):
+            doc = json.loads((DIST / name).read_text(encoding="utf-8"))
+            expected += len(doc.get("logos") or {})
+        self.assertGreater(expected, 0)
+        self.assertEqual(expected, len(mini))
 
     def test_css_image_refs_preserved(self):
         # 只比对 url() 里的图片路径，避开注释文字

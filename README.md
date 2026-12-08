@@ -14,11 +14,11 @@
 
 ## 是什么
 
-- 2,124 条频道记录（电视 1,114 + 广播 1,010），每条一个台号（国内 / 港澳台 10 位）+ 一个永不改变的字符串 ID
+- 4,433 条频道记录（电视 2,662 + 广播 1,771），每条一个台号（国内 / 港澳台 10 位）+ 一个永不改变的字符串 ID
 - 港澳台频道：`name` / `group` 保留繁体，`nameHans` / `groupHans` 提供简体，便于检索与展示
-- 1,387 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
-- 台标原始版 1,601 张（按台号命名，PNG / SVG）；另有 523 个频道暂无台标，缺口允许长期空缺（口径见 [docs/decisions.md](docs/decisions.md)）
-- 广播频率 2,508 条，覆盖 943 个广播频道（来源含总局《经批准可使用频率频道表》、江苏省局 2024 年在播频率名录，以及百科、聚合站等参考来源；逐条带来源与来源层级）
+- 2,292 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
+- 台标原始版 1,773 张（按台号命名，PNG / SVG）；另有 2,660 个频道暂无台标，缺口允许长期空缺（口径见 [docs/decisions.md](docs/decisions.md)）
+- 广播频率 2,884 条，覆盖 1,143 个广播频道（来源含总局《经批准可使用频率频道表》、江苏省局 2024 年在播频率名录，以及百科、聚合站等参考来源；逐条带来源与来源层级）
 - 播出机构名录（411 家持证台：持证号、电视/广播频道数）与广电总局原始名录快照：地级以上 386 家、教育台 25 家、付费频道 72 条、移动数字电视 32 条、县级机构 2,097 家、FM/MW 发射记录 9,683 条、《信息网络传播视听节目许可证》持证机构 403 家
 - 中国移动 / 中国电信 / 中国联通 / 中国广电 品牌标识；24 张设备商 LOGO；`data/devices/models.json` 收录 25 个品牌、290 个机型
 - 用户端法规 17 份（服务 / 设备 / 播出频段 / 监督 / 公共服务），另有参考档 27 份（边界 6 + 法务 21，不进主库）；用户指南见 [docs/regulations-user.md](docs/regulations-user.md)
@@ -40,16 +40,16 @@
 │   ├── schema.json           JSON Schema（定义段含 devices / websites）
 │   ├── devices.json          设备库：品牌 / LOGO 目录 + 机型详情
 │   ├── websites.json         网站目录：名称、域名、图标路径与来源
-│   ├── tv.json               电视频道 1,114 条（含 stats / sources）
-│   ├── radio.json            广播频道 1,010 条（含 stats / sources）
+│   ├── tv.json               电视频道 2,662 条（含 stats / sources）
+│   ├── radio.json            广播频道 1,771 条（含 stats / sources）
 │   ├── logos-tv.json         电视台标索引（raw / x256 / 雪碧图坐标 + missing）
 │   ├── logos-radio.json      广播台标索引
 │   ├── cnrtinfos.css         样式表：台标 / 图标 / 网站 / 厂商 / 运营商
 │   └── cnrtinfos.js          页面脚本：自动挂载、按需加载
 ├── images/                   全部图片资产
 │   ├── channels/
-│   │   ├── raw/<台号>.png|.svg      台标原图（1,601）
-│   │   ├── x256/<台号>.png|.webp    256 方块图（1,601）
+│   │   ├── raw/<台号>.png|.svg      台标原图（1,773）
+│   │   ├── x256/<台号>.png|.webp    256 方块图（1,773）
 │   │   ├── matrix/sprite-*.png|.webp  雪碧图（18 张，每张 .png + .webp）
 │   │   ├── matrix/index.json        雪碧图坐标索引
 │   │   ├── refine/                  人工调整过的图（当前为空）
@@ -229,14 +229,14 @@ python scripts/publish_github.py --tag 20261207 --use-git-credential \
 
 | 产物 | 说明 |
 |---|---|
-| `dist/tv.json` / `dist/radio.json` | 电视 1,114 / 广播 1,010 条，字段与全量产物一致，附 `stats` 与 `sources` |
+| `dist/tv.json` / `dist/radio.json` | 电视 2,662 / 广播 1,771 条，字段与全量产物一致，附 `stats` 与 `sources` |
 | `dist/devices.json` | 设备库：24 个品牌 / 63 个型号（含 LOGO）+ 机型详情 25 品牌 / 290 机型 / 279 张实物图 |
 | `dist/websites.json` | 网站目录：88 个站点的名称、域名、图标路径与来源 |
 | `dist/logos-tv.json` / `logos-radio.json` | 台标文件路径 + 256 方块图 + 雪碧图坐标；`missing` 列出无图台号 |
 | `dist/cnrtinfos.css` | 台标（雪碧图 / 单图 / 空占位）、Tabler 图标、网站 / 厂商 / 运营商标志 |
 | `dist/cnrtinfos.js` | 自动挂载、按需加载频道元信息、自动插入样式表；无第三方依赖 |
 
-覆盖率：台标 1,601 / 2,124（**75.38%**，电视 80.43% / 广播 69.80%）；广播频率 943 / 1,010（**93.37%**）。
+覆盖率：台标 1,773 / 4,433（**40.00%**，电视 39.74% / 广播 40.37%）；广播频率 1,143 / 1,771（**64.54%**）。
 详细口径与缺口说明见 [docs/web-assets.md](docs/web-assets.md)。
 
 ## 版本与发布
@@ -267,9 +267,9 @@ python scripts/publish_github.py --tag 20261207 --use-git-credential \
 
 ## What it is
 
-- 2,124 channels (1,114 TV + 1,010 radio), each with a number (10 digits domestic / HMT) and an immutable string ID
-- 2,508 radio frequencies across 943 radio channels
-- 1,601 original logos named by channel number
+- 4,433 channels (2,662 TV + 1,771 radio), each with a number (10 digits domestic / HMT) and an immutable string ID
+- 2,884 radio frequencies across 1,143 radio channels
+- 1,773 original logos named by channel number
 - Split per-media JSON (`dist/tv.json` / `dist/radio.json`), logo indices, a CSS stylesheet and an auto-mount script
 - Broadcaster registry (411 licensed stations) and the NRTA source snapshot (386 prefecture-level stations, 25 education stations, 72 paid channels, 32 mobile DTV channels, 2,097 county-level bodies, 9,683 FM/MW transmitter records, 403 network audio-visual licensees)
 - 17 user-facing regulations (service / devices / broadcast-frequencies / supervision / public service), with 27 reference files (boundary / legal, not in the main set)
