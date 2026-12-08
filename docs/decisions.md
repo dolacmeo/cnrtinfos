@@ -92,6 +92,7 @@ cnstream（Release 包作离线锚点）、doplayer（静态嵌入 `dist/` + `im
 - **证据分级落字段**：`refs.evidenceTier` 记 `A`（两腿都成立）/ `B`（仅 L1）/ `C`（仅 L2）/ `D`（两腿皆无），`refs.evidenceBasis` 写中文依据（`机构在册 + 源清单多源一致` / `仅机构在册` / `仅源清单线索`）。`refs.evidence` 已被既有记录用作证据原文，不得复用。
 - **允许无 L1 的批次**：付费频道（《付费频道名录》查不到开办主体）与港澳台（总局名录本就不覆盖）以 `source-list-only` 入库，`refs.note` 说明缺口径；这类记录**不得**被当成持牌依据。
 - **频道名不视为已核**：L1 只证明机构在册，不证明该频道名存在；县级名录无「节目设置」列，这一点必须写清。
+- **不赋国标码**：补充行只有机构级依据、没有总局「节目设置」条目，`gen_nrta_code.py` 对带 `refs.evidenceTier` 的记录直接跳过，避免与既有 924 条已赋码频道抢编号。
 - **编号与 ID**：补充行按 [id-spec.md](id-spec.md) 重新定台号（普通段顺延、付费走 900、港澳台按省分块），id 由 `gen_ids.py` 按剩余候选生成；增行会改变重放顺序，冲突项写入 `data/channels/id-pinned.txt` 固定，**既有 id 永不改**。
 - **来源留痕**：`refs.institution`（总局机构名）、`refs.nrtaLicense`（机构许可证号）、`refs.sourceLists`（源清单条数）、`refs.sourceName`（规范化前的原名）、`refs.logoCandidate`（台标线索 URL）。
 - **台标**：补充批次的源清单台标**直接下载入库**（例外于 candidates.md 的「回源重取」），条件为「原样下载 + 校验真图片 + 内容宽 ≥100px」；`refs.logoSource` 记原 URL、`logoSourceTier = 3`、`logoCheck` 记格式与画布。

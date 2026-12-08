@@ -3,6 +3,7 @@
 
 口径（保守，宁可留空也不猜）：
 - 只处理电视频道（mediaType=tv）、非付费（category != paid）、许可证为 7 位、且该许可证在本月快照中的频道；
+- 2026-12 补充批次（带 `refs.evidenceTier`）**不赋码**：它们只有机构级依据、没有总局「节目设置」条目；
 - 编号 = 许可证 + 3 位「节目设置」排列序号（从 1 起）；
 - 付费频道不在本脚本范围：附录 A.2 是 PT 开头的 8 位，且《付费频道名录》没有编号列，公开数据推不出；
 - 匹配顺序：人工覆盖 -> 名称/别名归一化相等 -> 卫视规则 -> 单条目机构 -> 含「国际」 -> 归一化后缀；
@@ -150,6 +151,10 @@ def plan(snapshot: dict) -> dict:
                 reasons.setdefault("override-none", []).append((cid, name))
                 continue
             resolved[cid] = (value, "override", "")
+            continue
+        if (channel.get("refs") or {}).get("evidenceTier"):
+            # 2026-12 补充批次：只有机构级依据，没有总局「节目设置」条目，不赋国标码。
+            reasons.setdefault("supplement", []).append((cid, name))
             continue
         if channel.get("mediaType") != "tv":
             reasons.setdefault("not-tv", []).append((cid, name))
