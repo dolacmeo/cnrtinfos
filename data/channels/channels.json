@@ -8555,7 +8555,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.6,
+          "unit": "MHz",
+          "city": "北京"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -8566,7 +8573,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3401006",
         "institution": "北京市大兴区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -8586,7 +8598,20 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz",
+          "city": "北京"
+        },
+        {
+          "band": "FM",
+          "value": 93.1,
+          "unit": "MHz",
+          "city": "北京"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -8598,7 +8623,12 @@
         "nrtaLicense": "3401005",
         "institution": "北京市怀柔区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -11383,7 +11413,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.3,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -11394,7 +11431,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403124",
         "institution": "石家庄市鹿泉区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -11472,7 +11514,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.2,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -11484,7 +11533,12 @@
         "nrtaLicense": "3403063",
         "institution": "辛集市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12137,7 +12191,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.8,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12149,7 +12210,12 @@
         "nrtaLicense": "3403082",
         "institution": "昌黎县融媒体中心",
         "sourceLists": 1,
-        "sourceName": "昌黎广播 FM97.8"
+        "sourceName": "昌黎广播 FM97.8",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12547,7 +12613,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.4,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12558,7 +12631,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403112",
         "institution": "邯郸市永年区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12576,7 +12654,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.9,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12588,7 +12673,12 @@
         "nrtaLicense": "3403051",
         "institution": "成安县融媒体中心",
         "sourceLists": 1,
-        "sourceName": "成安综合广播久久金曲 FM99.9"
+        "sourceName": "成安综合广播久久金曲 FM99.9",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12608,7 +12698,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.1,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12620,7 +12717,12 @@
         "nrtaLicense": "3403108",
         "institution": "磁县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12700,7 +12802,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.6,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12711,7 +12820,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403110",
         "institution": "魏县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -12758,7 +12872,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.4,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -12769,7 +12890,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403113",
         "institution": "武安市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -13713,7 +13839,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.4,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -13724,7 +13857,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403101",
         "institution": "曲阳县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -13799,7 +13937,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.9,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -13810,7 +13955,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403026",
         "institution": "涿州市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -13890,7 +14040,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.5,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -13902,7 +14059,12 @@
         "nrtaLicense": "3403097",
         "institution": "定州市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -14601,7 +14763,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.8,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -14613,7 +14782,12 @@
         "nrtaLicense": "3403076",
         "institution": "滦平县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -14782,7 +14956,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.2,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -14794,7 +14975,12 @@
         "nrtaLicense": "3403077",
         "institution": "平泉市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -15086,7 +15272,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.3,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15098,7 +15291,12 @@
         "nrtaLicense": "3403005",
         "institution": "肃宁县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -15670,7 +15868,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.0,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15682,7 +15887,12 @@
         "nrtaLicense": "3403090",
         "institution": "霸州市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -15702,7 +15912,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.3,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15714,7 +15931,12 @@
         "nrtaLicense": "3403129",
         "institution": "三河市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -15978,7 +16200,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.5,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15989,7 +16218,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403012",
         "institution": "故城县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -16009,7 +16243,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.3,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -16021,7 +16262,12 @@
         "nrtaLicense": "3403010",
         "institution": "景县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -16039,7 +16285,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.9,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -16050,7 +16303,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3403060",
         "institution": "深州市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -17718,7 +17976,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz",
+          "city": "山西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -17729,7 +17994,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3404016",
         "institution": "左云县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -18577,7 +18847,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.5,
+          "unit": "MHz",
+          "city": "山西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -18589,7 +18866,12 @@
         "nrtaLicense": "3404061",
         "institution": "高平市融媒体中心",
         "sourceLists": 1,
-        "sourceName": "高平综合广播 FM88.5"
+        "sourceName": "高平综合广播 FM88.5",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -19033,7 +19315,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.0,
+          "unit": "MHz",
+          "city": "山西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -19045,7 +19334,12 @@
         "nrtaLicense": "3404073",
         "institution": "太谷县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -24972,7 +25266,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.9,
+          "unit": "MHz",
+          "city": "内蒙古"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -24984,7 +25285,12 @@
         "nrtaLicense": "3405002",
         "institution": "兴和县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -26806,7 +27112,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.6,
+          "unit": "MHz",
+          "city": "辽宁"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -26817,7 +27130,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3406045",
         "institution": "沈阳市苏家屯区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -27359,7 +27677,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.4,
+          "unit": "MHz",
+          "city": "辽宁"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -27370,7 +27695,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3406002",
         "institution": "瓦房店市融媒体中心\n（瓦房店市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -27388,7 +27718,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.0,
+          "unit": "MHz",
+          "city": "辽宁"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -27399,7 +27736,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3406025",
         "institution": "庄河市融媒体中心\n（庄河市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -28225,7 +28567,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.9,
+          "unit": "MHz",
+          "city": "辽宁"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -28237,7 +28586,12 @@
         "nrtaLicense": "3406008",
         "institution": "东港市融媒体中心\n（东港市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -31686,7 +32040,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.8,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -31698,7 +32059,12 @@
         "nrtaLicense": "3407018",
         "institution": "长春市九台区融媒体中心（长春市九台区广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -31776,7 +32142,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.6,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -31788,7 +32161,12 @@
         "nrtaLicense": "3407025",
         "institution": "榆树市融媒体中心（榆树市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -32340,7 +32718,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.1,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -32352,7 +32737,12 @@
         "nrtaLicense": "3407024",
         "institution": "桦甸市融媒体中心（桦甸市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -32691,7 +33081,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.7,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -32703,7 +33100,12 @@
         "nrtaLicense": "3407036",
         "institution": "双辽市融媒体中心（双辽市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -32935,7 +33337,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.7,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -32947,7 +33356,12 @@
         "nrtaLicense": "3407023",
         "institution": "东丰县融媒体中心（东丰县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33220,7 +33634,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33232,7 +33653,12 @@
         "nrtaLicense": "3407034",
         "institution": "通化县融媒体中心（通化县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33285,7 +33711,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.2,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33297,7 +33730,12 @@
         "nrtaLicense": "3407027",
         "institution": "辉南县融媒体中心（辉南县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33346,7 +33784,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.5,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33358,7 +33803,12 @@
         "nrtaLicense": "3407012",
         "institution": "柳河县融媒体中心（柳河县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33405,7 +33855,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33416,7 +33873,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3407022",
         "institution": "梅河口市融媒体中心（梅河口市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33436,7 +33898,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.0,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33448,7 +33917,12 @@
         "nrtaLicense": "3407014",
         "institution": "集安市融媒体中心（集安市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33729,7 +34203,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.3,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33741,7 +34222,12 @@
         "nrtaLicense": "3407026",
         "institution": "白山市江源区融媒体中心（白山市江源区广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33761,7 +34247,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.5,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33773,7 +34266,12 @@
         "nrtaLicense": "3407033",
         "institution": "抚松县融媒体中心（抚松县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -33822,7 +34320,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.4,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33834,7 +34339,12 @@
         "nrtaLicense": "3407005",
         "institution": "靖宇县融媒体中心（靖宇县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -34152,7 +34662,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.2,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -34164,7 +34681,12 @@
         "nrtaLicense": "3407031",
         "institution": "乾安县融媒体中心（乾安县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -34760,7 +35282,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.5,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -34772,7 +35301,12 @@
         "nrtaLicense": "3407006",
         "institution": "敦化市融媒体中心（敦化市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -34850,7 +35384,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.2,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -34862,7 +35403,12 @@
         "nrtaLicense": "3407007",
         "institution": "珲春市融媒体中心（珲春市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -38105,7 +38651,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.9,
+          "unit": "MHz",
+          "city": "黑龙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -38117,7 +38670,12 @@
         "nrtaLicense": "3408055",
         "institution": "北安市融媒体中心（北安市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -40711,7 +41269,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.7,
+          "unit": "MHz",
+          "city": "上海"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -40723,7 +41288,12 @@
         "nrtaLicense": "3409004",
         "institution": "上海市闵行区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -43335,7 +43905,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.1,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -43347,7 +43924,12 @@
         "nrtaLicense": "3410057",
         "institution": "南京市浦口区融媒体中心（广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -44083,7 +44665,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.7,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -44096,7 +44685,12 @@
         "institution": "江阴市融媒体中心",
         "sourceLists": 1,
         "sourceName": "澎湃907 江阴人民广播电台",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -44590,7 +45184,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.2,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -44601,7 +45202,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3410035",
         "institution": "徐州市铜山区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -46226,7 +46832,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.0,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46238,7 +46851,12 @@
         "nrtaLicense": "3410015",
         "institution": "张家港市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -46298,7 +46916,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.7,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46310,7 +46935,12 @@
         "nrtaLicense": "3410013",
         "institution": "太仓市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -46652,7 +47282,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.6,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46664,7 +47301,12 @@
         "nrtaLicense": "3410028",
         "institution": "南通市海门区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -46753,7 +47395,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.6,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46765,7 +47414,12 @@
         "nrtaLicense": "3410031",
         "institution": "如东县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47101,7 +47755,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.5,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47113,7 +47774,12 @@
         "nrtaLicense": "3410040",
         "institution": "连云港市赣榆区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47190,7 +47856,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.4,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47202,7 +47875,12 @@
         "nrtaLicense": "3410039",
         "institution": "东海县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47222,7 +47900,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.7,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47234,7 +47919,12 @@
         "nrtaLicense": "3410042",
         "institution": "灌南县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47636,7 +48326,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.6,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47647,7 +48344,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3410046",
         "institution": "淮安市淮阴区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47696,7 +48398,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.2,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47708,7 +48417,12 @@
         "nrtaLicense": "3410052",
         "institution": "盱眙县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -47760,7 +48474,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.6,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47772,7 +48493,12 @@
         "nrtaLicense": "3410041",
         "institution": "金湖县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -49225,7 +49951,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.9,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -49237,7 +49970,12 @@
         "nrtaLicense": "3410004",
         "institution": "丹阳市融媒体中心",
         "sourceLists": 1,
-        "sourceName": "丹阳市融媒体中心综合广播 FM97.9 丹阳之声"
+        "sourceName": "丹阳市融媒体中心综合广播 FM97.9 丹阳之声",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -49838,7 +50576,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.4,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -49850,7 +50595,12 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=432&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -52908,7 +53658,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.4,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -52920,7 +53677,12 @@
         "nrtaLicense": "3411001",
         "institution": "杭州市临安区融媒体中心（杭州市临安区广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -53409,7 +54171,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.8,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -53420,7 +54189,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411065",
         "institution": "宁波市北仑区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -53540,7 +54314,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -53552,7 +54333,12 @@
         "nrtaLicense": "3411055",
         "institution": "象山县广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -54160,7 +54946,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.9,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -54172,7 +54965,12 @@
         "nrtaLicense": "3411026",
         "institution": "温州市洞头区融媒体中心（温州市洞头区广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -54224,7 +55022,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.2,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -54236,7 +55041,12 @@
         "nrtaLicense": "3411025",
         "institution": "永嘉县融媒体中心（永嘉县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -54320,7 +55130,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.3,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -54332,7 +55149,12 @@
         "nrtaLicense": "3411023",
         "institution": "苍南县融媒体中心（苍南县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -54918,7 +55740,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.3,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -54930,7 +55759,12 @@
         "nrtaLicense": "3411022",
         "institution": "嘉善县广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -55640,7 +56474,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.3,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -55653,7 +56494,12 @@
         "institution": "长兴县融媒体中心",
         "sourceLists": 1,
         "sourceName": "长兴人民广播电台·Up Radio FM97.3太湖之声",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -56104,7 +56950,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.7,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -56115,7 +56968,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411015",
         "institution": "绍兴市上虞区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -56224,7 +57082,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.4,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -56235,7 +57100,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411017",
         "institution": "新昌县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -56416,7 +57286,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.3,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -56428,7 +57305,12 @@
         "nrtaLicense": "3411014",
         "institution": "嵊州市融媒体中心",
         "sourceLists": 1,
-        "sourceName": "嵊州综合广播 FM100.3"
+        "sourceName": "嵊州综合广播 FM100.3",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -56886,7 +57768,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.8,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -56897,7 +57786,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411013",
         "institution": "兰溪市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -57188,7 +58082,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.2,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -57200,7 +58101,12 @@
         "nrtaLicense": "3411010",
         "institution": "东阳市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -57278,7 +58184,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.6,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -57289,7 +58202,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411012",
         "institution": "永康市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -57568,7 +58486,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.6,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -57580,7 +58505,12 @@
         "nrtaLicense": "3411009",
         "institution": "衢州市衢江区广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -57844,7 +58774,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.4,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -57855,7 +58792,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411029",
         "institution": "龙游县广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -58324,7 +59266,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -58335,7 +59284,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411063",
         "institution": "台州市黄岩区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -58450,7 +59404,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.6,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -58461,7 +59422,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411008",
         "institution": "温岭市融媒体中心（温岭市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -61562,7 +62528,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.1,
+          "unit": "MHz",
+          "city": "安徽"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -61574,7 +62547,12 @@
         "nrtaLicense": "3412036",
         "institution": "怀远县广播电视台",
         "sourceLists": 1,
-        "sourceName": "怀远人民广播电台 FM95.1"
+        "sourceName": "怀远人民广播电台 FM95.1",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -62273,7 +63251,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.9,
+          "unit": "MHz",
+          "city": "安徽"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -62285,7 +63270,12 @@
         "nrtaLicense": "3412052",
         "institution": "濉溪县广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -65128,7 +66118,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.8,
+          "unit": "MHz",
+          "city": "安徽"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -65140,7 +66137,12 @@
         "nrtaLicense": "3412017",
         "institution": "泾县广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -66913,7 +67915,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.5,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -66925,7 +67934,12 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2532&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -67172,7 +68186,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.2,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -67184,7 +68205,12 @@
         "nrtaLicense": "3413061",
         "institution": "厦门市集美区广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -67503,7 +68529,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.6,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -67515,7 +68548,12 @@
         "nrtaLicense": "3413038",
         "institution": "尤溪县融媒体中心（尤溪县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -67832,7 +68870,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.6,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -67843,7 +68888,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3413019",
         "institution": "安溪县融媒体中心（安溪县广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -68270,7 +69320,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.5,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -68282,7 +69339,12 @@
         "nrtaLicense": "3413004",
         "institution": "云霄县融媒体中心（云霄县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -68331,7 +69393,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.5,
+          "unit": "MHz",
+          "city": "福建"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -68343,7 +69412,12 @@
         "nrtaLicense": "3413008",
         "institution": "漳浦县融媒体中心（漳浦县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -71229,7 +72303,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.3,
+          "unit": "MHz",
+          "city": "江西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -71241,7 +72322,12 @@
         "nrtaLicense": "3414081",
         "institution": "赣州市章贡区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -72252,7 +73338,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.9,
+          "unit": "MHz",
+          "city": "江西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -72264,7 +73357,12 @@
         "nrtaLicense": "3414001",
         "institution": "玉山县融媒体中心（玉山县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -75064,7 +76162,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.8,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75076,7 +76181,12 @@
         "nrtaLicense": "3415095",
         "institution": "济南市历城区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -75748,7 +76858,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75760,7 +76877,12 @@
         "nrtaLicense": "3415049",
         "institution": "青岛市黄岛区广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -75897,7 +77019,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75908,7 +77037,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3415050",
         "institution": "青岛市即墨区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -75929,7 +77063,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.5,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75942,7 +77083,12 @@
         "sourceName": "胶州875",
         "logoCandidate": "https://radio.0472.org/?id=1576&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -78021,7 +79167,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.9,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -78032,7 +79185,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3415096",
         "institution": "烟台市蓬莱区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -78761,7 +79919,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.3,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -78772,7 +79937,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3415032",
         "institution": "临朐县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -79001,7 +80171,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.4,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -79012,7 +80189,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3415053",
         "institution": "安丘市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -82402,7 +83584,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.1,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -82414,7 +83603,12 @@
         "nrtaLicense": "3415061",
         "institution": "邹平市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -82920,7 +84114,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.1,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -82932,7 +84133,12 @@
         "nrtaLicense": "3415014",
         "institution": "成武县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -85408,7 +86614,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.2,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -85420,7 +86633,12 @@
         "nrtaLicense": "3416009",
         "institution": "巩义市广播电视台（巩义市融媒体中心）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -85502,7 +86720,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.8,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -85514,7 +86739,12 @@
         "nrtaLicense": "3416022",
         "institution": "新密市广播电视台（新密市融媒体中心）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -86482,7 +87712,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.3,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -86494,7 +87731,12 @@
         "nrtaLicense": "3416008",
         "institution": "洛阳市偃师区广播电视台（洛阳市偃师区融媒体中心）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -86601,7 +87843,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.7,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -86612,7 +87861,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416034",
         "institution": "新安县广播电视台（新安县融媒体中心）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -87550,7 +88804,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.1,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -87562,7 +88823,12 @@
         "nrtaLicense": "3416079",
         "institution": "安阳县广播电视台（安阳县融媒体中心）",
         "sourceLists": 1,
-        "sourceName": "安阳县Top Radio 88.1"
+        "sourceName": "安阳县Top Radio 88.1",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -88298,7 +89564,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.3,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -88309,7 +89582,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416047",
         "institution": "获嘉县广播电视台（获嘉县融媒体中心）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -88595,7 +89873,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -88607,7 +89892,12 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1521&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -89287,7 +90577,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.0,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -89298,7 +90595,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416035",
         "institution": "南乐县广播电视台（南乐县融媒体中心）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -89349,7 +90651,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -89360,7 +90669,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416075",
         "institution": "濮阳县广播电视台（濮阳县融媒体中心）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -89836,7 +91150,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.4,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -89848,7 +91169,12 @@
         "nrtaLicense": "3416029",
         "institution": "禹州市广播电视台（禹州市融媒体中心）",
         "sourceLists": 1,
-        "sourceName": "禹州人民广播电台 调频FM93.4"
+        "sourceName": "禹州人民广播电台 调频FM93.4",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -90079,7 +91405,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.6,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -90089,7 +91422,12 @@
         "evidenceBasis": "仅源清单线索",
         "nrtaLevel": "县级",
         "sourceLists": 1,
-        "note": "仅源清单线索，无机构级别依据"
+        "note": "仅源清单线索，无机构级别依据",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -90928,7 +92266,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.8,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -90940,7 +92285,12 @@
         "nrtaLicense": "3416070",
         "institution": "新野县广播电视台（新野县融媒体中心）",
         "sourceLists": 1,
-        "sourceName": "新野综合广播 FM89.8"
+        "sourceName": "新野综合广播 FM89.8",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -91054,7 +92404,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.7,
+          "unit": "MHz",
+          "city": "河南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -91066,7 +92423,12 @@
         "nrtaLicense": "3416068",
         "institution": "邓州市广播电视台（邓州市融媒体中心）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97204,7 +98566,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.6,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97216,7 +98585,12 @@
         "nrtaLicense": "3417024",
         "institution": "公安县融媒体中心（公安县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97294,7 +98668,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.4,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97306,7 +98687,12 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=3270&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97438,7 +98824,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.7,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97450,7 +98843,12 @@
         "nrtaLicense": "3417023",
         "institution": "监利市融媒体中心",
         "sourceLists": 1,
-        "sourceName": "监利电台Jianli National Radio"
+        "sourceName": "监利电台Jianli National Radio",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97770,7 +99168,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.2,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97782,7 +99187,12 @@
         "nrtaLicense": "3417043",
         "institution": "蕲春县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97800,7 +99210,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97811,7 +99228,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3417020",
         "institution": "黄梅县融媒体中心（黄梅广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -97860,7 +99282,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.0,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -97872,7 +99301,12 @@
         "nrtaLicense": "3417003",
         "institution": "麻城市融媒体中心（麻城广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -98807,7 +100241,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -98819,7 +100260,12 @@
         "nrtaLicense": "3417037",
         "institution": "仙桃市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -98868,7 +100314,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.0,
+          "unit": "MHz",
+          "city": "湖北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -98880,7 +100333,12 @@
         "nrtaLicense": "3417038",
         "institution": "天门市广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -102217,7 +103675,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.2,
+          "unit": "MHz",
+          "city": "湖南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -102228,7 +103693,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3418043",
         "institution": "桃江县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -102305,7 +103775,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.2,
+          "unit": "MHz",
+          "city": "湖南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -102317,7 +103794,12 @@
         "nrtaLicense": "3418044",
         "institution": "沅江市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -106052,7 +107534,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.5,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -106063,7 +107552,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419071",
         "institution": "广州市花都区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -106081,7 +107575,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.0,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -106092,7 +107593,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419015",
         "institution": "广州市增城区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -106992,7 +108498,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.8,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -107003,7 +108516,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419002",
         "institution": "珠海市斗门区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -107233,7 +108751,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.5,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -107244,7 +108769,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419011",
         "institution": "汕头市澄海区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -107896,7 +109426,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -107907,7 +109444,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419055",
         "institution": "恩平市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -108318,7 +109860,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.5,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -108330,7 +109879,12 @@
         "nrtaLicense": "3419062",
         "institution": "化州市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -108762,7 +110316,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.3,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -108774,7 +110335,12 @@
         "nrtaLicense": "3419006",
         "institution": "博罗县广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -108993,7 +110559,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.9,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -109004,7 +110577,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419048",
         "institution": "梅州市梅县区广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -109109,7 +110687,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.9,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -109120,7 +110705,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419045",
         "institution": "兴宁市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -109892,7 +111482,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.0,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -109903,7 +111500,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419028",
         "institution": "佛冈县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -109955,7 +111557,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.9,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -109967,7 +111576,12 @@
         "nrtaLicense": "3419029",
         "institution": "英德市广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -110654,7 +112268,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.8,
+          "unit": "MHz",
+          "city": "广东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -110665,7 +112286,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3419018",
         "institution": "普宁市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -116062,7 +117688,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.0,
+          "unit": "MHz",
+          "city": "海南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -116074,7 +117707,12 @@
         "nrtaLicense": "3421004",
         "institution": "万宁市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -117476,7 +119114,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.3,
+          "unit": "MHz",
+          "city": "重庆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -117488,7 +119133,12 @@
         "nrtaLicense": "3422008",
         "institution": "重庆市大足区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -117763,7 +119413,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.7,
+          "unit": "MHz",
+          "city": "重庆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -117774,7 +119431,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3422012",
         "institution": "重庆市永川区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -117794,7 +119456,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.0,
+          "unit": "MHz",
+          "city": "重庆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -117806,7 +119475,12 @@
         "nrtaLicense": "3422013",
         "institution": "重庆市南川区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -118043,7 +119717,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.9,
+          "unit": "MHz",
+          "city": "重庆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -118055,7 +119736,12 @@
         "nrtaLicense": "3422011",
         "institution": "重庆市梁平区融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -120881,7 +122567,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -120893,7 +122586,12 @@
         "nrtaLicense": "3423015",
         "institution": "彭州市融媒体中心（彭州市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -120943,7 +122641,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.3,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -120954,7 +122659,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3423016",
         "institution": "崇州市融媒体中心（崇州市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -122047,7 +123757,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.4,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -122058,7 +123775,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3423042",
         "institution": "广汉市融媒体中心（广汉市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -123034,7 +124756,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.0,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -123045,7 +124774,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3423040",
         "institution": "苍溪县融媒体中心（苍溪县广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -124395,7 +126129,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.5,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -124407,7 +126148,12 @@
         "nrtaLicense": "3423012",
         "institution": "阆中市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -125888,7 +127634,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.2,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -125900,7 +127653,12 @@
         "nrtaLicense": "3423011",
         "institution": "大竹县融媒体中心（大竹县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -125950,7 +127708,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.9,
+          "unit": "MHz",
+          "city": "四川"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -125962,7 +127727,12 @@
         "nrtaLicense": "3423010",
         "institution": "渠县融媒体中心（渠县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -129858,7 +131628,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.2,
+          "unit": "MHz",
+          "city": "贵州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -129871,7 +131648,12 @@
         "institution": "桐梓县融媒体中心",
         "sourceLists": 1,
         "sourceName": "桐梓电台 综合广播",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -130007,7 +131789,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.8,
+          "unit": "MHz",
+          "city": "贵州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -130019,7 +131808,12 @@
         "nrtaLicense": "3424012",
         "institution": "习水县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -130908,7 +132702,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.0,
+          "unit": "MHz",
+          "city": "贵州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -130919,7 +132720,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3424074",
         "institution": "凯里市融媒体中心（凯里市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -135703,7 +137509,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.3,
+          "unit": "MHz",
+          "city": "云南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -135715,7 +137528,12 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1670&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -136828,7 +138646,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.9,
+          "unit": "MHz",
+          "city": "云南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -136839,7 +138664,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3425076",
         "institution": "大理市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -144554,7 +146384,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.4,
+          "unit": "MHz",
+          "city": "甘肃"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -144566,7 +146403,12 @@
         "nrtaLicense": "3428019",
         "institution": "庄浪县融媒体中心（庄浪县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -144922,7 +146764,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.6,
+          "unit": "MHz",
+          "city": "甘肃"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -144934,7 +146783,12 @@
         "nrtaLicense": "3428020",
         "institution": "玉门市融媒体中心（玉门市广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -144981,7 +146835,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.1,
+          "unit": "MHz",
+          "city": "甘肃"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -144992,7 +146853,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3428010",
         "institution": "敦煌市融媒体中心（敦煌市广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -145550,7 +147416,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.4,
+          "unit": "MHz",
+          "city": "甘肃"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -145562,7 +147435,12 @@
         "nrtaLicense": "3428006",
         "institution": "通渭县融媒体中心（通渭县广播电视台）",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -145611,7 +147489,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.0,
+          "unit": "MHz",
+          "city": "甘肃"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -145623,7 +147508,12 @@
         "nrtaLicense": "3428005",
         "institution": "陇西县融媒体中心（陇西县广播电视台)",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -153080,7 +154970,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.1,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -153092,7 +154989,12 @@
         "nrtaLicense": "3431016",
         "institution": "吉木萨尔县融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -153580,7 +155482,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.3,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -153591,7 +155500,12 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3431048",
         "institution": "轮台县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -153793,7 +155707,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.9,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -153805,7 +155726,12 @@
         "nrtaLicense": "3431073",
         "institution": "阿克苏市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -153825,7 +155751,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.6,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -153838,7 +155771,12 @@
         "institution": "温宿县融媒体中心",
         "sourceLists": 1,
         "sourceName": "托峰明珠交通音乐·温宿人民广播电台",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -154671,7 +156609,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.0,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -154683,7 +156628,12 @@
         "nrtaLicense": "3431015",
         "institution": "奎屯市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -154987,7 +156937,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.2,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -154999,7 +156956,12 @@
         "nrtaLicense": "3431086",
         "institution": "塔城市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -155523,7 +157485,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.0,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -155535,7 +157504,12 @@
         "sourceLists": 1,
         "sourceName": "第一师阿拉尔人民广播电台新闻综合广播",
         "note": "仅源清单线索，无机构级别依据",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -155555,7 +157529,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.8,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -155567,7 +157548,12 @@
         "sourceLists": 1,
         "sourceName": "第三师图木舒克市人民广播电台",
         "note": "仅源清单线索，无机构级别依据",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "frequencySources": [
+          "http://211.146.6.56/Plpd.aspx"
+        ],
+        "frequencyUpdatedAt": "2016-09-30",
+        "frequencySourceTier": 1
       }
     },
     {

@@ -26,7 +26,7 @@
 
 ### R-1 文档数字漂移（P2 · 小）· 已实施
 
-**现象与证据**：`docs/data-model.md:209` 写「875 个频道 / 2,403 条」频率，`README.md:21` 与 `TODO.md:18` 写「1,143 个频道 / 2,884 条」；`TODO.md:59` 已承认待回填。
+**现象与证据**：`docs/data-model.md:209` 写「875 个频道 / 2,403 条」频率，`README.md:21` 与 `TODO.md:18` 写「1,308 个频道 / 3,050 条」；`TODO.md:59` 已承认待回填。
 
 **建议**：以 `python scripts/validate.py` 与 `dist/cnrtinfos.json` 的 `stats` 重算并回填文档；无法保证同步的绝对数改为「以 dist stats 为准」。CI 可加文档数字比对。
 
@@ -125,10 +125,10 @@ R-3 已移除（见该节）。
 
 | 条目 | 结论 | 依据 |
 |---|---|---|
-| R-1 | 部分满足 | `docs/data-model.md:211` 等已改为 1,143 / 2,884；`docs/guangbomi.md:117` 仍写「875 个频道有频率…仍无频率 96 个」，且不在 `test_doc_numbers` 覆盖内 |
+| R-1 | 部分满足 | `docs/data-model.md:211` 等已改为 1,308 / 3,050；`docs/guangbomi.md:117` 仍写「875 个频道有频率…仍无频率 96 个」，且不在 `test_doc_numbers` 覆盖内 |
 | R-2 | 已满足 | `dist/devices.json`（`cnrtinfos/devices/v1`）与 `dist/websites.json`（`cnrtinfos/websites/v1`）；`dist/schema.json` 有对应 definitions；`build.py --check` 可复现；`dist` 文件 11 → 13 只增 |
 | R-3 | 不适用 | 未新增同播序号映射 |
-| R-4 | 已满足 | `dist/radio.json` 1,143 个频道带 `refs.frequencySourceTier` |
+| R-4 | 已满足 | `dist/radio.json` 1,308 个频道带 `refs.frequencySourceTier` |
 | R-5 | 已满足 | `missing` 合计 2,660 |
 | R-6 | 已满足 | 仍不收码率 |
 | R-7 | 已满足 | `docs/decisions.md §9` 四条齐备 |

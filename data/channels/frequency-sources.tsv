@@ -77,10 +77,10 @@ hn-station	河南	station	大象网「广播」频率列表	https://www.hntv.tv/
 	安徽	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
 	福建	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
 	江西	station	台站官网频率页		notfound	notfound	2026-12-02	本轮未找到官方频率页
-hb-gdj	湖北	gdj	地级以上广播电视播出机构及频道频率名录	https://gdj.hubei.gov.cn/bsfw2020/bmcxfw/djml/	yes	live	2026-12-02	省局自建名录页，页内注「数据更新至 2026 年 6 月」，含频道/频率与筛选、地图查询——省级层面少见的高价值源
+hb-gdj	湖北	gdj	地级以上广播电视播出机构及频道频率名录	https://gdj.hubei.gov.cn/bsfw2020/bmcxfw/djml/	yes	live	2026-12-08	省局自建名录页，页内注「数据更新至 2026 年 6 月」，含频道/频率与筛选、地图查询——省级层面少见的高价值源
 hb-wzb	湖北	wzb	行政许可结果（省经信厅）	http://jxt.hubei.gov.cn/fbjd/xxgkml/xkfw/xzxkjg_jxt/	partial	live	2026-12-02	含「无线电行政许可事项办结情况汇总表」「电台呼号指配审批」，更新 2026-11-06
 hn-gdj	湖南	gdj	通知公告	http://gbdsj.hunan.gov.cn/gbdsj/xxgk/tzgg/newxxgklist_nochn.html	no	live	2026-12-02	职称、大赛公告为主，无频率/发射台要素
-hn-wzb	湖南	wzb	频率台站（省工信厅专题）	http://gxt.hunan.gov.cn/gxt/wxd_ycl/jcjs_ycl/pltz_ycl/index.html	yes	live	2026-12-02	逐条含台站档案号 / MHz / 设置使用许可——省级频率源里质量最高的一类
+hn-wzb	湖南	wzb	频率台站（省工信厅专题）	http://gxt.hunan.gov.cn/gxt/wxd_ycl/jcjs_ycl/pltz_ycl/index.html	partial	live	2026-12-08	2026-12-08 复测：栏目是**通用无线电许可**（桥梁、铁路、对讲机 156.3MHz / 412.66MHz 之类），不是广播电视频率表；只有偶发广播台条目，不能当县级广播频率源
 gd-gdj	广东	gdj	信用信息双公示	https://gbdsj.gd.gov.cn/zwgk/xyxxsgs/index.html	no	live	2026-12-02	广电行业双公示目录，指向「信用广东网」
 gd-wzb	广东	wzb	未找到		notfound	notfound	2026-12-02	gdii.gd.gov.cn 无行政许可结果栏目；政务服务网 branch-hall 返回 0 事项
 gx-gdj	广西	gdj	双公示	http://gbdsj.gxzf.gov.cn/zwgk/fdzdgknr/sgs/	no	live	2026-12-02	行政许可信息归集
