@@ -3,25 +3,25 @@
   "mediaType": "tv",
   "generatedAt": "2026-12-07",
   "stats": {
-    "channels": 2662,
-    "active": 2661,
+    "channels": 2658,
+    "active": 2657,
     "closed": 1,
     "levels": {
       "central": 110,
       "city": 850,
       "county": 1058,
-      "province": 644
+      "province": 640
     },
     "categories": {
       "agriculture": 18,
       "business": 87,
       "culture": 105,
       "education": 88,
-      "general": 1046,
+      "general": 1044,
       "kids": 29,
-      "movie": 100,
+      "movie": 99,
       "news": 611,
-      "other": 348,
+      "other": 347,
       "paid": 149,
       "science": 28,
       "shopping": 20,
@@ -29,9 +29,9 @@
     },
     "frequencies": 0,
     "frequencyEntries": 0,
-    "logos": 1058,
-    "logoMissing": 1604,
-    "logoRate": 39.74,
+    "logos": 1167,
+    "logoMissing": 1491,
+    "logoRate": 43.91,
     "vectorLogos": 6
   },
   "idRule": "台号 = [区划6][类型1][编号3]：中央 / 大陆 / 港澳台 10 位（编号 3 位）；区划为 GB/T 2260 码（港澳台 710000 / 810000 / 820000），类型 0=电视 1=广播；编号 001-799 普通 / 800-899 购物 / 900-999 付费仅用于中央与大陆块，港澳台不设段。id 为域名式字符串，形如 cctv1.cn，一经发布不再变更。",
@@ -1445,7 +1445,7 @@
           "8K超高清": "http://www.tv.cn/8k.html",
           "8K超高清频道": "http://www.tv.cn/8k.html"
         },
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/-CCTV8K.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/cctv/CCTV8K.png"
       }
     },
     {
@@ -1575,7 +1575,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%AE%E5%B9%BF%E8%B4%AD%E7%89%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/BAMC15.png",
         "aliasSource": "curated",
         "nrtaLevel": "国家"
       }
@@ -1654,7 +1654,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9A.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/zgjt.png",
         "nrtaLevel": "国家"
       }
     },
@@ -2114,7 +2114,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/CHC3.png",
         "aliasSource": "curated",
         "nrtaLevel": "国家"
       }
@@ -2281,7 +2281,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A9%E6%9C%9F%E6%95%99%E8%82%B2.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/zqjy.png",
         "aliasSource": "curated",
         "nrtaLevel": "国家"
       }
@@ -2402,7 +2402,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/zhtc.png",
         "aliasSource": "curated",
         "nrtaLevel": "国家"
       }
@@ -2683,7 +2683,8 @@
         "sourceLists": 2,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV怡伴健康.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV11.png"
       }
     },
     {
@@ -2712,7 +2713,8 @@
         "sourceLists": 4,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV精品体育.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV18.png"
       }
     },
     {
@@ -2741,7 +2743,8 @@
         "sourceLists": 4,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV精品纪录.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV20.png"
       }
     },
     {
@@ -2799,7 +2802,8 @@
         "sourceLists": 3,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级体育.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV22.png"
       }
     },
     {
@@ -2828,7 +2832,8 @@
         "sourceLists": 3,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级综艺.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV24.png"
       }
     },
     {
@@ -2857,7 +2862,8 @@
         "sourceLists": 4,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV金牌综艺.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV21.png"
       }
     },
     {
@@ -2886,7 +2892,8 @@
         "sourceLists": 2,
         "logoCandidate": "https://live.fanmingming.com/tv/IHOT爱体育.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-24.png"
       }
     },
     {
@@ -2915,7 +2922,8 @@
         "sourceLists": 2,
         "logoCandidate": "https://live.fanmingming.com/tv/IHOT爱都市.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-4.png"
       }
     },
     {
@@ -3264,7 +3272,8 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bj4kcq.png"
       }
     },
     {
@@ -3385,7 +3394,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级电影.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV23.png"
       }
     },
     {
@@ -3414,7 +3424,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV欢乐剧场.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV13.png"
       }
     },
     {
@@ -3443,7 +3454,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV家庭剧场.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV05.png"
       }
     },
     {
@@ -3472,7 +3484,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV军旅剧场.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV02.png"
       }
     },
     {
@@ -3500,7 +3513,8 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV06.png"
       }
     },
     {
@@ -3650,7 +3664,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3201001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Beijing.png",
         "nrtaCode": "3201001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3201001:001",
@@ -4261,7 +4275,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/shdy.png",
         "aliasSource": "curated",
         "nrtaLevel": "省"
       }
@@ -4781,7 +4795,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%B0%E9%97%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Tianjin1.png",
         "nrtaCode": "3202001002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3202001:002",
@@ -4811,7 +4825,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E6%96%87%E8%89%BA.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Tianjin2.png",
         "nrtaCode": "3202001003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3202001:003",
@@ -4841,7 +4855,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E5%BD%B1%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Tianjin3.png",
         "nrtaCode": "3202001004",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3202001:004",
@@ -4871,7 +4885,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E9%83%BD%E5%B8%82.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Tianjin4.png",
         "nrtaCode": "3202001005",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3202001:005",
@@ -4901,7 +4915,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E4%BD%93%E8%82%B2.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Tianjin5.png",
         "nrtaCode": "3202001006",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3202001:006",
@@ -4963,7 +4977,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%A4%A9%E6%B4%A5%E8%B4%AD%E7%89%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/sjgw.jpg",
         "aliasSource": "curated",
         "aliasRefs": {
           "三佳购物": "https://baike.baidu.com/item/%E5%A4%A9%E6%B4%A5%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -5176,7 +5190,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3203001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8C%97%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Hebei1.png",
         "nrtaCode": "3203001002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3203001:002",
@@ -5265,7 +5279,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3203001",
         "nrtaLevel": "省",
-        "logoSource": "http://gbm.123tv.cn/file/2016/0929/b6d66780015a60a45fb99eeccade9895.jpg",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Hebei4.png",
         "nrtaCode": "3203001005",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3203001:005",
@@ -5438,7 +5452,8 @@
         "sourceLists": 4,
         "sourceName": "河北公共",
         "logoCandidate": "https://live.fanmingming.cn/tv/河北公共.png",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Hebei5.png"
       }
     },
     {
@@ -5981,7 +5996,8 @@
         "evidenceTier": "B",
         "sourceName": "昌黎综合",
         "logoCandidate": "https://tb.zbds.top/logo/昌黎综合.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://nettv.live/uploads/allimg/20/1-200F9111S00-L.jpg"
       }
     },
     {
@@ -7434,7 +7450,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3204001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Shanxi.png",
         "aliasSource": "curated",
         "nrtaCode": "3204001001",
         "nrtaCodeMonth": "2026-11",
@@ -7662,7 +7678,8 @@
         "evidenceTier": "A",
         "sourceLists": 3,
         "sourceName": "山西公共",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shanxi_4.png"
       }
     },
     {
@@ -8643,7 +8660,8 @@
         "evidenceTier": "A",
         "sourceLists": 3,
         "sourceName": "晋城公共",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a7ed7052d9c643ad4bd113a526"
       }
     },
     {
@@ -10019,7 +10037,9 @@
       "id": "nmgws.cn",
       "number": "1500000001",
       "name": "内蒙古卫视",
-      "aliases": [],
+      "aliases": [
+        "内蒙卫视"
+      ],
       "mediaType": "tv",
       "category": "general",
       "level": "province",
@@ -10038,7 +10058,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3205001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Neimeng.png",
         "nrtaCode": "3205001002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3205001:002",
@@ -10622,39 +10642,6 @@
         "sourceLists": 1,
         "sourceName": "鄂尔多斯城市生活",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
-      }
-    },
-    {
-      "id": "nmgnmws.cn",
-      "number": "1500000019",
-      "name": "内蒙古内蒙卫视",
-      "aliases": [
-        "内蒙卫视"
-      ],
-      "mediaType": "tv",
-      "category": "general",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "内蒙古",
-        "gb": "150000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
-        "evidenceTier": "A",
-        "sourceLists": 2,
-        "sourceName": "内蒙卫视",
-        "evidenceBasis": "机构在册 + 源清单多源一致",
         "aliasSource": "curated"
       }
     },
@@ -11680,7 +11667,8 @@
         "institution": "商都县融媒体中心",
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/d8f9d72a6059252dd42ab614aec9143b5bb5c9ea13da"
       }
     },
     {
@@ -11959,7 +11947,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3206001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E5%85%AC%E5%85%B1.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Liaoning5.png",
         "nrtaCode": "3206001003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3206001:003",
@@ -12019,7 +12007,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3206001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E7%BB%8F%E6%B5%8E.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Liaoning7.png",
         "nrtaCode": "3206001005",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3206001:005",
@@ -12049,7 +12037,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3206001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Liaoning4.png",
         "nrtaCode": "3206001006",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3206001:006",
@@ -12139,7 +12127,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3206001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Liaoning8.png",
         "nrtaCode": "3206001009",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3206001:009",
@@ -12204,7 +12192,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3206001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%BE%BD%E5%AE%81%E5%AE%9C%E4%BD%B3%E8%B4%AD%E7%89%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/yjgw.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "宜佳购物": "https://baike.baidu.com/item/%E8%BE%BD%E5%AE%81%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -13947,7 +13935,8 @@
         "sourceLists": 3,
         "sourceName": "双阳综合",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://mytunein.com/wp-content/uploads/2026/09/radio-双阳综合广播-53c2f79e.webp"
       }
     },
     {
@@ -14211,7 +14200,8 @@
         "nrtaLicense": "3407015",
         "institution": "永吉县融媒体中心（永吉县广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://pp.myapp.com/ma_icon/0/icon_53949415_1733295788/256"
       }
     },
     {
@@ -14240,7 +14230,8 @@
         "institution": "桦甸市融媒体中心（桦甸市广播电视台）",
         "evidenceTier": "B",
         "sourceName": "桦甸综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://nettv.live/uploads/allimg/21/1-2112261120320-L.jpg"
       }
     },
     {
@@ -14726,7 +14717,8 @@
         "institution": "梅河口市融媒体中心（梅河口市广播电视台）",
         "evidenceTier": "B",
         "sourceName": "梅河口综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "http://nettv.live/uploads/allimg/19/1-1Z50G125080-L.jpg"
       }
     },
     {
@@ -14890,7 +14882,8 @@
         "institution": "靖宇县融媒体中心（靖宇县广播电视台）",
         "evidenceTier": "B",
         "sourceName": "靖宇综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "http://nettv.live/uploads/allimg/20/1-2006101114000-L.jpg"
       }
     },
     {
@@ -15278,7 +15271,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3208001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Heilongjiang.png",
         "nrtaCode": "3208001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3208001:001",
@@ -15398,7 +15391,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3208001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E6%B3%95%E6%B2%BB%E9%A2%91%E9%81%93.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Heilongjiang1.png",
         "nrtaCode": "3208001005",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3208001:005",
@@ -15610,7 +15603,8 @@
       "refs": {
         "sourceTier": 3,
         "source": "data/channels/candidates/epg-name-corpus.tsv 第 895 行（kakaxi-1/IPTV）；本地 IPTV EPG 观测 2026-12",
-        "note": "IPTV 增值/收费剧场频道，多省 EPG 同名；无总局名录条目，按地方收费频道收录（记录观测地为黑龙江）。"
+        "note": "IPTV 增值/收费剧场频道，多省 EPG 同名；无总局名录条目，按地方收费频道收录（记录观测地为黑龙江）。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN01.png"
       }
     },
     {
@@ -16596,7 +16590,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3209001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Dongfang.png",
         "nrtaCode": "3209001008",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3209001:008",
@@ -16628,7 +16622,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3209001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%8A%E6%B5%B7%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shanghai3.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "东方影视": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -16700,7 +16694,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3209001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%8A%E6%B5%B7%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shanghai5.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "五星体育": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -16831,7 +16825,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "4209001.0",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shanghai6.png",
         "aliasSource": "curated",
         "nrtaCode": "4209001001",
         "nrtaCodeMonth": "2026-11",
@@ -17092,7 +17086,7 @@
         "aliasRefs": {
           "东方购物": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
         },
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E6%96%B9%E8%B4%AD%E7%89%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/dfgw.png",
         "nrtaCode": "3209001006",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3209001:006",
@@ -17124,7 +17118,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/dfcj.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "东方财经·浦东频道": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -17283,7 +17277,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/dsjc.png",
         "nrtaLevel": "省"
       }
     },
@@ -17515,7 +17509,7 @@
         "sourceTier": 3,
         "verification": "doubt",
         "note": "存疑。总局 2026-09《付费频道名录》无此条，也无法证实其停播：SiTV 官网（2017 年页面）仍列该频道，维基记载 2020-03 魅力音乐停播后「部分原自办节目移到生活时尚频道继续播出」，电视猫至今仍有条目。注意与上海电视台免费频道的「生活时尚频道」（后星尚、再并入都市频道）不是同一个频道。无可用台标（CCSH 库中只有 BRTV生活/BTV生活），待补。",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/SITV%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/shss.png",
         "aliasSource": "curated"
       }
     },
@@ -17745,7 +17739,7 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E5%8F%A4%E8%A3%85%E5%89%A7%E5%9C%BA.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV04.png"
       }
     },
     {
@@ -18497,7 +18491,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "江苏移动4K影视",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangsu4.png"
       }
     },
     {
@@ -19253,7 +19248,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3310003",
         "nrtaLevel": "地市",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A0%E9%94%A1%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/wxxw.png",
         "aliasSource": "derived",
         "nrtaCode": "3310003001",
         "nrtaCodeMonth": "2026-11",
@@ -19314,7 +19309,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3310003",
         "nrtaLevel": "地市",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%97%A0%E9%94%A1%E9%83%BD%E5%B8%82%E8%B5%84%E8%AE%AF.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/wxds.png",
         "nrtaCode": "3310003003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3310003:003",
@@ -19621,7 +19616,8 @@
         "institution": "徐州广播电视台",
         "evidenceTier": "A",
         "sourceLists": 3,
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://static.wikia.nocookie.net/logos/images/a/aa/徐州-1_logo.png/revision/latest?cb=20240527133421&path-prefix=vi"
       }
     },
     {
@@ -22426,7 +22422,8 @@
         "institution": "沭阳县融媒体中心（广播电视台）",
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/shuyangzh.png"
       }
     },
     {
@@ -22579,7 +22576,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2211001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F%E9%83%BD%E5%B8%82.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Zhejiang1.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "钱江都市": "https://baike.baidu.com/item/%E6%B5%99%E6%B1%9F%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E9%9B%86%E5%9B%A2/7654401"
@@ -22615,7 +22612,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2211001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Zhejiang2.png",
         "aliasSource": "curated",
         "nrtaCode": "2211001003",
         "nrtaCodeMonth": "2026-11",
@@ -22751,7 +22748,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2211001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E5%B0%91%E5%84%BF.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Zhejiang6.png",
         "aliasSource": "curated",
         "nrtaCode": "2211001007",
         "nrtaCodeMonth": "2026-11",
@@ -22784,7 +22781,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2211001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Zhejiang7.png",
         "aliasSource": "curated"
       }
     },
@@ -22852,40 +22849,6 @@
       }
     },
     {
-      "id": "zjyhwlpd.cn",
-      "number": "3300000011",
-      "name": "浙江余杭未来频道",
-      "aliases": [
-        "余杭未来频道"
-      ],
-      "mediaType": "tv",
-      "category": "other",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "浙江",
-        "gb": "330000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "sourceName": "余杭未来频道",
-        "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
-      }
-    },
-    {
       "id": "zjysylpd.cn",
       "number": "3300000012",
       "name": "浙江影视娱乐频道",
@@ -22915,7 +22878,8 @@
         "sourceLists": 1,
         "sourceName": "影视娱乐",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://static.wikia.nocookie.net/logos/images/2/2c/%E6%B5%99%E6%B1%9F%E5%BD%B1%E8%A7%86%E5%A8%B1%E4%B9%90.png/revision/latest?cb=20250627075411&path-prefix=vi"
       }
     },
     {
@@ -23149,7 +23113,11 @@
       "id": "yhwlpd.cn",
       "number": "3300000020",
       "name": "余杭未来E频道",
-      "aliases": [],
+      "aliases": [
+        "YMG 未来频道",
+        "余杭未来频道",
+        "浙江余杭未来频道"
+      ],
       "mediaType": "tv",
       "category": "other",
       "level": "province",
@@ -23172,7 +23140,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.cn/tv/余杭未来E频道.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "http://www.yeahsee.com/upload/photos/2023/08/QDMSaLOKijLARilZbTDG_01_7ba28f1c539e1a9f8cacf54305d93241_image.jpg"
       }
     },
     {
@@ -23203,7 +23172,7 @@
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2016/0619/20160619033104162.jpg",
         "evidenceBasis": "仅机构在册",
-        "logoSource": "http://tv.haoqu99.com/d/file/2016/0619/20160619033104162.jpg",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/%E6%B5%99%E6%B1%9F%E6%95%99%E8%82%B2%E7%A7%91%E6%8A%80.png",
         "logoSourceTier": 3,
         "logoCheck": "源站直取 JPEG 转真 PNG；321x200 content 321x200"
       }
@@ -23634,7 +23603,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "杭州萧山综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/8601a18b87d6277f9e2fb25160740830e924b899560f"
       }
     },
     {
@@ -24184,7 +24154,8 @@
         "sourceName": "象山新闻综合,宁波-象山综合",
         "logoCandidate": "https://www.xn--rgv465a.top/tvlogo/象山新闻综合.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://nettv.live/uploads/18/1-1P51GF936304.jpg"
       }
     },
     {
@@ -24508,7 +24479,8 @@
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://nettv.live/uploads/allimg/18/1-1P21Z04T00-L.png"
       }
     },
     {
@@ -24572,7 +24544,8 @@
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://nettv.live/uploads/allimg/19/1-1912212021340-L.jpg"
       }
     },
     {
@@ -24605,7 +24578,8 @@
         "sourceName": "文成新闻综合",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/d62a6059252dd42a2834c4774a774cb5c9ea14ce1290"
       }
     },
     {
@@ -25743,7 +25717,8 @@
         "evidenceTier": "B",
         "sourceName": "浙江｜嵊州公共新闻综合",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/10dfa9ec8a13632762d0bd9559deb7ec08fa513d6941"
       }
     },
     {
@@ -25928,7 +25903,8 @@
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "http://nettv.live/uploads/allimg/19/1-1ZQ1162G90-L.jpg"
       }
     },
     {
@@ -26021,7 +25997,8 @@
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://nettv.live/uploads/18/1-1P6121953092T.jpg"
       }
     },
     {
@@ -26388,7 +26365,8 @@
         "institution": "衢州市衢江区广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e7becc1d4e680382eb9389b503e2c"
       }
     },
     {
@@ -26481,7 +26459,8 @@
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://yzfwydwirfiyaapvbacl.supabase.co/storage/v1/object/public/rasa-assets/stations/39469e1c-ec81-4615-b7ce-864ee0296d82/logo.webp?v=1775518713"
       }
     },
     {
@@ -26539,7 +26518,8 @@
         "institution": "龙游县广播电视台",
         "evidenceTier": "B",
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://pbs.twimg.com/profile_images/1648852216252596224/B0Eqxcca_400x400.png"
       }
     },
     {
@@ -26602,7 +26582,8 @@
         "sourceLists": 1,
         "sourceName": "浙江｜龙游新闻综合",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://pbs.twimg.com/profile_images/1648852216252596224/B0Eqxcca_400x400.png"
       }
     },
     {
@@ -26997,7 +26978,8 @@
         "nrtaLicense": "3411035",
         "institution": "缙云县融媒体中心（缙云县广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "http://www.nettv.live/uploads/allimg/19/1-1910091921480-L.jpg"
       }
     },
     {
@@ -27143,7 +27125,8 @@
         "nrtaLicense": "3411042",
         "institution": "庆元县融媒体中心（庆元县广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://nettv.live/uploads/allimg/19/1-1910121GK70-L.jpg"
       }
     },
     {
@@ -27327,7 +27310,7 @@
         "nrtaLicense": "3212001",
         "nrtaLevel": "省",
         "aliasSource": "curated",
-        "logoSource": "http://gbm.123tv.cn/file/2018/0711/401ad069d72756f41d5bb56c4685879a.jpg",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Anhui4.png",
         "nrtaCode": "3212001004",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3212001:004",
@@ -27432,7 +27415,7 @@
         "nrtaLicense": "3212001",
         "nrtaLevel": "省",
         "nrtaProgram": "公共频道（高标清同播）",
-        "logoSource": "http://gbm.123tv.cn/file/2018/0711/47cb2897ce48359a240732038bb517ad.jpg",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Anhui3.png",
         "nrtaCode": "3212001006",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3212001:006",
@@ -30543,7 +30526,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2213001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%A6%8F%E5%BB%BA%E4%B8%9C%E5%8D%97.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Dongnan.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "东南卫视": "https://github.com/CCSH/IPTV"
@@ -30968,7 +30951,8 @@
         "sourceLists": 1,
         "sourceName": "福建｜旅游",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Fujian5.png"
       }
     },
     {
@@ -31001,7 +30985,8 @@
         "sourceLists": 1,
         "sourceName": "福建｜综合",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Fujian1.png"
       }
     },
     {
@@ -31765,7 +31750,8 @@
         "nrtaLicense": "3413010",
         "institution": "德化县融媒体中心（德化县广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/b90e7bec54e736d12f2e6e5c0a0258c2d5628535c31e"
       }
     },
     {
@@ -32282,7 +32268,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3214001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Jiangxi.png",
         "nrtaCode": "3214001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3214001:001",
@@ -32342,7 +32328,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3214001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B1%9F%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangxi2.png",
         "nrtaCode": "3214001003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3214001:003",
@@ -32405,7 +32391,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3214001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B1%9F%E8%A5%BF%E5%B0%91%E5%84%BF.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangxi5.png",
         "nrtaCode": "3214001005",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3214001:005",
@@ -32435,7 +32421,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3214001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B1%9F%E8%A5%BF%E6%96%B0%E9%97%BB.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangxi6.png",
         "nrtaCode": "3214001006",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3214001:006",
@@ -32590,7 +32576,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%99%B6%E7%93%B7.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/tcpd.png",
         "nrtaLevel": "省"
       }
     },
@@ -34143,7 +34129,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3215001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B1%B1%E4%B8%9C%E9%BD%90%E9%B2%81.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shandong1.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "齐鲁": "https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -34207,7 +34193,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3215001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shandong7.png",
         "nrtaCode": "3215001004",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3215001:004",
@@ -34386,7 +34372,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "4215001.0",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/sd_jiaoyu.png",
         "nrtaCode": "4215001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "4215001:001",
@@ -34563,7 +34549,8 @@
         "sourceLists": 1,
         "sourceName": "山东山东体育",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shandong2.png"
       }
     },
     {
@@ -34593,7 +34580,8 @@
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "山东生活",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shandong8.png"
       }
     },
     {
@@ -34837,7 +34825,8 @@
         "sourceLists": 1,
         "sourceName": "高清影视",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Shandong6.png"
       }
     },
     {
@@ -37038,7 +37027,8 @@
         "sourceLists": 1,
         "sourceName": "山东｜烟台影视",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "http://www.nettv.live/uploads/19/1-1Z61123305A52.jpg"
       }
     },
     {
@@ -38042,7 +38032,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3315018",
         "nrtaLevel": "地市",
-        "logoSource": "https://github.com/atsushi444/iptv/blob/main/logo/other/jn02.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/jn02.png",
         "nrtaCode": "3315018002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3315018:002",
@@ -38105,7 +38095,8 @@
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "济宁公共",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/jn03.png"
       }
     },
     {
@@ -38985,7 +38976,8 @@
         "nrtaCode": "3315006002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3315006:002",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/64380cd7912397dda1441d7efbd4a5b7d0a20cf42908"
       }
     },
     {
@@ -40494,7 +40486,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3216001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Henan.png",
         "aliasSource": "curated",
         "nrtaCode": "3216001001",
         "nrtaCodeMonth": "2026-11",
@@ -41132,7 +41124,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%A2%A8%E5%9B%AD.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/lypd.png",
         "nrtaLevel": "省"
       }
     },
@@ -41158,7 +41150,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/wssj.png",
         "nrtaLevel": "省"
       }
     },
@@ -41186,7 +41178,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/wwbk.png",
         "aliasSource": "curated",
         "nrtaLevel": "省"
       }
@@ -46772,7 +46764,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3217001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Hubei.png",
         "aliasSource": "curated",
         "nrtaCode": "3217001001",
         "nrtaCodeMonth": "2026-11",
@@ -47895,7 +47887,8 @@
         "nrtaLicense": "3417007",
         "institution": "宜昌市夷陵区融媒体中心（宜昌市夷陵区广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/ylzh.png"
       }
     },
     {
@@ -49931,7 +49924,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3218001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Hunan.png",
         "aliasSource": "curated",
         "nrtaCode": "3218001001",
         "nrtaCodeMonth": "2026-11",
@@ -50030,7 +50023,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3218001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/jyjs.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "金鹰纪实": "https://baike.baidu.com/item/%E6%B9%96%E5%8D%97%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -50191,7 +50184,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3218001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B9%96%E5%8D%97%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/jykt.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "金鹰卡通": "https://baike.baidu.com/item/%E6%B9%96%E5%8D%97%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -50394,7 +50387,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "茶频道.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/chapd.png"
       }
     },
     {
@@ -50457,7 +50451,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/klcd.png",
         "nrtaLevel": "省"
       }
     },
@@ -51091,7 +51085,7 @@
     {
       "id": "cbmzcbdst.cn",
       "number": "4305290001",
-      "name": "城步苗族城步电视台",
+      "name": "城步电视台",
       "aliases": [
         "城步电视台"
       ],
@@ -52198,7 +52192,7 @@
     {
       "id": "zjdzzjzhpd.cn",
       "number": "4312280001",
-      "name": "芷江侗族芷江综合频道",
+      "name": "芷江综合频道",
       "aliases": [
         "芷江综合"
       ],
@@ -52231,7 +52225,7 @@
     {
       "id": "jzmzdzjzzhpd.cn",
       "number": "4312290001",
-      "name": "靖州苗族侗族靖州综合频道",
+      "name": "靖州综合频道",
       "aliases": [
         "靖州综合"
       ],
@@ -55271,7 +55265,7 @@
     {
       "id": "swxwzhpdpd.cn",
       "number": "4415000001",
-      "name": "汕尾新闻综合频道）频道",
+      "name": "汕尾新闻综合频道",
       "aliases": [],
       "mediaType": "tv",
       "category": "news",
@@ -58139,7 +58133,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3221001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Hainan.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "旅游卫视": "https://github.com/CCSH/IPTV"
@@ -58794,7 +58788,7 @@
     {
       "id": "lslzlszhpd.cn",
       "number": "4690280001",
-      "name": "陵水黎族陵水综合频道",
+      "name": "陵水综合频道",
       "aliases": [
         "陵水综合频道"
       ],
@@ -59346,7 +59340,7 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B1%BD%E6%91%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/qmpd.png",
         "nrtaLevel": "省"
       }
     },
@@ -59617,7 +59611,8 @@
         "evidenceTier": "B",
         "sourceName": "江津新闻",
         "logoCandidate": "https://tb.zbds.top/logo/江津新闻.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3cec8c1594a8545d688d43f8b2c"
       }
     },
     {
@@ -60263,7 +60258,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3223001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E4%B9%A1%E6%9D%91.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/SCTV-9.png",
         "aliasSource": "curated",
         "nrtaCode": "3223001008",
         "nrtaCodeMonth": "2026-11",
@@ -60737,7 +60732,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3223001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%9B%9B%E5%B7%9D%E6%98%9F%E7%A9%BA%E8%B4%AD%E7%89%A9.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/xkgw.png",
         "aliasSource": "curated",
         "aliasRefs": {
           "星空购物频道": "https://baike.baidu.com/item/%E5%9B%9B%E5%B7%9D%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
@@ -62407,7 +62402,8 @@
         "sourceName": "旺苍新闻综合",
         "logoCandidate": "https://tb.zbds.top/logo/旺苍新闻综合.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://nettv.live/uploads/25/1-250324011510V1.png"
       }
     },
     {
@@ -63138,7 +63134,7 @@
     {
       "id": "emsscemzhpd.cn",
       "number": "5111810002",
-      "name": "峨眉山四川峨眉综合频道",
+      "name": "峨眉综合频道",
       "aliases": [
         "四川｜峨眉综合"
       ],
@@ -63415,7 +63411,7 @@
     {
       "id": "mszhpdpd.cn",
       "number": "5114000001",
-      "name": "眉山综合频道）频道",
+      "name": "眉山综合频道",
       "aliases": [],
       "mediaType": "tv",
       "category": "general",
@@ -64767,7 +64763,8 @@
         "institution": "宝兴县融媒体中心",
         "evidenceTier": "B",
         "sourceName": "宝兴综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/cc11728b4710b912c8fcb9adf6afeb039245d688841c"
       }
     },
     {
@@ -65483,7 +65480,8 @@
         "nrtaCode": "3323020001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3323020:001",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://nettv.live/uploads/25/1-25062R22IS52.png"
       }
     },
     {
@@ -66390,7 +66388,7 @@
     {
       "id": "gzgzfzpd.cn",
       "number": "5200000015",
-      "name": "贵州贵州法治频道",
+      "name": "贵州法治频道",
       "aliases": [],
       "mediaType": "tv",
       "category": "other",
@@ -66481,35 +66479,6 @@
         "sourceName": "金海湖电视台",
         "evidenceBasis": "机构在册 + 源清单多源一致",
         "aliasSource": "curated"
-      }
-    },
-    {
-      "id": "nnys.cn",
-      "number": "5200000018",
-      "name": "南宁影视",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "贵州",
-        "gb": "520000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
       }
     },
     {
@@ -67204,7 +67173,8 @@
         "nrtaLicense": "3424075",
         "institution": "毕节市七星关区融媒体中心（毕节市七星关区广播电视台）",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/6c224f4a20a4462309f71f8d0b76650e0cf3d6ca799d"
       }
     },
     {
@@ -69827,7 +69797,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3325003",
         "nrtaLevel": "地市",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%A5%9A%E9%9B%84%E6%96%B0%E9%97%BB.png",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f07082838499f4068af99a9014c085455",
         "nrtaCode": "3325003001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3325003:001",
@@ -71640,7 +71610,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3226001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Xizang.png",
         "nrtaCode": "3226001002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3226001:002",
@@ -71745,7 +71715,8 @@
         "sourceLists": 1,
         "sourceName": "西卫藏卫视",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/fa30a310df0b4f0a84d366f5ec2c9787~tplv-xv4ileqgde-image.image"
       }
     },
     {
@@ -72217,7 +72188,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3227001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Shanxi_.png",
         "aliasSource": "curated",
         "nrtaCode": "3227001001",
         "nrtaCodeMonth": "2026-11",
@@ -73431,7 +73402,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "2228001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Gansu.png",
         "aliasSource": "curated",
         "nrtaCode": "2228001001",
         "nrtaCodeMonth": "2026-11",
@@ -75008,7 +74979,7 @@
     {
       "id": "akshskzakszhpd.cn",
       "number": "6209240001",
-      "name": "阿克塞哈萨克族阿克塞综合频道",
+      "name": "阿克塞综合频道",
       "aliases": [
         "阿克塞综合"
       ],
@@ -76326,7 +76297,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3229001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Qinghai.png",
         "aliasSource": "curated",
         "nrtaCode": "3229001001",
         "nrtaCodeMonth": "2026-11",
@@ -76499,39 +76470,6 @@
         "logoSource": "http://tv.haoqu99.com/d/file/2016/1112/31c78e268aa487753cbbd410e7a5c4a5.jpg",
         "logoSourceTier": 3,
         "logoCheck": "源站直取 JPEG 转真 PNG；306x190 content 306x190"
-      }
-    },
-    {
-      "id": "qhmyzhpd-630000.cn",
-      "number": "6300000007",
-      "name": "门源综合频道",
-      "aliases": [
-        "青海 门源综合"
-      ],
-      "mediaType": "tv",
-      "category": "general",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "青海",
-        "gb": "630000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "sourceName": "青海 门源综合",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
       }
     },
     {
@@ -76885,7 +76823,7 @@
     {
       "id": "mhhztzmhzhpd.cn",
       "number": "6302220001",
-      "name": "民和回族土族民和综合频道",
+      "name": "民和综合频道",
       "aliases": [
         "民和综合"
       ],
@@ -76918,7 +76856,7 @@
     {
       "id": "hlhzhlzhpd.cn",
       "number": "6302240001",
-      "name": "化隆回族化隆综合频道",
+      "name": "化隆综合频道",
       "aliases": [
         "化隆综合"
       ],
@@ -76984,8 +76922,10 @@
     {
       "id": "myhzmyzhpd.cn",
       "number": "6322210001",
-      "name": "门源回族门源综合频道",
-      "aliases": [],
+      "name": "门源综合频道",
+      "aliases": [
+        "青海 门源综合"
+      ],
       "mediaType": "tv",
       "category": "general",
       "level": "county",
@@ -77991,7 +77931,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3231001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Xinjiang.png",
         "nrtaCode": "3231001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3231001:001",
@@ -78459,7 +78399,8 @@
         "sourceLists": 2,
         "sourceName": "兵团四师可克达拉综合",
         "evidenceBasis": "机构在册 + 源清单多源一致",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://nettv.live/uploads/21/1-210516161233413.jpg"
       }
     },
     {
@@ -80356,7 +80297,7 @@
         "zh-CN"
       ],
       "refs": {
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%861.png",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Shenzhen.png",
         "logoCheck": "2026-12-03 HEAD 200（32,136 B）",
         "aliasSource": "curated",
         "aliasRefs": {
@@ -80481,7 +80422,8 @@
         "sourceLists": 1,
         "sourceName": "六师五家渠综合",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://nettv.live/uploads/20/1-200422155203136.jpg"
       }
     },
     {
@@ -80633,7 +80575,8 @@
         "sourceName": "兵团十四师昆玉综合,新疆｜兵团十四师昆玉综合",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://bkimg.cdn.bcebos.com/pic/6a600c338744ebf81a4c9cb1bcb7c02a6059242d09a4"
       }
     },
     {

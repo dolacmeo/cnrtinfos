@@ -3,36 +3,36 @@
   "mediaType": "radio",
   "generatedAt": "2026-12-07",
   "stats": {
-    "channels": 1771,
-    "active": 1771,
+    "channels": 1759,
+    "active": 1759,
     "closed": 0,
     "levels": {
       "central": 34,
-      "city": 878,
-      "county": 383,
-      "province": 476
+      "city": 873,
+      "county": 382,
+      "province": 470
     },
     "categories": {
       "agriculture": 31,
       "business": 73,
-      "culture": 43,
+      "culture": 41,
       "education": 12,
       "elder": 8,
       "ethnic": 13,
-      "general": 948,
+      "general": 946,
       "life": 50,
-      "music": 151,
-      "news": 135,
-      "other": 21,
+      "music": 148,
+      "news": 134,
+      "other": 19,
       "paid": 2,
       "sports": 5,
-      "traffic": 279
+      "traffic": 277
     },
-    "frequencies": 1308,
-    "frequencyEntries": 3050,
-    "logos": 715,
-    "logoMissing": 1056,
-    "logoRate": 40.37,
+    "frequencies": 1309,
+    "frequencyEntries": 3021,
+    "logos": 714,
+    "logoMissing": 1045,
+    "logoRate": 40.59,
     "vectorLogos": 5
   },
   "idRule": "台号 = [区划6][类型1][编号3]：中央 / 大陆 / 港澳台 10 位（编号 3 位）；区划为 GB/T 2260 码（港澳台 710000 / 810000 / 820000），类型 0=电视 1=广播；编号 001-799 普通 / 800-899 购物 / 900-999 付费仅用于中央与大陆块，港澳台不设段。id 为域名式字符串，形如 cctv1.cn，一经发布不再变更。",
@@ -252,12 +252,6 @@
         },
         {
           "band": "FM",
-          "value": 97.0,
-          "unit": "MHz",
-          "city": "成都"
-        },
-        {
-          "band": "FM",
           "value": 90.2,
           "unit": "MHz",
           "city": "杭州"
@@ -297,12 +291,6 @@
           "value": 91.6,
           "unit": "MHz",
           "city": "西宁"
-        },
-        {
-          "band": "FM",
-          "value": 105.6,
-          "unit": "MHz",
-          "city": "常德"
         },
         {
           "band": "FM",
@@ -363,12 +351,6 @@
           "value": 88.7,
           "unit": "MHz",
           "city": "乌鲁木齐"
-        },
-        {
-          "band": "FM",
-          "value": 98.6,
-          "unit": "MHz",
-          "city": "宁波"
         },
         {
           "band": "FM",
@@ -701,12 +683,6 @@
         },
         {
           "band": "FM",
-          "value": 98.3,
-          "unit": "MHz",
-          "city": "泉州"
-        },
-        {
-          "band": "FM",
           "value": 93.9,
           "unit": "MHz",
           "city": "南平"
@@ -1031,12 +1007,6 @@
         },
         {
           "band": "SW",
-          "value": 6010.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
           "value": 6040.0,
           "unit": "kHz",
           "city": "全国"
@@ -1097,37 +1067,13 @@
         },
         {
           "band": "SW",
-          "value": 7350.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
-          "value": 7360.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
           "value": 7375.0,
           "unit": "kHz",
           "city": "全国"
         },
         {
           "band": "SW",
-          "value": 9480.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
           "value": 9515.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
-          "value": 9530.0,
           "unit": "kHz",
           "city": "全国"
         },
@@ -1182,12 +1128,6 @@
         {
           "band": "SW",
           "value": 11670.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
-          "value": 11685.0,
           "unit": "kHz",
           "city": "全国"
         },
@@ -1516,12 +1456,6 @@
         },
         {
           "band": "FM",
-          "value": 89.8,
-          "unit": "MHz",
-          "city": "海口"
-        },
-        {
-          "band": "FM",
           "value": 90.6,
           "unit": "MHz",
           "city": "重庆"
@@ -1803,12 +1737,6 @@
         {
           "band": "SW",
           "value": 6165.0,
-          "unit": "kHz",
-          "city": "全国"
-        },
-        {
-          "band": "SW",
-          "value": 9420.0,
           "unit": "kHz",
           "city": "全国"
         },
@@ -2893,12 +2821,6 @@
           "value": 91.1,
           "unit": "MHz",
           "city": "南昌"
-        },
-        {
-          "band": "FM",
-          "value": 96.4,
-          "unit": "MHz",
-          "city": "青岛"
         }
       ],
       "languages": [
@@ -3381,7 +3303,7 @@
     {
       "id": "hitfm.cn",
       "number": "0000001033",
-      "name": "HITFM广播",
+      "name": "HIT FM",
       "aliases": [
         "CRI HIT FM (北京)",
         "HITFM"
@@ -3833,14 +3755,7 @@
       },
       "license": "3201001",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 100.6,
-          "unit": "MHz",
-          "city": "北京"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -3852,10 +3767,6 @@
         "aliasRefs": {
           "京津冀之声": "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
         },
-        "frequencySources": [
-          "http://www.guangbomi.com/live/bj/FM100.6.html"
-        ],
-        "frequencySourceTier": 3,
         "logoSource": "https://m.qtfm.cn/channels/5022463"
       }
     },
@@ -4027,7 +3938,7 @@
     {
       "id": "bjsyqgb.cn",
       "number": "1100001012",
-      "name": "北京顺义区广播FM92.9",
+      "name": "北京顺义区广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -4039,7 +3950,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.9,
+          "unit": "MHz",
+          "city": "北京"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -4050,7 +3968,11 @@
         "nrtaLevel": "省",
         "nrtaLicense": "3201001",
         "institution": "北京广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -4099,7 +4021,7 @@
           "band": "FM",
           "value": 107.0,
           "unit": "MHz",
-          "city": "北京"
+          "city": "房山"
         }
       ],
       "languages": [
@@ -4139,7 +4061,7 @@
           "band": "FM",
           "value": 98.6,
           "unit": "MHz",
-          "city": "北京"
+          "city": "大兴"
         }
       ],
       "languages": [
@@ -4182,13 +4104,13 @@
           "band": "FM",
           "value": 101.3,
           "unit": "MHz",
-          "city": "北京"
+          "city": "怀柔"
         },
         {
           "band": "FM",
           "value": 93.1,
           "unit": "MHz",
-          "city": "北京"
+          "city": "怀柔"
         }
       ],
       "languages": [
@@ -4910,12 +4832,6 @@
       "quality": null,
       "frequencies": [
         {
-          "band": "FM",
-          "value": 98.1,
-          "unit": "MHz",
-          "city": "石家庄"
-        },
-        {
           "band": "AM",
           "value": 558.0,
           "unit": "kHz",
@@ -5410,14 +5326,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 101.6,
-          "unit": "MHz",
-          "city": "河北"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -5429,11 +5338,7 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=387&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/hebei/FM101.6-city.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -5695,7 +5600,9 @@
       "number": "1301001001",
       "name": "石家庄综合广播",
       "aliases": [
-        "石家庄综合"
+        "石家庄综合",
+        "石家庄新闻广播",
+        "石家庄新闻"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -5719,6 +5626,12 @@
           "value": 882.0,
           "unit": "kHz",
           "city": "石家庄"
+        },
+        {
+          "band": "AM",
+          "value": 882.0,
+          "unit": "kHz",
+          "city": "石家庄"
         }
       ],
       "languages": [
@@ -5730,7 +5643,8 @@
         "nrtaLevel": "省会",
         "aliasSource": "derived",
         "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
+          "http://211.146.6.56/Plpd.aspx",
+          "http://www.guangbomi.com/live/hebei/AM882-FM88.2.html"
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
@@ -5846,55 +5760,6 @@
       }
     },
     {
-      "id": "sjzxwgb.cn",
-      "number": "1301001005",
-      "name": "石家庄新闻广播",
-      "aliases": [
-        "石家庄新闻"
-      ],
-      "mediaType": "radio",
-      "category": "news",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "河北",
-        "gb": "130100"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "AM",
-          "value": 882.0,
-          "unit": "kHz",
-          "city": "河北"
-        },
-        {
-          "band": "FM",
-          "value": 88.2,
-          "unit": "MHz",
-          "city": "河北"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3303002",
-        "institution": "石家庄广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://radio.0472.org/?id=770&logo",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/hebei/AM882-FM88.2.html"
-        ],
-        "frequencySourceTier": 3
-      }
-    },
-    {
       "id": "sjzjjgb.cn",
       "number": "1301001006",
       "name": "石家庄经济广播",
@@ -5941,7 +5806,7 @@
     {
       "id": "lqqxndt.cn",
       "number": "1301101001",
-      "name": "鹿泉区FM87.3犀牛电台",
+      "name": "鹿泉区犀牛电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -5958,7 +5823,7 @@
           "band": "FM",
           "value": 87.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "鹿泉"
         }
       ],
       "languages": [
@@ -6059,7 +5924,7 @@
           "band": "FM",
           "value": 90.2,
           "unit": "MHz",
-          "city": "河北"
+          "city": "辛集"
         }
       ],
       "languages": [
@@ -6499,7 +6364,7 @@
     {
       "id": "clgb.cn",
       "number": "1303221001",
-      "name": "昌黎广播FM97.8",
+      "name": "昌黎广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -6516,7 +6381,7 @@
           "band": "FM",
           "value": 97.8,
           "unit": "MHz",
-          "city": "河北"
+          "city": "昌黎"
         }
       ],
       "languages": [
@@ -6602,14 +6467,7 @@
       },
       "license": "3303004",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 102.8,
-          "unit": "MHz",
-          "city": "邯郸"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -6618,11 +6476,7 @@
         "nrtaLicense": "3303004",
         "nrtaLevel": "地市",
         "aliasSource": "derived",
-        "logoSource": "http://pic.qtfm.cn/2021/0730/20210730055726.jpeg",
-        "frequencySources": [
-          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
-        ],
-        "frequencySourceTier": 3
+        "logoSource": "http://pic.qtfm.cn/2021/0730/20210730055726.jpeg"
       }
     },
     {
@@ -6737,7 +6591,7 @@
           "band": "FM",
           "value": 100.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "邯郸"
         }
       ],
       "languages": [
@@ -6778,7 +6632,7 @@
           "band": "FM",
           "value": 105.4,
           "unit": "MHz",
-          "city": "河北"
+          "city": "永年"
         }
       ],
       "languages": [
@@ -6802,7 +6656,7 @@
     {
       "id": "cazhgbjjjq.cn",
       "number": "1304241001",
-      "name": "成安综合广播久久金曲FM99.9",
+      "name": "成安综合广播久久金曲",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -6819,7 +6673,7 @@
           "band": "FM",
           "value": 99.9,
           "unit": "MHz",
-          "city": "河北"
+          "city": "成安"
         }
       ],
       "languages": [
@@ -6863,7 +6717,7 @@
           "band": "FM",
           "value": 90.1,
           "unit": "MHz",
-          "city": "河北"
+          "city": "磁"
         }
       ],
       "languages": [
@@ -6905,7 +6759,7 @@
           "band": "FM",
           "value": 101.6,
           "unit": "MHz",
-          "city": "河北"
+          "city": "魏"
         }
       ],
       "languages": [
@@ -6946,7 +6800,7 @@
           "band": "FM",
           "value": 93.4,
           "unit": "MHz",
-          "city": "河北"
+          "city": "武安"
         }
       ],
       "languages": [
@@ -7064,7 +6918,8 @@
       "number": "1305001003",
       "name": "邢台交通音乐广播",
       "aliases": [
-        "邢台交通音乐"
+        "邢台交通音乐",
+        "邢台交通•音乐广播"
       ],
       "mediaType": "radio",
       "category": "traffic",
@@ -7082,6 +6937,12 @@
           "value": 91.7,
           "unit": "MHz",
           "city": "邢台"
+        },
+        {
+          "band": "FM",
+          "value": 99.7,
+          "unit": "MHz",
+          "city": "邢台"
         }
       ],
       "languages": [
@@ -7097,52 +6958,6 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
-      }
-    },
-    {
-      "id": "xtjtyygb-130500.cn",
-      "number": "1305001004",
-      "name": "邢台交通•音乐广播",
-      "aliases": [],
-      "mediaType": "radio",
-      "category": "traffic",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "河北",
-        "gb": "130500"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 91.7,
-          "unit": "MHz",
-          "city": "河北"
-        },
-        {
-          "band": "FM",
-          "value": 99.7,
-          "unit": "MHz",
-          "city": "河北"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
-        "sourceLists": 1,
-        "frequencySources": [
-          "http://www.guangbomi.com/live/hebei/FM917-FM997.html"
-        ],
-        "frequencySourceTier": 3
       }
     },
     {
@@ -7269,14 +7084,7 @@
       },
       "license": "3303009",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 104.8,
-          "unit": "MHz",
-          "city": "保定"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -7285,10 +7093,6 @@
         "nrtaLicense": "3303009",
         "nrtaLevel": "地市",
         "aliasSource": "derived",
-        "frequencySources": [
-          "https://m.qtfm.cn/channels/20168"
-        ],
-        "frequencySourceTier": 3,
         "logoSource": "https://m.qtfm.cn/channels/20168"
       }
     },
@@ -7563,7 +7367,7 @@
     {
       "id": "qyrm.cn",
       "number": "1306341001",
-      "name": "曲阳融媒FM90.4",
+      "name": "曲阳融媒",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -7580,7 +7384,7 @@
           "band": "FM",
           "value": 90.4,
           "unit": "MHz",
-          "city": "河北"
+          "city": "曲阳"
         }
       ],
       "languages": [
@@ -7621,7 +7425,7 @@
           "band": "FM",
           "value": 95.9,
           "unit": "MHz",
-          "city": "河北"
+          "city": "涿州"
         }
       ],
       "languages": [
@@ -7664,7 +7468,7 @@
           "band": "FM",
           "value": 103.5,
           "unit": "MHz",
-          "city": "河北"
+          "city": "定州"
         }
       ],
       "languages": [
@@ -7790,14 +7594,7 @@
       },
       "license": "3303003",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 104.3,
-          "unit": "MHz",
-          "city": "张家口"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -7805,11 +7602,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3303003",
         "nrtaLevel": "地市",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/hebei/zjkly.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -7968,7 +7761,7 @@
           "band": "FM",
           "value": 95.4,
           "unit": "MHz",
-          "city": "河北"
+          "city": "怀来"
         }
       ],
       "languages": [
@@ -8139,7 +7932,7 @@
           "band": "FM",
           "value": 97.8,
           "unit": "MHz",
-          "city": "河北"
+          "city": "滦平"
         }
       ],
       "languages": [
@@ -8215,7 +8008,7 @@
           "band": "FM",
           "value": 100.2,
           "unit": "MHz",
-          "city": "河北"
+          "city": "平泉"
         }
       ],
       "languages": [
@@ -8300,14 +8093,7 @@
       },
       "license": "3303007",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 103.6,
-          "unit": "MHz",
-          "city": "沧州"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -8316,11 +8102,7 @@
         "nrtaLicense": "3303007",
         "nrtaLevel": "地市",
         "logoSource": "http://pic.qtfm.cn/2023/0228/20230228093513.jpeg",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://pic.qtfm.cn/2023/0228/20230228093513.jpeg"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -8441,7 +8223,7 @@
           "band": "FM",
           "value": 93.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "肃宁"
         }
       ],
       "languages": [
@@ -8483,7 +8265,7 @@
           "band": "FM",
           "value": 91.0,
           "unit": "MHz",
-          "city": "河北"
+          "city": "献"
         }
       ],
       "languages": [
@@ -8523,7 +8305,7 @@
           "band": "FM",
           "value": 92.8,
           "unit": "MHz",
-          "city": "河北"
+          "city": "任丘"
         }
       ],
       "languages": [
@@ -8629,7 +8411,7 @@
           "band": "FM",
           "value": 106.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "河间"
         }
       ],
       "languages": [
@@ -8808,7 +8590,7 @@
     {
       "id": "gaxrmtzxzhgb.cn",
       "number": "1310221001",
-      "name": "固安县融媒体中心综合广播FM107.9",
+      "name": "固安县融媒体中心综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -8820,7 +8602,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.9,
+          "unit": "MHz",
+          "city": "固安"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -8832,7 +8621,11 @@
         "nrtaLicense": "3403128",
         "institution": "固安县融媒体中心",
         "sourceLists": 1,
-        "sourceName": "固安县融媒体中心综合广播 FM107.9"
+        "sourceName": "固安县融媒体中心综合广播 FM107.9",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -8887,7 +8680,7 @@
           "band": "FM",
           "value": 93.0,
           "unit": "MHz",
-          "city": "河北"
+          "city": "霸州"
         }
       ],
       "languages": [
@@ -8931,7 +8724,7 @@
           "band": "FM",
           "value": 103.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "三河"
         }
       ],
       "languages": [
@@ -9100,7 +8893,7 @@
           "band": "FM",
           "value": 90.5,
           "unit": "MHz",
-          "city": "河北"
+          "city": "故城"
         }
       ],
       "languages": [
@@ -9143,7 +8936,7 @@
           "band": "FM",
           "value": 96.3,
           "unit": "MHz",
-          "city": "河北"
+          "city": "景"
         }
       ],
       "languages": [
@@ -9168,7 +8961,7 @@
     {
       "id": "szzhpl.cn",
       "number": "1311821001",
-      "name": "深州综合频率FM106.9",
+      "name": "深州综合频率",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -9185,7 +8978,7 @@
           "band": "FM",
           "value": 106.9,
           "unit": "MHz",
-          "city": "河北"
+          "city": "深州"
         }
       ],
       "languages": [
@@ -9691,7 +9484,7 @@
     {
       "id": "zzdsyyzs.cn",
       "number": "1400001009",
-      "name": "长治FM98.0都市音乐之声",
+      "name": "长治都市音乐之声",
       "aliases": [],
       "mediaType": "radio",
       "category": "music",
@@ -9703,7 +9496,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.0,
+          "unit": "MHz",
+          "city": "山西"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -9714,7 +9514,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1825&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -10125,7 +9929,7 @@
           "band": "FM",
           "value": 102.1,
           "unit": "MHz",
-          "city": "山西"
+          "city": "左云"
         }
       ],
       "languages": [
@@ -10436,7 +10240,7 @@
     {
       "id": "gpzhgb.cn",
       "number": "1405811001",
-      "name": "高平综合广播FM88.5",
+      "name": "高平综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -10453,7 +10257,7 @@
           "band": "FM",
           "value": 88.5,
           "unit": "MHz",
-          "city": "山西"
+          "city": "高平"
         }
       ],
       "languages": [
@@ -10702,7 +10506,7 @@
           "band": "FM",
           "value": 95.0,
           "unit": "MHz",
-          "city": "山西"
+          "city": "太谷"
         }
       ],
       "languages": [
@@ -10854,7 +10658,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "山西"
+          "city": "垣曲"
         }
       ],
       "languages": [
@@ -11595,14 +11399,7 @@
       },
       "license": "3205001",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 93.6,
-          "unit": "MHz",
-          "city": "呼和浩特"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -11610,11 +11407,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3205001",
         "nrtaLevel": "省",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -11634,14 +11427,7 @@
       },
       "license": "3205001",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 91.9,
-          "unit": "MHz",
-          "city": "呼和浩特"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -11649,11 +11435,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3205001",
         "nrtaLevel": "省",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -12101,47 +11883,9 @@
       "id": "nmgcyzs.cn",
       "number": "1500001012",
       "name": "内蒙古草原之声",
-      "aliases": [],
-      "mediaType": "radio",
-      "category": "general",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "内蒙古",
-        "gb": "150000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 105.0,
-          "unit": "MHz",
-          "city": "内蒙古"
-        }
+      "aliases": [
+        "内蒙古草原之声广播"
       ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://radio.0472.org/?id=1405&logo",
-        "evidenceBasis": "仅机构在册",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/nm/FM105.html"
-        ],
-        "frequencySourceTier": 3
-      }
-    },
-    {
-      "id": "nmgcyzsgb.cn",
-      "number": "1500001013",
-      "name": "内蒙古草原之声广播",
-      "aliases": [],
       "mediaType": "radio",
       "category": "general",
       "level": "province",
@@ -13365,7 +13109,9 @@
       "number": "1506001003",
       "name": "鄂尔多斯文体交通广播",
       "aliases": [
-        "鄂尔多斯文体交通"
+        "鄂尔多斯文体交通",
+        "鄂尔多斯交通文体广播",
+        "鄂尔多斯交通文体"
       ],
       "mediaType": "radio",
       "category": "traffic",
@@ -13381,6 +13127,12 @@
         {
           "band": "FM",
           "value": 100.8,
+          "unit": "MHz",
+          "city": "鄂尔多斯"
+        },
+        {
+          "band": "FM",
+          "value": 106.5,
           "unit": "MHz",
           "city": "鄂尔多斯"
         }
@@ -13399,55 +13151,6 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
-      }
-    },
-    {
-      "id": "eedsjtwtgb.cn",
-      "number": "1506001004",
-      "name": "鄂尔多斯交通文体广播",
-      "aliases": [
-        "鄂尔多斯交通文体"
-      ],
-      "mediaType": "radio",
-      "category": "traffic",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "内蒙古",
-        "gb": "150600"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 100.8,
-          "unit": "MHz",
-          "city": "内蒙古"
-        },
-        {
-          "band": "FM",
-          "value": 106.5,
-          "unit": "MHz",
-          "city": "内蒙古"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "3305008",
-        "institution": "鄂尔多斯广播电视台",
-        "sourceLists": 1,
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/nm/FM100.8-jiaotong.html"
-        ],
-        "frequencySourceTier": 3
       }
     },
     {
@@ -13592,7 +13295,7 @@
           "band": "FM",
           "value": 100.0,
           "unit": "MHz",
-          "city": "内蒙古"
+          "city": "阿荣旗"
         }
       ],
       "languages": [
@@ -13631,7 +13334,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.5,
+          "unit": "MHz",
+          "city": "莫力达瓦达斡尔族自治旗"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -13644,7 +13354,11 @@
         "institution": "莫力达瓦达斡尔族自治旗融媒体中心",
         "sourceLists": 1,
         "sourceName": "莫旗融媒FM103.5莫力达瓦综合广播",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -13892,7 +13606,7 @@
           "band": "FM",
           "value": 87.9,
           "unit": "MHz",
-          "city": "内蒙古"
+          "city": "兴和"
         }
       ],
       "languages": [
@@ -15101,7 +14815,7 @@
     {
       "id": "syxmgb.cn",
       "number": "2101001002",
-      "name": "沈阳新民广播FM103.9",
+      "name": "沈阳新民广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -15113,7 +14827,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.9,
+          "unit": "MHz",
+          "city": "沈阳"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15124,13 +14845,17 @@
         "nrtaLevel": "地市",
         "nrtaLicense": "3306002",
         "institution": "沈阳广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
       "id": "sjtqsj.cn",
       "number": "2101111001",
-      "name": "苏家屯区盛京FM105.6",
+      "name": "苏家屯区盛京",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -15147,7 +14872,7 @@
           "band": "FM",
           "value": 105.6,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "苏家屯"
         }
       ],
       "languages": [
@@ -15454,7 +15179,7 @@
           "band": "FM",
           "value": 95.6,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "大连"
         }
       ],
       "languages": [
@@ -15511,7 +15236,7 @@
     {
       "id": "dljpxqzhgb.cn",
       "number": "2102001010",
-      "name": "大连金普新区FM104.3综合广播",
+      "name": "大连金普新区综合广播",
       "aliases": [
         "大连金普新区FM104.3综合"
       ],
@@ -15525,7 +15250,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.3,
+          "unit": "MHz",
+          "city": "大连"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15538,13 +15270,17 @@
         "institution": "大连广播电视台",
         "sourceLists": 1,
         "sourceName": "大连金普新区FM104.3 综合广播",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
       "id": "dlzhzs.cn",
       "number": "2102001011",
-      "name": "大连长海之声FM91.7",
+      "name": "大连长海之声",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -15556,7 +15292,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.7,
+          "unit": "MHz",
+          "city": "大连"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15567,7 +15310,11 @@
         "nrtaLevel": "地市",
         "nrtaLicense": "3306003",
         "institution": "大连广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -15590,7 +15337,7 @@
           "band": "FM",
           "value": 96.4,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "瓦房店"
         }
       ],
       "languages": [
@@ -15631,7 +15378,7 @@
           "band": "FM",
           "value": 97.0,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "庄河"
         }
       ],
       "languages": [
@@ -15814,7 +15561,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.9,
+          "unit": "MHz",
+          "city": "海城"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -15827,7 +15581,11 @@
         "sourceName": "FM106.9海城综合广播",
         "logoCandidate": "https://radio.0472.org/?id=2041&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -16207,7 +15965,7 @@
           "band": "FM",
           "value": 107.9,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "东港"
         }
       ],
       "languages": [
@@ -16886,7 +16644,7 @@
     {
       "id": "psdt.cn",
       "number": "2111221001",
-      "name": "盘山电台FM93.9",
+      "name": "盘山电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -16898,7 +16656,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.9,
+          "unit": "MHz",
+          "city": "盘山"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -16909,7 +16674,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3406015",
         "institution": "盘山县融媒体中心\n（盘山广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -17129,7 +16898,7 @@
           "band": "FM",
           "value": 104.0,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "朝阳"
         }
       ],
       "languages": [
@@ -17171,7 +16940,7 @@
           "band": "FM",
           "value": 97.8,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "凌源"
         }
       ],
       "languages": [
@@ -17328,7 +17097,7 @@
           "band": "FM",
           "value": 94.7,
           "unit": "MHz",
-          "city": "辽宁"
+          "city": "绥中"
         }
       ],
       "languages": [
@@ -17995,7 +17764,7 @@
     {
       "id": "ccgb.cn",
       "number": "2200001011",
-      "name": "长春UFM广播",
+      "name": "长春UFM",
       "aliases": [
         "长春UFM880",
         "长春UFM"
@@ -18239,14 +18008,7 @@
       },
       "license": "3307002",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 106.3,
-          "unit": "MHz",
-          "city": "长春"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -18255,10 +18017,6 @@
         "nrtaLicense": "3307002",
         "nrtaLevel": "省会",
         "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/jl/FM106.4-music.html"
-        ],
-        "frequencySourceTier": 3,
         "logoSource": "https://m.qtfm.cn/channels/4984"
       }
     },
@@ -18365,7 +18123,7 @@
           "band": "FM",
           "value": 107.8,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "九台"
         }
       ],
       "languages": [
@@ -18409,7 +18167,7 @@
           "band": "FM",
           "value": 90.6,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "榆树"
         }
       ],
       "languages": [
@@ -18707,7 +18465,7 @@
     {
       "id": "yjxrmgbdt.cn",
       "number": "2202211001",
-      "name": "永吉县人民广播电台(2)",
+      "name": "永吉人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -18736,7 +18494,7 @@
     {
       "id": "yjxml.cn",
       "number": "2202211002",
-      "name": "永吉县魅力FM1008",
+      "name": "永吉县魅力",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -18784,7 +18542,7 @@
           "band": "FM",
           "value": 89.1,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "桦甸"
         }
       ],
       "languages": [
@@ -18902,14 +18660,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 102.4,
-          "unit": "MHz",
-          "city": "吉林"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -18920,11 +18671,7 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3407019",
         "institution": "梨树县融媒体中心（梨树县广播电视台）",
-        "sourceLists": 1,
-        "frequencySources": [
-          "http://www.guangbomi.com/live/jl/FM102.4.html"
-        ],
-        "frequencySourceTier": 3
+        "sourceLists": 1
       }
     },
     {
@@ -18982,7 +18729,7 @@
           "band": "FM",
           "value": 87.7,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "双辽"
         }
       ],
       "languages": [
@@ -19140,7 +18887,7 @@
           "band": "FM",
           "value": 90.7,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "东丰"
         }
       ],
       "languages": [
@@ -19305,7 +19052,7 @@
           "band": "FM",
           "value": 102.1,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "通化"
         }
       ],
       "languages": [
@@ -19349,7 +19096,7 @@
           "band": "FM",
           "value": 103.2,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "辉南"
         }
       ],
       "languages": [
@@ -19393,7 +19140,7 @@
           "band": "FM",
           "value": 104.5,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "柳河"
         }
       ],
       "languages": [
@@ -19435,7 +19182,7 @@
           "band": "FM",
           "value": 95.7,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "梅河口"
         }
       ],
       "languages": [
@@ -19478,7 +19225,7 @@
           "band": "FM",
           "value": 104.0,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "集安"
         }
       ],
       "languages": [
@@ -19648,7 +19395,7 @@
           "band": "FM",
           "value": 87.3,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "江源"
         }
       ],
       "languages": [
@@ -19692,7 +19439,7 @@
           "band": "FM",
           "value": 87.5,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "抚松"
         }
       ],
       "languages": [
@@ -19736,7 +19483,7 @@
           "band": "FM",
           "value": 102.4,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "靖宇"
         }
       ],
       "languages": [
@@ -19974,7 +19721,7 @@
           "band": "FM",
           "value": 90.2,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "乾安"
         }
       ],
       "languages": [
@@ -20382,7 +20129,7 @@
           "band": "FM",
           "value": 93.5,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "延吉"
         }
       ],
       "languages": [
@@ -20456,7 +20203,7 @@
           "band": "FM",
           "value": 95.5,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "敦化"
         }
       ],
       "languages": [
@@ -20500,7 +20247,7 @@
           "band": "FM",
           "value": 90.2,
           "unit": "MHz",
-          "city": "吉林"
+          "city": "珲春"
         }
       ],
       "languages": [
@@ -22540,7 +22287,7 @@
           "band": "FM",
           "value": 93.9,
           "unit": "MHz",
-          "city": "黑龙江"
+          "city": "北安"
         }
       ],
       "languages": [
@@ -22823,7 +22570,9 @@
       "number": "3100001003",
       "name": "上海戏剧曲艺广播频道",
       "aliases": [
-        "上海戏剧曲艺"
+        "上海戏剧曲艺",
+        "上海戏曲广播",
+        "上海戏曲"
       ],
       "mediaType": "radio",
       "category": "other",
@@ -23201,7 +22950,7 @@
     {
       "id": "kfm.cn",
       "number": "3100001012",
-      "name": "KFM广播",
+      "name": "KFM",
       "aliases": [
         "KFM981",
         "KFM"
@@ -23269,7 +23018,7 @@
     {
       "id": "loveradio.cn",
       "number": "3100001014",
-      "name": "LoveRadioFM广播",
+      "name": "Love Radio",
       "aliases": [
         "Love Radio FM103.7",
         "LoveRadioFM"
@@ -23298,55 +23047,6 @@
         "logoCandidate": "https://radio.0472.org/?id=1313&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed"
-      }
-    },
-    {
-      "id": "shxqgb.cn",
-      "number": "3100001015",
-      "name": "上海戏曲广播",
-      "aliases": [
-        "上海戏曲"
-      ],
-      "mediaType": "radio",
-      "category": "culture",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "上海",
-        "gb": "310000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "AM",
-          "value": 1197.0,
-          "unit": "kHz",
-          "city": "上海"
-        },
-        {
-          "band": "FM",
-          "value": 97.2,
-          "unit": "MHz",
-          "city": "上海"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3209001",
-        "institution": "上海广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://radio.0472.org/?id=1314&logo",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/sh/sh-quyi.html"
-        ],
-        "frequencySourceTier": 3
       }
     },
     {
@@ -23497,9 +23197,12 @@
     {
       "id": "shpdxylgb.cn",
       "number": "3100001020",
-      "name": "上海浦东FM100.1新娱乐广播",
+      "name": "上海浦东新娱乐广播",
       "aliases": [
-        "上海浦东FM100.1新娱乐"
+        "上海浦东FM100.1新娱乐",
+        "浦东文艺生活广播",
+        "浦东文艺生活广播 城市沸点FM100.1",
+        "浦东文艺生活"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -23511,7 +23214,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.1,
+          "unit": "MHz",
+          "city": "上海"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -23523,7 +23233,11 @@
         "nrtaLicense": "3209001",
         "institution": "上海广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -23572,14 +23286,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 101.7,
-          "unit": "MHz",
-          "city": "上海"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -23591,11 +23298,7 @@
         "nrtaLicense": "3209001",
         "institution": "上海广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/sh/sh-101music.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -23651,7 +23354,7 @@
           "band": "FM",
           "value": 102.7,
           "unit": "MHz",
-          "city": "上海"
+          "city": "闵行"
         }
       ],
       "languages": [
@@ -23674,40 +23377,6 @@
       }
     },
     {
-      "id": "pdwyshgb.cn",
-      "number": "3101151001",
-      "name": "浦东文艺生活广播",
-      "aliases": [
-        "浦东文艺生活广播 城市沸点FM100.1",
-        "浦东文艺生活"
-      ],
-      "mediaType": "radio",
-      "category": "culture",
-      "level": "county",
-      "status": "active",
-      "region": {
-        "province": "上海",
-        "gb": "310115"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "县级",
-        "nrtaLicense": "3409005",
-        "institution": "上海市浦东新区融媒体中心",
-        "sourceLists": 1,
-        "sourceName": "浦东文艺生活广播 城市沸点FM100.1",
-        "aliasSource": "mixed"
-      }
-    },
-    {
       "id": "jsrmgbdt.cn",
       "number": "3101161001",
       "name": "金山人民广播电台",
@@ -23727,7 +23396,7 @@
           "band": "FM",
           "value": 105.1,
           "unit": "MHz",
-          "city": "上海"
+          "city": "金山"
         }
       ],
       "languages": [
@@ -25163,7 +24832,7 @@
           "band": "FM",
           "value": 87.1,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "浦口"
         }
       ],
       "languages": [
@@ -25205,7 +24874,7 @@
           "band": "FM",
           "value": 88.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "江宁"
         }
       ],
       "languages": [
@@ -25455,14 +25124,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 92.6,
-          "unit": "MHz",
-          "city": "江苏"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -25473,11 +25135,7 @@
         "logoCandidate": "https://radio.0472.org/?id=1440&logo",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/js/FM92.6-jiangnan.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -25502,7 +25160,7 @@
           "band": "FM",
           "value": 90.7,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "江阴"
         }
       ],
       "languages": [
@@ -25547,7 +25205,7 @@
           "band": "FM",
           "value": 96.1,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "宜兴"
         }
       ],
       "languages": [
@@ -25762,7 +25420,7 @@
     {
       "id": "tsxrmgbdt.cn",
       "number": "3203121001",
-      "name": "铜山县人民广播电台FM94.2",
+      "name": "铜山县人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -25779,7 +25437,7 @@
           "band": "FM",
           "value": 94.2,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "铜山"
         }
       ],
       "languages": [
@@ -25822,7 +25480,7 @@
           "band": "FM",
           "value": 90.7,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "沛"
         }
       ],
       "languages": [
@@ -25865,7 +25523,7 @@
           "band": "FM",
           "value": 93.1,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "睢宁"
         }
       ],
       "languages": [
@@ -25906,7 +25564,7 @@
           "band": "FM",
           "value": 91.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "邳州"
         }
       ],
       "languages": [
@@ -26126,12 +25784,6 @@
       "license": "1310003",
       "quality": null,
       "frequencies": [
-        {
-          "band": "FM",
-          "value": 91.1,
-          "unit": "MHz",
-          "city": "苏州"
-        },
         {
           "band": "MW",
           "value": 1080.0,
@@ -26362,7 +26014,7 @@
           "band": "AM",
           "value": 846.0,
           "unit": "kHz",
-          "city": "江苏"
+          "city": "苏州"
         }
       ],
       "languages": [
@@ -26405,7 +26057,7 @@
           "band": "FM",
           "value": 91.1,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "苏州"
         }
       ],
       "languages": [
@@ -26542,7 +26194,7 @@
           "band": "FM",
           "value": 102.0,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "张家港"
         }
       ],
       "languages": [
@@ -26584,7 +26236,7 @@
           "band": "FM",
           "value": 88.9,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "昆山"
         }
       ],
       "languages": [
@@ -26626,7 +26278,7 @@
           "band": "FM",
           "value": 96.7,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "太仓"
         }
       ],
       "languages": [
@@ -26840,7 +26492,7 @@
           "band": "FM",
           "value": 100.6,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "海门"
         }
       ],
       "languages": [
@@ -26884,7 +26536,7 @@
           "band": "FM",
           "value": 89.6,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "如东"
         }
       ],
       "languages": [
@@ -27056,7 +26708,7 @@
           "band": "FM",
           "value": 100.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "赣榆"
         }
       ],
       "languages": [
@@ -27100,7 +26752,7 @@
           "band": "FM",
           "value": 99.4,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "东海"
         }
       ],
       "languages": [
@@ -27144,7 +26796,7 @@
           "band": "FM",
           "value": 90.7,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "灌南"
         }
       ],
       "languages": [
@@ -27294,7 +26946,9 @@
       "number": "3208001004",
       "name": "淮安农村广播",
       "aliases": [
-        "淮安农村"
+        "淮安农村",
+        "淮安汽车音乐广播",
+        "淮安汽车音乐"
       ],
       "mediaType": "radio",
       "category": "agriculture",
@@ -27323,59 +26977,17 @@
         "nrtaLevel": "地市",
         "aliasSource": "derived",
         "frequencySources": [
-          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html",
+          "http://www.guangbomi.com/live/js/FM1042.html"
         ],
         "frequencyUpdatedAt": "2024-05-20",
         "frequencySourceTier": 2
       }
     },
     {
-      "id": "haqcyygb.cn",
-      "number": "3208001005",
-      "name": "淮安汽车音乐广播",
-      "aliases": [
-        "淮安汽车音乐"
-      ],
-      "mediaType": "radio",
-      "category": "music",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "江苏",
-        "gb": "320800"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 104.2,
-          "unit": "MHz",
-          "city": "江苏"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3310008",
-        "institution": "淮安广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://radio.0472.org/?id=1711&logo",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/js/FM1042.html"
-        ],
-        "frequencySourceTier": 3
-      }
-    },
-    {
       "id": "hyqhacsh.cn",
       "number": "3208041001",
-      "name": "淮阴区FM100.6淮安车生活",
+      "name": "淮阴区淮安车生活",
       "aliases": [],
       "mediaType": "radio",
       "category": "life",
@@ -27392,7 +27004,7 @@
           "band": "FM",
           "value": 100.6,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "淮阴"
         }
       ],
       "languages": [
@@ -27435,7 +27047,7 @@
           "band": "FM",
           "value": 96.2,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "盱眙"
         }
       ],
       "languages": [
@@ -27479,7 +27091,7 @@
           "band": "FM",
           "value": 92.6,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "金湖"
         }
       ],
       "languages": [
@@ -27568,12 +27180,6 @@
       "quality": null,
       "frequencies": [
         {
-          "band": "FM",
-          "value": 105.3,
-          "unit": "MHz",
-          "city": "盐城"
-        },
-        {
           "band": "AM",
           "value": 747.0,
           "unit": "kHz",
@@ -27657,7 +27263,7 @@
           "band": "FM",
           "value": 98.0,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "盐城"
         }
       ],
       "languages": [
@@ -27700,13 +27306,13 @@
           "band": "FM",
           "value": 91.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "盐城"
         },
         {
           "band": "AM",
           "value": 1026.0,
           "unit": "kHz",
-          "city": "江苏"
+          "city": "盐城"
         }
       ],
       "languages": [
@@ -27829,7 +27435,7 @@
           "band": "FM",
           "value": 95.1,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "大丰"
         }
       ],
       "languages": [
@@ -28085,7 +27691,7 @@
           "band": "FM",
           "value": 88.9,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "宝应"
         }
       ],
       "languages": [
@@ -28125,13 +27731,13 @@
           "band": "FM",
           "value": 94.3,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "仪征"
         },
         {
           "band": "AM",
           "value": 1026.0,
           "unit": "kHz",
-          "city": "江苏"
+          "city": "仪征"
         }
       ],
       "languages": [
@@ -28328,7 +27934,7 @@
     {
       "id": "dysrmtzxzhgbdyzs.cn",
       "number": "3211811001",
-      "name": "丹阳市融媒体中心综合广播FM97.9丹阳之声",
+      "name": "丹阳综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -28345,7 +27951,7 @@
           "band": "FM",
           "value": 97.9,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "丹阳"
         }
       ],
       "languages": [
@@ -28387,7 +27993,7 @@
           "band": "FM",
           "value": 94.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "扬中"
         }
       ],
       "languages": [
@@ -28576,7 +28182,7 @@
           "band": "FM",
           "value": 102.4,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "靖江"
         }
       ],
       "languages": [
@@ -28756,7 +28362,7 @@
           "band": "FM",
           "value": 105.5,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "宿迁"
         }
       ],
       "languages": [
@@ -28797,7 +28403,7 @@
           "band": "FM",
           "value": 106.3,
           "unit": "MHz",
-          "city": "江苏"
+          "city": "宿豫"
         }
       ],
       "languages": [
@@ -29537,7 +29143,7 @@
     {
       "id": "hzyyt.cn",
       "number": "3300001012",
-      "name": "杭州FM90.7音乐台",
+      "name": "杭州音乐台",
       "aliases": [],
       "mediaType": "radio",
       "category": "music",
@@ -29549,7 +29155,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.7,
+          "unit": "MHz",
+          "city": "浙江"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -29560,13 +29173,17 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1232&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
       "id": "gb.cn",
       "number": "3300001013",
-      "name": "1047NiceFM广播",
+      "name": "Nice FM",
       "aliases": [
         "1047 NiceFM"
       ],
@@ -30057,7 +29674,7 @@
           "band": "FM",
           "value": 107.9,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "萧山"
         }
       ],
       "languages": [
@@ -30101,7 +29718,7 @@
           "band": "FM",
           "value": 100.1,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "萧山"
         }
       ],
       "languages": [
@@ -30144,7 +29761,7 @@
           "band": "FM",
           "value": 96.4,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "临安"
         }
       ],
       "languages": [
@@ -30359,7 +29976,7 @@
           "band": "FM",
           "value": 100.8,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "北仑"
         }
       ],
       "languages": [
@@ -30436,7 +30053,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "象山"
         }
       ],
       "languages": [
@@ -30461,7 +30078,7 @@
     {
       "id": "nhxwzhgb.cn",
       "number": "3302261001",
-      "name": "宁海新闻综合广播FM98.9",
+      "name": "宁海新闻综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "news",
@@ -30473,7 +30090,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.9,
+          "unit": "MHz",
+          "city": "宁海"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -30485,7 +30109,11 @@
         "nrtaLicense": "3411062",
         "institution": "宁海县广播电视台",
         "sourceLists": 1,
-        "sourceName": "宁海新闻综合广播 FM98.9"
+        "sourceName": "宁海新闻综合广播 FM98.9",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -30776,7 +30404,7 @@
           "band": "FM",
           "value": 100.9,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "洞头"
         }
       ],
       "languages": [
@@ -30820,7 +30448,7 @@
           "band": "FM",
           "value": 102.2,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "永嘉"
         }
       ],
       "languages": [
@@ -30864,7 +30492,7 @@
           "band": "FM",
           "value": 97.3,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "苍南"
         }
       ],
       "languages": [
@@ -31155,7 +30783,7 @@
           "band": "FM",
           "value": 99.3,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "嘉善"
         }
       ],
       "languages": [
@@ -31445,7 +31073,7 @@
           "band": "FM",
           "value": 97.3,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "长兴"
         }
       ],
       "languages": [
@@ -31673,7 +31301,7 @@
           "band": "FM",
           "value": 89.7,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "上虞"
         }
       ],
       "languages": [
@@ -31714,7 +31342,7 @@
           "band": "FM",
           "value": 88.4,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "新昌"
         }
       ],
       "languages": [
@@ -31799,7 +31427,7 @@
     {
       "id": "szzhgb-330683.cn",
       "number": "3306831001",
-      "name": "嵊州综合广播FM100.3",
+      "name": "嵊州综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -31816,7 +31444,7 @@
           "band": "FM",
           "value": 100.3,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "嵊州"
         }
       ],
       "languages": [
@@ -31967,7 +31595,7 @@
     {
       "id": "wygb.cn",
       "number": "3307231001",
-      "name": "武义广播FM87.7",
+      "name": "武义广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -31979,7 +31607,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.7,
+          "unit": "MHz",
+          "city": "武义"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -31990,7 +31625,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3411043",
         "institution": "武义县融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -32013,7 +31652,7 @@
           "band": "FM",
           "value": 105.8,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "浦江"
         }
       ],
       "languages": [
@@ -32053,7 +31692,7 @@
           "band": "FM",
           "value": 90.8,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "兰溪"
         }
       ],
       "languages": [
@@ -32096,7 +31735,7 @@
           "band": "FM",
           "value": 106.2,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "义乌"
         }
       ],
       "languages": [
@@ -32139,7 +31778,7 @@
           "band": "FM",
           "value": 95.5,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "义乌"
         }
       ],
       "languages": [
@@ -32182,7 +31821,7 @@
           "band": "FM",
           "value": 100.2,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "东阳"
         }
       ],
       "languages": [
@@ -32207,7 +31846,7 @@
     {
       "id": "ykdt.cn",
       "number": "3307841001",
-      "name": "永康电台FM106.6",
+      "name": "永康电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -32224,7 +31863,7 @@
           "band": "FM",
           "value": 106.6,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "永康"
         }
       ],
       "languages": [
@@ -32263,12 +31902,6 @@
       "license": "3311009",
       "quality": null,
       "frequencies": [
-        {
-          "band": "FM",
-          "value": 105.3,
-          "unit": "MHz",
-          "city": "衢州"
-        },
         {
           "band": "MW",
           "value": 711.0,
@@ -32361,7 +31994,7 @@
           "band": "FM",
           "value": 105.3,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "衢州"
         }
       ],
       "languages": [
@@ -32404,7 +32037,7 @@
           "band": "FM",
           "value": 90.6,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "衢江"
         }
       ],
       "languages": [
@@ -32461,7 +32094,7 @@
     {
       "id": "lyrmgbdt.cn",
       "number": "3308251001",
-      "name": "龙游人民广播电台FM95.4",
+      "name": "龙游人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -32478,7 +32111,7 @@
           "band": "FM",
           "value": 95.4,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "龙游"
         }
       ],
       "languages": [
@@ -32754,7 +32387,7 @@
           "band": "FM",
           "value": 95.7,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "黄岩"
         }
       ],
       "languages": [
@@ -32795,7 +32428,7 @@
           "band": "FM",
           "value": 104.6,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "三门"
         }
       ],
       "languages": [
@@ -32847,7 +32480,7 @@
     {
       "id": "wlwlrmgbdt.cn",
       "number": "3310811001",
-      "name": "温岭1036·温岭人民广播电台",
+      "name": "温岭人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -32864,7 +32497,7 @@
           "band": "FM",
           "value": 103.6,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "温岭"
         }
       ],
       "languages": [
@@ -33086,7 +32719,7 @@
           "band": "FM",
           "value": 107.4,
           "unit": "MHz",
-          "city": "浙江"
+          "city": "青田"
         }
       ],
       "languages": [
@@ -34178,14 +33811,7 @@
       },
       "license": "3312002",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 102.6,
-          "unit": "MHz",
-          "city": "合肥"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -34194,11 +33820,7 @@
         "nrtaLicense": "3312002",
         "nrtaLevel": "省会",
         "logoSource": "http://pic.qtfm.cn/2022/0112/20220112024349.jpeg",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://pic.qtfm.cn/2022/0112/20220112024349.jpeg"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -34318,7 +33940,7 @@
           "band": "AM",
           "value": 1053.0,
           "unit": "kHz",
-          "city": "安徽"
+          "city": "合肥"
         }
       ],
       "languages": [
@@ -34544,7 +34166,7 @@
     {
       "id": "hyrmgbdt.cn",
       "number": "3403211001",
-      "name": "怀远人民广播电台FM95.1",
+      "name": "怀远人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -34561,7 +34183,7 @@
           "band": "FM",
           "value": 95.1,
           "unit": "MHz",
-          "city": "安徽"
+          "city": "怀远"
         }
       ],
       "languages": [
@@ -34603,7 +34225,7 @@
           "band": "FM",
           "value": 90.3,
           "unit": "MHz",
-          "city": "安徽"
+          "city": "固镇"
         }
       ],
       "languages": [
@@ -34937,7 +34559,7 @@
           "band": "FM",
           "value": 96.9,
           "unit": "MHz",
-          "city": "安徽"
+          "city": "濉溪"
         }
       ],
       "languages": [
@@ -35176,7 +34798,7 @@
           "band": "FM",
           "value": 93.7,
           "unit": "MHz",
-          "city": "安徽"
+          "city": "安庆"
         }
       ],
       "languages": [
@@ -35503,12 +35125,6 @@
       "license": "3312003",
       "quality": null,
       "frequencies": [
-        {
-          "band": "FM",
-          "value": 90.0,
-          "unit": "MHz",
-          "city": "阜阳"
-        },
         {
           "band": "FM",
           "value": 103.5,
@@ -36013,7 +35629,7 @@
           "band": "FM",
           "value": 102.8,
           "unit": "MHz",
-          "city": "安徽"
+          "city": "泾"
         }
       ],
       "languages": [
@@ -36038,7 +35654,7 @@
     {
       "id": "gdzhgb.cn",
       "number": "3418821001",
-      "name": "广德综合广播FM89.3",
+      "name": "广德综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -36050,7 +35666,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.3,
+          "unit": "MHz",
+          "city": "广德"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -36062,7 +35685,11 @@
         "nrtaLicense": "3412059",
         "institution": "广德市广播电视台",
         "sourceLists": 1,
-        "sourceName": "广德综合广播 FM89.3"
+        "sourceName": "广德综合广播 FM89.3",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -36907,7 +36534,7 @@
           "band": "FM",
           "value": 102.8,
           "unit": "MHz",
-          "city": "福建"
+          "city": "闽侯"
         }
       ],
       "languages": [
@@ -36950,7 +36577,7 @@
           "band": "FM",
           "value": 98.5,
           "unit": "MHz",
-          "city": "福建"
+          "city": "平潭"
         }
       ],
       "languages": [
@@ -37131,7 +36758,7 @@
           "band": "FM",
           "value": 89.2,
           "unit": "MHz",
-          "city": "福建"
+          "city": "集美"
         }
       ],
       "languages": [
@@ -37303,7 +36930,7 @@
           "band": "FM",
           "value": 106.6,
           "unit": "MHz",
-          "city": "福建"
+          "city": "尤溪"
         }
       ],
       "languages": [
@@ -37451,7 +37078,7 @@
     {
       "id": "axcpl.cn",
       "number": "3505241001",
-      "name": "安溪FM946茶频率",
+      "name": "安溪茶频率",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -37468,7 +37095,7 @@
           "band": "FM",
           "value": 94.6,
           "unit": "MHz",
-          "city": "福建"
+          "city": "安溪"
         }
       ],
       "languages": [
@@ -37572,7 +37199,7 @@
           "band": "FM",
           "value": 91.4,
           "unit": "MHz",
-          "city": "福建"
+          "city": "晋江"
         }
       ],
       "languages": [
@@ -37699,7 +37326,7 @@
           "band": "FM",
           "value": 92.5,
           "unit": "MHz",
-          "city": "福建"
+          "city": "云霄"
         }
       ],
       "languages": [
@@ -37743,7 +37370,7 @@
           "band": "FM",
           "value": 91.5,
           "unit": "MHz",
-          "city": "福建"
+          "city": "漳浦"
         }
       ],
       "languages": [
@@ -38994,7 +38621,7 @@
           "band": "FM",
           "value": 94.2,
           "unit": "MHz",
-          "city": "江西"
+          "city": "九江"
         }
       ],
       "languages": [
@@ -39292,7 +38919,7 @@
           "band": "FM",
           "value": 92.3,
           "unit": "MHz",
-          "city": "江西"
+          "city": "章贡"
         }
       ],
       "languages": [
@@ -39650,7 +39277,7 @@
           "band": "FM",
           "value": 89.9,
           "unit": "MHz",
-          "city": "江西"
+          "city": "玉山"
         }
       ],
       "languages": [
@@ -39705,7 +39332,7 @@
     {
       "id": "dxxwzhgb-361181.cn",
       "number": "3611811002",
-      "name": "德兴新闻综合广播FM98.0",
+      "name": "德兴新闻综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "news",
@@ -39717,7 +39344,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.0,
+          "unit": "MHz",
+          "city": "德兴"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -39729,7 +39363,11 @@
         "nrtaLicense": "3414006",
         "institution": "德兴市融媒体中心（德兴市广播电视台）",
         "sourceLists": 1,
-        "sourceName": "德兴新闻综合广播 FM98.0"
+        "sourceName": "德兴新闻综合广播 FM98.0",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -40523,7 +40161,7 @@
     {
       "id": "wfcszs.cn",
       "number": "3700001015",
-      "name": "潍坊FM100.8城市之声",
+      "name": "潍坊城市之声",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -40535,7 +40173,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.8,
+          "unit": "MHz",
+          "city": "山东"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -40546,7 +40191,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1774&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -40891,7 +40540,7 @@
           "band": "FM",
           "value": 93.6,
           "unit": "MHz",
-          "city": "山东"
+          "city": "济南"
         }
       ],
       "languages": [
@@ -40934,7 +40583,7 @@
           "band": "FM",
           "value": 92.2,
           "unit": "MHz",
-          "city": "山东"
+          "city": "济南"
         }
       ],
       "languages": [
@@ -40977,7 +40626,7 @@
           "band": "FM",
           "value": 92.8,
           "unit": "MHz",
-          "city": "山东"
+          "city": "历城"
         }
       ],
       "languages": [
@@ -41346,7 +40995,7 @@
           "band": "FM",
           "value": 95.7,
           "unit": "MHz",
-          "city": "山东"
+          "city": "黄岛"
         }
       ],
       "languages": [
@@ -41450,7 +41099,7 @@
           "band": "FM",
           "value": 101.7,
           "unit": "MHz",
-          "city": "山东"
+          "city": "即墨"
         }
       ],
       "languages": [
@@ -41494,7 +41143,7 @@
           "band": "FM",
           "value": 87.5,
           "unit": "MHz",
-          "city": "山东"
+          "city": "胶州"
         }
       ],
       "languages": [
@@ -42081,12 +41730,6 @@
           "value": 801.0,
           "unit": "kHz",
           "city": "烟台"
-        },
-        {
-          "band": "FM",
-          "value": 105.9,
-          "unit": "MHz",
-          "city": "烟台"
         }
       ],
       "languages": [
@@ -42167,13 +41810,13 @@
           "band": "AM",
           "value": 1314.0,
           "unit": "kHz",
-          "city": "山东"
+          "city": "烟台"
         },
         {
           "band": "FM",
           "value": 101.0,
           "unit": "MHz",
-          "city": "山东"
+          "city": "烟台"
         }
       ],
       "languages": [
@@ -42261,7 +41904,7 @@
           "band": "FM",
           "value": 101.9,
           "unit": "MHz",
-          "city": "山东"
+          "city": "蓬莱"
         }
       ],
       "languages": [
@@ -42437,7 +42080,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "山东"
+          "city": "潍坊"
         }
       ],
       "languages": [
@@ -42461,7 +42104,7 @@
     {
       "id": "wfswcqcszs.cn",
       "number": "3707001005",
-      "name": "潍坊市潍城区FM100.8城市之声",
+      "name": "潍坊市潍城区城市之声",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -42473,7 +42116,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.8,
+          "unit": "MHz",
+          "city": "潍坊"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -42485,7 +42135,11 @@
         "nrtaLicense": "3315010",
         "institution": "潍坊广播电视台",
         "sourceLists": 1,
-        "sourceName": "潍坊市潍城区 FM100.8城市之声"
+        "sourceName": "潍坊市潍城区 FM100.8城市之声",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -42568,7 +42222,7 @@
           "band": "FM",
           "value": 102.3,
           "unit": "MHz",
-          "city": "山东"
+          "city": "临朐"
         }
       ],
       "languages": [
@@ -42592,7 +42246,7 @@
     {
       "id": "aq.cn",
       "number": "3707841001",
-      "name": "安丘924(FM92.4)",
+      "name": "安丘924",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -42609,7 +42263,7 @@
           "band": "FM",
           "value": 92.4,
           "unit": "MHz",
-          "city": "山东"
+          "city": "安丘"
         }
       ],
       "languages": [
@@ -43274,13 +42928,13 @@
           "band": "FM",
           "value": 93.2,
           "unit": "MHz",
-          "city": "山东"
+          "city": "临沂"
         },
         {
           "band": "AM",
           "value": 1143.0,
           "unit": "kHz",
-          "city": "山东"
+          "city": "临沂"
         }
       ],
       "languages": [
@@ -43355,7 +43009,7 @@
           "band": "FM",
           "value": 105.1,
           "unit": "MHz",
-          "city": "山东"
+          "city": "蒙阴"
         }
       ],
       "languages": [
@@ -43818,7 +43472,7 @@
           "band": "FM",
           "value": 107.6,
           "unit": "MHz",
-          "city": "山东"
+          "city": "无棣"
         }
       ],
       "languages": [
@@ -43861,7 +43515,7 @@
           "band": "FM",
           "value": 91.1,
           "unit": "MHz",
-          "city": "山东"
+          "city": "邹平"
         }
       ],
       "languages": [
@@ -43988,7 +43642,7 @@
           "band": "FM",
           "value": 91.8,
           "unit": "MHz",
-          "city": "山东"
+          "city": "菏泽"
         }
       ],
       "languages": [
@@ -44086,7 +43740,7 @@
           "band": "FM",
           "value": 93.3,
           "unit": "MHz",
-          "city": "山东"
+          "city": "曹"
         }
       ],
       "languages": [
@@ -44128,7 +43782,7 @@
           "band": "FM",
           "value": 103.1,
           "unit": "MHz",
-          "city": "山东"
+          "city": "成武"
         }
       ],
       "languages": [
@@ -44373,47 +44027,6 @@
       }
     },
     {
-      "id": "hnxxgbpd.cn",
-      "number": "4100001005",
-      "name": "河南信息广播频道",
-      "aliases": [
-        "河南信息"
-      ],
-      "mediaType": "radio",
-      "category": "other",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "河南",
-        "gb": "410000"
-      },
-      "license": "3216001",
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "MW",
-          "value": 603.0,
-          "unit": "kHz",
-          "city": "许昌"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-09",
-        "nrtaLicense": "3216001",
-        "nrtaLevel": "省",
-        "logoSource": "http://imagev2.xmcdn.com/group76/M02/E8/4C/wKgO1F6G_MnxQo5cAABJRwuJy6A603.png!op_type=5&upload_type=cover&device_type=ios&name=large",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
-        ],
-        "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
-      }
-    },
-    {
       "id": "hnncgbpd.cn",
       "number": "4100001006",
       "name": "河南农村广播频道",
@@ -44535,46 +44148,6 @@
       }
     },
     {
-      "id": "hnysgbpd.cn",
-      "number": "4100001009",
-      "name": "河南影视广播频道",
-      "aliases": [
-        "河南影视"
-      ],
-      "mediaType": "radio",
-      "category": "other",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "河南",
-        "gb": "410000"
-      },
-      "license": "3216001",
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 90.0,
-          "unit": "MHz",
-          "city": "郑州"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-09",
-        "nrtaLicense": "3216001",
-        "nrtaLevel": "省",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
-        ],
-        "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
-      }
-    },
-    {
       "id": "hnjygbpd.cn",
       "number": "4100001010",
       "name": "河南教育广播频道",
@@ -44619,7 +44192,9 @@
       "number": "4100001011",
       "name": "河南影视广播",
       "aliases": [
-        "河南影视广播·My Radio"
+        "河南影视广播·My Radio",
+        "河南影视广播频道",
+        "河南影视"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -44696,7 +44271,10 @@
       "id": "hnxxgb.cn",
       "number": "4100001013",
       "name": "河南信息广播",
-      "aliases": [],
+      "aliases": [
+        "河南信息广播频道",
+        "河南信息"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "province",
@@ -45368,7 +44946,7 @@
           "band": "FM",
           "value": 98.2,
           "unit": "MHz",
-          "city": "河南"
+          "city": "巩义"
         }
       ],
       "languages": [
@@ -45412,7 +44990,7 @@
           "band": "FM",
           "value": 92.8,
           "unit": "MHz",
-          "city": "河南"
+          "city": "新密"
         }
       ],
       "languages": [
@@ -45639,7 +45217,7 @@
           "band": "FM",
           "value": 91.9,
           "unit": "MHz",
-          "city": "河南"
+          "city": "祥符"
         }
       ],
       "languages": [
@@ -45900,7 +45478,7 @@
           "band": "FM",
           "value": 99.3,
           "unit": "MHz",
-          "city": "河南"
+          "city": "偃师"
         }
       ],
       "languages": [
@@ -45942,7 +45520,7 @@
           "band": "FM",
           "value": 100.7,
           "unit": "MHz",
-          "city": "河南"
+          "city": "新安"
         }
       ],
       "languages": [
@@ -46047,7 +45625,7 @@
     {
       "id": "rzxwzhgb.cn",
       "number": "4104821001",
-      "name": "汝州新闻综合广播FM99.8",
+      "name": "汝州新闻综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "news",
@@ -46059,7 +45637,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.8,
+          "unit": "MHz",
+          "city": "汝州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46070,7 +45655,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416005",
         "institution": "汝州市广播电视台（汝州市融媒体中心）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -46214,7 +45803,7 @@
           "band": "FM",
           "value": 88.1,
           "unit": "MHz",
-          "city": "河南"
+          "city": "安阳"
         }
       ],
       "languages": [
@@ -46254,7 +45843,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.5,
+          "unit": "MHz",
+          "city": "汤阴"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -46267,7 +45863,11 @@
         "institution": "汤阴县广播电视台（汤阴县融媒体中心）",
         "sourceLists": 1,
         "sourceName": "中国·汤阴 FM90.5",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -46290,7 +45890,7 @@
           "band": "FM",
           "value": 89.5,
           "unit": "MHz",
-          "city": "河南"
+          "city": "林州"
         }
       ],
       "languages": [
@@ -46526,7 +46126,7 @@
           "band": "FM",
           "value": 90.3,
           "unit": "MHz",
-          "city": "河南"
+          "city": "获嘉"
         }
       ],
       "languages": [
@@ -46598,7 +46198,7 @@
           "band": "FM",
           "value": 95.7,
           "unit": "MHz",
-          "city": "河南"
+          "city": "长垣"
         }
       ],
       "languages": [
@@ -46810,7 +46410,7 @@
           "band": "FM",
           "value": 107.0,
           "unit": "MHz",
-          "city": "河南"
+          "city": "南乐"
         }
       ],
       "languages": [
@@ -46834,7 +46434,7 @@
     {
       "id": "pyxkltp.cn",
       "number": "4109281001",
-      "name": "濮阳县FM1053快乐调频",
+      "name": "濮阳县快乐调频",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -46851,7 +46451,7 @@
           "band": "FM",
           "value": 105.3,
           "unit": "MHz",
-          "city": "河南"
+          "city": "濮阳"
         }
       ],
       "languages": [
@@ -46961,7 +46561,7 @@
     {
       "id": "yzrmgbdttp.cn",
       "number": "4110811001",
-      "name": "禹州人民广播电台调频FM93.4",
+      "name": "禹州人民广播电台调频",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -46978,7 +46578,7 @@
           "band": "FM",
           "value": 93.4,
           "unit": "MHz",
-          "city": "河南"
+          "city": "禹州"
         }
       ],
       "languages": [
@@ -47101,7 +46701,7 @@
           "band": "FM",
           "value": 93.6,
           "unit": "MHz",
-          "city": "河南"
+          "city": "郾城"
         }
       ],
       "languages": [
@@ -47261,12 +46861,6 @@
       "quality": null,
       "frequencies": [
         {
-          "band": "FM",
-          "value": 97.7,
-          "unit": "MHz",
-          "city": "南阳"
-        },
-        {
           "band": "AM",
           "value": 846.0,
           "unit": "kHz",
@@ -47350,7 +46944,7 @@
     {
       "id": "xyzhgb-411329.cn",
       "number": "4113291001",
-      "name": "新野综合广播FM89.8",
+      "name": "新野综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -47367,7 +46961,7 @@
           "band": "FM",
           "value": 89.8,
           "unit": "MHz",
-          "city": "河南"
+          "city": "新野"
         }
       ],
       "languages": [
@@ -47411,7 +47005,7 @@
           "band": "FM",
           "value": 99.7,
           "unit": "MHz",
-          "city": "河南"
+          "city": "邓州"
         }
       ],
       "languages": [
@@ -47710,7 +47304,7 @@
           "band": "FM",
           "value": 90.1,
           "unit": "MHz",
-          "city": "河南"
+          "city": "光山"
         }
       ],
       "languages": [
@@ -47820,7 +47414,7 @@
     {
       "id": "xcxczyjtgb.cn",
       "number": "4116811001",
-      "name": "项城936项城综艺交通广播",
+      "name": "项城综艺交通广播",
       "aliases": [
         "项城936项城综艺交通"
       ],
@@ -47963,7 +47557,7 @@
     {
       "id": "jygbdt.cn",
       "number": "4190011001",
-      "name": "济源广播电台FM102.0",
+      "name": "济源广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -47975,7 +47569,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.0,
+          "unit": "MHz",
+          "city": "济源"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -47986,7 +47587,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3416016",
         "institution": "济源市广播电视台",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -49012,7 +48617,7 @@
     {
       "id": "jxzhgbmlcsshyygb.cn",
       "number": "4201151002",
-      "name": "江夏综合广播魅力FM1064城市生活音乐广播",
+      "name": "江夏综合广播魅力城市生活音乐广播",
       "aliases": [
         "江夏综合广播魅力FM1064城市生活音乐"
       ],
@@ -49226,7 +48831,7 @@
           "band": "FM",
           "value": 92.0,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "十堰"
         }
       ],
       "languages": [
@@ -49974,7 +49579,7 @@
           "band": "FM",
           "value": 106.8,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "荆州"
         }
       ],
       "languages": [
@@ -50017,7 +49622,7 @@
           "band": "FM",
           "value": 102.6,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "公安"
         }
       ],
       "languages": [
@@ -50061,7 +49666,7 @@
           "band": "FM",
           "value": 97.4,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "江陵"
         }
       ],
       "languages": [
@@ -50103,7 +49708,7 @@
           "band": "FM",
           "value": 100.7,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "监利"
         }
       ],
       "languages": [
@@ -50226,7 +49831,7 @@
           "band": "FM",
           "value": 95.6,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "红安"
         }
       ],
       "languages": [
@@ -50268,7 +49873,7 @@
           "band": "FM",
           "value": 92.2,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "蕲春"
         }
       ],
       "languages": [
@@ -50310,7 +49915,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "黄梅"
         }
       ],
       "languages": [
@@ -50353,7 +49958,7 @@
           "band": "FM",
           "value": 88.0,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "麻城"
         }
       ],
       "languages": [
@@ -50395,7 +50000,7 @@
           "band": "FM",
           "value": 98.0,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "武穴"
         }
       ],
       "languages": [
@@ -50679,7 +50284,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "仙桃"
         }
       ],
       "languages": [
@@ -50723,7 +50328,7 @@
           "band": "FM",
           "value": 97.0,
           "unit": "MHz",
-          "city": "湖北"
+          "city": "天门"
         }
       ],
       "languages": [
@@ -51529,7 +51134,7 @@
           "band": "FM",
           "value": 88.6,
           "unit": "MHz",
-          "city": "湖南"
+          "city": "长沙"
         }
       ],
       "languages": [
@@ -51852,7 +51457,7 @@
     {
       "id": "hyxzhgbqcyydt.cn",
       "number": "4304211001",
-      "name": "衡阳县综合广播FM105.6汽车音乐电台",
+      "name": "衡阳县综合广播汽车音乐电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "music",
@@ -51864,7 +51469,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.6,
+          "unit": "MHz",
+          "city": "衡阳"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -51876,7 +51488,11 @@
         "nrtaLicense": "3418075",
         "institution": "衡阳县融媒体中心",
         "sourceLists": 1,
-        "sourceName": "衡阳县综合广播 FM105.6汽车音乐电台"
+        "sourceName": "衡阳县综合广播 FM105.6汽车音乐电台",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -52406,7 +52022,7 @@
           "band": "FM",
           "value": 105.2,
           "unit": "MHz",
-          "city": "湖南"
+          "city": "桃江"
         }
       ],
       "languages": [
@@ -52449,7 +52065,7 @@
           "band": "FM",
           "value": 107.2,
           "unit": "MHz",
-          "city": "湖南"
+          "city": "沅江"
         }
       ],
       "languages": [
@@ -53995,7 +53611,7 @@
           "band": "FM",
           "value": 100.5,
           "unit": "MHz",
-          "city": "广东"
+          "city": "花都"
         }
       ],
       "languages": [
@@ -54036,7 +53652,7 @@
           "band": "FM",
           "value": 89.0,
           "unit": "MHz",
-          "city": "广东"
+          "city": "增城"
         }
       ],
       "languages": [
@@ -54357,7 +53973,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.2,
+          "unit": "MHz",
+          "city": "深圳"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -54370,7 +53993,11 @@
         "institution": "深圳电视台",
         "sourceLists": 1,
         "sourceName": "深圳私家车广播 FM94.2",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -54598,7 +54225,7 @@
           "band": "FM",
           "value": 92.8,
           "unit": "MHz",
-          "city": "广东"
+          "city": "斗门"
         }
       ],
       "languages": [
@@ -54709,7 +54336,7 @@
     {
       "id": "chdt.cn",
       "number": "4405151001",
-      "name": "澄海电台FM100.5",
+      "name": "澄海电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -54726,7 +54353,7 @@
           "band": "FM",
           "value": 100.5,
           "unit": "MHz",
-          "city": "广东"
+          "city": "澄海"
         }
       ],
       "languages": [
@@ -55060,7 +54687,7 @@
           "band": "FM",
           "value": 97.7,
           "unit": "MHz",
-          "city": "广东"
+          "city": "恩平"
         }
       ],
       "languages": [
@@ -55304,7 +54931,7 @@
           "band": "FM",
           "value": 105.5,
           "unit": "MHz",
-          "city": "广东"
+          "city": "化州"
         }
       ],
       "languages": [
@@ -55386,7 +55013,7 @@
           "band": "FM",
           "value": 94.9,
           "unit": "MHz",
-          "city": "广东"
+          "city": "肇庆"
         }
       ],
       "languages": [
@@ -55599,7 +55226,7 @@
           "band": "FM",
           "value": 107.3,
           "unit": "MHz",
-          "city": "广东"
+          "city": "博罗"
         }
       ],
       "languages": [
@@ -55687,7 +55314,7 @@
           "band": "FM",
           "value": 103.9,
           "unit": "MHz",
-          "city": "广东"
+          "city": "梅"
         }
       ],
       "languages": [
@@ -55728,7 +55355,7 @@
           "band": "FM",
           "value": 98.9,
           "unit": "MHz",
-          "city": "广东"
+          "city": "兴宁"
         }
       ],
       "languages": [
@@ -56020,7 +55647,7 @@
           "band": "FM",
           "value": 95.9,
           "unit": "MHz",
-          "city": "广东"
+          "city": "清远"
         }
       ],
       "languages": [
@@ -56061,7 +55688,7 @@
           "band": "FM",
           "value": 98.0,
           "unit": "MHz",
-          "city": "广东"
+          "city": "佛冈"
         }
       ],
       "languages": [
@@ -56104,7 +55731,7 @@
           "band": "FM",
           "value": 99.9,
           "unit": "MHz",
-          "city": "广东"
+          "city": "英德"
         }
       ],
       "languages": [
@@ -56527,7 +56154,7 @@
           "band": "FM",
           "value": 102.8,
           "unit": "MHz",
-          "city": "广东"
+          "city": "普宁"
         }
       ],
       "languages": [
@@ -58154,12 +57781,6 @@
       "frequencies": [
         {
           "band": "FM",
-          "value": 88.9,
-          "unit": "MHz",
-          "city": "钦州"
-        },
-        {
-          "band": "FM",
           "value": 98.6,
           "unit": "MHz",
           "city": "钦州"
@@ -58254,7 +57875,8 @@
       "number": "4508001001",
       "name": "贵港综合广播",
       "aliases": [
-        "贵港综合"
+        "贵港综合",
+        "贵港金曲1019"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -58287,35 +57909,6 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
-      }
-    },
-    {
-      "id": "ggzhgbggjq.cn",
-      "number": "4508001002",
-      "name": "贵港综合广播/贵港金曲1019/FM101.9",
-      "aliases": [],
-      "mediaType": "radio",
-      "category": "general",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "广西",
-        "gb": "450800"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "3320006",
-        "institution": "贵港广播电视台",
-        "sourceLists": 1
       }
     },
     {
@@ -59042,14 +58635,7 @@
       },
       "license": "3321002",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 91.6,
-          "unit": "MHz",
-          "city": "海口"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -59057,11 +58643,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3321002",
         "nrtaLevel": "省会",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/hainan/hksh.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -59235,7 +58817,7 @@
           "band": "FM",
           "value": 98.0,
           "unit": "MHz",
-          "city": "海南"
+          "city": "万宁"
         }
       ],
       "languages": [
@@ -59511,14 +59093,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 93.8,
-          "unit": "MHz",
-          "city": "重庆"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -59530,11 +59105,7 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=376&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/cq/cq-CityRadio.html"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -59756,7 +59327,7 @@
     {
       "id": "bbzhgbcqjlzs.cn",
       "number": "5001091001",
-      "name": "北碚综合广播·重庆嘉陵之声FM88.7",
+      "name": "北碚综合广播·重庆嘉陵之声",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -59768,7 +59339,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz",
+          "city": "北碚"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -59779,7 +59357,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3422027",
         "institution": "重庆市北碚区融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -59868,7 +59450,7 @@
           "band": "FM",
           "value": 103.3,
           "unit": "MHz",
-          "city": "重庆"
+          "city": "大足"
         }
       ],
       "languages": [
@@ -60015,7 +59597,7 @@
           "band": "FM",
           "value": 100.7,
           "unit": "MHz",
-          "city": "重庆"
+          "city": "永川"
         }
       ],
       "languages": [
@@ -60058,7 +59640,7 @@
           "band": "FM",
           "value": 97.0,
           "unit": "MHz",
-          "city": "重庆"
+          "city": "南川"
         }
       ],
       "languages": [
@@ -60131,7 +59713,7 @@
           "band": "FM",
           "value": 107.9,
           "unit": "MHz",
-          "city": "重庆"
+          "city": "梁平"
         }
       ],
       "languages": [
@@ -60384,7 +59966,10 @@
       "number": "5100001003",
       "name": "四川音乐广播",
       "aliases": [
-        "四川音乐"
+        "四川音乐",
+        "四川岷江音乐频率",
+        "四川岷江音乐广播",
+        "四川岷江音乐"
       ],
       "mediaType": "radio",
       "category": "music",
@@ -60647,71 +60232,6 @@
         "logoCandidate": "https://radio.0472.org/?id=446&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
-        ],
-        "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
-      }
-    },
-    {
-      "id": "scmjyypl.cn",
-      "number": "5100001008",
-      "name": "四川岷江音乐频率",
-      "aliases": [],
-      "mediaType": "radio",
-      "category": "music",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "四川",
-        "gb": "510000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 96.4,
-          "unit": "MHz",
-          "city": "内江"
-        },
-        {
-          "band": "FM",
-          "value": 96.0,
-          "unit": "MHz",
-          "city": "宜宾"
-        },
-        {
-          "band": "FM",
-          "value": 95.5,
-          "unit": "MHz",
-          "city": "成都"
-        },
-        {
-          "band": "FM",
-          "value": 107.2,
-          "unit": "MHz",
-          "city": "泸州"
-        },
-        {
-          "band": "FM",
-          "value": 89.2,
-          "unit": "MHz",
-          "city": "绵阳"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://radio.0472.org/?id=447&logo",
-        "evidenceBasis": "仅机构在册",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
@@ -61062,75 +60582,6 @@
       }
     },
     {
-      "id": "scmjyygb.cn",
-      "number": "5100001019",
-      "name": "四川岷江音乐广播",
-      "aliases": [
-        "四川岷江音乐"
-      ],
-      "mediaType": "radio",
-      "category": "music",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "四川",
-        "gb": "510000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 96.4,
-          "unit": "MHz",
-          "city": "内江"
-        },
-        {
-          "band": "FM",
-          "value": 96.0,
-          "unit": "MHz",
-          "city": "宜宾"
-        },
-        {
-          "band": "FM",
-          "value": 95.5,
-          "unit": "MHz",
-          "city": "成都"
-        },
-        {
-          "band": "FM",
-          "value": 107.2,
-          "unit": "MHz",
-          "city": "泸州"
-        },
-        {
-          "band": "FM",
-          "value": 89.2,
-          "unit": "MHz",
-          "city": "绵阳"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "sourceName": "四川岷江音乐",
-        "logoCandidate": "https://live.fanmingming.com/radio/四川岷江音乐.png",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated",
-        "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
-        ],
-        "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
-      }
-    },
-    {
       "id": "cdxwgb.cn",
       "number": "5101001001",
       "name": "成都新闻广播",
@@ -61351,7 +60802,7 @@
     {
       "id": "lqyqlqrmgbdt.cn",
       "number": "5101121001",
-      "name": "龙泉驿区龙泉人民广播电台",
+      "name": "龙泉驿人民广播电台",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -61524,7 +60975,7 @@
     {
       "id": "jtzhgbcdndyyhjhsy.cn",
       "number": "5101211002",
-      "name": "金堂综合广播FM88.9成都年代音乐怀旧好声音",
+      "name": "金堂综合广播成都年代音乐怀旧好声音",
       "aliases": [],
       "mediaType": "radio",
       "category": "music",
@@ -61536,7 +60987,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz",
+          "city": "金堂"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -61548,7 +61006,11 @@
         "nrtaLicense": "3423032",
         "institution": "金堂县融媒体中心（金堂县广播电视台）",
         "sourceLists": 1,
-        "sourceName": "金堂综合广播FM88.9 成都年代音乐怀旧好声音"
+        "sourceName": "金堂综合广播FM88.9 成都年代音乐怀旧好声音",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -61602,7 +61064,7 @@
           "band": "FM",
           "value": 88.7,
           "unit": "MHz",
-          "city": "四川"
+          "city": "彭州"
         }
       ],
       "languages": [
@@ -61644,7 +61106,7 @@
           "band": "FM",
           "value": 93.3,
           "unit": "MHz",
-          "city": "四川"
+          "city": "崇州"
         }
       ],
       "languages": [
@@ -62103,7 +61565,7 @@
           "band": "FM",
           "value": 102.3,
           "unit": "MHz",
-          "city": "四川"
+          "city": "旌阳"
         }
       ],
       "languages": [
@@ -62143,7 +61605,7 @@
           "band": "FM",
           "value": 97.4,
           "unit": "MHz",
-          "city": "四川"
+          "city": "广汉"
         }
       ],
       "languages": [
@@ -62186,7 +61648,7 @@
           "band": "FM",
           "value": 105.1,
           "unit": "MHz",
-          "city": "四川"
+          "city": "绵竹"
         }
       ],
       "languages": [
@@ -62309,13 +61771,13 @@
           "band": "FM",
           "value": 96.7,
           "unit": "MHz",
-          "city": "四川"
+          "city": "绵阳"
         },
         {
           "band": "AM",
           "value": 711.0,
           "unit": "kHz",
-          "city": "四川"
+          "city": "绵阳"
         }
       ],
       "languages": [
@@ -62356,7 +61818,7 @@
           "band": "FM",
           "value": 100.1,
           "unit": "MHz",
-          "city": "四川"
+          "city": "三台"
         }
       ],
       "languages": [
@@ -62509,7 +61971,7 @@
           "band": "FM",
           "value": 90.0,
           "unit": "MHz",
-          "city": "四川"
+          "city": "苍溪"
         }
       ],
       "languages": [
@@ -62722,7 +62184,7 @@
           "band": "FM",
           "value": 102.7,
           "unit": "MHz",
-          "city": "四川"
+          "city": "内江"
         }
       ],
       "languages": [
@@ -62765,7 +62227,7 @@
           "band": "FM",
           "value": 92.8,
           "unit": "MHz",
-          "city": "四川"
+          "city": "威远"
         }
       ],
       "languages": [
@@ -63026,7 +62488,7 @@
           "band": "FM",
           "value": 90.5,
           "unit": "MHz",
-          "city": "四川"
+          "city": "阆中"
         }
       ],
       "languages": [
@@ -63292,7 +62754,7 @@
           "band": "FM",
           "value": 104.2,
           "unit": "MHz",
-          "city": "四川"
+          "city": "宜宾"
         }
       ],
       "languages": [
@@ -63316,7 +62778,7 @@
     {
       "id": "xzzhgbqcyygb.cn",
       "number": "5115041001",
-      "name": "叙州综合广播汽车音乐广播FM94.2",
+      "name": "叙州综合广播汽车音乐广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "music",
@@ -63328,7 +62790,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.2,
+          "unit": "MHz",
+          "city": "叙州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -63340,7 +62809,11 @@
         "nrtaLicense": "3423067",
         "institution": "宜宾市叙州区融媒体中心（宜宾市叙州区广播电视台）",
         "sourceLists": 1,
-        "sourceName": "叙州综合广播 汽车音乐广播FM94.2"
+        "sourceName": "叙州综合广播 汽车音乐广播FM94.2",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -63490,7 +62963,7 @@
           "band": "FM",
           "value": 92.2,
           "unit": "MHz",
-          "city": "四川"
+          "city": "大竹"
         }
       ],
       "languages": [
@@ -63535,7 +63008,7 @@
           "band": "FM",
           "value": 97.9,
           "unit": "MHz",
-          "city": "四川"
+          "city": "渠"
         }
       ],
       "languages": [
@@ -65014,7 +64487,7 @@
           "band": "FM",
           "value": 101.2,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "桐梓"
         }
       ],
       "languages": [
@@ -65059,7 +64532,7 @@
           "band": "FM",
           "value": 90.8,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "习水"
         }
       ],
       "languages": [
@@ -65144,7 +64617,7 @@
           "band": "FM",
           "value": 102.9,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "安顺"
         }
       ],
       "languages": [
@@ -65361,7 +64834,7 @@
           "band": "FM",
           "value": 90.7,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "铜仁"
         }
       ],
       "languages": [
@@ -65444,7 +64917,7 @@
           "band": "FM",
           "value": 106.0,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "兴仁"
         }
       ],
       "languages": [
@@ -65528,7 +65001,7 @@
           "band": "FM",
           "value": 89.8,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "黔东南苗族侗族自治州"
         }
       ],
       "languages": [
@@ -65568,7 +65041,7 @@
           "band": "FM",
           "value": 93.0,
           "unit": "MHz",
-          "city": "贵州"
+          "city": "凯里"
         }
       ],
       "languages": [
@@ -66497,14 +65970,7 @@
       },
       "license": "3325002",
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 95.4,
-          "unit": "MHz",
-          "city": "昆明"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -66512,11 +65978,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3325002",
         "nrtaLevel": "省会",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "https://zh.wikipedia.org/zh-hans/昆明广播电视台"
-        ],
-        "frequencySourceTier": 3
+        "aliasSource": "derived"
       }
     },
     {
@@ -66613,7 +66075,7 @@
           "band": "FM",
           "value": 105.0,
           "unit": "MHz",
-          "city": "云南"
+          "city": "昆明"
         }
       ],
       "languages": [
@@ -67354,13 +66816,13 @@
           "band": "FM",
           "value": 96.3,
           "unit": "MHz",
-          "city": "云南"
+          "city": "楚雄"
         },
         {
           "band": "FM",
           "value": 90.6,
           "unit": "MHz",
-          "city": "云南"
+          "city": "楚雄"
         }
       ],
       "languages": [
@@ -67426,7 +66888,7 @@
           "band": "FM",
           "value": 96.5,
           "unit": "MHz",
-          "city": "云南"
+          "city": "开远"
         }
       ],
       "languages": [
@@ -67530,7 +66992,7 @@
           "band": "FM",
           "value": 103.3,
           "unit": "MHz",
-          "city": "云南"
+          "city": "弥勒"
         }
       ],
       "languages": [
@@ -67567,14 +67029,7 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 103.3,
-          "unit": "MHz",
-          "city": "云南"
-        }
-      ],
+      "frequencies": [],
       "languages": [
         "zh-CN"
       ],
@@ -67585,11 +67040,7 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3425010",
         "institution": "弥勒市融媒体中心",
-        "sourceLists": 1,
-        "frequencySources": [
-          "http://www.guangbomi.com/live/yn/FM1033.html"
-        ],
-        "frequencySourceTier": 3
+        "sourceLists": 1
       }
     },
     {
@@ -67646,7 +67097,7 @@
           "band": "FM",
           "value": 101.9,
           "unit": "MHz",
-          "city": "云南"
+          "city": "红河"
         }
       ],
       "languages": [
@@ -67900,7 +67351,7 @@
           "band": "FM",
           "value": 99.9,
           "unit": "MHz",
-          "city": "云南"
+          "city": "大理"
         }
       ],
       "languages": [
@@ -71445,7 +70896,7 @@
     {
       "id": "yczhgb-620321.cn",
       "number": "6203211001",
-      "name": "永昌综合广播FM106.2",
+      "name": "永昌综合广播",
       "aliases": [],
       "mediaType": "radio",
       "category": "general",
@@ -71457,7 +70908,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.2,
+          "unit": "MHz",
+          "city": "永昌"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -71468,7 +70926,13 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3428029",
         "institution": "永昌县融媒体中心(永昌县广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+          "https://github.com/YuanHsing/freed/raw/master/tv/live.txt",
+          "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -71640,7 +71104,7 @@
           "band": "FM",
           "value": 91.9,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "天水"
         }
       ],
       "languages": [
@@ -71922,7 +71386,7 @@
           "band": "FM",
           "value": 99.4,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "庄浪"
         }
       ],
       "languages": [
@@ -72006,7 +71470,7 @@
           "band": "FM",
           "value": 107.6,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "玉门"
         }
       ],
       "languages": [
@@ -72048,7 +71512,7 @@
           "band": "FM",
           "value": 97.1,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "敦煌"
         }
       ],
       "languages": [
@@ -72219,7 +71683,7 @@
           "band": "FM",
           "value": 97.4,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "通渭"
         }
       ],
       "languages": [
@@ -72263,7 +71727,7 @@
           "band": "FM",
           "value": 98.0,
           "unit": "MHz",
-          "city": "甘肃"
+          "city": "陇西"
         }
       ],
       "languages": [
@@ -75129,7 +74593,7 @@
     {
       "id": "klmyrmzhgb.cn",
       "number": "6500001021",
-      "name": "克拉玛依融媒FM92.6综合广播",
+      "name": "克拉玛依融媒综合广播",
       "aliases": [
         "克拉玛依融媒FM92.6综合"
       ],
@@ -75143,7 +74607,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.6,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75155,13 +74626,17 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2032&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
       "id": "klmyrmyygb.cn",
       "number": "6500001022",
-      "name": "克拉玛依融媒FM97.1音乐广播",
+      "name": "克拉玛依融媒音乐广播",
       "aliases": [
         "克拉玛依融媒FM97.1音乐"
       ],
@@ -75175,7 +74650,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.1,
+          "unit": "MHz",
+          "city": "新疆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -75187,7 +74669,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2033&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://github.com/CCSH/IPTV"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -76016,7 +75502,7 @@
           "band": "FM",
           "value": 103.3,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "昌吉"
         }
       ],
       "languages": [
@@ -76120,7 +75606,7 @@
           "band": "FM",
           "value": 95.1,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "吉木萨尔"
         }
       ],
       "languages": [
@@ -76405,7 +75891,7 @@
           "band": "FM",
           "value": 93.3,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "轮台"
         }
       ],
       "languages": [
@@ -76558,7 +76044,7 @@
           "band": "FM",
           "value": 102.9,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "阿克苏"
         }
       ],
       "languages": [
@@ -76602,7 +76088,7 @@
           "band": "FM",
           "value": 98.6,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "温宿"
         }
       ],
       "languages": [
@@ -76962,7 +76448,7 @@
           "band": "FM",
           "value": 90.0,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "奎屯"
         }
       ],
       "languages": [
@@ -77116,7 +76602,7 @@
           "band": "FM",
           "value": 104.2,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "塔城"
         }
       ],
       "languages": [
@@ -77339,7 +76825,7 @@
           "band": "FM",
           "value": 96.0,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "阿拉尔"
         }
       ],
       "languages": [
@@ -77383,7 +76869,7 @@
           "band": "FM",
           "value": 93.8,
           "unit": "MHz",
-          "city": "新疆"
+          "city": "图木舒克"
         }
       ],
       "languages": [
