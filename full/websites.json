@@ -1,0 +1,2013 @@
+{
+  "schema": "cnrtinfos/websites/v1",
+  "generatedAt": "2026-12-07",
+  "updatedAt": "2026-12-02",
+  "note": "在线视频 / 音频 / 直播网站图标与基本信息；图标版权归各网站及公司所有，仅作目录识别与链接展示。",
+  "licenseNote": "networkLicense 记录《信息网络传播视听节目许可证》对应关系：holder 为目录中的持证机构全称，list 为目录发布日，no 为许可证号（仅收录官网/证书可核实的号码），issuedAt 为该号发证日期（仅广西广播电视台有公开证书）。ownership 区分国有（state）、国有参股（state-invested）与民营（private）。",
+  "stats": {
+    "sites": 88,
+    "withLogo": 88,
+    "types": {
+      "audio": 21,
+      "live": 44,
+      "video": 63
+    }
+  },
+  "sites": [
+    {
+      "id": "1905",
+      "name": "1905电影网",
+      "domain": "1905.com",
+      "url": "https://www.1905.com/",
+      "company": "一九零五（北京）网络科技有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "电影频道节目中心旗下电影门户，提供电影资讯、视频与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/a7/de/42a7defb-b2bf-5cf3-2d39-628c778f3779/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/1905.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "一九零五（北京）网络科技有限公司",
+        "list": "2025-07-28",
+        "no": "0107199"
+      },
+      "ownership": "state",
+      "ownershipNote": "电影频道节目中心（央视）旗下"
+    },
+    {
+      "id": "acfun",
+      "name": "AcFun",
+      "domain": "acfun.cn",
+      "url": "https://www.acfun.cn/",
+      "company": "北京弹幕网络科技有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "国内弹幕视频网站，以二次元、番剧、鬼畜和 UP 主内容为主。",
+      "logo": "images/websites/acfun.png",
+      "logoFormat": "png",
+      "logoSource": "https://www.acfun.cn/sr/icon-512x512.png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "holder": "游艺星际（北京）科技有限公司",
+        "list": "2025-07-28",
+        "no": "0110563",
+        "note": "A站不直接持证：运营主体北京弹幕网络科技有限公司为游艺星际（北京）科技有限公司全资子公司，牌照在后者名下（新浪科技 2018-06-05、维基百科 AcFun 词条均记为曲线持有）。号码取自北京市广电局持证机构名单"
+      }
+    },
+    {
+      "id": "ahtv",
+      "name": "安徽网络广播电视台",
+      "domain": "ahtv.cn",
+      "url": "https://www.ahtv.cn/",
+      "company": "安徽广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "安徽广播电视台网络平台，提供视频新闻与直播。",
+      "logo": "images/websites/ahtv.png",
+      "logoFormat": "png",
+      "logoWidth": 225,
+      "logoHeight": 45,
+      "logoSource": "https://www.ahtv.cn/themes/default/images/logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "安徽广播电视台",
+        "list": "2025-07-28",
+        "no": "1204051"
+      }
+    },
+    {
+      "id": "bestv",
+      "name": "百视TV",
+      "domain": "bestv.com.cn",
+      "url": "https://www.bestv.com.cn/",
+      "company": "上海东方明珠新媒体股份有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "东方明珠旗下百视TV，提供影视点播与视频服务。",
+      "logo": "images/websites/bestv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/6e/bb/8b/6ebb8b74-7a51-dc19-2b9c-c54b0996c85d/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.png",
+      "ownership": "state",
+      "ownershipNote": "上海广播电视台控股（东方明珠）",
+      "networkLicense": {
+        "holder": "上海广播电视台",
+        "list": "2025-07-28",
+        "no": "0905106"
+      }
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "domain": "bilibili.com",
+      "url": "https://www.bilibili.com/",
+      "company": "上海宽娱数码科技有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "以弹幕文化为特色的综合视频社区，涵盖番剧、影视、知识、生活与直播。",
+      "logo": "images/websites/bilibili.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/0f/7b/8a0f7b28-1dd2-3ffa-1920-bff9bbdd7bb0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "上海宽娱数码科技有限公司",
+        "list": "2025-07-28",
+        "no": "0910417"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "btime",
+      "name": "北京时间",
+      "domain": "btime.com",
+      "url": "https://www.btime.com/",
+      "company": "北京新媒体（集团）有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "北京广播电视台旗下视频资讯平台，提供新闻直播与短视频。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/e1/9e/a8e19e1b-8177-b340-b437-4d779c3192bf/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/btime.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京广播电视台",
+        "list": "2025-07-28",
+        "no": "0103028"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "cbn",
+      "name": "中国广电",
+      "domain": "cbn.cn",
+      "url": "https://www.cbn.cn/",
+      "company": "中国广播电视网络集团有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中国广播电视网络集团官网，提供广电网络与视听业务信息。",
+      "logo": "images/websites/cbn.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6c/c5/1d6cc501-554b-4836-bd3f-8747468cc9b1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "ownership": "state",
+      "ownershipNote": "中国广播电视网络集团",
+      "networkLicense": {
+        "holder": "中国广播电视网络集团有限公司",
+        "list": "2025-07-28",
+        "no": "0110487"
+      }
+    },
+    {
+      "id": "cctv",
+      "name": "央视网",
+      "domain": "cctv.com",
+      "url": "https://www.cctv.com/",
+      "company": "中央广播电视总台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中央广播电视总台官方网站，提供央视各频道直播、节目点播与新闻资讯。",
+      "logo": "images/websites/cctv.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/86/dc/6c86dc2e-9458-1bce-cf6d-e4446d2c9598/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中央广播电视总台",
+        "list": "2025-07-28",
+        "no": "0102002",
+        "note": "中央广播电视总台统一许可证号，央视网/央视频/国际在线共用"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "centv",
+      "name": "中国教育网络电视台",
+      "domain": "centv.cn",
+      "url": "https://www.centv.cn/",
+      "company": "中国教育电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中国教育电视台网络平台，提供教育类视频节目与直播。",
+      "logo": "images/websites/centv.png",
+      "logoFormat": "png",
+      "logoWidth": 180,
+      "logoHeight": 60,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:CETV_2015.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "中国教育电视台",
+        "list": "2025-07-28",
+        "no": "0108262"
+      }
+    },
+    {
+      "id": "changba",
+      "name": "唱吧",
+      "domain": "changba.com",
+      "url": "https://changba.com/",
+      "company": "北京小唱科技有限公司",
+      "types": [
+        "audio",
+        "live"
+      ],
+      "description": "唱吧，提供在线 K 歌、音乐社交与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c9/91/f3c9910a-aaba-eee4-e229-10f6307f6b36/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/changba.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京小唱科技有限公司",
+        "list": "2025-07-28",
+        "no": "0110538"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "china",
+      "name": "中国网",
+      "domain": "china.com.cn",
+      "url": "https://www.china.com.cn/",
+      "company": "中国互联网新闻中心",
+      "types": [
+        "video"
+      ],
+      "description": "中国外文局主管的国家重点新闻网站，提供多语种视频与专题内容。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/52/fe/7052fe9d-c925-68af-ebcf-5925caa95ad7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/china.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中国互联网新闻中心",
+        "list": "2025-07-28",
+        "no": "0105123"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "chinadaily",
+      "name": "中国日报网",
+      "domain": "chinadaily.com.cn",
+      "url": "https://www.chinadaily.com.cn/",
+      "company": "中国日报社",
+      "types": [
+        "video"
+      ],
+      "description": "中国日报社主办的英文新闻门户，提供多语种视频与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/6c/bf/696cbf76-11bd-4c13-7b4a-4bb496841656/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/chinadaily.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中国日报社",
+        "list": "2025-07-28",
+        "no": "0108263"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "chinanews",
+      "name": "中国新闻网",
+      "domain": "chinanews.com.cn",
+      "url": "https://www.chinanews.com.cn/",
+      "company": "中国新闻社",
+      "types": [
+        "video"
+      ],
+      "description": "中国新闻社主办的国家重点新闻网站，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/2f/18/2b2f180b-30c5-e2e1-08e1-3bdffe1a9263/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/chinanews.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中国新闻社",
+        "list": "2025-07-28",
+        "no": "0106168"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "cnr",
+      "name": "央广网",
+      "domain": "cnr.cn",
+      "url": "https://www.cnr.cn/",
+      "company": "央广传媒发展有限公司",
+      "types": [
+        "audio",
+        "video",
+        "live"
+      ],
+      "description": "中央广播电视总台旗下音频与新闻门户，提供广播直播、节目与视频内容。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/a1/46/2ca146b6-840b-83c8-ec56-1df219da3d6e/AppIcon-1x_U007epad-0-11-0-sRGB-85-220-0.png/512x512bb.jpg",
+      "logo": "images/websites/cnr.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中央广播电视总台",
+        "list": "2025-07-28",
+        "note": "央广网与央视网、央视频、国际在线同属中央广播电视总台；后三者页脚均印 0102002，央广网自身页脚未印，故只记主体不写号"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "cnwest",
+      "name": "西部网",
+      "domain": "cnwest.com",
+      "url": "http://www.cnwest.com/",
+      "company": "陕西广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "陕西广播电视台旗下西部网/陕西头条，提供视频新闻与直播。",
+      "logo": "images/websites/cnwest.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/8a/bf/9d8abffe-651c-97c8-321e-3b94b55bc6e5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "陕西广播电视台",
+        "list": "2025-07-28",
+        "no": "2706142"
+      }
+    },
+    {
+      "id": "cri",
+      "name": "国际在线",
+      "domain": "cri.cn",
+      "url": "https://www.cri.cn/",
+      "company": "中国国际广播电台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中央广播电视总台旗下国际传播网站，提供多语种视频与直播。",
+      "logo": "images/websites/cri.svg",
+      "logoFormat": "svg",
+      "logoWidth": null,
+      "logoHeight": null,
+      "logoSource": "https://commons.wikimedia.org/wiki/File:Radio_China_International.svg",
+      "logoNote": "维基共享资源 Radio China International.svg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "中央广播电视总台",
+        "list": "2025-07-28",
+        "no": "0102002",
+        "note": "中央广播电视总台统一许可证号，央视网/央视频/国际在线共用"
+      }
+    },
+    {
+      "id": "cztv",
+      "name": "中国蓝TV",
+      "domain": "cztv.com",
+      "url": "https://www.cztv.com/",
+      "company": "浙江广播电视集团",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "浙江广播电视集团旗下新蓝网/中国蓝TV，提供视频新闻与直播。",
+      "logo": "images/websites/cztv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/dd/92/f6dd928b-6ec1-9137-395c-45dc66c07b5f/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "浙江广播电视集团",
+        "list": "2025-07-28",
+        "no": "1107197"
+      }
+    },
+    {
+      "id": "dedao",
+      "name": "得到",
+      "domain": "dedao.cn",
+      "url": "https://www.dedao.cn/",
+      "company": "北京思维造物信息科技股份有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京思维造物信息科技股份有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "知识服务平台，提供课程、听书与电子书。",
+      "logo": "images/websites/dedao.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1473418453",
+      "ownership": "private"
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "domain": "douyin.com",
+      "url": "https://www.douyin.com/",
+      "company": "北京微播视界科技有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "字节跳动旗下短视频与直播平台。",
+      "logo": "images/websites/douyin.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/ea/86/0aea866e-0fd8-1622-434f-26e364ee50f5/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "no": "0126733",
+        "note": "号码取自抖音官网页脚；《持证机构目录》未收录其运营主体"
+      }
+    },
+    {
+      "id": "douyu",
+      "name": "斗鱼直播",
+      "domain": "douyu.com",
+      "url": "https://www.douyu.com/",
+      "company": "武汉斗鱼网络科技有限公司",
+      "types": [
+        "live"
+      ],
+      "description": "以游戏直播为主的综合直播平台。",
+      "logo": "images/websites/douyu.png",
+      "logoFormat": "png",
+      "logoSource": "https://is3-ssl.mzstatic.com/image/thumb/Purple112/v4/13/68/ce/1368cea6-f810-edf3-b1b7-92227e9eed47/AppIcon-1x_U007emarketing-0-10-0-0-85-220.png/1024x1024bb.png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "武汉瓯越网视有限公司",
+        "list": "2025-07-28",
+        "note": "瓯越网视官网“关于我们”载明：信息网络传播视听节目许可证1110429号",
+        "no": "1110429"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "fanqiechangting",
+      "name": "番茄畅听",
+      "domain": "novelfm.changdunovel.com",
+      "url": "https://novelfm.changdunovel.com/",
+      "company": "北京臻鼎科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京臻鼎科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "抖音旗下免费音频平台，提供小说、评书与音乐畅听。",
+      "logo": "images/websites/fanqiechangting.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1508503836",
+      "ownership": "private",
+      "ownershipNote": "抖音（字节跳动）系"
+    },
+    {
+      "id": "fanshu",
+      "name": "帆书",
+      "domain": "fanbook.cn",
+      "url": "https://www.fanbook.cn/",
+      "company": "上海黄豆网络科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "holder": "上海黄豆网络科技有限公司"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "原「樊登读书」，提供讲书音频、课程与电子书。",
+      "logo": "images/websites/fanshu.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is2-ssl.mzstatic.com/image/thumb/Purple126/v4/af/11/27/af1127fa-d9b8-1303-e63c-6e694166a816/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.png",
+      "ownership": "private"
+    },
+    {
+      "id": "fjtv",
+      "name": "海博TV",
+      "domain": "fjtv.net",
+      "url": "https://www.fjtv.net/",
+      "company": "福建省广播影视集团",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "福建省广播影视集团网络平台“海博TV”，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/c4/e8/4cc4e8be-fab1-2990-f687-697a8fb48f68/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/fjtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "福建省广播影视集团",
+        "list": "2025-07-28",
+        "no": "1307201"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "funshion",
+      "name": "风行视频",
+      "domain": "funshion.com",
+      "url": "https://www.funshion.com/",
+      "company": "北京风行在线技术有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "风行网旗下视频平台，提供影视点播与视频服务。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/3f/b2/603fb208-4096-8588-6a41-50eaf7d3e086/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/funshion.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京风行在线技术有限公司",
+        "list": "2025-07-28",
+        "no": "0108290"
+      },
+      "ownership": "state-invested",
+      "ownershipNote": "兆驰股份控股，东方明珠参股 28.62%"
+    },
+    {
+      "id": "gdtv",
+      "name": "荔枝网",
+      "domain": "gdtv.cn",
+      "url": "https://www.gdtv.cn/",
+      "company": "广东广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "广东广播电视台官方网络平台荔枝网，提供视频新闻与直播。",
+      "logo": "images/websites/gdtv.svg",
+      "logoFormat": "svg",
+      "logoWidth": null,
+      "logoHeight": null,
+      "logoSource": "https://logosfind.com/logos/guangdong-radio-and-television",
+      "logoNote": "LogosFind 矢量台标，广东广播电视台 GRT",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "广东广播电视台",
+        "list": "2025-07-28",
+        "no": "1905119"
+      }
+    },
+    {
+      "id": "gmw",
+      "name": "光明网",
+      "domain": "gmw.cn",
+      "url": "https://www.gmw.cn/",
+      "company": "光明网传媒有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "光明日报社主办的思想文化类新闻网站，提供视频与直播内容。",
+      "logo": "images/websites/gmw.png",
+      "logoFormat": "png",
+      "logoWidth": 177,
+      "logoHeight": 88,
+      "logoSource": "https://img.gmw.cn/images/47811.files/images/logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "光明网传媒有限公司",
+        "list": "2025-07-28",
+        "no": "0110486"
+      }
+    },
+    {
+      "id": "gstv",
+      "name": "丝路明珠网",
+      "domain": "gstv.com.cn",
+      "url": "https://www.gstv.com.cn/",
+      "company": "甘肃省广播电视总台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "甘肃省广播电视总台网络平台丝路明珠网，提供视频新闻与直播。",
+      "logo": "images/websites/gstv.png",
+      "logoFormat": "png",
+      "logoWidth": 96,
+      "logoHeight": 96,
+      "logoSource": "https://www.gstv.com.cn/gansu-logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "甘肃省广播电视总台",
+        "list": "2025-07-28",
+        "no": "2807210"
+      }
+    },
+    {
+      "id": "gxtv",
+      "name": "广西视听",
+      "domain": "gxtv.cn",
+      "url": "https://www.gxtv.cn/",
+      "company": "广西广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "广西广播电视台旗下广西视听，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/30/a4/d130a41b-700c-a0ea-b5cc-bdbe396260fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/gxtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "广西广播电视台",
+        "list": "2025-07-28",
+        "no": "2002007",
+        "issuedAt": "2024-07-02"
+      },
+      "ownership": "state",
+      "logoNote": "官方许可证页证书图，许可号 2002007"
+    },
+    {
+      "id": "gzstv",
+      "name": "动静",
+      "domain": "gzstv.cn",
+      "url": "https://www.gzstv.cn/",
+      "company": "贵州广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "贵州广播电视台旗下动静新闻，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/2b/11/022b11fd-6e11-f153-8f50-dd3161ea7e47/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/gzstv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "贵州广播电视台",
+        "list": "2025-07-28",
+        "no": "2410521"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "haokan",
+      "name": "好看视频",
+      "domain": "haokan.baidu.com",
+      "url": "https://haokan.baidu.com/",
+      "company": "北京百度网讯科技有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "百度旗下好看视频，提供短视频与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/36/ae/0036ae5c-e256-abe0-7ce1-0737db3d8757/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/haokan.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoNote": "应用商店图标，裁去底部“看短剧”宣传条",
+      "networkLicense": {
+        "holder": "北京百度网讯科技有限公司",
+        "list": "2025-07-28",
+        "no": "0110516"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "hebtv",
+      "name": "冀时",
+      "domain": "hebtv.com",
+      "url": "https://www.hebtv.com/",
+      "company": "河北广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "河北广播电视台网络平台“冀时”，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/39/58/b0395860-b3e6-7dcf-6724-f61c0b1370c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/hebtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "河北广播电视台",
+        "list": "2025-07-28",
+        "no": "0307211"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "hema",
+      "name": "河马剧场",
+      "domain": "kuaikaw.cn",
+      "url": "https://www.kuaikaw.cn/",
+      "company": "北京点众快看科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京点众快看科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "video"
+      ],
+      "description": "点众科技旗下免费微短剧平台，提供短剧与漫剧点播。",
+      "logo": "images/websites/hema.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/47/f9/6747f926-fa88-01fe-4096-b2f085500d8e/AppIcon-0-0-1x_U007ephone-0-85-220.png/1024x1024bb.png",
+      "ownership": "private",
+      "ownershipNote": "点众科技系"
+    },
+    {
+      "id": "hnntv",
+      "name": "视听海南",
+      "domain": "hnntv.cn",
+      "url": "https://www.hnntv.cn/",
+      "company": "海南广播电视总台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "海南广播电视总台旗下视听海南，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/7c/56/dd7c56df-1b99-f2f8-af5f-e9623621d908/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/hnntv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "海南广播电视台",
+        "list": "2025-07-28",
+        "no": "2105091"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "hntv",
+      "name": "大象新闻",
+      "domain": "hntv.tv",
+      "url": "http://www.hntv.tv/",
+      "company": "河南广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "河南广播电视台旗下大象网/大象新闻，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/cd/34/cbcd34c0-b743-f5b2-c3d3-499583a2b1e2/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+      "logo": "images/websites/hntv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "河南广播电视台",
+        "list": "2025-07-28",
+        "no": "1605124"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "hongguo",
+      "name": "红果短剧",
+      "domain": "hongguoduanju.com",
+      "url": "https://hongguoduanju.com/",
+      "company": "北京笔墨留香科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京笔墨留香科技有限公司不在 403 家目录；短剧平台走免费分账模式"
+      },
+      "types": [
+        "video"
+      ],
+      "description": "抖音旗下免费短剧平台，以免费+广告分账模式提供竖屏短剧点播。",
+      "logo": "images/websites/hongguo.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id6478885096",
+      "ownership": "private",
+      "ownershipNote": "抖音（字节跳动）系"
+    },
+    {
+      "id": "huajiao",
+      "name": "花椒直播",
+      "domain": "huajiao.com",
+      "url": "https://www.huajiao.com/",
+      "company": "北京花房科技有限公司",
+      "types": [
+        "live"
+      ],
+      "description": "花椒直播，提供泛娱乐直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/72/97/f872975f-254c-1888-9559-1591969aa9a9/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/huajiao.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京花房科技有限公司",
+        "list": "2025-07-28",
+        "note": "北京花房科技有限公司在 403 家目录内；天眼查与爱企查行政许可只有增值电信与网络文化经营，页脚也只列这两项，未见视听许可证号"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "huya",
+      "name": "虎牙直播",
+      "domain": "huya.com",
+      "url": "https://www.huya.com/",
+      "company": "广州虎牙信息科技有限公司",
+      "types": [
+        "live"
+      ],
+      "description": "游戏直播与互动娱乐直播平台。",
+      "logo": "images/websites/huya.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/8b/ef/a18bef83-579e-0d7b-45b6-0ee4d4f58aae/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "广州虎牙信息科技有限公司为腾讯全资；天眼查 31 条、爱企查 29 条行政许可中无视听许可证记录，官网页脚也只列节目制作/营业性演出/互联网宗教/增值电信/营业执照。2020 年获广东“网络视听产业试点机构”001 号授牌，但那是试点资格不是许可证号"
+      }
+    },
+    {
+      "id": "iqilu",
+      "name": "齐鲁网",
+      "domain": "iqilu.com",
+      "url": "https://www.iqilu.com/",
+      "company": "山东广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "山东广播电视台旗下齐鲁网，提供视频新闻与直播。",
+      "logo": "images/websites/iqilu.png",
+      "logoFormat": "png",
+      "logoWidth": 175,
+      "logoHeight": 75,
+      "logoSource": "https://file.iqilu.com/custom/new/v2019/shouye/images/logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "山东广播电视台",
+        "list": "2025-07-28",
+        "no": "1503009"
+      },
+      "logoNote": "官网页眉 wordmark，含“山东广播电视台主办”小字"
+    },
+    {
+      "id": "iqiyi",
+      "name": "爱奇艺",
+      "domain": "iqiyi.com",
+      "url": "https://www.iqiyi.com/",
+      "company": "北京爱奇艺科技有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "综合在线视频平台，提供影视剧、综艺、动漫、电影等点播服务。",
+      "logo": "images/websites/iqiyi.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/23/f3/6623f361-dfaa-e4c6-1cdd-9d795d5c0ac2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京爱奇艺科技有限公司",
+        "list": "2025-07-28",
+        "no": "0110544"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "itouchtv",
+      "name": "触电新闻",
+      "domain": "itouchtv.cn",
+      "url": "https://www.itouchtv.cn/",
+      "company": "广东广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "广东广播电视台旗下触电新闻客户端，提供视频新闻与直播。",
+      "logo": "images/websites/itouchtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/1d/e0/0b1de04f-3d92-9d81-75f1-87858871d884/AppLogo-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "广东广播电视台",
+        "list": "2025-07-28",
+        "note": "广东触电传媒科技有限公司为广东广播电视台旗下；官网页脚只有互联网新闻信息服务许可证（4412018009）与网络文化经营许可证，无视听许可证号"
+      }
+    },
+    {
+      "id": "ixigua",
+      "name": "西瓜视频",
+      "domain": "ixigua.com",
+      "url": "https://www.ixigua.com/",
+      "company": "北京字节跳动科技有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "字节跳动旗下综合视频平台，提供影视、纪录片、知识等内容。",
+      "logo": "images/websites/ixigua.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/39/db/5e39db6a-ef41-28f0-fd8d-06043c3f5630/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "holder": "运城市阳光文化传媒有限公司",
+        "list": "2025-07-28",
+        "no": "0410466",
+        "note": "字节系不直接持证：2016 年北京闪星科技全资收购运城市阳光文化传媒（阳光宽频 365yg.com）取得牌照，西瓜视频沿用；号码见 365yg.com/copyright“信息网络传播视听节目许可证 0410466号”"
+      }
+    },
+    {
+      "id": "jlntv",
+      "name": "吉祥新闻",
+      "domain": "jlntv.cn",
+      "url": "https://www.jlntv.cn/index",
+      "company": "吉林广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "吉林广播电视台旗下吉祥新闻网/吉祥新闻，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/b3/04/bbb30415-0613-77c1-2dd6-b6d9a777126a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/jlntv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "吉林广播电视台",
+        "list": "2025-07-28",
+        "no": "0705131"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "jstv",
+      "name": "荔枝新闻",
+      "domain": "jstv.com",
+      "url": "https://www.jstv.com/",
+      "company": "江苏省广播电视总台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "江苏省广播电视总台旗下荔枝新闻/荔枝网，提供新闻视频与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/1a/02/3a1a02e8-5530-f847-8add-1325206845ed/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/jstv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "江苏省广播电视总台",
+        "list": "2025-07-28",
+        "no": "1003036"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "jxntv",
+      "name": "今视频",
+      "domain": "jxntv.cn",
+      "url": "https://www.jxntv.cn/",
+      "company": "江西广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "江西广播电视台旗下今视频，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/16/bc/0f16bcb6-6ec2-c5c6-ade5-a946ec1b278b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/jxntv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "江西广播电视台",
+        "list": "2025-07-28",
+        "no": "1410592"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "kaishu",
+      "name": "凯叔讲故事",
+      "domain": "kaishustory.com",
+      "url": "https://www.kaishustory.com/",
+      "company": "北京凯声文化传媒有限责任公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京凯声文化传媒有限责任公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "儿童故事音频平台，提供睡前故事、国学与科普内容。",
+      "logo": "images/websites/kaishu.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is3-ssl.mzstatic.com/image/thumb/Purple126/v4/e1/84/c7/e184c7c0-05b2-0b13-dd22-c5b1911648b5/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/1024x1024bb.png",
+      "ownership": "private"
+    },
+    {
+      "id": "kankanews",
+      "name": "看看新闻",
+      "domain": "kankanews.com",
+      "url": "https://www.kankanews.com/",
+      "company": "上海广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "上海广播电视台视频新闻平台，提供新闻直播与节目点播。",
+      "logoSource": "https://p.statickksmg.com/avatar/default/share-icon-white.jpg",
+      "logo": "images/websites/kankanews.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoNote": "官网页眉 logo，红色字标原图",
+      "networkLicense": {
+        "holder": "上海广播电视台",
+        "list": "2025-07-28",
+        "note": "看东方（上海）传媒有限公司为上海广播电视台旗下；页脚只有“网视备（沪）02020000020-1号”。按广东省广电局答复，未持证的网络视听平台可纳入“全国网络视听平台信息登记管理系统”登记，本项属登记号不是许可证号"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "kk",
+      "name": "KK直播",
+      "domain": "kktv5.com",
+      "url": "https://www.kktv5.com/",
+      "company": "杭州米络文化传播有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "holder": "杭州米络文化传播有限公司"
+      },
+      "types": [
+        "live"
+      ],
+      "description": "米络星集团旗下秀场直播平台，提供娱乐与交友直播。",
+      "logo": "images/websites/kk.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1007823476",
+      "ownership": "private"
+    },
+    {
+      "id": "koudai",
+      "name": "口袋故事",
+      "domain": "koudaistory.com",
+      "url": "https://www.koudaistory.com/",
+      "company": "上海童锐网络科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "上海童锐网络科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "青少年儿童内容平台，提供儿童故事、课外知识与听书。",
+      "logo": "images/websites/koudai.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id456034927",
+      "ownership": "private"
+    },
+    {
+      "id": "kuaishou",
+      "name": "快手",
+      "domain": "kuaishou.com",
+      "url": "https://www.kuaishou.com/",
+      "company": "北京快手科技有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "短视频与直播平台，覆盖生活、娱乐、电商和本地内容。",
+      "logo": "images/websites/kuaishou.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/9c/89/df9c8954-ead0-53ec-946b-fa06d95b77d1/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京快手科技有限公司",
+        "list": "2025-07-28",
+        "no": "0123684",
+        "issuedAt": "2026-04-14",
+        "note": "证书图见官网 /license?type=infoNetWork，有效期至 2029-04-14"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "kugou",
+      "name": "酷狗音乐",
+      "domain": "kugou.com",
+      "url": "https://www.kugou.com/",
+      "company": "腾讯音乐娱乐集团",
+      "types": [
+        "audio"
+      ],
+      "description": "腾讯音乐旗下音乐平台，提供在线音乐、K歌和直播服务。",
+      "logo": "images/websites/kugou.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/74/bd/5774bd85-6f8b-1efb-11b0-6ebf3ac02e5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "广州酷狗计算机科技有限公司",
+        "list": "2025-07-28",
+        "no": "1910564"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "kuke",
+      "name": "库客音乐",
+      "domain": "kuke.com",
+      "url": "https://www.kuke.com/",
+      "company": "北京库客音乐股份有限公司",
+      "types": [
+        "audio"
+      ],
+      "description": "库客音乐，提供古典音乐、有声读物与音乐教育内容。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b5/b9/a2/b5b9a211-e86d-6d3e-c3c6-cd5aac5e1f67/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+      "logo": "images/websites/kuke.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京库客音乐股份有限公司",
+        "list": "2025-07-28",
+        "no": "0110416"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "kuwo",
+      "name": "酷我音乐",
+      "domain": "kuwo.cn",
+      "url": "https://www.kuwo.cn/",
+      "company": "腾讯音乐娱乐集团",
+      "types": [
+        "audio"
+      ],
+      "description": "腾讯音乐旗下音乐平台，提供在线音乐、电台和MV内容。",
+      "logo": "images/websites/kuwo.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/e5/6f/5ee56fcd-8522-685e-7336-cde1f3ad59f8/AppIcon-1x_U007emarketing-0-7-0-0-85-220-0.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京酷我科技有限公司",
+        "list": "2025-07-28",
+        "no": "0109362"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "lanren",
+      "name": "懒人听书",
+      "domain": "lanrentingshu.com",
+      "url": "https://www.lanrentingshu.com/",
+      "company": "深圳市懒人在线科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "深圳市懒人在线科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "有声阅读平台，提供有声书、评书、相声与知识音频。",
+      "logo": "images/websites/lanren.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/5b/3d/84/5b3d8405-05d7-5c7b-9bb8-2ef6c5768477/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1024x1024bb.png",
+      "ownership": "private",
+      "ownershipNote": "腾讯音乐娱乐集团旗下"
+    },
+    {
+      "id": "le",
+      "name": "乐视视频",
+      "domain": "le.com",
+      "url": "https://www.le.com/",
+      "company": "乐视网信息技术（北京）股份有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "乐视网旗下视频平台，提供影视剧、综艺和直播。",
+      "logoSource": "https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/66/60/a7/6660a761-697f-2c20-47a7-ea2a2486c192/AppIcon-0-0-1x_U007emarketing-0-0-0-2-0-0-85-220.png/1024x1024bb.png",
+      "logo": "images/websites/le.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoNote": "官网页眉 wordmark，自官网 SVG 精灵图裁切",
+      "networkLicense": {
+        "holder": "乐视网信息技术（北京）股份有限公司",
+        "list": "2025-07-28",
+        "no": "0105097"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "lizhi",
+      "name": "荔枝",
+      "domain": "lizhi.fm",
+      "url": "https://www.lizhi.fm/",
+      "company": "广州荔支网络技术有限公司",
+      "types": [
+        "audio",
+        "live"
+      ],
+      "description": "音频社区与互动直播平台，提供播客、电台和语音直播。",
+      "logo": "images/websites/lizhi.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/75/8c/9c758c57-ec9b-062f-fa65-b876984204aa/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "广州荔支网络技术有限公司不在 403 家目录；官网、关于页、协议页只印 ICP 与网络文化经营许可证。2020 年为广东首批“网络视听产业试点机构”，属试点不是许可证"
+      }
+    },
+    {
+      "id": "maiduidui",
+      "name": "埋堆堆",
+      "domain": "maiduidui.com",
+      "url": "http://www.maiduidui.com/",
+      "company": "广州埋堆堆科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "广州埋堆堆科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "video"
+      ],
+      "description": "TVB 内地合作平台，提供港剧与粤语内容点播。",
+      "logo": "images/websites/maiduidui.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/28/0b/d7280b15-6a12-8a64-f76d-65ca51f95031/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "ownership": "private",
+      "ownershipNote": "TVB 内地独家合作方，港资背景"
+    },
+    {
+      "id": "maoer",
+      "name": "猫耳FM",
+      "domain": "misevan.com",
+      "url": "https://www.missevan.com/",
+      "company": "北京喵斯拉网络科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "北京喵斯拉网络科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "以广播剧为核心的音频平台，B站旗下。",
+      "logo": "images/websites/maoer.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1193538132",
+      "ownership": "private",
+      "ownershipNote": "哔哩哔哩系"
+    },
+    {
+      "id": "mgtv",
+      "name": "芒果TV",
+      "domain": "mgtv.com",
+      "url": "https://www.mgtv.com/",
+      "company": "湖南快乐阳光互动娱乐传媒有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "湖南广电旗下互联网视频平台，提供综艺、影视剧和直播内容。",
+      "logo": "images/websites/mgtv.png",
+      "logoFormat": "png",
+      "logoSource": "https://static.hitv.com/icons/icon_512x512.1b7ca7.png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "芒果超媒股份有限公司",
+        "list": "2025-07-28",
+        "no": "1805107"
+      },
+      "ownership": "state",
+      "ownershipNote": "湖南广播电视台控股（芒果超媒）"
+    },
+    {
+      "id": "miguvideo",
+      "name": "咪咕视频",
+      "domain": "miguvideo.com",
+      "url": "https://www.miguvideo.com/",
+      "company": "咪咕文化科技有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中国移动旗下视频平台，提供体育赛事、影视综艺和直播内容。",
+      "logo": "images/websites/miguvideo.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/39/65/2c39656a-99f1-18ec-8a55-e1dff768d2df/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoNote": "应用商店 512 图标裁去宣传文字，保留官方 M 标",
+      "networkLicense": {
+        "holder": "中国移动通信集团有限公司",
+        "list": "2025-07-28",
+        "no": "0112648"
+      },
+      "ownership": "state",
+      "ownershipNote": "中国移动通信集团全资"
+    },
+    {
+      "id": "netease-music",
+      "name": "网易云音乐",
+      "domain": "music.163.com",
+      "url": "https://music.163.com/",
+      "company": "杭州网易云音乐科技有限公司",
+      "types": [
+        "audio"
+      ],
+      "description": "网易旗下音乐平台，提供音乐播放、歌单、电台和评论区社区。",
+      "logo": "images/websites/netease-music.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e0/9f/b8e09f10-760e-02cf-44e9-0e9a7118eaff/appIconNew-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "网易官网页脚挂出的许可证图载明 1908260（开办单位广州网易计算机系统有限公司，2024-06-13 发证）；网易云音乐自身主体未单列号码",
+        "no": "1908260",
+        "holder": "广州网易计算机系统有限公司"
+      }
+    },
+    {
+      "id": "nmtv",
+      "name": "奔腾融媒",
+      "domain": "nmtv.cn",
+      "url": "https://www.nmtv.cn/",
+      "company": "内蒙古广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "内蒙古广播电视台旗下奔腾融媒，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/ab/c2/2cabc244-9bb9-3606-9d4c-a08803ccd9c3/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/nmtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "内蒙古广播电视台",
+        "list": "2025-07-28",
+        "no": "0507176"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "nxtv",
+      "name": "宁夏网络广播电视台",
+      "domain": "nxtv.com.cn",
+      "url": "https://www.nxtv.com.cn/",
+      "company": "宁夏广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "宁夏广播电视台网络平台，提供视频新闻与直播。",
+      "logo": "images/websites/nxtv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/7b/66/917b669e-e609-5b7b-9257-28c28521ca45/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "宁夏广播电视台",
+        "list": "2025-07-28",
+        "no": "29060158"
+      }
+    },
+    {
+      "id": "people",
+      "name": "人民网",
+      "domain": "people.com.cn",
+      "url": "https://www.people.com.cn/",
+      "company": "人民网股份有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "人民网旗下综合新闻视频门户，提供新闻直播、访谈和短视频。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/a9/bf/8ca9bf97-f014-fa46-9654-1b135215c503/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/people.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "人民网股份有限公司",
+        "list": "2025-07-28",
+        "no": "0104065"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "pptv",
+      "name": "PP视频",
+      "domain": "pptv.com",
+      "url": "https://www.pptv.com/",
+      "company": "上海聚力传媒技术有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "上海聚力传媒旗下 PP视频，提供影视、体育和直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/ed/7b/b6ed7b2e-d64f-f4d0-fa93-f77344b8223f/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/pptv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "上海聚力传媒技术有限公司",
+        "list": "2025-07-28",
+        "no": "0908250"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "qimao",
+      "name": "七猫免费听书",
+      "domain": "qimao.com",
+      "url": "https://www.qimao.com/",
+      "company": "上海七猫文化传媒有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "上海七猫文化传媒有限公司不在 403 家目录；听书为独立 App，与七猫小说同主体"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "七猫旗下听书产品，提供免费有声小说与听书。",
+      "logo": "images/websites/qimao.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1438609318",
+      "ownership": "private",
+      "ownershipNote": "七猫文化旗下（百度投资）"
+    },
+    {
+      "id": "qingting",
+      "name": "蜻蜓FM",
+      "domain": "qingting.fm",
+      "url": "https://www.qingting.fm/",
+      "company": "上海麦克风文化传媒有限公司",
+      "types": [
+        "audio"
+      ],
+      "description": "网络音频平台，提供广播电台、有声书、播客和直播节目。",
+      "logo": "images/websites/qingting.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/fb/26/35fb26b9-8c8f-7fb2-c0e2-82c8b7743a1c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "上海麦克风文化传媒有限公司",
+        "list": "2025-07-28",
+        "no": "0922681"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "qqmusic",
+      "name": "QQ音乐",
+      "domain": "y.qq.com",
+      "url": "https://y.qq.com/",
+      "company": "腾讯音乐娱乐集团",
+      "types": [
+        "audio"
+      ],
+      "description": "腾讯音乐旗下音乐平台，提供在线音乐、数字专辑和音乐视频。",
+      "logo": "images/websites/qqmusic.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/3d/45/2a3d45c5-29ee-eb11-9360-ac7b7839df9d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "ownership": "private",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "no": "1904073",
+        "holder": "深圳市腾讯计算机系统有限公司",
+        "note": "腾讯音乐娱乐集团旗下，与腾讯视频共用腾讯公司许可证号"
+      }
+    },
+    {
+      "id": "qstheory",
+      "name": "求是网",
+      "domain": "qstheory.cn",
+      "url": "https://www.qstheory.cn/",
+      "company": "求是杂志社",
+      "types": [
+        "video"
+      ],
+      "description": "求是杂志社主办的理论门户网站，提供视频与专题内容。",
+      "logo": "images/websites/qstheory.png",
+      "logoFormat": "png",
+      "logoWidth": 300,
+      "logoHeight": 205,
+      "logoSource": "https://www.qstheory.cn/qs/images/index_logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "求是杂志社",
+        "list": "2025-07-28",
+        "no": "0118669"
+      }
+    },
+    {
+      "id": "sctv",
+      "name": "四川观察",
+      "domain": "sctv.com",
+      "url": "https://www.sctv.com/",
+      "company": "四川广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "四川广播电视台旗下四川观察/四川网络广播电视台，提供视频新闻与直播。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/e9/45/6ae945bb-d3f0-8d02-bf0d-48fbd50a63f0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/sctv.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "四川广播电视台",
+        "list": "2025-07-28",
+        "no": "2304070"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "sdxw",
+      "name": "闪电新闻",
+      "domain": "sdxw.iqilu.com",
+      "url": "https://sdxw.iqilu.com/",
+      "company": "山东广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "山东广播电视台旗下闪电新闻，提供视频新闻与直播。",
+      "logo": "images/websites/sdxw.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/e5/cf/80e5cfdc-2f25-649e-6f60-e506e52bf80a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "山东广播电视台",
+        "list": "2025-07-28",
+        "no": "1503009"
+      }
+    },
+    {
+      "id": "shidian",
+      "name": "十点读书",
+      "domain": "sdiread.cn",
+      "url": "https://www.sdiread.cn/",
+      "company": "厦门十点文化传播有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "厦门十点文化传播有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "读书类音频与内容平台，提供讲书音频与阅读内容。",
+      "logo": "images/websites/shidian.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d1/58/51d15818-aef9-2e53-9274-6ddb4c70bf50/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "ownership": "private"
+    },
+    {
+      "id": "sohu",
+      "name": "搜狐视频",
+      "domain": "tv.sohu.com",
+      "url": "https://tv.sohu.com/",
+      "company": "北京搜狐互联网信息服务有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "搜狐旗下视频平台，提供影视剧、综艺、美剧等点播内容。",
+      "logo": "images/websites/sohu.png",
+      "logoFormat": "png",
+      "logoSource": "https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/c5/87/c9/c587c9e3-78d7-4d9c-a1e1-110bf7837873/AppIcon-0-1x_U007emarketing-0-0-sRGB-85-220-5.png/1024x1024bb.png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "北京搜狐互联网信息服务有限公司",
+        "list": "2025-07-28",
+        "no": "0108259"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "tencentvideo",
+      "name": "腾讯视频",
+      "domain": "v.qq.com",
+      "url": "https://v.qq.com/",
+      "company": "深圳市腾讯计算机系统有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "腾讯旗下综合视频平台，提供影视、综艺、动漫、纪录片等内容。",
+      "logo": "images/websites/tencentvideo.png",
+      "logoFormat": "png",
+      "logoSource": "https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/1f/03/93/1f039310-6243-a89f-86a5-a40645cb5e6d/AppIcon-0-1x_U007emarketing-0-0-85-220-8.png/1024x1024bb.png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "深圳市腾讯计算机系统有限公司",
+        "list": "2025-07-28",
+        "no": "1904073"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "tudou",
+      "name": "土豆",
+      "domain": "tudou.com",
+      "url": "https://www.tudou.com/",
+      "company": "上海全土豆文化传播有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "土豆网，提供短视频与视频社区内容。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/91/dd/6291dd9c-9e1c-f3dd-1fbf-183e5ae4b970/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/tudou.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "上海全土豆文化传播有限公司",
+        "list": "2025-07-28",
+        "no": "0908301"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "tv189",
+      "name": "天翼视讯",
+      "domain": "tv189.com",
+      "url": "https://www.tv189.com/",
+      "company": "天翼视讯传媒有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "中国电信旗下天翼视讯，提供视频点播与直播服务。",
+      "logo": "images/websites/tv189.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/b7/bc/2eb7bcaf-99df-a5c8-91eb-e5affe78fa4b/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg",
+      "ownership": "state",
+      "ownershipNote": "中国电信集团旗下",
+      "networkLicense": {
+        "holder": "中国电信集团有限公司",
+        "list": "2025-07-28",
+        "no": "0112646"
+      }
+    },
+    {
+      "id": "v1",
+      "name": "第一视频",
+      "domain": "v1.cn",
+      "url": "https://www.v1.cn/",
+      "company": "第一视频通信传媒有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "第一视频，提供新闻资讯与视频内容。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/0a/19/a80a198f-9a5d-33ad-d114-32ce54f4eb3b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/v1.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "第一视频通信传媒有限公司",
+        "list": "2025-07-28",
+        "no": "0105136"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "vcinema",
+      "name": "南瓜电影",
+      "domain": "vcinema.cn",
+      "url": "https://www.vcinema.cn/",
+      "company": "北京儒意景秀网络科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "holder": "北京儒意景秀网络科技有限公司"
+      },
+      "types": [
+        "video"
+      ],
+      "description": "会员订阅制影视平台，提供无广告精品影视点播。",
+      "logo": "images/websites/vcinema.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is4-ssl.mzstatic.com/image/thumb/Purple122/v4/64/a1/41/64a141cf-2c6c-9a4e-0b24-70e48409ab60/AppIcon-1x_U007emarketing-0-6-0-0-85-220.png/1024x1024bb.png",
+      "ownership": "private",
+      "ownershipNote": "中国儒意控股旗下"
+    },
+    {
+      "id": "wasu",
+      "name": "华数TV",
+      "domain": "wasu.cn",
+      "url": "https://www.wasu.cn/",
+      "company": "华数传媒网络有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "华数传媒旗下视频平台，提供影视、直播与数字电视服务。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/ed/1c/60ed1c8d-db7c-5f55-c58e-6f0f9290196e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "logo": "images/websites/wasu.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "华数传媒网络有限公司",
+        "list": "2025-07-28",
+        "no": "1108293"
+      },
+      "ownership": "state",
+      "ownershipNote": "杭州市文化广播电视集团控股（华数集团）"
+    },
+    {
+      "id": "xiaoyuzhou",
+      "name": "小宇宙",
+      "domain": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/",
+      "company": "宁波追光网络科技有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "note": "宁波追光网络科技有限公司不在 403 家目录"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "中文播客平台，提供播客收听、订阅与评论互动。",
+      "logo": "images/websites/xiaoyuzhou.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1496543325",
+      "ownership": "private"
+    },
+    {
+      "id": "ximalaya",
+      "name": "喜马拉雅",
+      "domain": "ximalaya.com",
+      "url": "https://www.ximalaya.com/",
+      "company": "上海喜马拉雅科技有限公司",
+      "types": [
+        "audio"
+      ],
+      "description": "音频分享平台，提供有声书、播客、电台和知识课程。",
+      "logo": "images/websites/ximalaya.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/02/68/b40268df-ab7d-8a16-b13a-b1d356c3f067/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "上海喜马拉雅科技有限公司",
+        "list": "2025-07-28",
+        "no": "0924687"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "xinhua",
+      "name": "新华网",
+      "domain": "news.cn",
+      "url": "https://www.news.cn/",
+      "company": "新华网股份有限公司",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "新华社主办的国家重点新闻网站，提供视频新闻、直播与专题报道。",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/12/08/b212080f-ed05-8bd0-c03a-95e8b444bd56/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg",
+      "logo": "images/websites/xinhua.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "新华通讯社",
+        "list": "2025-07-28",
+        "no": "0103020"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "xjtvs",
+      "name": "丝路视听",
+      "domain": "xjtvs.com.cn",
+      "url": "https://xjtvs.com.cn/",
+      "company": "新疆广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "新疆广播电视台旗下丝路视听网，提供视频新闻与直播。",
+      "logo": "images/websites/xjtvs.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/b7/8f/f7b78fdd-5aa9-3ef1-c8c3-76096c2e5410/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "新疆广播电视台",
+        "list": "2025-07-28",
+        "no": "3105103"
+      }
+    },
+    {
+      "id": "yangshipin",
+      "name": "央视频",
+      "domain": "yangshipin.cn",
+      "url": "https://www.yangshipin.cn/",
+      "company": "中央广播电视总台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "中央广播电视总台旗下综合性视频新媒体平台，支持央视及地方频道直播与点播。",
+      "logo": "images/websites/yangshipin.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/67/99/9c679908-133c-f846-d5d5-562b24d73cdb/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "中央广播电视总台",
+        "list": "2025-07-28",
+        "no": "0102002",
+        "note": "中央广播电视总台统一许可证号，央视网/央视频/国际在线共用"
+      },
+      "ownership": "state"
+    },
+    {
+      "id": "yntv",
+      "name": "云视网",
+      "domain": "yntv.cn",
+      "url": "https://www.yntv.cn/",
+      "company": "云南广播电视台",
+      "types": [
+        "video",
+        "live"
+      ],
+      "description": "云南广播电视台旗下云视网，提供视频新闻与直播。",
+      "logo": "images/websites/yntv.png",
+      "logoFormat": "png",
+      "logoWidth": 408,
+      "logoHeight": 180,
+      "logoSource": "https://www.yntv.cn/img/logo.png",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "云南广播电视台",
+        "list": "2025-07-28",
+        "no": "2503045"
+      }
+    },
+    {
+      "id": "youku",
+      "name": "优酷",
+      "domain": "youku.com",
+      "url": "https://www.youku.com/",
+      "company": "优酷信息技术（北京）有限公司",
+      "types": [
+        "video"
+      ],
+      "description": "阿里巴巴旗下综合视频平台，提供影视剧、综艺、动漫和纪录片等内容。",
+      "logo": "images/websites/youku.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/db/ac/b2dbac49-7704-a135-c614-1bec1de227eb/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "优酷信息技术（北京）有限公司",
+        "list": "2025-07-28",
+        "no": "0108283"
+      },
+      "ownership": "private"
+    },
+    {
+      "id": "youth",
+      "name": "中国青年网",
+      "domain": "youth.cn",
+      "url": "https://www.youth.cn/",
+      "company": "共青团中央网络影视中心",
+      "types": [
+        "video"
+      ],
+      "description": "共青团中央主办的青年类新闻网站，提供视频与直播。",
+      "logo": "images/websites/youth.png",
+      "logoFormat": "png",
+      "logoWidth": 148,
+      "logoHeight": 78,
+      "logoSource": "https://www.youth.cn/images/20221014logo_new.jpg",
+      "ownership": "state",
+      "networkLicense": {
+        "holder": "共青团中央网络影视中心",
+        "list": "2025-07-28",
+        "no": "0105108"
+      }
+    },
+    {
+      "id": "yunting",
+      "name": "云听",
+      "domain": "yunting.cn",
+      "url": "http://www.yunting.cn/",
+      "company": "央广云听文化传媒有限公司",
+      "networkLicense": {
+        "list": "2025-07-28",
+        "holder": "中央广播电视总台",
+        "note": "央广云听文化传媒为总台旗下；页脚未单独印许可证号，总台统一证号 0102002 见央视网/央视频/国际在线"
+      },
+      "types": [
+        "audio"
+      ],
+      "description": "中央广播电视总台音频平台，提供广播电台、有声书与播客。",
+      "logo": "images/websites/yunting.png",
+      "logoFormat": "png",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "logoSource": "https://itunes.apple.com/cn/app/id1503011648",
+      "ownership": "state",
+      "ownershipNote": "中央广播电视总台旗下"
+    },
+    {
+      "id": "yy",
+      "name": "YY直播",
+      "domain": "yy.com",
+      "url": "https://www.yy.com/",
+      "company": "广州津虹网络传媒有限公司",
+      "types": [
+        "live"
+      ],
+      "description": "综合互动娱乐直播平台，涵盖秀场、游戏、音乐等直播内容。",
+      "logo": "images/websites/yy.png",
+      "logoFormat": "png",
+      "logoSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/fa/ca/98faca83-00e0-864c-e278-47ae1400d24a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+      "logoWidth": 512,
+      "logoHeight": 512,
+      "networkLicense": {
+        "holder": "广州津虹网络传媒有限公司",
+        "list": "2025-07-28",
+        "no": "1908240"
+      },
+      "ownership": "private"
+    }
+  ]
+}

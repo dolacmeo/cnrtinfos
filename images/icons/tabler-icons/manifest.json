@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/tabler/tabler-icons",
+  "commit": "61253b1946364dd4bb187b423eb43ff5b52ed8fd",
+  "license": "MIT",
+  "styles": {
+    "outline": 86,
+    "filled": 29
+  },
+  "selection": "TV / playback / video / audio device related icons"
+}
