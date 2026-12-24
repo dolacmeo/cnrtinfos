@@ -1,37 +1,37 @@
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "tv",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-24",
   "stats": {
-    "channels": 2658,
-    "active": 2657,
-    "closed": 1,
+    "channels": 2662,
+    "active": 2652,
+    "closed": 10,
     "levels": {
-      "central": 110,
-      "city": 850,
-      "county": 1058,
-      "province": 640
+      "central": 104,
+      "city": 854,
+      "county": 1060,
+      "province": 644
     },
     "categories": {
       "agriculture": 18,
       "business": 87,
-      "culture": 105,
-      "education": 88,
-      "general": 1044,
+      "culture": 106,
+      "education": 89,
+      "general": 1046,
       "kids": 29,
-      "movie": 99,
+      "movie": 93,
       "news": 611,
-      "other": 347,
-      "paid": 149,
-      "science": 28,
+      "other": 344,
+      "paid": 159,
+      "science": 27,
       "shopping": 20,
       "sports": 33
     },
     "frequencies": 0,
     "frequencyEntries": 0,
-    "logos": 1167,
-    "logoMissing": 1491,
-    "logoRate": 43.91,
+    "logos": 1181,
+    "logoMissing": 1481,
+    "logoRate": 44.37,
     "vectorLogos": 6
   },
   "idRule": "台号 = [区划6][类型1][编号3]：中央 / 大陆 / 港澳台 10 位（编号 3 位）；区划为 GB/T 2260 码（港澳台 710000 / 810000 / 820000），类型 0=电视 1=广播；编号 001-799 普通 / 800-899 购物 / 900-999 付费仅用于中央与大陆块，港澳台不设段。id 为域名式字符串，形如 cctv1.cn，一经发布不再变更。",
@@ -1510,7 +1510,6 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
@@ -2066,7 +2065,9 @@
       "number": "0000000916",
       "name": "影迷电影",
       "aliases": [
-        "CHC Fans Movie Channel"
+        "CHC Fans Movie Channel",
+        "CHC高清电影",
+        "CHC电影"
       ],
       "mediaType": "tv",
       "category": "paid",
@@ -2087,7 +2088,10 @@
         "nrtaLicense": "paid",
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png",
         "aliasSource": "curated",
-        "nrtaLevel": "国家"
+        "nrtaLevel": "国家",
+        "aliasRefs": {
+          "CHC高清电影": "https://www.chinafilmnews.cn/Html/2024-04-24/14625.html"
+        }
       }
     },
     {
@@ -2513,16 +2517,16 @@
     },
     {
       "id": "flfw.cn",
-      "number": "0000000932",
+      "number": "6100000900",
       "name": "法律服务",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
-      "status": "active",
+      "level": "province",
+      "status": "closed",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "陕西",
+        "gb": "610000"
       },
       "license": "paid",
       "quality": null,
@@ -2531,22 +2535,25 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；中数传媒 CCTVPAYFEE 频道组；总局付费频道名录未收录，待补录"
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "陕西广播电视台",
+        "note": "2009-07《付费频道名录》第 100 条「陕西电视台 法律服务」；批准文号 广发社字〔2005〕417 号；已停播（日期不详）"
       }
     },
     {
       "id": "lxsj.cn",
-      "number": "0000000933",
+      "number": "3300000901",
       "name": "留学世界",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
-      "status": "active",
+      "level": "province",
+      "status": "closed",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "浙江",
+        "gb": "330000"
       },
       "license": "paid",
       "quality": null,
@@ -2555,9 +2562,16 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；中数传媒 CCTVPAYFEE 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E7%95%99%E5%AD%A6%E4%B8%96%E7%95%8C.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E7%95%99%E5%AD%A6%E4%B8%96%E7%95%8C.png",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "浙江电视台",
+        "paidLicense": "PT111055",
+        "closedAt": "2020-07-20",
+        "closedEvidence": "nettv.live 停播页；电视猫仍保留 EPG 页，不可当在播依据",
+        "closedSource": "https://nettv.live/more/offair/1106.html",
+        "note": "2009-07 第 60 条、2014-11 第 70 条、2018-02 版 PT111055；2021-01 版起不在册"
       }
     },
     {
@@ -2586,11 +2600,11 @@
     },
     {
       "id": "qgdj.cn",
-      "number": "0000000935",
+      "number": "0000000037",
       "name": "全国党教",
       "aliases": [],
       "mediaType": "tv",
-      "category": "paid",
+      "category": "education",
       "level": "central",
       "status": "active",
       "region": {
@@ -2604,22 +2618,23 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；中数传媒 CCTVPAYFEE 频道组；总局付费频道名录未收录，待补录"
+        "institution": "中央组织部（全国远程办）",
+        "specialChannel": "卫星数字专用频道",
+        "note": "中国教育电视台卫星数字专用频道，免费；各版《付费频道名录》均无；2026 年仍在播（共产党员网 2026-10-06 课程表）"
       }
     },
     {
       "id": "sypd.cn",
-      "number": "0000000936",
+      "number": "5200000901",
       "name": "摄影频道",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
-      "status": "active",
+      "level": "province",
+      "status": "closed",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "贵州",
+        "gb": "520000"
       },
       "license": "paid",
       "quality": null,
@@ -2628,23 +2643,30 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；中数传媒 CCTVPAYFEE 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E6%91%84%E5%BD%B1.png"
+        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E6%91%84%E5%BD%B1.png",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "贵州广播电视台",
+        "paidLicense": "PT124103",
+        "closedAt": "2023-12-31",
+        "closedEvidence": "关停经省委宣传部、总局批复同意（贵州广播电视台 2023 年社会责任报告）",
+        "closedSource": "https://www.thepaper.cn/newsDetail_forward_25114685",
+        "note": "2009-07 第 63 条、2014-11 第 99 条、2018-02 版 PT124103"
       }
     },
     {
       "id": "yejy.cn",
-      "number": "0000000937",
+      "number": "3200000901",
       "name": "幼儿教育",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
-      "status": "active",
+      "level": "province",
+      "status": "closed",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "江苏",
+        "gb": "320000"
       },
       "license": "paid",
       "quality": null,
@@ -2653,8 +2675,14 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；中数传媒 CCTVPAYFEE 频道组；总局付费频道名录未收录，待补录"
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "江苏省广播电视总台",
+        "closedAt": "2017-10-01",
+        "closedEvidence": "粤语维基与停播名录汇编（无官方公告）",
+        "closedSource": "https://zh-yue.wikipedia.org/wiki/%E5%B9%BC%E5%85%92%E6%95%99%E8%82%B2%E9%A0%BB%E9%81%93",
+        "note": "2009-07 第 72 条、2014-11 第 69 条；2018-02 版已无"
       }
     },
     {
@@ -2684,7 +2712,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV怡伴健康.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV11.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV11.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2714,7 +2746,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV精品体育.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV18.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV18.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2744,7 +2780,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV精品纪录.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV20.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV20.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2773,7 +2813,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV精品综合.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2803,7 +2847,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级体育.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV22.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV22.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2833,7 +2881,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级综艺.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV24.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV24.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2863,7 +2915,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV金牌综艺.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV21.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV21.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -2893,7 +2949,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/IHOT爱体育.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-24.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-24.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        }
       }
     },
     {
@@ -2923,78 +2983,25 @@
         "logoCandidate": "https://live.fanmingming.com/tv/IHOT爱都市.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-4.png"
-      }
-    },
-    {
-      "id": "dajs.cn",
-      "number": "0000000947",
-      "name": "东奥纪实",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
-      }
-    },
-    {
-      "id": "hyys.cn",
-      "number": "0000000948",
-      "name": "华语影视",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "C",
-        "sourceLists": 2,
-        "logoCandidate": "https://live.fanmingming.cn/tv/华语影视.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-4.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        }
       }
     },
     {
       "id": "qssh.cn",
-      "number": "0000000949",
+      "number": "3301000906",
       "name": "求索生活",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
+      "level": "city",
       "status": "active",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "浙江",
+        "gb": "330100"
       },
       "license": null,
       "quality": null,
@@ -3003,32 +3010,38 @@
         "zh-CN"
       ],
       "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
         "evidenceTier": "C",
         "sourceLists": 5,
         "logoCandidate": "https://cdn.jsdelivr.net/gh/youngking525/TVlogo@main/img/Qiusuo4.png",
-        "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
         "logoSource": "https://cdn.jsdelivr.net/gh/youngking525/TVlogo@main/img/Qiusuo4.png",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 294x81"
+        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 294x81",
+        "nrta": "2026-11",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "paid",
+        "institution": "杭州市广播电视台",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "华数数字电视传媒集团",
+          "note": "求索纪录4K 的内容延伸版块，无独立许可"
+        }
       }
     },
     {
       "id": "xdjy.cn",
-      "number": "0000000950",
+      "number": "4400000901",
       "name": "现代教育",
       "aliases": [],
       "mediaType": "tv",
       "category": "paid",
-      "level": "central",
-      "status": "active",
+      "level": "province",
+      "status": "closed",
       "region": {
-        "province": "中央",
-        "gb": "000000"
+        "province": "广东",
+        "gb": "440000"
       },
-      "license": null,
+      "license": "paid",
       "quality": null,
       "frequencies": [],
       "languages": [
@@ -3036,73 +3049,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "logoCandidate": "现代教育.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
-      }
-    },
-    {
-      "id": "jjkj.cn",
-      "number": "0000000951",
-      "name": "经济科教",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "logoCandidate": "https://epg.112114.xyz/logo/%E7%BB%8F%E6%B5%8E%E7%A7%91%E6%95%99.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://epg.112114.xyz/logo/%E7%BB%8F%E6%B5%8E%E7%A7%91%E6%95%99.png",
-        "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；440x240 content 255x100"
-      }
-    },
-    {
-      "id": "cypd.cn",
-      "number": "0000000952",
-      "name": "茶友频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "logoCandidate": "https://live.fanmingming.com/tv/茶.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "广东广播电视台",
+        "paidLicense": "PT119073",
+        "closedAt": "2026-04-30",
+        "closedEvidence": "广东广播电视台公告：经国家广播电视总局批复同意，2026-04-30 23:00 起正式停播",
+        "closedSource": "https://guan.media/news/detail_19333.html",
+        "note": "2014-11 第 94 条、2018-02 版 PT119073、2021-01 版在册；2026-03-31 版撤销"
       }
     },
     {
@@ -3130,7 +3084,11 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国移动咪咕"
+        }
       }
     },
     {
@@ -3159,7 +3117,11 @@
         "sourceLists": 2,
         "logoCandidate": "魅力时尚.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京联通IPTV"
+        }
       }
     },
     {
@@ -3187,7 +3149,11 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国移动咪咕"
+        }
       }
     },
     {
@@ -3216,7 +3182,11 @@
         "sourceLists": 1,
         "logoCandidate": "北京IPTV萌宠TV.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        }
       }
     },
     {
@@ -3244,7 +3214,11 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        }
       }
     },
     {
@@ -3273,71 +3247,11 @@
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bj4kcq.png"
-      }
-    },
-    {
-      "id": "chc.cn",
-      "number": "0000000959",
-      "name": "CHC高清电影",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "logoCandidate": "https://epg.112114.xyz/logo/CHC高清电影.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://epg.112114.xyz/logo/CHC高清电影.png",
-        "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 260x170"
-      }
-    },
-    {
-      "id": "chc-000000.cn",
-      "number": "0000000960",
-      "name": "CHC电影",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "paid",
-      "level": "central",
-      "status": "active",
-      "region": {
-        "province": "中央",
-        "gb": "000000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "国家",
-        "evidenceTier": "D",
-        "sourceLists": 1,
-        "logoCandidate": "https://epg.112114.xyz/logo/CHC%E7%94%B5%E5%BD%B1.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://epg.112114.xyz/logo/CHC%E7%94%B5%E5%BD%B1.png",
-        "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 260x170"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bj4kcq.png",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        }
       }
     },
     {
@@ -3365,7 +3279,11 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -3395,7 +3313,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV超级电影.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV23.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV23.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3425,7 +3347,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV欢乐剧场.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV13.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV13.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3455,7 +3381,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV家庭剧场.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV05.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV05.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3485,7 +3415,11 @@
         "logoCandidate": "https://live.fanmingming.com/tv/NEWTV军旅剧场.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV02.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV02.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3514,7 +3448,11 @@
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV06.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV06.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3543,7 +3481,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/tv/黑莓电影.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        }
       }
     },
     {
@@ -3571,7 +3513,11 @@
         "evidenceTier": "D",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        }
       }
     },
     {
@@ -3600,7 +3546,11 @@
         "sourceLists": 1,
         "logoCandidate": "北京IPTV淘电影.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        }
       }
     },
     {
@@ -3632,7 +3582,232 @@
         "evidenceBasis": "仅源清单线索",
         "logoSource": "https://www.xn--rgv465a.top/tvlogo/IPTV经典电影.png",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 286x133"
+        "logoCheck": "源站直取 PNG 转真 PNG；300x180 content 286x133",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        }
+      }
+    },
+    {
+      "id": "newtv-000000-971.cn",
+      "number": "0000000971",
+      "name": "NewTV军事评论",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV军事评论",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV01.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134"
+      }
+    },
+    {
+      "id": "newtv-000000-972.cn",
+      "number": "0000000972",
+      "name": "NewTV农业致富",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV农业致富",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSourceEvidence": "实拍：cnstream 抓帧 屏上标「农业致富」：ch11_f1.jpg（2026-12-24）",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV08.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134"
+      }
+    },
+    {
+      "id": "newtv-000000-973.cn",
+      "number": "0000000973",
+      "name": "NewTV潮妈辣婆",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV潮妈辣婆",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV15.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134"
+      }
+    },
+    {
+      "id": "newtv-000000-974.cn",
+      "number": "0000000974",
+      "name": "NewTV炫舞未来",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV炫舞未来",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSourceEvidence": "实拍：cnstream 抓帧 屏上标「炫舞未来」：ch13_f1.jpg（2026-12-24）",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV16.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134"
+      }
+    },
+    {
+      "id": "newtv-000000-975.cn",
+      "number": "0000000975",
+      "name": "NewTV烽烟剧场",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV烽烟剧场",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSourceEvidence": "实拍：cnstream 抓帧 屏上标「烽烟剧场」：ch14_f1.jpg（2026-12-24）",
+        "logoSource": "D:\\Downloads\\iptv-main\\logo\\NEWTV\\NewTV烽烟剧场.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 300x143",
+        "logoSourceNote": "上游 atsushi444/iptv 仓库无此文件，取自本地下载目录"
+      }
+    },
+    {
+      "id": "newtv-000000-976.cn",
+      "number": "0000000976",
+      "name": "NewTV精品萌宠",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV精品萌宠",
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSourceEvidence": "实拍：cnstream 抓帧 屏上标「精品萌宠」：ch15_f1.jpg（2026-12-24）",
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/NewTV精品萌宠.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134"
       }
     },
     {
@@ -3715,7 +3890,10 @@
       "aliases": [
         "BTV体育",
         "BRTV体育休闲",
-        "北京体育休闲"
+        "北京体育休闲",
+        "北京冬奥纪实",
+        "冬奥纪实",
+        "东奥纪实"
       ],
       "mediaType": "tv",
       "category": "sports",
@@ -3746,7 +3924,10 @@
         "aliasRefs": {
           "BTV体育": "https://github.com/CCSH/IPTV",
           "BRTV体育休闲": "https://api.cntv.cn/epg/getEpgInfoByChannelNew?serviceId=tvcctv&c=btvjishi&d=20261203",
-          "北京体育休闲": "https://api.cntv.cn/epg/getEpgInfoByChannelNew?serviceId=tvcctv&c=btvjishi&d=20261203"
+          "北京体育休闲": "https://api.cntv.cn/epg/getEpgInfoByChannelNew?serviceId=tvcctv&c=btvjishi&d=20261203",
+          "北京冬奥纪实": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202209/t20220926_2823342.html",
+          "冬奥纪实": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202209/t20220926_2823342.html",
+          "东奥纪实": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202209/t20220926_2823342.html"
         },
         "nrtaCode": "3201001003",
         "nrtaCodeMonth": "2026-11",
@@ -4075,7 +4256,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "北京IPTV大健康",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        }
       }
     },
     {
@@ -4142,35 +4327,6 @@
         "sourceName": "少儿卫视",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "curated"
-      }
-    },
-    {
-      "id": "bjdajs.cn",
-      "number": "1100000015",
-      "name": "北京冬奥纪实",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "science",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "北京",
-        "gb": "110000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3201001",
-        "institution": "北京广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
       }
     },
     {
@@ -4314,7 +4470,7 @@
       "mediaType": "tv",
       "category": "paid",
       "level": "province",
-      "status": "active",
+      "status": "closed",
       "region": {
         "province": "北京",
         "gb": "110000"
@@ -4326,9 +4482,16 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；北京广播电视台 BAMC 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E5%BC%88%E5%9D%9B%E6%98%A5%E7%A7%8B.png"
+        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E5%BC%88%E5%9D%9B%E6%98%A5%E7%A7%8B.png",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "北京广播电视台",
+        "paidLicense": "PT001004",
+        "closedAt": "2024-04-16",
+        "closedEvidence": "北京市广电局 2024 年工作总结：指导北京广播电视台完成四个本地播出付费频道精简停播；频道名与日期据北广传媒数字电视关停公告",
+        "closedSource": "https://gdj.beijing.gov.cn/zwxx/zdgz/202501/t20250127_4001006.html",
+        "note": "2009-07 名录省内第 4 条、2018-02 版许可证 PT001004；2024-04-16 撤播"
       }
     },
     {
@@ -4339,7 +4502,7 @@
       "mediaType": "tv",
       "category": "paid",
       "level": "province",
-      "status": "active",
+      "status": "closed",
       "region": {
         "province": "北京",
         "gb": "110000"
@@ -4351,9 +4514,16 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；北京广播电视台 BAMC 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E7%BD%AE%E4%B8%9A%E9%A2%91%E9%81%93.png"
+        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E7%BD%AE%E4%B8%9A%E9%A2%91%E9%81%93.png",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "北京广播电视台",
+        "paidLicense": "PT001005",
+        "closedAt": "2024-04-16",
+        "closedEvidence": "北京市广电局 2024 年工作总结：指导北京广播电视台完成四个本地播出付费频道精简停播；频道名与日期据北广传媒数字电视关停公告",
+        "closedSource": "https://gdj.beijing.gov.cn/zwxx/zdgz/202501/t20250127_4001006.html",
+        "note": "2009-07 名录省内第 5 条、2018-02 版许可证 PT001005；2024-04-16 撤播"
       }
     },
     {
@@ -4364,7 +4534,7 @@
       "mediaType": "tv",
       "category": "paid",
       "level": "province",
-      "status": "active",
+      "status": "closed",
       "region": {
         "province": "北京",
         "gb": "110000"
@@ -4376,9 +4546,16 @@
         "zh-CN"
       ],
       "refs": {
-        "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；北京广播电视台 BAMC 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E4%BA%AC%E8%A7%86%E5%89%A7%E5%9C%BA.png"
+        "logoSource": "https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=other%2F%E4%BA%AC%E8%A7%86%E5%89%A7%E5%9C%BA.png",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "北京广播电视台",
+        "paidLicense": "PT001001",
+        "closedAt": "2024-04-16",
+        "closedEvidence": "北京市广电局 2024 年工作总结：指导北京广播电视台完成四个本地播出付费频道精简停播；频道名与日期据北广传媒数字电视关停公告",
+        "closedSource": "https://gdj.beijing.gov.cn/zwxx/zdgz/202501/t20250127_4001006.html",
+        "note": "2009-07 名录省内第 1 条、2018-02 版许可证 PT001001；2024-04-16 撤播"
       }
     },
     {
@@ -4404,7 +4581,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E9%99%A2%E7%BA%BF.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E9%99%A2%E7%BA%BF.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4430,7 +4611,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E5%89%A7%E5%9C%BA.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E5%89%A7%E5%9C%BA.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4456,7 +4641,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%96%B0%E8%89%BA.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%96%B0%E8%89%BA.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4482,7 +4671,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%96%B0%E7%9F%A5.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%96%B0%E7%9F%A5.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4508,7 +4701,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E9%9B%85%E8%B6%A3.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E9%9B%85%E8%B6%A3.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4534,7 +4731,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E6%98%A0%E7%94%BB.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E6%98%A0%E7%94%BB.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4560,7 +4761,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%80%A1%E5%AE%B6.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/DOX%E6%80%A1%E5%AE%B6.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -4586,7 +4791,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E8%8B%B1%E4%BC%A6.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/Dox%E8%8B%B1%E4%BC%A6.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "北京天天放送文化传播有限公司"
+        }
       }
     },
     {
@@ -5079,6 +5288,40 @@
       }
     },
     {
+      "id": "jnyt.cn",
+      "number": "1201120001",
+      "name": "津南一套",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "天津",
+        "gb": "120112"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3402010",
+        "institution": "天津市津南区融媒体中心（津南区广播电视台）",
+        "evidenceTier": "A",
+        "sourceLists": 6,
+        "sourceName": "津南一套",
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSourceEvidence": "实拍台标「JNTV」：cnstream 抓帧 ch25_f1.jpg（2026-12-24）",
+        "logoSource": "截图裁切（cnstream 抓帧 ch25_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；86x45 content 86x45"
+      }
+    },
+    {
       "id": "wqzhpd.cn",
       "number": "1201140001",
       "name": "武清综合频道",
@@ -5339,9 +5582,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3403074",
+        "institution": "丰宁满族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "丰宁综合频道",
@@ -5373,9 +5616,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3303003",
+        "institution": "张家口广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "张家口一套新闻综合频道",
@@ -5410,9 +5653,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3303003",
+        "institution": "张家口广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "张家口二套公共频道",
@@ -5446,8 +5689,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "河北公共",
@@ -5478,8 +5721,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "河北影视",
@@ -5511,8 +5754,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "河北河北少儿",
@@ -5544,8 +5787,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "河北河北经济",
@@ -5576,7 +5819,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
+        "nrtaLevel": "地市",
         "nrtaLicense": "3303011",
         "institution": "邢台广播电视台",
         "evidenceTier": "B",
@@ -5608,11 +5851,47 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
+      }
+    },
+    {
+      "id": "hbpd.cn",
+      "number": "1300000900",
+      "name": "河北4K频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "河北4K",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "无台标（4K 风景轮播）：cnstream 抓帧 ch04（2026-12-24）",
+        "note": "台标核验备注：不是河北卫视，可能是融媒体中心轮播频道",
+        "iptv": {
+          "kind": "4K轮播",
+          "operator": "河北广播电视台（待核）"
+        },
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/河北.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 193x174",
+        "logoSourceNote": "省台标志，与 1300001006 河北新闻广播频道共用"
       }
     },
     {
@@ -5740,7 +6019,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3303002",
         "institution": "石家庄广播电视台",
         "evidenceTier": "A",
@@ -5770,7 +6049,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3303002",
         "institution": "石家庄广播电视台",
         "evidenceTier": "A",
@@ -7450,12 +7729,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3204001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/st/Shanxi.png",
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/山西卫视.png",
         "aliasSource": "curated",
         "nrtaCode": "3204001001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3204001:001",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 300x130",
+        "logoSourceNote": "原 atsushi444/iptv st/Shanxi.png 实为陕西卫视台标，2026-12-24 换掉"
       }
     },
     {
@@ -7765,9 +8047,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3204001",
-        "institution": "山西广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3304012",
+        "institution": "运城广播电视台",
         "evidenceTier": "A",
         "sourceLists": 3,
         "sourceName": "运城科技教育",
@@ -7799,9 +8081,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3204001",
-        "institution": "山西广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3304012",
+        "institution": "运城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "运城一套新闻综合频道",
@@ -7836,9 +8118,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3204001",
-        "institution": "山西广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3304012",
+        "institution": "运城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "运城三套科教频道",
@@ -10062,7 +10344,8 @@
         "nrtaCode": "3205001002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3205001:002",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "curated"
       }
     },
     {
@@ -10524,9 +10807,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3305008",
+        "institution": "鄂尔多斯广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鄂尔多斯一套汉语新闻综合频道",
@@ -10561,9 +10844,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3305008",
+        "institution": "鄂尔多斯广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鄂尔多斯二套经济服务频道",
@@ -10598,9 +10881,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3305008",
+        "institution": "鄂尔多斯广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鄂尔多斯四套蒙语频道",
@@ -10635,9 +10918,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3305008",
+        "institution": "鄂尔多斯广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鄂尔多斯城市生活",
@@ -10666,9 +10949,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3405025",
+        "institution": "鄂温克自治旗融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -10758,7 +11041,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3305002",
         "institution": "呼和浩特广播电视台",
         "evidenceTier": "B",
@@ -12155,9 +12438,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "3306003",
+        "institution": "大连广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2016/0621/20160621122127784.jpg",
@@ -13689,9 +13972,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3207001",
-        "institution": "吉林广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3307009",
+        "institution": "延边朝鲜族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "延边二套汉语综合频道",
@@ -13759,9 +14042,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3207001",
-        "institution": "吉林广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3307009",
+        "institution": "延边朝鲜族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2016/1020/b46df47da4ad3be4c585d53affd029da.jpg",
@@ -13793,9 +14076,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3207001",
-        "institution": "吉林广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3407028",
+        "institution": "长白朝鲜族自治县融媒体中心（长白朝鲜族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -13805,7 +14088,9 @@
       "id": "cczhpd.cn",
       "number": "2201000001",
       "name": "长春综合频道",
-      "aliases": [],
+      "aliases": [
+        "CRT综合频道"
+      ],
       "mediaType": "tv",
       "category": "general",
       "level": "city",
@@ -13834,7 +14119,8 @@
         "nrtaCode": "3307002001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3307002:001",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "curated"
       }
     },
     {
@@ -15482,9 +15768,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3208001",
-        "institution": "黑龙江广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3308009",
+        "institution": "齐齐哈尔广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "齐齐哈尔一套新闻综合频道",
@@ -15517,9 +15803,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3208001",
-        "institution": "黑龙江广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3308004",
+        "institution": "七台河广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -15550,7 +15836,11 @@
         "sourceTier": 3,
         "source": "本地 IPTV EPG 观测（2026-12，黑龙江）",
         "note": "黑龙江 IPTV 自办/增值业务品牌「龙豆」（龙网视传媒运营）下的收费频道，非总局发证的频道许可事项，2026-09 版总局各份名录中无对应条目；按维护者 2026-12-02 决定作为地方收费频道收录，字段只到名称与归属。",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "龙网视传媒（龙豆）"
+        }
       }
     },
     {
@@ -15578,7 +15868,11 @@
         "sourceTier": 3,
         "source": "本地 IPTV EPG 观测（2026-12，黑龙江）",
         "note": "同上：龙豆品牌下的影视类收费频道，无总局名录条目，按地方收费频道收录。",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "龙网视传媒（龙豆）"
+        }
       }
     },
     {
@@ -15604,7 +15898,11 @@
         "sourceTier": 3,
         "source": "data/channels/candidates/epg-name-corpus.tsv 第 895 行（kakaxi-1/IPTV）；本地 IPTV EPG 观测 2026-12",
         "note": "IPTV 增值/收费剧场频道，多省 EPG 同名；无总局名录条目，按地方收费频道收录（记录观测地为黑龙江）。",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN01.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN01.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "黑龙江IPTV（待核）"
+        }
       }
     },
     {
@@ -15629,7 +15927,11 @@
       "refs": {
         "sourceTier": 3,
         "source": "本地 IPTV EPG 观测（2026-12，黑龙江）",
-        "note": "IPTV 增值/收费影视频道，无总局名录条目，按地方收费频道收录（记录观测地为黑龙江）。"
+        "note": "IPTV 增值/收费影视频道，无总局名录条目，按地方收费频道收录（记录观测地为黑龙江）。",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "黑龙江IPTV（待核）"
+        }
       }
     },
     {
@@ -16527,6 +16829,40 @@
       }
     },
     {
+      "id": "mhzhpd.cn",
+      "number": "2327010001",
+      "name": "漠河综合频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "黑龙江",
+        "gb": "232701"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3408066",
+        "institution": "漠河市融媒体中心（漠河市广播电视台）",
+        "evidenceTier": "B",
+        "sourceLists": 1,
+        "sourceName": "漠河综合",
+        "evidenceBasis": "仅机构在册",
+        "logoSourceEvidence": "实拍台标「漠河综合」：cnstream 抓帧 ch16_f1.jpg（2026-12-24）",
+        "logoSource": "https://raw.githubusercontent.com/vircloud/TVLogo/main/漠河综合.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 159x154"
+      }
+    },
+    {
       "id": "shxwzhpd-310000.cn",
       "number": "3100000001",
       "name": "上海新闻综合频道",
@@ -16951,9 +17287,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3209001",
-        "institution": "上海广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3409005",
+        "institution": "上海市浦东新区融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "浦东电视台",
@@ -17438,7 +17774,7 @@
         "province": "上海",
         "gb": "310000"
       },
-      "license": null,
+      "license": "paid",
       "quality": null,
       "frequencies": [],
       "languages": [
@@ -17447,9 +17783,14 @@
       "refs": {
         "sourceTier": 3,
         "verification": "doubt",
-        "note": "存疑。总局 2026-09《付费频道名录》上海广播电视台项下无此条，2020 年后亦从未在册；但电视猫 2026-11-30～12-06 仍有当期节目表（休闲街区/游戏大厅/巅峰赛场），知乎 2026-08 亦称在播，故按「在播但不在册」收录，license 置 null、sourceTier 3。沿革：2004-12 开播，2006-03 GamesTV 并入 SiTV 共同运营；2020-05 起因新媒体版权问题各地 IPTV、魔百和陆续停播，仅限有线；2020-12-02 官网无法访问，被媒体记为「隐退」。收录目的：承接仍残留该频道的运营商 EPG，台号不复用。",
+        "note": "名录复核（2026-12-24）：2009-07、2014-11、2018-02（许可证 PT109087）版《付费频道名录》在册，2021-01 版起不在册，2026-11 版无。存疑。总局 2026-09《付费频道名录》上海广播电视台项下无此条，2020 年后亦从未在册；但电视猫 2026-11-30～12-06 仍有当期节目表（休闲街区/游戏大厅/巅峰赛场），知乎 2026-08 亦称在播，故按「在播但不在册」收录，license 置 null、sourceTier 3。沿革：2004-12 开播，2006-03 GamesTV 并入 SiTV 共同运营；2020-05 起因新媒体版权问题各地 IPTV、魔百和陆续停播，仅限有线；2020-12-02 官网无法访问，被媒体记为「隐退」。收录目的：承接仍残留该频道的运营商 EPG，台号不复用。",
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "上海广播电视台",
+        "paidLicense": "PT109087"
       }
     },
     {
@@ -17469,7 +17810,7 @@
         "province": "上海",
         "gb": "310000"
       },
-      "license": null,
+      "license": "paid",
       "quality": null,
       "frequencies": [],
       "languages": [
@@ -17478,9 +17819,14 @@
       "refs": {
         "sourceTier": 3,
         "verification": "doubt",
-        "note": "存疑。总局 2026-09《付费频道名录》无此条。沿革：原新视觉娱乐，2014-01-01 更名魅力音乐HD；2020-03-21（一说 03-20）更名「魅力足球」，与体奥动力、苏宁体育合办，部分原自办节目移到生活时尚频道。停播证据冲突：B站有 2025-07-08「魅力足球频道停播一刻」，电视猫 2026-12 却仍有英超/意甲节目表；故本条按更名前呼号收录、名字挂「魅力音乐」、别名挂「魅力足球」，状态暂记 active，待有线端实证后改 closed。",
+        "note": "名录复核（2026-12-24）：2009-07、2014-11、2018-02（许可证 PT109089）版《付费频道名录》在册，2021-01 版起不在册，2026-11 版无。存疑。总局 2026-09《付费频道名录》无此条。沿革：原新视觉娱乐，2014-01-01 更名魅力音乐HD；2020-03-21（一说 03-20）更名「魅力足球」，与体奥动力、苏宁体育合办，部分原自办节目移到生活时尚频道。停播证据冲突：B站有 2025-07-08「魅力足球频道停播一刻」，电视猫 2026-12 却仍有英超/意甲节目表；故本条按更名前呼号收录、名字挂「魅力音乐」、别名挂「魅力足球」，状态暂记 active，待有线端实证后改 closed。",
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%AD%85%E5%8A%9B%E9%9F%B3%E4%B9%90.png",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "上海广播电视台",
+        "paidLicense": "PT109089"
       }
     },
     {
@@ -17499,7 +17845,7 @@
         "province": "上海",
         "gb": "310000"
       },
-      "license": null,
+      "license": "paid",
       "quality": null,
       "frequencies": [],
       "languages": [
@@ -17508,9 +17854,14 @@
       "refs": {
         "sourceTier": 3,
         "verification": "doubt",
-        "note": "存疑。总局 2026-09《付费频道名录》无此条，也无法证实其停播：SiTV 官网（2017 年页面）仍列该频道，维基记载 2020-03 魅力音乐停播后「部分原自办节目移到生活时尚频道继续播出」，电视猫至今仍有条目。注意与上海电视台免费频道的「生活时尚频道」（后星尚、再并入都市频道）不是同一个频道。无可用台标（CCSH 库中只有 BRTV生活/BTV生活），待补。",
+        "note": "名录复核（2026-12-24）：2009-07、2014-11、2018-02（许可证 PT109052）版《付费频道名录》在册，2021-01 版起不在册，2026-11 版无。存疑。总局 2026-09《付费频道名录》无此条，也无法证实其停播：SiTV 官网（2017 年页面）仍列该频道，维基记载 2020-03 魅力音乐停播后「部分原自办节目移到生活时尚频道继续播出」，电视猫至今仍有条目。注意与上海电视台免费频道的「生活时尚频道」（后星尚、再并入都市频道）不是同一个频道。无可用台标（CCSH 库中只有 BRTV生活/BTV生活），待补。",
         "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/shss.png",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrta": "2026-11",
+        "nrtaLevel": "省",
+        "nrtaLicense": "paid",
+        "institution": "上海广播电视台",
+        "paidLicense": "PT109052"
       }
     },
     {
@@ -17536,7 +17887,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/CIBN%E5%8A%A8%E4%BD%9C%E5%BD%B1%E9%99%A2.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/CIBN%E5%8A%A8%E4%BD%9C%E5%BD%B1%E9%99%A2.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17562,7 +17917,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/空中英语教室.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/空中英语教室.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17587,7 +17946,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17612,7 +17975,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17637,7 +18004,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17662,7 +18033,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17688,7 +18063,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/BESTV热门剧场.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/BESTV热门剧场.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17713,7 +18092,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17739,7 +18122,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV04.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV04.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17765,7 +18152,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%AC%A7%E7%BE%8E%E7%94%B5%E5%BD%B1.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%AC%A7%E7%BE%8E%E7%94%B5%E5%BD%B1.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17791,7 +18182,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%BD%B1.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E4%BA%9A%E6%B4%B2%E7%94%B5%E5%BD%B1.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17816,7 +18211,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17841,7 +18240,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；上海文广互动 SiTV 剧场/影院系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "上海文广互动电视（SiTV）"
+        }
       }
     },
     {
@@ -17866,7 +18269,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；百视通 BesTV（上海东方明珠新媒体）剧场/院线系列；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；百视通 BesTV（上海东方明珠新媒体）剧场/院线系列；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "百视通（BesTV）"
+        }
       }
     },
     {
@@ -17892,7 +18299,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；百视通 BesTV（上海东方明珠新媒体）剧场/院线系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/bestv%E6%B8%AF%E5%89%A7%E9%A3%8E%E4%BA%91.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/bestv%E6%B8%AF%E5%89%A7%E9%A3%8E%E4%BA%91.png",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "百视通（BesTV）"
+        }
       }
     },
     {
@@ -17918,7 +18329,11 @@
         "source": "tvmao-2026-12",
         "sourceTier": 3,
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；百视通 BesTV（上海东方明珠新媒体）剧场/院线系列；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/bestv%E6%98%9F%E5%85%89%E9%99%A2%E7%BA%BF.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/bestv%E6%98%9F%E5%85%89%E9%99%A2%E7%BA%BF.png",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "百视通（BesTV）"
+        }
       }
     },
     {
@@ -18386,9 +18801,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3410056",
+        "institution": "东台市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "东台电视台",
@@ -18420,9 +18835,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310012",
+        "institution": "扬州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "扬州城市频道",
@@ -18456,8 +18871,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "2210001",
+        "institution": "江苏电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "江苏公共",
@@ -18486,13 +18901,17 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "2210001",
+        "institution": "江苏电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "江苏移动4K影视",
         "evidenceBasis": "仅机构在册",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangsu4.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/Jiangsu4.png",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "江苏移动IPTV"
+        }
       }
     },
     {
@@ -18518,9 +18937,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310005",
+        "institution": "常州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "江苏｜常州公共",
@@ -18552,9 +18971,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310014",
+        "institution": "泰州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "泰州一套新闻综合频道",
@@ -18589,9 +19008,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310014",
+        "institution": "泰州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "泰州三套影视娱乐频道",
@@ -18626,9 +19045,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310014",
+        "institution": "泰州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "泰州二套经济生活频道",
@@ -18663,9 +19082,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310013",
+        "institution": "盐城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "盐城城市公共",
@@ -18696,9 +19115,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3410035",
+        "institution": "徐州市铜山区融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "铜山三农频道",
@@ -18727,9 +19146,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3410011",
+        "institution": "宜兴市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -18756,9 +19175,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310010",
+        "institution": "镇江广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://www.xn--rgv465a.top/tvlogo/镇江二套社会民生.png",
@@ -18788,9 +19207,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3410019",
+        "institution": "高邮市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
@@ -19007,9 +19426,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "1310002",
-        "institution": "南京人民广播电台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "2310002",
+        "institution": "南京电视台",
         "evidenceTier": "A",
         "sourceLists": 2,
         "sourceName": "南京少儿",
@@ -19037,9 +19456,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "1310002",
-        "institution": "南京人民广播电台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "2310002",
+        "institution": "南京电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "南京生活",
@@ -19162,7 +19581,11 @@
         "institution": "南京市六合区融媒体中心（广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "南京市六合区融媒体中心"
+        }
       }
     },
     {
@@ -19433,6 +19856,46 @@
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "4310001:001",
         "nrtaCodeKind": "public"
+      }
+    },
+    {
+      "id": "wxyddspd.cn",
+      "number": "3202000008",
+      "name": "无锡移动电视频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "city",
+      "status": "active",
+      "region": {
+        "province": "江苏",
+        "gb": "320200"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3310003",
+        "institution": "无锡广播电视台",
+        "nrtaProgram": "无锡市广播电视台移动电视频道",
+        "evidenceTier": "B",
+        "sourceLists": 1,
+        "sourceName": "无锡移动电视",
+        "evidenceBasis": "仅机构在册",
+        "logoSourceEvidence": "实拍台标「移动电视」与滚动条「无锡广电移动电视」：cnstream 抓帧 ch23_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "移动电视",
+          "operator": "无锡广播电视台",
+          "nrtaListed": true
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch23_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；124x102 content 124x102"
       }
     },
     {
@@ -20423,6 +20886,41 @@
       }
     },
     {
+      "id": "szpd.cn",
+      "number": "3205000900",
+      "name": "苏州4K频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "city",
+      "status": "active",
+      "region": {
+        "province": "江苏",
+        "gb": "320500"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 7,
+        "sourceName": "苏州4K",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "屏上水印「4K频道」与「苏州市广播电视台版权所有」：cnstream 抓帧 ch26_f1.jpg（2026-12-24）",
+        "note": "匹配器会删掉「4K」把「苏州4K」归一到苏州新闻综合频道，自动映射有错配风险",
+        "iptv": {
+          "kind": "4K轮播",
+          "operator": "苏州市广播电视台（待核）"
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch26，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "JPG 转 PNG；306x254 content 306x254"
+      }
+    },
+    {
       "id": "csxwpd.cn",
       "number": "3205810001",
       "name": "常熟新闻频道",
@@ -21184,7 +21682,9 @@
       "id": "hydstyspd.cn",
       "number": "3208040002",
       "name": "淮阴电视台影视频道",
-      "aliases": [],
+      "aliases": [
+        "淮阴影院频道"
+      ],
       "mediaType": "tv",
       "category": "movie",
       "level": "county",
@@ -21207,36 +21707,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/e/data/images/notemp.gif",
-        "evidenceBasis": "仅机构在册"
-      }
-    },
-    {
-      "id": "hyyypd.cn",
-      "number": "3208040003",
-      "name": "淮阴影院频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "county",
-      "status": "active",
-      "region": {
-        "province": "江苏",
-        "gb": "320804"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "县级",
-        "nrtaLicense": "3410046",
-        "institution": "淮安市淮阴区融媒体中心",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "aliasSource": "curated"
       }
     },
     {
@@ -22001,7 +22473,9 @@
       "id": "jryspd.cn",
       "number": "3211830002",
       "name": "句容影视频道",
-      "aliases": [],
+      "aliases": [
+        "句容影院频道"
+      ],
       "mediaType": "tv",
       "category": "movie",
       "level": "county",
@@ -22024,7 +22498,8 @@
         "evidenceTier": "B",
         "sourceName": "句容影视",
         "logoCandidate": "句容影视.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "aliasSource": "curated"
       }
     },
     {
@@ -22088,35 +22563,6 @@
         "nrtaLicense": "3410048",
         "institution": "句容市融媒体中心",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
-      }
-    },
-    {
-      "id": "jryypd.cn",
-      "number": "3211830005",
-      "name": "句容影院频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "county",
-      "status": "active",
-      "region": {
-        "province": "江苏",
-        "gb": "321183"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "县级",
-        "nrtaLicense": "3410048",
-        "institution": "句容市融媒体中心",
-        "evidenceTier": "B",
-        "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
       }
     },
@@ -22787,11 +23233,11 @@
     },
     {
       "id": "zjyypd.cn",
-      "number": "3300000009",
+      "number": "3300000902",
       "name": "浙江影院频道",
       "aliases": [],
       "mediaType": "tv",
-      "category": "movie",
+      "category": "paid",
       "level": "province",
       "status": "active",
       "region": {
@@ -22805,13 +23251,14 @@
         "zh-CN"
       ],
       "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
-        "evidenceTier": "B",
+        "institution": "浙江广电融媒体平台（待核）",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceTier": "C",
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "待核"
+        }
       }
     },
     {
@@ -22838,8 +23285,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "2211001",
+        "institution": "浙江电视台",
         "evidenceTier": "A",
         "sourceLists": 6,
         "sourceName": "中国蓝新闻",
@@ -22872,8 +23319,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "2211001",
+        "institution": "浙江电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "影视娱乐",
@@ -22905,9 +23352,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3411037",
+        "institution": "景宁畲族自治县融媒体中心（景宁畲族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "景宁文化旅游",
@@ -22939,9 +23386,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3411037",
+        "institution": "景宁畲族自治县融媒体中心（景宁畲族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "景宁新闻综合",
@@ -22972,9 +23419,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3411018",
+        "institution": "绍兴市柯桥区融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "柯桥轻纺城时尚",
@@ -23004,8 +23451,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "2211001",
+        "institution": "浙江电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "浙江体育",
@@ -23034,8 +23481,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "2211001",
+        "institution": "浙江电视台",
         "evidenceTier": "A",
         "sourceLists": 5,
         "sourceName": "浙江教育",
@@ -23066,9 +23513,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3311002",
+        "institution": "杭州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "浙江｜杭州体育",
@@ -23099,9 +23546,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3311004",
+        "institution": "舟山广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "舟山群岛旅游",
@@ -23134,14 +23581,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3411031",
+        "institution": "杭州市余杭区融媒体中心（杭州市余杭区广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.cn/tv/余杭未来E频道.png",
         "evidenceBasis": "仅机构在册",
-        "logoSource": "http://www.yeahsee.com/upload/photos/2023/08/QDMSaLOKijLARilZbTDG_01_7ba28f1c539e1a9f8cacf54305d93241_image.jpg"
+        "logoSource": "http://www.yeahsee.com/upload/photos/2023/08/QDMSaLOKijLARilZbTDG_01_7ba28f1c539e1a9f8cacf54305d93241_image.jpg",
+        "aliasSource": "curated"
       }
     },
     {
@@ -23166,8 +23614,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "2211001",
+        "institution": "浙江电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2016/0619/20160619033104162.jpg",
@@ -23412,7 +23860,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3311002",
         "institution": "杭州广播电视台",
         "evidenceTier": "B",
@@ -23474,7 +23922,11 @@
       ],
       "refs": {
         "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "华数数字电视传媒集团"
+        }
       }
     },
     {
@@ -23499,7 +23951,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E7%B2%BE%E5%93%81%E5%89%A7%E5%9C%BA.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E7%B2%BE%E5%93%81%E5%89%A7%E5%9C%BA.png",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "华数数字电视传媒集团"
+        }
       }
     },
     {
@@ -23523,7 +23979,11 @@
       ],
       "refs": {
         "source": "tvmao-2026-12",
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录",
+        "iptv": {
+          "kind": "互动电视",
+          "operator": "华数数字电视传媒集团"
+        }
       }
     },
     {
@@ -23548,7 +24008,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%B1%82%E7%B4%A2%E5%8A%A8%E7%89%A9%281%29.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%B1%82%E7%B4%A2%E5%8A%A8%E7%89%A9%281%29.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "华数（求索纪录4K 延伸版块）"
+        }
       }
     },
     {
@@ -23573,7 +24037,46 @@
       "refs": {
         "source": "tvmao-2026-12",
         "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录",
-        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6%281%29.png"
+        "logoSource": "https://github.com/CCSH/IPTV/blob/main/logo/%E6%B1%82%E7%B4%A2%E7%A7%91%E5%AD%A6%281%29.png",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "华数（求索纪录4K 延伸版块）"
+        }
+      }
+    },
+    {
+      "id": "hsdypd.cn",
+      "number": "3301000907",
+      "name": "华数电影频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "city",
+      "status": "active",
+      "region": {
+        "province": "浙江",
+        "gb": "330100"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "华数电影频道",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "屏底台标「华数 WASU」：cnstream 抓帧 ch27_f2.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "电影轮播",
+          "operator": "华数数字电视传媒集团"
+        },
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/华数.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；153x67 content 151x58",
+        "logoSourceNote": "华数品牌标；屏上台标为「华数 WASU」"
       }
     },
     {
@@ -23730,14 +24233,20 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "余杭体育",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "杭州市余杭区融媒体中心"
+        }
       }
     },
     {
       "id": "yhzhpd.cn",
       "number": "3301100002",
       "name": "余杭综合频道",
-      "aliases": [],
+      "aliases": [
+        "YMG 新闻频道"
+      ],
       "mediaType": "tv",
       "category": "general",
       "level": "county",
@@ -23761,7 +24270,8 @@
         "sourceLists": 5,
         "sourceName": "余杭综合",
         "logoCandidate": "https://live.fanmingming.cn/tv/余杭综合频道.png",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "aliasSource": "curated"
       }
     },
     {
@@ -23790,7 +24300,11 @@
         "institution": "杭州市余杭区融媒体中心（杭州市余杭区广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "杭州市余杭区融媒体中心"
+        }
       }
     },
     {
@@ -24054,9 +24568,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "1311004",
-        "institution": "宁波人民广播电台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "2311003",
+        "institution": "宁波电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "宁波少儿",
@@ -26038,7 +26552,9 @@
       "id": "dyysshpd.cn",
       "number": "3307830001",
       "name": "东阳影视生活频道",
-      "aliases": [],
+      "aliases": [
+        "东阳影院生活"
+      ],
       "mediaType": "tv",
       "category": "movie",
       "level": "county",
@@ -26064,7 +26580,11 @@
         "evidenceBasis": "仅机构在册",
         "logoSource": "http://tv.haoqu99.com/d/file/2018/0706/smallcfc4b13c3851cdb698b81e4ada581d681530885220.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 80；画布 80，内容宽 80px 低于 100px 门槛（2026-12 破例收录，待换源）"
+        "logoCheck": "源站直取 80；画布 80，内容宽 80px 低于 100px 门槛（2026-12 破例收录，待换源）",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "东阳影院生活": "https://nettv.live/mobile/channel.php?aid=658"
+        }
       }
     },
     {
@@ -26154,35 +26674,6 @@
         "institution": "东阳市融媒体中心",
         "evidenceTier": "B",
         "sourceName": "金华东阳综合",
-        "evidenceBasis": "仅机构在册"
-      }
-    },
-    {
-      "id": "dyyysh.cn",
-      "number": "3307830005",
-      "name": "东阳影院生活",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "county",
-      "status": "active",
-      "region": {
-        "province": "浙江",
-        "gb": "330783"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "县级",
-        "nrtaLicense": "3411010",
-        "institution": "东阳市融媒体中心",
-        "evidenceTier": "B",
-        "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
       }
     },
@@ -27446,9 +27937,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3412018",
+        "institution": "凤台县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "凤台文化生活",
@@ -27479,9 +27970,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3412018",
+        "institution": "凤台县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "凤台综合",
@@ -27513,8 +28004,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安徽安徽农业",
@@ -27546,8 +28037,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安徽安徽经济",
@@ -27579,8 +28070,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安徽安徽综艺",
@@ -27611,14 +28102,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
-        "evidenceTier": "A",
+        "evidenceTier": "C",
         "sourceLists": 2,
         "sourceName": "淮河能源综合",
-        "evidenceBasis": "机构在册 + 源清单多源一致",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；流地址在淮河能源新闻网（hhnynews.com），疑为企业台，非总局名录机构"
       }
     },
     {
@@ -27644,14 +28133,49 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3412010",
+        "institution": "石台县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "石台综合",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "ahdspd.cn",
+      "number": "3400000900",
+      "name": "安徽导视频道",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "安徽",
+        "gb": "340000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "安徽导视",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "实拍台标「安徽导视」：cnstream 抓帧 ch22_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "安徽广播电视台"
+        },
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/安徽卫视.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；320x320 content 271x272",
+        "logoSourceNote": "省台标志，与 3400000001 安徽卫视共用"
       }
     },
     {
@@ -27793,7 +28317,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3312002",
         "institution": "合肥广播电视台",
         "evidenceTier": "B",
@@ -27823,7 +28347,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3312002",
         "institution": "合肥广播电视台",
         "evidenceTier": "B",
@@ -27853,7 +28377,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3312002",
         "institution": "合肥广播电视台",
         "evidenceTier": "B",
@@ -30743,9 +31267,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3313006",
+        "institution": "三明广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "三明二套公共频道",
@@ -30780,18 +31304,16 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "新罗TV频道",
         "logoCandidate": "http://tv.haoqu99.com/d/file/2018/0707/small856547735983c8fab42f9d2ac46dfbd41530976848.jpg",
-        "evidenceBasis": "仅机构在册",
+        "evidenceBasis": "仅源清单线索",
         "aliasSource": "curated",
         "logoSource": "http://tv.haoqu99.com/d/file/2018/0707/small856547735983c8fab42f9d2ac46dfbd41530976848.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 80；画布 80，内容宽 80px 低于 100px 门槛（2026-12 破例收录，待换源）"
+        "logoCheck": "源站直取 80；画布 80，内容宽 80px 低于 100px 门槛（2026-12 破例收录，待换源）",
+        "note": "仅源清单线索，无机构级别依据；运营方为龙岩市新罗区融媒体中心，不在 2026-11 县级名录"
       }
     },
     {
@@ -30816,8 +31338,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "福建乡村振兴公共",
@@ -30846,8 +31368,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "福建经济",
@@ -30880,8 +31402,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "福建经济生活",
@@ -30912,8 +31434,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "福建｜公共",
@@ -30945,8 +31467,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "福建｜旅游",
@@ -30979,8 +31501,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "2213001",
+        "institution": "福建电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "福建｜综合",
@@ -31012,9 +31534,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3313006",
+        "institution": "三明广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2018/0123/small58feb455be207c2800179927dae0a27a1516719412.jpg",
@@ -31048,9 +31570,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "2313008",
+        "institution": "漳州电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2018/0124/small4ea2cbef483f43fa87812b2afd0756ac1516774297.jpg",
@@ -34402,14 +34924,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "BSTV-新闻",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；运营方疑为淄博市博山区博山电视台（BSTV），不在 2026-11 县级名录"
       }
     },
     {
@@ -34435,14 +34955,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "E科教",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；运营方未查到"
       }
     },
     {
@@ -34468,9 +34986,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315006",
+        "institution": "临沂广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "临沂农科频道",
@@ -34505,9 +35023,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315005",
+        "institution": "威海广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "威海三套海洋频道",
@@ -34543,8 +35061,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3215001",
+        "institution": "山东广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "山东山东体育",
@@ -34575,8 +35093,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3215001",
+        "institution": "山东广播电视台",
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "山东生活",
@@ -34607,14 +35125,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "峰城综合",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；运营方疑为枣庄市峄城区广播电视台（峰城），不在 2026-11 县级名录"
       }
     },
     {
@@ -34640,18 +35156,16 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "成阳电视台",
         "logoCandidate": "http://tv.haoqu99.com/d/file/2018/1012/small10829732f22064bd8c7d39ccde94fd851539313919.jpg",
-        "evidenceBasis": "仅机构在册",
+        "evidenceBasis": "仅源清单线索",
         "aliasSource": "curated",
         "logoSource": "http://tv.haoqu99.com/d/file/2018/1012/small10829732f22064bd8c7d39ccde94fd851539313919.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 JPEG 转真 PNG；160x100 content 160x100"
+        "logoCheck": "源站直取 JPEG 转真 PNG；160x100 content 160x100",
+        "note": "仅源清单线索，无机构级别依据；运营方为青岛市城阳区广播电视台（台标「城阳」），不在 2026-11 县级名录"
       }
     },
     {
@@ -34677,9 +35191,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3415070",
+        "institution": "桓台县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "桓台影视",
@@ -34711,9 +35225,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315014",
+        "institution": "菏泽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "菏泽一套新闻综合频道",
@@ -34748,9 +35262,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315014",
+        "institution": "菏泽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "菏泽三套影视频道",
@@ -34785,14 +35299,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "长岛综合",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；运营方为长岛县广播电视台，不在 2026-11 县级名录"
       }
     },
     {
@@ -34819,8 +35331,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3215001",
+        "institution": "山东广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "高清影视",
@@ -34852,9 +35364,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3415031",
+        "institution": "鱼台县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鱼台生活",
@@ -34883,12 +35395,10 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据；JZ 疑为莒县、胶州等拼音首字母，运营方待核"
       }
     },
     {
@@ -34912,12 +35422,10 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据；JZ 疑为莒县、胶州等拼音首字母，运营方待核"
       }
     },
     {
@@ -34941,12 +35449,10 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据；运营方为滨州市滨城区融媒体中心，不在 2026-11 县级名录"
       }
     },
     {
@@ -34970,12 +35476,10 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅源清单线索",
+        "note": "仅源清单线索，无机构级别依据；运营方为潍坊市潍城区电视台，不在 2026-11 县级名录"
       }
     },
     {
@@ -34999,9 +35503,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315004",
+        "institution": "烟台广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -35028,9 +35532,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315004",
+        "institution": "烟台广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -35057,12 +35561,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "institution": "荣成市融媒体中心",
+        "nrtaLicense": "3415058",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -35086,9 +35590,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3315014",
+        "institution": "菏泽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2017/1121/small93ef2fb81a8bbdffc43eaa85ca52ffe61511274337.jpg",
@@ -35119,12 +35623,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "institution": "滕州市融媒体中心",
+        "nrtaLicense": "3415063",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -35148,9 +35652,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3415031",
+        "institution": "鱼台县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -35416,13 +35920,153 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3315002",
         "institution": "济南广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "济南科教",
         "evidenceBasis": "仅机构在册"
+      }
+    },
+    {
+      "id": "jnlxrm.cn",
+      "number": "3701020900",
+      "name": "济南历下融媒1",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370102"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "institution": "济南市历下区融媒体中心",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "济南历下融媒1",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "实拍台标「济南·历下融媒」：cnstream 抓帧 ch05_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "济南市历下区融媒体中心"
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch05_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；306x85 content 306x85"
+      }
+    },
+    {
+      "id": "jnlxrm-370102.cn",
+      "number": "3701020901",
+      "name": "济南历下融媒2",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370102"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "institution": "济南市历下区融媒体中心",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "济南历下融媒2",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "实拍台标「济南·历下融媒」：cnstream 抓帧 ch06_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "济南市历下区融媒体中心"
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch06_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；306x85 content 306x85"
+      }
+    },
+    {
+      "id": "jnlxrm-370102-902.cn",
+      "number": "3701020902",
+      "name": "济南历下融媒3",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370102"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "institution": "济南市历下区融媒体中心",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "济南历下融媒3",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "实拍台标「济南·历下融媒」：cnstream 抓帧 ch07_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "济南市历下区融媒体中心"
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch07_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；306x85 content 306x85"
+      }
+    },
+    {
+      "id": "jnlxrm-370102-903.cn",
+      "number": "3701020903",
+      "name": "济南历下融媒4",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "paid",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370102"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "institution": "济南市历下区融媒体中心",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "济南历下融媒4",
+        "evidenceBasis": "仅源清单线索",
+        "logoSourceEvidence": "实拍台标「济南·历下融媒」：cnstream 抓帧 ch08_f1.jpg（2026-12-24）",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "济南市历下区融媒体中心"
+        },
+        "logoSource": "截图裁切（cnstream 抓帧 ch08_f1.jpg，2026-12-24；素材已删）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；306x85 content 306x85"
       }
     },
     {
@@ -38372,7 +39016,9 @@
       "id": "xtyspd.cn",
       "number": "3709820002",
       "name": "新泰影视频道",
-      "aliases": [],
+      "aliases": [
+        "新泰影院频道"
+      ],
       "mediaType": "tv",
       "category": "movie",
       "level": "county",
@@ -38397,7 +39043,11 @@
         "evidenceBasis": "仅机构在册",
         "logoSource": "http://tv.haoqu99.com/d/file/2018/1012/smallfd8167c0d388cdbd07b4f29133d1f9091539336196.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 JPEG 转真 PNG；160x100 content 160x100"
+        "logoCheck": "源站直取 JPEG 转真 PNG；160x100 content 160x100",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "新泰影院频道": "http://m.tvyan.com/tai/xintaish"
+        }
       }
     },
     {
@@ -38462,35 +39112,6 @@
         "logoSource": "http://tv.haoqu99.com/d/file/2018/1012/small455714d029443bcfbe7abe289cc626f91539335940.jpg",
         "logoSourceTier": 3,
         "logoCheck": "源站直取 JPEG 转真 PNG；160x100 content 160x100"
-      }
-    },
-    {
-      "id": "xtyypd.cn",
-      "number": "3709820005",
-      "name": "新泰影院频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "county",
-      "status": "active",
-      "region": {
-        "province": "山东",
-        "gb": "370982"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "县级",
-        "nrtaLicense": "3415055",
-        "institution": "新泰市融媒体中心",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
       }
     },
     {
@@ -40817,7 +41438,11 @@
         "sourceLists": 1,
         "sourceName": "河南｜移动戏曲",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "河南移动IPTV"
+        }
       }
     },
     {
@@ -40843,9 +41468,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3316003",
+        "institution": "洛阳广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "洛阳一套综合频道",
@@ -40880,9 +41505,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3316003",
+        "institution": "洛阳广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "洛阳三套文旅频道",
@@ -40917,9 +41542,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3316003",
+        "institution": "洛阳广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "洛阳二套科教频道",
@@ -40955,9 +41580,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3416061",
+        "institution": "滑县广播电视台（滑县融媒体中心）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "滑县一套新闻综合频道",
@@ -40989,9 +41614,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3316002",
+        "institution": "郑州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "郑州影戏曲",
@@ -41030,39 +41655,6 @@
         "sourceName": "黄河卫视",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "curated"
-      }
-    },
-    {
-      "id": "jzjcpd.cn",
-      "number": "4100000018",
-      "name": "焦作睛彩频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "other",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "河南",
-        "gb": "410000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "http://tv.haoqu99.com/d/file/2018/0121/smallfbbeee6f3c904ac441809616078f74721516503826.jpg",
-        "evidenceBasis": "仅机构在册",
-        "logoSource": "http://tv.haoqu99.com/d/file/2018/0121/smallfbbeee6f3c904ac441809616078f74721516503826.jpg",
-        "logoSourceTier": 3,
-        "logoCheck": "源站直取 80；画布 80，内容宽 80px 低于 100px 门槛（2026-12 破例收录，待换源）"
       }
     },
     {
@@ -46995,9 +47587,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3217001",
-        "institution": "湖北广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3417065",
+        "institution": "五峰土家族自治县融媒体中心（五峰土家族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "五峰电视台",
@@ -47093,9 +47685,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3217001",
-        "institution": "湖北广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3417031",
+        "institution": "长阳土家族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "长阳综合",
@@ -47272,7 +47864,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3317002",
         "institution": "武汉广播电视台",
         "evidenceTier": "B",
@@ -47302,7 +47894,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3317002",
         "institution": "武汉广播电视台",
         "evidenceTier": "B",
@@ -47332,7 +47924,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3317002",
         "institution": "武汉广播电视台",
         "evidenceTier": "B",
@@ -50317,9 +50909,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3218001",
-        "institution": "湖南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3418019",
+        "institution": "江华瑶族自治县融媒体中心（江华瑶族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "江华综合",
@@ -50362,18 +50954,20 @@
     },
     {
       "id": "cpd.cn",
-      "number": "4300000015",
+      "number": "4300000901",
       "name": "茶频道",
-      "aliases": [],
+      "aliases": [
+        "茶友频道"
+      ],
       "mediaType": "tv",
-      "category": "other",
+      "category": "paid",
       "level": "province",
-      "status": "active",
+      "status": "closed",
       "region": {
         "province": "湖南",
         "gb": "430000"
       },
-      "license": null,
+      "license": "paid",
       "quality": null,
       "frequencies": [],
       "languages": [
@@ -50382,13 +50976,16 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3218001",
+        "nrtaLicense": "paid",
         "institution": "湖南广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "茶频道.png",
-        "evidenceBasis": "仅机构在册",
-        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/chapd.png"
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/chapd.png",
+        "nrtaProgram": "茶",
+        "paidLicense": "PT118096",
+        "closedAt": "2026-04-01",
+        "closedEvidence": "总局 2026-03-31 版《付费频道名录》撤销湖南「茶」；停播日期据 ZuiAi.TV 2026 年停播汇总与新浪 2026-03-31 报道（湖南有线已下线，部分 IPTV 源仍残留）",
+        "closedSource": "https://lmtw.com/mzw/content/detail/id/252868",
+        "note": "总局《付费频道名录》登记名「茶」：2014-11、2018-02（许可证 PT118096）、2021-01 版在册，2026-03-31 版撤销。原台号 4300000015",
+        "aliasSource": "curated"
       }
     },
     {
@@ -52897,7 +53494,9 @@
       "id": "guangdongeconomyscienceandeducationchannel.cn",
       "number": "4400000007",
       "name": "广东经济科教频道",
-      "aliases": [],
+      "aliases": [
+        "经济科教"
+      ],
       "mediaType": "tv",
       "category": "business",
       "level": "province",
@@ -52920,7 +53519,11 @@
         "nrtaCode": "3219001007",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3219001:007",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "经济科教": "https://www.nrta.gov.cn/col/col69/art/2026/art_4049c94fbf01469ba65f5350b2820ce2.html"
+        }
       }
     },
     {
@@ -53181,9 +53784,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3319018",
+        "institution": "中山广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "广东｜中山香山文化",
@@ -53247,9 +53850,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3319003",
+        "institution": "广州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "广东｜广州影视",
@@ -53280,9 +53883,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3319003",
+        "institution": "广州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "广东｜广州法治",
@@ -53313,9 +53916,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3319013",
+        "institution": "江门广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "广东｜江门侨乡生活",
@@ -53346,9 +53949,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3319010",
+        "institution": "韶关广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "广东｜韶关绿色生活",
@@ -53379,9 +53982,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3319017",
+        "institution": "汕头广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "汕头一套综合频道",
@@ -53416,9 +54019,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "2319004",
+        "institution": "深圳电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳娱乐频道",
@@ -53449,14 +54052,19 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "2319004",
+        "institution": "深圳电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳移动电视",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "iptv": {
+          "kind": "移动电视",
+          "operator": "深圳市电视台",
+          "nrtaListed": true
+        }
       }
     },
     {
@@ -53494,36 +54102,6 @@
         "logoSource": "https://epg.112114.xyz/logo/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png",
         "logoSourceTier": 3,
         "logoCheck": "源站直取 PNG 转真 PNG；520x334 content 510x334"
-      }
-    },
-    {
-      "id": "ngdspd.cn",
-      "number": "4400000025",
-      "name": "4K南国都市频道",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "other",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "广东",
-        "gb": "440000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "https://raw.githubusercontent.com/fanmingming/live/main/tv/4K南国都市频道.png",
-        "evidenceBasis": "仅机构在册"
       }
     },
     {
@@ -53661,7 +54239,9 @@
       "id": "gzngdspd.cn",
       "number": "4401000003",
       "name": "广州南国都市频道",
-      "aliases": [],
+      "aliases": [
+        "4K南国都市频道"
+      ],
       "mediaType": "tv",
       "category": "general",
       "level": "city",
@@ -53690,7 +54270,11 @@
         "nrtaCode": "3319003003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3319003:003",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "4K南国都市频道": "http://www.nrta.gov.cn/art/2020/5/9/art_114_51085.html"
+        }
       }
     },
     {
@@ -53714,7 +54298,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3319003",
         "institution": "广州广播电视台",
         "evidenceTier": "B",
@@ -53744,7 +54328,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3319003",
         "institution": "广州广播电视台",
         "evidenceTier": "B",
@@ -53774,7 +54358,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3319003",
         "institution": "广州广播电视台",
         "evidenceTier": "B",
@@ -53803,7 +54387,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3319003",
         "institution": "广州广播电视台",
         "evidenceTier": "B",
@@ -54105,7 +54689,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "2319004",
         "institution": "深圳电视台",
         "evidenceTier": "A",
@@ -54135,7 +54719,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "2319004",
         "institution": "深圳电视台",
         "evidenceTier": "A",
@@ -55266,7 +55850,9 @@
       "id": "swxwzhpdpd.cn",
       "number": "4415000001",
       "name": "汕尾新闻综合频道",
-      "aliases": [],
+      "aliases": [
+        "汕尾综合频道"
+      ],
       "mediaType": "tv",
       "category": "news",
       "level": "city",
@@ -55289,7 +55875,8 @@
         "nrtaCode": "3319014001",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3319014:001",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "derived"
       }
     },
     {
@@ -56329,9 +56916,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3420074",
+        "institution": "巴马瑶族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "巴马综合",
@@ -56362,9 +56949,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3420073",
+        "institution": "罗城仫佬族自治县广播电视台",
         "evidenceTier": "A",
         "sourceLists": 3,
         "sourceName": "罗城综合",
@@ -56395,9 +56982,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3420049",
+        "institution": "融水苗族自治县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "融水综合",
@@ -56428,9 +57015,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3420072",
+        "institution": "都安瑶族自治县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "都安综合",
@@ -56589,7 +57176,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3320002",
         "institution": "南宁广播电视台",
         "evidenceTier": "A",
@@ -56622,7 +57209,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3320002",
         "institution": "南宁广播电视台",
         "evidenceTier": "B",
@@ -58383,9 +58970,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3221001",
-        "institution": "海南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3321002",
+        "institution": "海口广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "海口一套综合频道",
@@ -58420,9 +59007,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3221001",
-        "institution": "海南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3321002",
+        "institution": "海口广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "海口三套城乡经济频道",
@@ -58457,9 +59044,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3221001",
-        "institution": "海南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3321002",
+        "institution": "海口广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "海口二套生活娱乐频道",
@@ -58494,9 +59081,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3221001",
-        "institution": "海南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3321004",
+        "institution": "三沙广播电视台",
         "evidenceTier": "A",
         "sourceLists": 12,
         "sourceName": "三沙卫视",
@@ -58622,7 +59209,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3321002",
         "institution": "海口广播电视台",
         "evidenceTier": "B",
@@ -58652,7 +59239,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3321002",
         "institution": "海口广播电视台",
         "evidenceTier": "B",
@@ -59110,8 +59697,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "2222001",
+        "institution": "重庆电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "中国交通重庆",
@@ -59142,9 +59729,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3422026",
+        "institution": "重庆市彭水苗族土家族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "彭水新闻综合",
@@ -59176,9 +59763,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3422025",
+        "institution": "重庆市酉阳土家族苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "酉阳新闻综合",
@@ -59210,8 +59797,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "2222001",
+        "institution": "重庆电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "重庆重庆农村",
@@ -59243,8 +59830,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "2222001",
+        "institution": "重庆电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "重庆重庆时尚",
@@ -59276,8 +59863,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "2222001",
+        "institution": "重庆电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "重庆重庆科教",
@@ -59306,9 +59893,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3022002",
+        "institution": "万州区广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "http://tv.haoqu99.com/d/file/2017/0629/small658c1e2250d4a57ea9c3fe295777bfa91498719246.jpg",
@@ -60466,9 +61053,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3423059",
+        "institution": "峨边彝族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "四川｜峨边综合",
@@ -60532,9 +61119,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3323011",
+        "institution": "泸州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "四川｜泸州科教",
@@ -60598,9 +61185,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3323006",
+        "institution": "达州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "四川｜达州文化",
@@ -60631,9 +61218,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3423062",
+        "institution": "马边彝族自治县融媒体中心（马边彝族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "四川｜马边综合",
@@ -60664,9 +61251,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3423059",
+        "institution": "峨边彝族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "峨边电视台",
@@ -60697,9 +61284,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3423062",
+        "institution": "马边彝族自治县融媒体中心（马边彝族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "马边电视台",
@@ -60948,7 +61535,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -60973,7 +61564,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -60998,7 +61593,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -61023,7 +61622,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -61048,7 +61651,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -61073,7 +61680,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -61098,7 +61709,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -61123,7 +61738,11 @@
       "refs": {
         "source": "tvmao-2026-12",
         "sourceTier": 3,
-        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录"
+        "note": "电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：四川星元传媒有限责任公司（成都，待复核）；总局付费频道名录未收录",
+        "iptv": {
+          "kind": "有线专有轮播",
+          "operator": "四川星元传媒有限责任公司"
+        }
       }
     },
     {
@@ -66171,9 +66790,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3424033",
+        "institution": "三都水族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "三都新闻综合",
@@ -66205,9 +66824,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3324004",
+        "institution": "安顺广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安顺一套新闻综合频道",
@@ -66242,9 +66861,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3324004",
+        "institution": "安顺广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安顺二套公共频道",
@@ -66279,14 +66898,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "松新闻",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "institution": "松桃苗族自治县融媒体中心",
+        "nrtaLicense": "3424070",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -66312,9 +66931,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3424070",
+        "institution": "松桃苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "松桃新闻",
@@ -66345,14 +66964,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "桃综艺",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "institution": "松桃苗族自治县融媒体中心",
+        "nrtaLicense": "3424070",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -66389,7 +67008,9 @@
       "id": "gzgzfzpd.cn",
       "number": "5200000015",
       "name": "贵州法治频道",
-      "aliases": [],
+      "aliases": [
+        "贵州贵州法治"
+      ],
       "mediaType": "tv",
       "category": "other",
       "level": "province",
@@ -66412,7 +67033,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "贵州贵州法治",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "aliasSource": "curated"
       }
     },
     {
@@ -66438,9 +67060,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3424017",
+        "institution": "道真仡佬族苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "道真新闻",
@@ -66471,14 +67093,12 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
-        "evidenceTier": "A",
+        "evidenceTier": "C",
         "sourceLists": 2,
         "sourceName": "金海湖电视台",
-        "evidenceBasis": "机构在册 + 源清单多源一致",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；运营方为毕节市金海湖新区电视台，不在 2026-11 名录"
       }
     },
     {
@@ -66502,9 +67122,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3424070",
+        "institution": "松桃苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -66531,9 +67151,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3324009",
+        "institution": "黔南布依族苗族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -66654,7 +67274,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3324002",
         "institution": "贵阳广播电视台",
         "evidenceTier": "B",
@@ -66684,12 +67304,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
-        "evidenceTier": "D",
+        "nrtaLevel": "省会",
+        "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "贵阳经济生活",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅机构在册",
+        "institution": "贵阳广播电视台",
+        "nrtaLicense": "3324002"
       }
     },
     {
@@ -67849,9 +68470,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3325007",
+        "institution": "文山壮族苗族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "云南 文山州公共",
@@ -67940,9 +68561,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425063",
+        "institution": "屏边苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "云南屏边综合",
@@ -67972,9 +68593,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3325002",
+        "institution": "昆明广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "昆明科学教育",
@@ -68038,9 +68659,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3325015",
+        "institution": "西双版纳傣族自治州广播电视台",
         "evidenceTier": "A",
         "sourceLists": 2,
         "sourceName": "西双版纳公共",
@@ -68071,9 +68692,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425094",
+        "institution": "兰坪白族普米族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "兰坪综合",
@@ -68104,9 +68725,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425085",
+        "institution": "南涧彝族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "南涧综合",
@@ -68137,9 +68758,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425105",
+        "institution": "双江拉祜族佤族布朗族傣族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "双江综合",
@@ -68170,9 +68791,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425063",
+        "institution": "屏边苗族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "屏边电视台",
@@ -68207,9 +68828,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425008",
+        "institution": "巍山彝族回族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "巍山综合频道",
@@ -68240,9 +68861,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3325004",
+        "institution": "德宏傣族景颇族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "德宏公共频道",
@@ -68277,9 +68898,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425025",
+        "institution": "新平彝族傣族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "新平综合",
@@ -68310,9 +68931,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3325002",
+        "institution": "昆明广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "昆明影综艺",
@@ -68343,9 +68964,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425103",
+        "institution": "沧源佤族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "沧源综合",
@@ -68376,9 +68997,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425084",
+        "institution": "漾濞彝族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "漾濞新闻频道",
@@ -68409,9 +69030,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425113",
+        "institution": "澜沧拉祜族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "澜沧综合",
@@ -68442,9 +69063,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425097",
+        "institution": "维西傈僳族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "维西综合",
@@ -68475,9 +69096,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425104",
+        "institution": "耿马傣族佤族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "耿马综合",
@@ -68541,9 +69162,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3425093",
+        "institution": "贡山独龙族怒族自治县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "贡山综合",
@@ -68759,7 +69380,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3325002",
         "institution": "昆明广播电视台",
         "evidenceTier": "B",
@@ -71848,7 +72469,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3326002",
         "institution": "拉萨广播电视台",
         "evidenceTier": "B",
@@ -71877,7 +72498,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3326002",
         "institution": "拉萨广播电视台",
         "evidenceTier": "B",
@@ -72470,9 +73091,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3227001",
-        "institution": "陕西广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3327010",
+        "institution": "延安广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "延安一套新闻综合频道",
@@ -72507,9 +73128,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3227001",
-        "institution": "陕西广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3327010",
+        "institution": "延安广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "延安二套公共频道",
@@ -72768,7 +73389,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3327002",
         "institution": "西安广播电视台",
         "evidenceTier": "B",
@@ -73577,9 +74198,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3428011",
+        "institution": "天祝藏族自治县融媒体中心（天祝藏族自治县广播电视台）",
         "evidenceTier": "A",
         "sourceLists": 6,
         "sourceName": "天祝综合",
@@ -73611,9 +74232,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3428016",
+        "institution": "灵台县融媒体中心（灵台县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "灵台综合",
@@ -73712,9 +74333,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3428068",
+        "institution": "积石山保安族东乡族撒拉族自治县融媒体中心（积石山保安族东乡族撒拉族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "积石山综合",
@@ -73745,9 +74366,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3428060",
+        "institution": "肃北蒙古族自治县融媒体中心（肃北蒙古族自治县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "肃北综合",
@@ -73778,9 +74399,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3428056",
+        "institution": "高台县融媒体中心（高台县广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "高台综合",
@@ -76425,9 +77046,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3329004",
+        "institution": "海西蒙古族藏族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "海西州综合",
@@ -76458,9 +77079,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3329002",
+        "institution": "西宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "西宁生活服务频道",
@@ -76590,9 +77211,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3429009",
+        "institution": "化隆回族自治县融媒体中心（广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "青海｜化隆综合",
@@ -76623,9 +77244,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3429015",
+        "institution": "民和回族土族自治县融媒体中心（广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "青海｜民和综合",
@@ -76656,9 +77277,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3229001",
-        "institution": "青海广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3329005",
+        "institution": "黄南藏族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "黄南州综合",
@@ -76720,7 +77341,7 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3329002",
         "institution": "西宁广播电视台",
         "evidenceTier": "B",
@@ -76948,7 +77569,8 @@
         "evidenceTier": "A",
         "sourceLists": 3,
         "sourceName": "门源综合",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "aliasSource": "curated"
       }
     },
     {
@@ -77544,8 +78166,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3330002",
-        "institution": "银川广播电视台",
+        "nrtaLicense": "3230001",
+        "institution": "宁夏广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "宁夏｜少儿",
@@ -77577,8 +78199,8 @@
       "refs": {
         "nrta": "2026-11",
         "nrtaLevel": "省",
-        "nrtaLicense": "3330002",
-        "institution": "银川广播电视台",
+        "nrtaLicense": "3230001",
+        "institution": "宁夏广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "宁夏｜经济",
@@ -78222,9 +78844,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLevel": "省会",
+        "nrtaLicense": "3331002",
+        "institution": "乌鲁木齐广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "乌鲁木齐维语综合",
@@ -78255,9 +78877,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3331008",
+        "institution": "伊犁哈萨克自治州广播电视台",
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "伊犁经济法制",
@@ -78405,18 +79027,18 @@
     },
     {
       "id": "xjtlfzbpd.cn",
-      "number": "6500000016",
+      "number": "6504000900",
       "name": "新疆吐鲁番直播频道",
       "aliases": [
         "吐鲁番直播频道"
       ],
       "mediaType": "tv",
-      "category": "other",
-      "level": "province",
+      "category": "paid",
+      "level": "city",
       "status": "active",
       "region": {
         "province": "新疆",
-        "gb": "650000"
+        "gb": "650400"
       },
       "license": null,
       "quality": null,
@@ -78425,15 +79047,16 @@
         "zh-CN"
       ],
       "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
-        "evidenceTier": "B",
+        "institution": "吐鲁番市融媒体中心",
         "sourceLists": 1,
         "sourceName": "吐鲁番直播频道",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "evidenceTier": "C",
+        "evidenceBasis": "仅源清单线索",
+        "iptv": {
+          "kind": "融媒自办",
+          "operator": "吐鲁番市融媒体中心"
+        }
       }
     },
     {
@@ -78491,9 +79114,9 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLevel": "地市",
+        "nrtaLicense": "3331007",
+        "institution": "昌吉回族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册"
@@ -78680,7 +79303,9 @@
       "id": "klmyhyyswypd.cn",
       "number": "6502000003",
       "name": "克拉玛依汉语影视文艺频道",
-      "aliases": [],
+      "aliases": [
+        "克拉玛依影剧场"
+      ],
       "mediaType": "tv",
       "category": "movie",
       "level": "city",
@@ -78708,7 +79333,8 @@
         "nrtaCode": "3331003003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3331003:003",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "aliasSource": "curated"
       }
     },
     {
@@ -78778,35 +79404,6 @@
       "id": "klmyys.cn",
       "number": "6502000006",
       "name": "卡拉玛依影视",
-      "aliases": [],
-      "mediaType": "tv",
-      "category": "movie",
-      "level": "city",
-      "status": "active",
-      "region": {
-        "province": "新疆",
-        "gb": "650200"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "3331003",
-        "institution": "克拉玛依广播电视台",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "evidenceBasis": "仅机构在册"
-      }
-    },
-    {
-      "id": "klmyyjc.cn",
-      "number": "6502000007",
-      "name": "克拉玛依影剧场",
       "aliases": [],
       "mediaType": "tv",
       "category": "movie",
@@ -81888,7 +82485,6 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLevel": "省",
         "evidenceTier": "C",
         "sourceLists": 2,
         "logoCandidate": "香港卫视.png",
@@ -83003,6 +83599,39 @@
       },
       "frequencies": [],
       "aliases": []
+    },
+    {
+      "id": "wxdst.cn",
+      "number": "7100000049",
+      "name": "唯心電視台",
+      "nameHans": "唯心电视台",
+      "group": "唯心電視台",
+      "groupHans": "唯心电视台",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "台湾",
+        "gb": "710000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "sourceUrl": "http://wxtv.com.tw/public/web/web0401/6",
+        "sourceTier": 1,
+        "evidence": "官網有線電視頻道一覽表（2024-01-23 更新）；財團法人唯心聖教功德基金會 2009 年取得衛星電視頻道執照，2009-02-01 開播；中嘉寬頻節目表在列",
+        "institution": "財團法人唯心聖教功德基金會",
+        "logoSourceEvidence": "实拍台标「唯心 WXXTV」：cnstream 抓帧 ch20_f1.jpg（2026-12-24）",
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/唯心電視.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；170x90 content 138x58"
+      }
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 > 状态：**已并入**（2026-12-08）。实际并入 **2,309 条** = 电视 1,550 条 − 2 条同区划同名重复（`河南 嵩县综合新闻` / `河南 滑县新闻`）+ 广播 761 条；口径为「机构在册 + 源清单多源一致」，逐条标 `refs.evidenceTier` / `refs.evidenceBasis`（见 `docs/decisions.md` §10）。下表「条数」列是并入前的原始统计。
 > 来源：`cnstream` 项目对 37,425 条直播源条目的对齐结果，经人工逐条核对。
+> 2026-12-24 修正：省级表（`province-channels.tsv` / `radio-province-channels.tsv`）各行的机构归属曾被统一挂成该省名录的第一条机构，已按 2026-11 快照重挂，见 [changes-20261224.md](changes-20261224.md) 第十节。
 > 数据文件：`docs/supplement/` 下 9 张 TSV（电视 6 + 广播 3），另有 `other-channels.tsv` 供参考。
 
 ## 一、这份补充是什么

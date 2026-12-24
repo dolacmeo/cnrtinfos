@@ -1,6 +1,6 @@
 {
   "schema": "cnrtinfos/review/v1",
-  "updated": "2026-12-23 21:22",
+  "updated": "2026-12-24 21:20",
   "items": {
     "alias:0000000012|CCTV-12法制": {
       "state": "approved",
@@ -950,12 +950,12 @@
       "by": "dolacmeo",
       "at": "2026-12-01 20:29"
     },
-    "img:images/channels/raw/0000000933.png": {
+    "img:images/channels/raw/3300000901.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-06 11:59"
     },
-    "img:images/channels/raw/0000000936.png": {
+    "img:images/channels/raw/5200000901.png": {
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-06 11:59"
@@ -5138,12 +5138,6 @@
       "at": "2026-12-06 15:53",
       "note": "采用候选 · refined（319x200）"
     },
-    "img:images/channels/raw/4100000018.png": {
-      "state": "approved",
-      "by": "dolacmeo",
-      "at": "2026-12-23 20:25",
-      "note": "采用候选 · refined（80x50）"
-    },
     "img:images/channels/raw/4100000800.png": {
       "state": "approved",
       "by": "dolacmeo",
@@ -5174,11 +5168,6 @@
       "by": "dolacmeo",
       "at": "2026-12-23 21:22",
       "note": "图上是「河南 HD 河南戏曲」"
-    },
-    "img:images/channels/raw/4100001005.png": {
-      "state": "approved",
-      "by": "dolacmeo",
-      "at": "2026-12-23 20:23"
     },
     "img:images/channels/raw/4100001006.png": {
       "state": "approved",

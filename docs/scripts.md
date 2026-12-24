@@ -107,7 +107,7 @@ python scripts/build_cdn.py --version 20261207 --ref main --no-images  # 只放�
 ```
 
 CI 依次跑：`selfcheck_imports.py` → `gen_ids.py --audit` → `gen_cnnrta.py --check` →
-`gen_broadcasters.py --check` → `gen_nrta_code.py --check` → `build.py --check` →
+`gen_broadcasters.py --check` → `gen_nrta_code.py --check` → `gen_aliases.py --check` → `build.py --check` →
 `build_web.py --check` → `validate.py` → `gen_review.py --check` → `build_logos.py verify` → 单元测试
 （含 `test_publish_artifacts`、`test_doc_numbers`、`test_artifact_only_validate`）。
 

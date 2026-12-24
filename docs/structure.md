@@ -26,11 +26,13 @@
 | `data/channels/channels.json` | 频道**真源**（改数据只改这里） | 固定文件名 |
 | `data/channels/broadcasters.json` | 清洗后的播出机构表 | 固定文件名 |
 | `data/channels/aliases.curated.tsv` | 网络/人工别名表（逐条带来源 URL） | 固定文件名 |
+| `data/channels/logo-shared.tsv` | 共用台标清单（台号组 + 原因）；`validate.py` 据此不对已登记的组报内容重复 | 固定文件名 |
 | `data/channels/frequencies.tsv` | 广播频率表（逐条带来源 / 来源日期 / 来源层级） | 固定文件名 |
 | `data/channels/frequency-sources.tsv` | 频率信息的**官方发布位置清单**（总局栏目 / 省广电局 / 省无委办 / 台站官网，含实测状态），见 [frequency-sources.md](frequency-sources.md) | 固定文件名 |
 | `data/channels/history.json` | 频道沿革事件库（开播 / 停播 / 复播 / 更名 / 改版 / 频率调整 / 合并；`candidate` / `verified`，逐条 `sourceUrl`） | 固定文件名 |
 | `data/channels/id-migration.tsv`、`id-pinned.txt`、`number-migration.tsv` | id 迁移、人工固定 id、台号迁移留痕 | 固定文件名 |
 | `data/cnnrta/` | 广电总局名录快照：解析产物 `YYYY-MM.json`（`scripts/gen_cnnrta.py` 生成） | `YYYY-MM.json` |
+| `data/iptv/` | 境内 IPTV / 互动电视 / 有线专有轮播 / 融媒自办 / 移动电视名录：`channels.tsv` + `README.md` 口径；频道记录仍在 `channels.json`，以 `refs.iptv` 标记 | 固定文件名 |
 | `data/cnnrta/raw/<月>/` | 总局原始表，一份一个 `.xlsx`（下发的 `.xls` 入库时一次性转换，不留重复副本）；`manifest.tsv` 记归档与原始文件双份 sha256 / 原文件名 / 发布页 / 自述日期 | 见 [sources.md](sources.md) |
 | `data/regulations/` | 用户端法规主库：`pdf/<文号>.pdf`（发布方原件或网页正文转 PDF）、`md/<文号>.md`、`index.json`、`manifest.tsv`；边界 6 + 法务 21 存 `_reference/`；**文件名只用文号，不带标题** | 见 [regulations.md](regulations.md) / [regulations-user.md](regulations-user.md) |
 | `data/devices/brands.json` | 设备品牌库（品牌、LOGO 来源、logoSpec）；由 `build.py` 发布为 `dist/devices.json` | 固定文件名 |

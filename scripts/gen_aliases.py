@@ -271,6 +271,12 @@ def check(payload: dict, curated, sample_n: int) -> int:
 
 
 def main() -> int:
+    # 控制台编码兜底：GBK 等窄编码下打印冲突行里的「•」会抛 UnicodeEncodeError，
+    # 而 report() 在写盘之前 —— 打印失败就等于 --write 没跑成。
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is not None:
+            reconfigure(errors="replace")
     parser = argparse.ArgumentParser(description="生成频道别名（derived）+ 合并网络/人工别名（curated）")
     parser.add_argument("--write", action="store_true", help="写回 data/channels/channels.json")
     parser.add_argument("--check", action="store_true", help="校验 channels.json 是否为生成器最新输出")

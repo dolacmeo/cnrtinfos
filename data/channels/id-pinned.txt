@@ -429,7 +429,6 @@ ptxwzhpd-350128-001.cn
 ptxwzhpd.cn
 pyxwzhpd-140728-001.cn
 pyxwzhpd.cn
-qhmyzhpd-630000.cn
 qjzhgb-500110.cn
 qjzhgb.cn
 qjzhpd-341124-002.cn
@@ -516,3 +515,25 @@ zqxwzhpd-370113-001.cn
 zqxwzhpd.cn
 zyzhpd-340722-001.cn
 zyzhpd.cn
+
+# 2026-12-24 频道改名后 id 不再符合生成规则；id 永不变，固定
+akshskzakszhpd.cn
+cbmzcbdst.cn
+ccgb.cn
+dysrmtzxzhgbdyzs.cn
+emsscemzhpd.cn
+gb.cn
+gzgzfzpd.cn
+hlhzhlzhpd.cn
+jzmzdzjzzhpd.cn
+lqyqlqrmgbdt.cn
+lslzlszhpd.cn
+mhhztzmhzhpd.cn
+mszhpd.cn
+mszhpdpd.cn
+myhzmyzhpd.cn
+swxwzhpdpd.cn
+wlwlrmgbdt.cn
+xcxczyjtgb.cn
+yjxrmgbdt.cn
+zjdzzjzhpd.cn

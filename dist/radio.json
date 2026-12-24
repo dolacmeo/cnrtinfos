@@ -1,7 +1,7 @@
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "radio",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-24",
   "stats": {
     "channels": 1759,
     "active": 1759,
@@ -3231,13 +3231,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "evidenceTier": "D",
+        "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "宁波老少广播·阳光904",
         "logoCandidate": "https://live.fanmingming.com/radio/宁波老少广播.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "evidenceBasis": "仅机构在册",
+        "aliasSource": "mixed",
+        "institution": "宁波人民广播电台",
+        "nrtaLicense": "1311004",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -3388,13 +3390,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "evidenceTier": "D",
+        "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳飞扬971",
         "logoCandidate": "https://live.fanmingming.com/radio/深圳飞扬971.png",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "evidenceBasis": "仅机构在册",
+        "aliasSource": "mixed",
+        "institution": "深圳人民广播电台",
+        "nrtaLicense": "1319003",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -3427,16 +3431,18 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "evidenceTier": "D",
+        "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "h",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索",
+        "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
         "frequencySources": [
           "http://www.guangbomi.com/live/sd/FM915simul.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "institution": "青岛广播电视台",
+        "nrtaLicense": "3315003",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -3460,11 +3466,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "evidenceTier": "D",
+        "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "h",
-        "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅机构在册",
+        "institution": "青岛广播电视台",
+        "nrtaLicense": "3315003",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -3796,7 +3804,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=357&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -3840,7 +3849,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -3869,7 +3879,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1254&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -3903,7 +3914,8 @@
         "sourceName": "北京经典969",
         "logoCandidate": "https://live.fanmingming.com/radio/北京经典969.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -3929,9 +3941,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3201001",
-        "institution": "北京广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3401007",
+        "institution": "北京市延庆区融媒体中心",
         "sourceLists": 1
       }
     },
@@ -3939,7 +3951,9 @@
       "id": "bjsyqgb.cn",
       "number": "1100001012",
       "name": "北京顺义区广播",
-      "aliases": [],
+      "aliases": [
+        "北京顺义区"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "province",
@@ -3965,14 +3979,15 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3201001",
-        "institution": "北京广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3401008",
+        "institution": "北京市顺义区融媒体中心",
         "sourceLists": 1,
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "derived"
       }
     },
     {
@@ -4603,8 +4618,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3202001",
-        "institution": "天津广播电视台",
+        "nrtaLicense": "3402001",
+        "institution": "天津市静海区融媒体中心（静海区广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "天津静海区综合广播·交通广播网",
@@ -4613,7 +4628,8 @@
         "aliasSource": "curated",
         "logoSource": "https://pic.qingting.fm/2020/0701/20200701052348.png",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500"
+        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -4639,9 +4655,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3202001",
-        "institution": "天津广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3402001",
+        "institution": "天津市静海区融媒体中心（静海区广播电视台）",
         "sourceLists": 1
       }
     },
@@ -5215,8 +5231,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=379&logo",
@@ -5226,7 +5242,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -5295,8 +5312,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=383&logo",
@@ -5306,7 +5323,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -5332,13 +5350,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3303009",
+        "institution": "保定广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=387&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -5419,8 +5438,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=773&logo",
@@ -5430,7 +5449,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -5456,13 +5476,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3303007",
+        "institution": "沧州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1213&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -5488,14 +5509,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "中国交通广播-雄安",
         "logoCandidate": "https://radio.0472.org/?id=1453&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -5521,13 +5543,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3403113",
+        "institution": "武安市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1493&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -5553,14 +5576,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3403124",
+        "institution": "石家庄市鹿泉区融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "鹿泉融媒体中心综合广播犀牛音乐",
         "logoCandidate": "https://radio.0472.org/?id=2070&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -5589,8 +5613,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "省",
-        "nrtaLicense": "3303011",
-        "institution": "邢台广播电视台",
+        "nrtaLicense": "3203001",
+        "institution": "河北广播电视台",
         "sourceLists": 1,
         "aliasSource": "derived"
       }
@@ -5800,7 +5824,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -6365,7 +6390,10 @@
       "id": "clgb.cn",
       "number": "1303221001",
       "name": "昌黎广播",
-      "aliases": [],
+      "aliases": [
+        "昌黎广播 FM97.8",
+        "昌黎"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -6400,7 +6428,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -6657,7 +6686,9 @@
       "id": "cazhgbjjjq.cn",
       "number": "1304241001",
       "name": "成安综合广播久久金曲",
-      "aliases": [],
+      "aliases": [
+        "成安综合广播久久金曲 FM99.9"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -6692,7 +6723,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "curated"
       }
     },
     {
@@ -7143,7 +7175,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -7187,7 +7220,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -8591,7 +8625,10 @@
       "id": "gaxrmtzxzhgb.cn",
       "number": "1310221001",
       "name": "固安县融媒体中心综合广播",
-      "aliases": [],
+      "aliases": [
+        "固安县融媒体中心综合广播 FM107.9",
+        "固安县融媒体中心综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -8625,7 +8662,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -9509,8 +9547,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3204001",
-        "institution": "山西广播电视台",
+        "nrtaLicense": "3304007",
+        "institution": "长治广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1825&logo",
@@ -9518,7 +9556,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -9542,12 +9581,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3204001",
-        "institution": "山西广播电视台",
+        "nrtaLicense": "3404088",
+        "institution": "柳林县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2421&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -9581,7 +9621,8 @@
         "sourceName": "山西文艺广播·好听1015",
         "logoCandidate": "https://live.fanmingming.com/radio/山西文艺广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -10241,7 +10282,10 @@
       "id": "gpzhgb.cn",
       "number": "1405811001",
       "name": "高平综合广播",
-      "aliases": [],
+      "aliases": [
+        "高平综合广播 FM88.5",
+        "高平综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -10276,7 +10320,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -11570,7 +11615,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11680,7 +11726,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11723,7 +11770,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/nm/FM91.9-lvye.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11766,7 +11814,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/nm/mengguyu.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11876,7 +11925,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11918,7 +11968,9 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/nm/FM105.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -11944,13 +11996,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3205001",
-        "institution": "内蒙古广播电视台",
+        "nrtaLicense": "3305004",
+        "institution": "赤峰广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2147&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -11982,7 +12035,8 @@
         "evidenceBasis": "仅机构在册",
         "logoSource": "https://pic.qtfm.cn/2011/0926/20110926100350125.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 JPEG 转真 PNG；200x200 content 200x200"
+        "logoCheck": "源站直取 JPEG 转真 PNG；200x200 content 200x200",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -12014,7 +12068,8 @@
         "evidenceBasis": "仅机构在册",
         "logoSource": "http://pic.qingting.fm/2015/0324/20150324134256614.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 JPEG 转真 PNG；320x254 content 320x254"
+        "logoCheck": "源站直取 JPEG 转真 PNG；320x254 content 320x254",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -12393,7 +12448,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -12608,7 +12664,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1299&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -14006,7 +14063,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=580&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -14633,14 +14691,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLicense": "3206001",
+        "institution": "辽宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "年代音乐105.6",
         "logoCandidate": "https://radio.0472.org/?id=3291&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -14664,12 +14723,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLicense": "3206001",
+        "institution": "辽宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/辽宁之声.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -14695,13 +14755,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLicense": "3206001",
+        "institution": "辽宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=819&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -14730,8 +14791,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "省",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLicense": "3206001",
+        "institution": "辽宁广播电视台",
         "sourceLists": 1,
         "aliasSource": "derived"
       }
@@ -14760,8 +14821,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "省",
-        "nrtaLicense": "1306014",
-        "institution": "铁岭人民广播电台",
+        "nrtaLicense": "3206001",
+        "institution": "辽宁广播电视台",
         "sourceLists": 1
       }
     },
@@ -14816,7 +14877,9 @@
       "id": "syxmgb.cn",
       "number": "2101001002",
       "name": "沈阳新民广播",
-      "aliases": [],
+      "aliases": [
+        "沈阳新民"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "city",
@@ -14842,14 +14905,15 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3306002",
         "institution": "沈阳广播电视台",
         "sourceLists": 1,
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "derived"
       }
     },
     {
@@ -15153,7 +15217,8 @@
         "sourceName": "大连1043",
         "logoCandidate": "https://radio.0472.org/?id=1269&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -15226,7 +15291,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "3306003",
         "institution": "大连广播电视台",
         "sourceLists": 1,
@@ -15238,7 +15303,9 @@
       "number": "2102001010",
       "name": "大连金普新区综合广播",
       "aliases": [
-        "大连金普新区FM104.3综合"
+        "大连金普新区FM104.3综合",
+        "大连金普新区FM104.3 综合广播",
+        "大连金普新区综合"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -15265,12 +15332,12 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "3306003",
         "institution": "大连广播电视台",
         "sourceLists": 1,
         "sourceName": "大连金普新区FM104.3 综合广播",
-        "aliasSource": "derived",
+        "aliasSource": "mixed",
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
@@ -15307,7 +15374,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "3306003",
         "institution": "大连广播电视台",
         "sourceLists": 1,
@@ -17715,7 +17782,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -17748,8 +17816,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3207001",
-        "institution": "吉林广播电视台",
+        "nrtaLicense": "3307002",
+        "institution": "长春广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1273&logo",
@@ -17758,7 +17826,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/jl/FM88.0-AM900.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -17785,14 +17854,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3207001",
-        "institution": "吉林广播电视台",
+        "nrtaLicense": "3307002",
+        "institution": "长春广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "长春UFM880",
         "logoCandidate": "https://radio.0472.org/?id=1274&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -18058,7 +18128,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3307002",
         "institution": "长春广播电视台",
         "sourceLists": 1,
@@ -21051,7 +21121,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=554&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -21094,7 +21165,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hlj/FM97-longguang.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -21123,7 +21195,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/黑龙江老年少儿广播.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -21399,7 +21472,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3308002",
         "institution": "哈尔滨广播电视台",
         "sourceLists": 1
@@ -22850,7 +22923,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=843&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -22900,7 +22974,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -22944,7 +23019,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -22978,7 +23054,8 @@
         "sourceName": "KFM981",
         "logoCandidate": "https://radio.0472.org/?id=1310&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -23012,7 +23089,8 @@
         "sourceName": "动感101",
         "logoCandidate": "https://radio.0472.org/?id=1311&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -23046,7 +23124,8 @@
         "sourceName": "Love Radio FM103.7",
         "logoCandidate": "https://radio.0472.org/?id=1313&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -23080,7 +23159,8 @@
         "sourceName": "经典947",
         "logoCandidate": "https://radio.0472.org/?id=1316&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -23112,7 +23192,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1317&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -23202,7 +23283,8 @@
         "上海浦东FM100.1新娱乐",
         "浦东文艺生活广播",
         "浦东文艺生活广播 城市沸点FM100.1",
-        "浦东文艺生活"
+        "浦东文艺生活",
+        "上海浦东新娱乐"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -23229,9 +23311,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省",
-        "nrtaLicense": "3209001",
-        "institution": "上海广播电视台",
+        "nrtaLevel": "县级",
+        "nrtaLicense": "3409005",
+        "institution": "上海市浦东新区融媒体中心",
         "sourceLists": 1,
         "aliasSource": "derived",
         "frequencySources": [
@@ -24359,7 +24441,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/FM1011.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -24392,8 +24475,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "1310002",
+        "institution": "南京人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=426&logo",
@@ -24402,7 +24485,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/FM966city.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -24429,14 +24513,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "3310008",
+        "institution": "淮安广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "淮安经典992",
         "logoCandidate": "https://radio.0472.org/?id=853&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -24462,13 +24547,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "3310012",
+        "institution": "扬州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=856&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -24505,8 +24591,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "3310013",
+        "institution": "盐城广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=886&logo",
@@ -24514,7 +24600,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/FM882-AM900.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -24541,14 +24628,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "3410016",
+        "institution": "苏州市吴江区融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "声动吴江891",
         "logoCandidate": "https://radio.0472.org/?id=1624&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -24574,13 +24662,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1210001",
-        "institution": "江苏人民广播电台",
+        "nrtaLicense": "3410015",
+        "institution": "张家港市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2257&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -27281,7 +27370,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/ycFM980.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -27330,7 +27420,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/FM915-xinwen.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -27928,14 +28019,18 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
       "id": "dysrmtzxzhgbdyzs.cn",
       "number": "3211811001",
       "name": "丹阳综合广播",
-      "aliases": [],
+      "aliases": [
+        "丹阳市融媒体中心综合广播 FM97.9 丹阳之声",
+        "丹阳综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -27970,7 +28065,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -28380,7 +28476,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/js/FM1055.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -29054,7 +29151,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/zj/AM810news.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -29094,7 +29192,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/zj/FM1045.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -29127,8 +29226,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "3311002",
+        "institution": "杭州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=934&logo",
@@ -29137,7 +29236,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/zj/AM954news.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -29168,8 +29268,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "3311002",
+        "institution": "杭州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1232&logo",
@@ -29177,7 +29277,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -29203,14 +29304,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "1047 NiceFM",
         "logoCandidate": "https://radio.0472.org/?id=1234&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "institution": "宁波市镇海区广播电视台",
+        "nrtaLicense": "3411064",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -29234,12 +29336,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1629&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "institution": "海宁市广播电视台",
+        "nrtaLicense": "3411053",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -29270,8 +29373,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "3411003",
+        "institution": "杭州市萧山区融媒体中心（杭州市萧山区广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1714&logo",
@@ -29279,7 +29382,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/zj/FM1079xiaoshan.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -29303,12 +29407,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
+        "nrtaLicense": "3411024",
+        "institution": "乐清市融媒体中心（乐清市广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1965&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -29332,12 +29437,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1211001",
-        "institution": "浙江人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2073&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "institution": "长兴县融媒体中心",
+        "nrtaLicense": "3411020",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -29371,7 +29477,8 @@
         "sourceName": "浙江音乐调频·动听968",
         "logoCandidate": "https://live.fanmingming.com/radio/动听968.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -29588,7 +29695,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2545&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -29616,7 +29724,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3311002",
         "institution": "杭州广播电视台",
         "sourceLists": 1,
@@ -30079,7 +30187,11 @@
       "id": "nhxwzhgb.cn",
       "number": "3302261001",
       "name": "宁海新闻综合广播",
-      "aliases": [],
+      "aliases": [
+        "宁海新闻综合广播 FM98.9",
+        "宁海综合广播",
+        "宁海新闻综合"
+      ],
       "mediaType": "radio",
       "category": "news",
       "level": "county",
@@ -30113,7 +30225,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -31249,7 +31362,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/绍兴之声.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -31428,7 +31542,10 @@
       "id": "szzhgb-330683.cn",
       "number": "3306831001",
       "name": "嵊州综合广播",
-      "aliases": [],
+      "aliases": [
+        "嵊州综合广播 FM100.3",
+        "嵊州综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -31463,7 +31580,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -31596,7 +31714,9 @@
       "id": "wygb.cn",
       "number": "3307231001",
       "name": "武义广播",
-      "aliases": [],
+      "aliases": [
+        "武义"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -31629,7 +31749,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "derived"
       }
     },
     {
@@ -33537,12 +33658,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3412058",
+        "institution": "阜南县广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2559&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -33566,12 +33688,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/安徽之声.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -33595,12 +33718,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/安徽高速之声.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -33627,14 +33751,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "安徽戏曲广播·动听995",
         "logoCandidate": "https://live.fanmingming.com/radio/安徽戏曲广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -33660,13 +33785,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/安徽故事广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -33702,8 +33828,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "省",
-        "nrtaLicense": "3312003",
-        "institution": "阜阳广播电视台",
+        "nrtaLicense": "3212001",
+        "institution": "安徽广播电视台",
         "sourceLists": 1,
         "aliasSource": "derived",
         "frequencySources": [
@@ -33915,7 +34041,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -33958,7 +34085,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/ah/FM120.6-jiaotong.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -34167,7 +34295,9 @@
       "id": "hyrmgbdt.cn",
       "number": "3403211001",
       "name": "怀远人民广播电台",
-      "aliases": [],
+      "aliases": [
+        "怀远人民广播电台 FM95.1"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -34202,7 +34332,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "curated"
       }
     },
     {
@@ -34816,7 +34947,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/ah/FM977-music.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -35655,7 +35787,10 @@
       "id": "gdzhgb.cn",
       "number": "3418821001",
       "name": "广德综合广播",
-      "aliases": [],
+      "aliases": [
+        "广德综合广播 FM89.3",
+        "广德综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -35689,7 +35824,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -36145,7 +36281,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -36177,7 +36314,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=472&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -36209,7 +36347,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=473&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -36246,8 +36385,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
+        "nrtaLicense": "1313003",
+        "institution": "厦门人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=958&logo",
@@ -36255,7 +36394,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/fj/FM101.2-AM801.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -36282,14 +36422,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1213001",
-        "institution": "福建人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "畅行876",
         "logoCandidate": "https://radio.0472.org/?id=1206&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "institution": "福州广播电视台",
+        "nrtaLicense": "3313002",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -36321,7 +36462,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/福建汽车音乐广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -36509,7 +36651,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -37556,7 +37699,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -37956,7 +38100,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/jx/FM105.4-jiaotong.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38012,7 +38157,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38068,7 +38214,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38124,7 +38271,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38150,13 +38298,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3214001",
-        "institution": "江西广播电视台",
+        "nrtaLicense": "3314009",
+        "institution": "赣州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=973&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -38189,7 +38338,8 @@
         "sourceName": "江西故事广播潮台969",
         "logoCandidate": "https://radio.0472.org/?id=1235&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38223,7 +38373,8 @@
         "sourceName": "江西旅游广播iFM97.4",
         "logoCandidate": "https://live.fanmingming.com/radio/江西旅游广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -38253,7 +38404,8 @@
         "sourceLists": 1,
         "sourceName": "江西故事广播·潮台969",
         "logoCandidate": "https://live.fanmingming.com/radio/江西故事广播.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -39333,7 +39485,11 @@
       "id": "dxxwzhgb-361181.cn",
       "number": "3611811002",
       "name": "德兴新闻综合广播",
-      "aliases": [],
+      "aliases": [
+        "德兴新闻综合广播 FM98.0",
+        "德兴综合广播",
+        "德兴新闻综合"
+      ],
       "mediaType": "radio",
       "category": "news",
       "level": "county",
@@ -39367,7 +39523,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -39897,8 +40054,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3215001",
+        "institution": "山东广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=520&logo",
@@ -39908,7 +40065,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -39953,8 +40111,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3215001",
+        "institution": "山东广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=522&logo",
@@ -39964,7 +40122,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -39991,14 +40150,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315003",
+        "institution": "青岛广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "青岛广播爱车940",
         "logoCandidate": "https://radio.0472.org/?id=1007&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -40024,13 +40184,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315018",
+        "institution": "济宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1011&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -40056,13 +40217,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315006",
+        "institution": "临沂广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1012&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -40086,12 +40248,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315007",
+        "institution": "淄博广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1396&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -40117,13 +40280,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315003",
+        "institution": "青岛广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1573&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -40149,13 +40313,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3415070",
+        "institution": "桓台县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1675&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -40186,8 +40351,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3315010",
+        "institution": "潍坊广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1774&logo",
@@ -40195,7 +40360,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -40221,13 +40387,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3315017",
-        "institution": "聊城广播电视台",
+        "nrtaLicense": "3415055",
+        "institution": "新泰市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=3289&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -40558,7 +40725,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sd/FM93.6.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -40601,7 +40769,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sd/FM92.2.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -40909,7 +41078,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -40937,7 +41107,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "3315003",
         "institution": "青岛广播电视台",
         "sourceLists": 1,
@@ -40967,7 +41137,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "单列市",
         "nrtaLicense": "3315003",
         "institution": "青岛广播电视台",
         "sourceLists": 1
@@ -42098,14 +42268,17 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sd/FM88.7-Simulradio.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
       "id": "wfswcqcszs.cn",
       "number": "3707001005",
       "name": "潍坊市潍城区城市之声",
-      "aliases": [],
+      "aliases": [
+        "潍坊市潍城区 FM100.8城市之声"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "city",
@@ -42139,7 +42312,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "curated"
       }
     },
     {
@@ -43660,7 +43834,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sd/heze-music.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -44231,7 +44406,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -44257,14 +44433,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "AI潮流音乐台·Big Radio",
         "logoCandidate": "https://radio.0472.org/?id=1173&logo",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "curated",
+        "note": "仅源清单线索，无机构级别依据；疑为网络电台（Big Radio），非广电机构"
       }
     },
     {
@@ -44308,7 +44483,9 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -44335,14 +44512,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLicense": "3416090",
+        "institution": "通许县广播电视台（通许县融媒体中心）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "通许融媒1026",
         "logoCandidate": "https://radio.0472.org/?id=2419&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -44368,13 +44546,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLicense": "3416053",
+        "institution": "兰考县广播电视台（兰考县融媒体中心）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2551&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -44405,8 +44584,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3216001",
-        "institution": "河南广播电视台",
+        "nrtaLicense": "3416089",
+        "institution": "杞县广播电视台（杞县融媒体中心）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=3279&logo",
@@ -44414,7 +44593,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/henan/FM96.9.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -44784,7 +44964,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3316002",
         "institution": "郑州广播电视台",
         "sourceLists": 1,
@@ -44817,7 +44997,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3316002",
         "institution": "郑州广播电视台",
         "sourceLists": 1,
@@ -44850,7 +45030,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3316002",
         "institution": "郑州广播电视台",
         "sourceLists": 1,
@@ -44883,7 +45063,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3316002",
         "institution": "郑州广播电视台",
         "sourceLists": 1,
@@ -44916,7 +45096,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3316002",
         "institution": "郑州广播电视台",
         "sourceLists": 1,
@@ -45626,7 +45806,10 @@
       "id": "rzxwzhgb.cn",
       "number": "4104821001",
       "name": "汝州新闻综合广播",
-      "aliases": [],
+      "aliases": [
+        "汝州综合广播",
+        "汝州新闻综合"
+      ],
       "mediaType": "radio",
       "category": "news",
       "level": "county",
@@ -45659,7 +45842,8 @@
         "frequencySources": [
           "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "derived"
       }
     },
     {
@@ -46562,7 +46746,9 @@
       "id": "yzrmgbdttp.cn",
       "number": "4110811001",
       "name": "禹州人民广播电台调频",
-      "aliases": [],
+      "aliases": [
+        "禹州人民广播电台 调频FM93.4"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -46597,7 +46783,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "curated"
       }
     },
     {
@@ -46945,7 +47132,10 @@
       "id": "xyzhgb-411329.cn",
       "number": "4113291001",
       "name": "新野综合广播",
-      "aliases": [],
+      "aliases": [
+        "新野综合广播 FM89.8",
+        "新野综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -46980,7 +47170,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -47416,7 +47607,9 @@
       "number": "4116811001",
       "name": "项城综艺交通广播",
       "aliases": [
-        "项城936项城综艺交通"
+        "项城936项城综艺交通",
+        "项城936 项城综艺交通广播",
+        "项城综艺交通"
       ],
       "mediaType": "radio",
       "category": "traffic",
@@ -47441,7 +47634,7 @@
         "institution": "项城市广播电视台（项城市融媒体中心）",
         "sourceLists": 1,
         "sourceName": "项城936 项城综艺交通广播",
-        "aliasSource": "derived"
+        "aliasSource": "mixed"
       }
     },
     {
@@ -47958,7 +48151,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=527&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48002,7 +48196,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48046,7 +48241,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48086,7 +48282,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hubei/hubei-FM107.8.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48112,13 +48309,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3217001",
-        "institution": "湖北广播电视台",
+        "nrtaLicense": "3317008",
+        "institution": "荆州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1556&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -48142,12 +48340,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3217001",
-        "institution": "湖北广播电视台",
+        "nrtaLicense": "3417043",
+        "institution": "蕲春县融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2184&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -48174,14 +48373,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3217001",
-        "institution": "湖北广播电视台",
+        "nrtaLicense": "1317007",
+        "institution": "宜昌人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "宜昌魅力930",
         "logoCandidate": "https://radio.0472.org/?id=2281&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -48213,7 +48413,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/湖北亲子广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48257,7 +48458,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48289,7 +48491,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/湖北资讯广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -48520,7 +48723,8 @@
         "aliasSource": "derived",
         "logoSource": "http://pic.qingting.fm/2015/0617/2015061718015278.jpg",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 JPEG 转真 PNG；883x724 content 883x724"
+        "logoCheck": "源站直取 JPEG 转真 PNG；883x724 content 883x724",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -48546,7 +48750,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3317002",
         "institution": "武汉广播电视台",
         "sourceLists": 1
@@ -48575,7 +48779,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3317002",
         "institution": "武汉广播电视台",
         "sourceLists": 1
@@ -48619,7 +48823,9 @@
       "number": "4201151002",
       "name": "江夏综合广播魅力城市生活音乐广播",
       "aliases": [
-        "江夏综合广播魅力FM1064城市生活音乐"
+        "江夏综合广播魅力FM1064城市生活音乐",
+        "江夏综合广播 魅力FM1064城市生活音乐广播",
+        "江夏综合广播魅力城市生活音乐"
       ],
       "mediaType": "radio",
       "category": "music",
@@ -48644,7 +48850,7 @@
         "institution": "武汉市江夏区融媒体中心（武汉市江夏区广播电视台）",
         "sourceLists": 1,
         "sourceName": "江夏综合广播 魅力FM1064城市生活音乐广播",
-        "aliasSource": "derived"
+        "aliasSource": "mixed"
       }
     },
     {
@@ -48849,7 +49055,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hubei/FM920.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -49597,7 +49804,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hubei/FM106.8.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -50680,7 +50888,8 @@
         "sourceName": "湖南金鹰955",
         "logoCandidate": "https://radio.0472.org/?id=523&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50709,7 +50918,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=524&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50753,7 +50963,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hunan/FM1028news.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50782,7 +50993,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=526&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50811,7 +51023,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1057&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50860,7 +51073,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50892,7 +51106,8 @@
         "evidenceBasis": "仅机构在册",
         "logoSource": "http://pic.qingting.fm/2021/0809/20210809021518.png",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500"
+        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -50921,7 +51136,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/摩登音乐台.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -51109,7 +51325,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1052&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -51152,7 +51369,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/hunan/FM88.6gou.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -51180,7 +51398,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3318002",
         "institution": "长沙广播电视台",
         "sourceLists": 1,
@@ -51210,7 +51428,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3318002",
         "institution": "长沙广播电视台",
         "sourceLists": 1
@@ -51458,7 +51676,9 @@
       "id": "hyxzhgbqcyydt.cn",
       "number": "4304211001",
       "name": "衡阳县综合广播汽车音乐电台",
-      "aliases": [],
+      "aliases": [
+        "衡阳县综合广播 FM105.6汽车音乐电台"
+      ],
       "mediaType": "radio",
       "category": "music",
       "level": "county",
@@ -51492,7 +51712,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "curated"
       }
     },
     {
@@ -53089,7 +53310,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -53116,14 +53338,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳交通频率-快乐1062",
         "logoCandidate": "https://radio.0472.org/?id=497&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -53150,14 +53373,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳音乐频率-飞扬971",
         "logoCandidate": "https://radio.0472.org/?id=498&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -53184,14 +53408,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳生活频率-生活942",
         "logoCandidate": "https://radio.0472.org/?id=499&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -53218,14 +53443,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "深圳新闻频率-先锋898",
         "logoCandidate": "https://radio.0472.org/?id=1074&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市"
       }
     },
     {
@@ -53258,8 +53484,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "3319012",
+        "institution": "阳江广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1425&logo",
@@ -53268,7 +53494,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gd/yjFM895.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -53292,12 +53519,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "3419056",
+        "institution": "鹤山市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1464&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -53321,12 +53549,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "3419053",
+        "institution": "台山市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2443&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -53352,13 +53581,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3219001",
-        "institution": "广东广播电视台",
+        "nrtaLicense": "3319020",
+        "institution": "肇庆广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=3285&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -53585,7 +53815,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3319003",
         "institution": "广州广播电视台",
         "sourceLists": 1
@@ -53949,9 +54179,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "2319004",
-        "institution": "深圳电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "sourceLists": 1
       }
     },
@@ -53988,9 +54218,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "2319004",
-        "institution": "深圳电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "sourceLists": 1,
         "sourceName": "深圳私家车广播 FM94.2",
         "aliasSource": "mixed",
@@ -54025,9 +54255,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "2319004",
-        "institution": "深圳电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "sourceLists": 1,
         "aliasSource": "derived"
       }
@@ -54055,9 +54285,9 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
-        "nrtaLicense": "2319004",
-        "institution": "深圳电视台",
+        "nrtaLevel": "单列市",
+        "nrtaLicense": "1319003",
+        "institution": "深圳人民广播电台",
         "sourceLists": 1
       }
     },
@@ -54520,14 +54750,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "2319022",
-        "institution": "佛山电视台",
+        "nrtaLicense": "1319016",
+        "institution": "佛山人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "佛山电台924",
         "logoCandidate": "https://radio.0472.org/?id=1067&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -54554,8 +54785,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "地市",
-        "nrtaLicense": "2319022",
-        "institution": "佛山电视台",
+        "nrtaLicense": "1319016",
+        "institution": "佛山人民广播电台",
         "sourceLists": 1
       }
     },
@@ -54790,7 +55021,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -54834,7 +55066,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -55030,7 +55263,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gd/FM94.9.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -55622,7 +55856,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -55665,7 +55900,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gd/qyFM959.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -56872,7 +57108,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=590&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -56899,14 +57136,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320004",
+        "institution": "桂林广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "桂林电台最爱912",
         "logoCandidate": "https://radio.0472.org/?id=1078&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -56930,12 +57168,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320004",
+        "institution": "桂林广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1080&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -56959,12 +57198,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320014",
+        "institution": "来宾广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1081&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -56988,12 +57228,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320002",
+        "institution": "南宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1085&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -57017,12 +57258,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320002",
+        "institution": "南宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1090&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -57049,14 +57291,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320002",
+        "institution": "南宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "南宁快乐895",
         "logoCandidate": "https://radio.0472.org/?id=1092&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -57083,14 +57326,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320002",
+        "institution": "南宁广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "南宁经典1049",
         "logoCandidate": "https://radio.0472.org/?id=1094&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -57114,12 +57358,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3220001",
-        "institution": "广西广播电视台",
+        "nrtaLicense": "3320012",
+        "institution": "钦州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1373&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -57154,7 +57399,8 @@
         "aliasSource": "derived",
         "logoSource": "https://pic.qingting.fm/2015/0225/20150225111148873.png",
         "logoSourceTier": 3,
-        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500"
+        "logoCheck": "源站直取 PNG 转真 PNG；500x500 content 500x500",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -57183,7 +57429,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/广西女主播.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -57356,7 +57603,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3320002",
         "institution": "南宁广播电视台",
         "sourceLists": 1,
@@ -57867,7 +58114,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1372&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -59099,13 +59347,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "1222001",
+        "institution": "重庆人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=376&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -59129,12 +59378,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "1222001",
+        "institution": "重庆人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1330&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -59173,8 +59423,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "1022004",
-        "institution": "涪陵区人民广播电台",
+        "nrtaLicense": "1222001",
+        "institution": "重庆人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1437&logo",
@@ -59184,7 +59434,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60192,7 +60443,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60236,7 +60488,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60281,7 +60534,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60310,7 +60564,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=453&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60337,14 +60592,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLicense": "3323002",
+        "institution": "成都广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "AsiaFM成都96.5",
         "logoCandidate": "https://radio.0472.org/?id=1851&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -60368,12 +60624,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLicense": "3423014",
+        "institution": "成都市双流区融媒体中心（成都市双流区广播电视台）",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2255&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -60399,14 +60656,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
+        "nrtaLicense": "3323002",
+        "institution": "成都广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "成都潮台88.7",
         "logoCandidate": "https://radio.0472.org/?id=2400&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -60433,14 +60691,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
-        "evidenceTier": "B",
+        "evidenceTier": "D",
         "sourceLists": 1,
         "sourceName": "城市96.5",
         "logoCandidate": "https://radio.0472.org/?id=2401&logo",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "evidenceBasis": "仅源清单线索",
+        "aliasSource": "mixed",
+        "note": "仅源清单线索，无机构级别依据；原名「城市96.5」，运营方未查到"
       }
     },
     {
@@ -60466,14 +60723,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3223001",
-        "institution": "四川广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "935爱旅游",
         "logoCandidate": "https://radio.0472.org/?id=2543&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "institution": "都江堰市融媒体中心",
+        "nrtaLicense": "3423017",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -60517,7 +60775,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60546,7 +60805,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/四川之声.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60578,7 +60838,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/四川私家车广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -60796,7 +61057,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -60976,7 +61238,9 @@
       "id": "jtzhgbcdndyyhjhsy.cn",
       "number": "5101211002",
       "name": "金堂综合广播成都年代音乐怀旧好声音",
-      "aliases": [],
+      "aliases": [
+        "金堂综合广播FM88.9 成都年代音乐怀旧好声音"
+      ],
       "mediaType": "radio",
       "category": "music",
       "level": "county",
@@ -61010,7 +61274,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "curated"
       }
     },
     {
@@ -61795,7 +62060,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sc/FM96.7-AM711.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -62119,7 +62385,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -62202,7 +62469,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sc/njFM1027.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -62729,7 +62997,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1392&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -62772,14 +63041,18 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/sc/FM104.2-story.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
       "id": "xzzhgbqcyygb.cn",
       "number": "5115041001",
       "name": "叙州综合广播汽车音乐广播",
-      "aliases": [],
+      "aliases": [
+        "叙州综合广播 汽车音乐广播FM94.2",
+        "叙州综合广播汽车音乐"
+      ],
       "mediaType": "radio",
       "category": "music",
       "level": "county",
@@ -62813,7 +63086,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "mixed"
       }
     },
     {
@@ -63981,7 +64255,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -64014,8 +64289,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3224001",
-        "institution": "贵州广播电视台",
+        "nrtaLicense": "3324006",
+        "institution": "黔西南布依族苗族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1657&logo",
@@ -64024,7 +64299,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gz/FM88.3-jiaotong.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -64116,7 +64392,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -64208,7 +64485,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -64293,7 +64571,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -64337,7 +64616,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -64635,7 +64915,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gz/FM1029.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -65671,7 +65952,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=595&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -65721,7 +66003,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -65748,13 +66031,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLicense": "3325014",
+        "institution": "昭通广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1122&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -65793,8 +66077,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLicense": "3325004",
+        "institution": "德宏傣族景颇族自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1878&logo",
@@ -65804,7 +66088,8 @@
           "http://www.guangbomi.com/live/yn/dhFM910.html",
           "http://www.guangbomi.com/live/yn/honghe-minzu.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -65830,14 +66115,15 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLicense": "3325002",
+        "institution": "昆明广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "昆明NEW",
         "logoCandidate": "https://radio.0472.org/?id=2311&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -65868,8 +66154,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3225001",
-        "institution": "云南广播电视台",
+        "nrtaLicense": "3425095",
+        "institution": "香格里拉市融媒体中心",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/云南旅游广播.png",
@@ -65877,7 +66163,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/yn/FM99-lvyou.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -65910,7 +66197,8 @@
         "sourceName": "云南教育广播·知道分子频道",
         "logoCandidate": "https://live.fanmingming.com/radio/云南教育广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -66050,7 +66338,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2309&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -66093,7 +66382,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/yn/FM105-laonian.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -66128,7 +66418,7 @@
         "nrta": "2026-11",
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市",
+        "nrtaLevel": "省会",
         "nrtaLicense": "3325002",
         "institution": "昆明广播电视台",
         "sourceLists": 1,
@@ -66432,7 +66722,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -66680,7 +66971,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2028&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -67929,7 +68221,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=629&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -67973,7 +68266,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68750,7 +69044,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68794,7 +69089,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68844,7 +69140,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68888,7 +69185,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68917,7 +69215,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/陕西经济广播.png",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68950,7 +69249,8 @@
         "sourceName": "陕西都市广播·陕广新闻",
         "logoCandidate": "https://live.fanmingming.com/radio/陕西都市广播.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -68984,7 +69284,8 @@
         "sourceName": "陕西青少广播·好听1055",
         "logoCandidate": "https://live.fanmingming.com/radio/好听1055.png",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -70443,8 +70744,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLicense": "1228001",
+        "institution": "甘肃人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=481&logo",
@@ -70454,7 +70755,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -70545,8 +70847,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLicense": "1228001",
+        "institution": "甘肃人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=484&logo",
@@ -70555,7 +70857,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -70579,12 +70882,13 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLicense": "1228001",
+        "institution": "甘肃人民广播电台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=485&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -70613,8 +70917,8 @@
         "evidenceTier": "B",
         "evidenceBasis": "仅机构在册",
         "nrtaLevel": "省",
-        "nrtaLicense": "2228001",
-        "institution": "甘肃电视台",
+        "nrtaLicense": "1228001",
+        "institution": "甘肃人民广播电台",
         "sourceLists": 1,
         "aliasSource": "derived"
       }
@@ -70897,7 +71201,9 @@
       "id": "yczhgb-620321.cn",
       "number": "6203211001",
       "name": "永昌综合广播",
-      "aliases": [],
+      "aliases": [
+        "永昌综合"
+      ],
       "mediaType": "radio",
       "category": "general",
       "level": "county",
@@ -70932,7 +71238,8 @@
           "https://github.com/YuanHsing/freed/raw/master/tv/live.txt",
           "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "aliasSource": "derived"
       }
     },
     {
@@ -71122,7 +71429,8 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/gs/FM91.9.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -71166,7 +71474,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -72366,7 +72675,8 @@
         "sourceLists": 1,
         "sourceName": "青海新闻综合广播 青海之声",
         "logoCandidate": "https://radio.0472.org/?id=615&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -72395,7 +72705,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1146&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -72914,13 +73225,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3330002",
-        "institution": "银川广播电视台",
+        "nrtaLicense": "3230001",
+        "institution": "宁夏广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1294&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -72953,8 +73265,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3330002",
-        "institution": "银川广播电视台",
+        "nrtaLicense": "3230001",
+        "institution": "宁夏广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2244&logo",
@@ -72964,7 +73276,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74287,7 +74600,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=618&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74319,7 +74633,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=619&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74351,7 +74666,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=620&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74383,7 +74699,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=621&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74409,13 +74726,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331004",
+        "institution": "克孜勒苏柯尔克孜自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=626&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74459,7 +74777,8 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74491,7 +74810,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1160&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74523,7 +74843,8 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1761&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {
@@ -74549,13 +74870,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331008",
+        "institution": "伊犁哈萨克自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1884&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74581,13 +74903,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331008",
+        "institution": "伊犁哈萨克自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1885&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74595,7 +74918,8 @@
       "number": "6500001021",
       "name": "克拉玛依融媒综合广播",
       "aliases": [
-        "克拉玛依融媒FM92.6综合"
+        "克拉玛依融媒FM92.6综合",
+        "克拉玛依融媒综合"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -74620,8 +74944,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331003",
+        "institution": "克拉玛依广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2032&logo",
@@ -74630,7 +74954,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74638,7 +74963,8 @@
       "number": "6500001022",
       "name": "克拉玛依融媒音乐广播",
       "aliases": [
-        "克拉玛依融媒FM97.1音乐"
+        "克拉玛依融媒FM97.1音乐",
+        "克拉玛依融媒音乐"
       ],
       "mediaType": "radio",
       "category": "music",
@@ -74663,8 +74989,8 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331003",
+        "institution": "克拉玛依广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2033&logo",
@@ -74673,7 +74999,8 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74699,13 +75026,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331002",
+        "institution": "乌鲁木齐广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2298&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省会"
       }
     },
     {
@@ -74731,13 +75059,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331011",
+        "institution": "博尔塔拉蒙古自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2406&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74763,13 +75092,14 @@
       ],
       "refs": {
         "nrta": "2026-11",
-        "nrtaLicense": "3231001",
-        "institution": "新疆广播电视台",
+        "nrtaLicense": "3331011",
+        "institution": "博尔塔拉蒙古自治州广播电视台",
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2407&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "地市"
       }
     },
     {
@@ -74800,7 +75130,8 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "nrtaLevel": "省"
       }
     },
     {

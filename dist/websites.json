@@ -1,6 +1,6 @@
 {
   "schema": "cnrtinfos/websites/v1",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-24",
   "updatedAt": "2026-12-02",
   "note": "在线视频 / 音频 / 直播网站图标与基本信息；图标版权归各网站及公司所有，仅作目录识别与链接展示。",
   "licenseNote": "networkLicense 记录《信息网络传播视听节目许可证》对应关系：holder 为目录中的持证机构全称，list 为目录发布日，no 为许可证号（仅收录官网/证书可核实的号码），issuedAt 为该号发证日期（仅广西广播电视台有公开证书）。ownership 区分国有（state）、国有参股（state-invested）与民营（private）。",

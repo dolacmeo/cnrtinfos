@@ -18,7 +18,7 @@
       "url": "https://www.nrta.gov.cn/art/2026/10/14/art_69_74218.html",
       "fetchedAt": "2026-09-30", "publishedAt": "2026-10-14", "path": "data/cnnrta/raw/2026-09/prefecture.xlsx" }
   ],
-  "stats": { "channels": 4433, "tv": 2662, "radio": 1771, "logos": 1601 },
+  "stats": { "channels": 4421, "tv": 2662, "radio": 1759, "logos": 1895 },
   "idRule": "台号 10 位 = [区划6][类型1][编号3] …",
   "broadcasters": [],
   "carriers": [],
@@ -85,6 +85,11 @@
 | `refs.frequencyUpdatedAt` | string | 该频道频率数据的**源表日期**；跨年度来源时用它标出代差，如 `2016-09-30` |
 | `refs.aliasSource` | `derived` \| `curated` \| `mixed` | 别名来源：规则派生 / 网络人工 / 两者兼有；无别名时缺省 |
 | `refs.aliasRefs` | object | curated 别名 → 来源 URL，逐条可追溯 |
+| `refs.iptv` | object | 境内 IPTV / 互动电视 / 有线专有轮播 / 融媒自办 / 移动电视名录标记：`kind`、`operator`，移动电视另记 `nrtaListed`；名录见 `data/iptv/channels.tsv` |
+| `refs.paidLicense` | string | 总局《付费频道名录》许可证号（`PT…`），来自 2018-02 版等历史名录 |
+| `refs.specialChannel` | string | 专用频道说明（如「卫星数字专用频道」） |
+| `refs.closedAt` / `closedEvidence` / `closedSource` | string | 停播日期、依据与来源 URL |
+| `refs.logoSourceEvidence` | string | 台标取自实拍截图时的说明（帧号与抓取日期） |
 
 ### 频道别名来源
 
@@ -208,8 +213,8 @@
 总局这两张表的发布时间另在 `dist/cnrtinfos.json` 的 `sources` 段逐份标注：
 `fetchedAt` 记数据覆盖/自述截止日，`publishedAt` 记总局页面发布日，`url` 记发布页。
 
-现状：**1,308 个频道 / 3,050 条**频率，其中 908 个频道带来源日期；
-仍无频率的 463 个广播频道（县级 161 / 省级 198 / 市级 89 / 中央 15），主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
+现状：**1,309 个频道 / 3,021 条**频率，其中 904 个频道带来源日期；
+仍无频率的 450 个广播频道（县级 147 / 省级 197 / 市级 91 / 中央 15），主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
 
 ## 分类（category）
 

@@ -25,6 +25,8 @@ jobs:
         run: python scripts/gen_broadcasters.py --check
       - name: National channel codes match the snapshot
         run: python scripts/gen_nrta_code.py --check
+      - name: Channel aliases match generator output
+        run: python scripts/gen_aliases.py --check
       - name: Build artifacts are reproducible
         run: python scripts/build.py --check
       - name: Web artifacts are reproducible

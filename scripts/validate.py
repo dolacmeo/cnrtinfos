@@ -19,6 +19,7 @@
 
 检查项（WARN）：
     - 台标宽度 < 100px、内容重复、未被引用的多余 PNG；
+      （内容重复：已登记在 data/channels/logo-shared.tsv 的共用组除外）；
     - 台标来源清单缺失 URL。
 
 仅产物模式：目录里没有 `data/` 时（下游只嵌入 dist/ + images/ + scripts/），
@@ -36,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 DATA = ROOT / "data"
+SHARED = DATA / "channels" / "logo-shared.tsv"
 FULL = DIST / "cnrtinfos.json"
 MIN = DIST / "channels.min.json"
 SCHEMA = DIST / "schema.json"
@@ -78,8 +80,9 @@ def load(path: Path):
 
 
 def check_no_streams() -> None:
+    tmp = ROOT / "tmp"   # 采集缓存与一次性草稿（.gitignore 排除，不入库），不参与红线扫描
     for path in ROOT.rglob("*"):
-        if not path.is_file() or ".git" in path.parts:
+        if not path.is_file() or ".git" in path.parts or tmp in path.parents:
             continue
         if path.suffix.lower() in SKIP_SUFFIX:
             continue
@@ -361,7 +364,8 @@ def check_channels(doc: dict) -> None:
                 err(f"港澳台频道缺 {key}: {label} ({num})")
 
         # dist 不存台标路径：按「images/channels/raw/<台号>.png」约定直接检查文件
-        if not (LOGO_DIR / f"{num}.png").exists():
+        # （raw 里 SVG 优先于 PNG，两种都算有台标）
+        if not (LOGO_DIR / f"{num}.png").exists() and not (LOGO_DIR / f"{num}.svg").exists():
             no_logo += 1
     if no_logo:
         warnings.append(f"{no_logo} 个频道暂无台标")
@@ -435,12 +439,29 @@ def check_refs(doc: dict) -> None:
             err(f"refs.nrtaLicense 与 license 不一致: {ch.get('id')} {lic} vs {ch['license']}")
 
 
+def load_shared() -> dict[str, int]:
+    """共用台标清单 data/channels/logo-shared.tsv：台号 → 组序号。仅产物模式下没有这个文件。"""
+    groups: dict[str, int] = {}
+    if not SHARED.exists():
+        return groups
+    for i, line in enumerate(SHARED.read_text(encoding="utf-8").splitlines()[1:], 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        for num in line.split("\t", 1)[0].split(","):
+            num = num.strip()
+            if num:
+                groups[num] = i
+    return groups
+
+
 def check_logos(doc: dict) -> None:
     """台标文件与 channels[].refs.logoSource 的一致性（不再有独立 sources.json）。"""
     channels = doc.get("channels", [])
     paths = sorted(LOGO_DIR.glob("*.png")) + sorted(LOGO_DIR.glob("*.svg"))
     present = {p.stem for p in paths}
     digests: dict[str, str] = {}
+    shared = load_shared()
+    hit_groups: set[int] = set()
     for path in paths:
         data = path.read_bytes()
         if path.suffix.lower() == ".png":
@@ -458,9 +479,16 @@ def check_logos(doc: dict) -> None:
                 warn(f"{path.name}: SVG 缺 viewBox，无法统一缩放")
         digest = hashlib.sha256(data).hexdigest()
         if digest in digests:
-            warn(f"{path.name}: 与 {digests[digest]} 内容重复")
+            other = digests[digest]
+            mine = shared.get(path.stem)
+            if mine is not None and mine == shared.get(other.rsplit(".", 1)[0]):
+                hit_groups.add(mine)
+            else:
+                warn(f"{path.name}: 与 {other} 内容重复")
         else:
             digests[digest] = path.name
+    for g in sorted(set(shared.values()) - hit_groups):
+        warn(f"logo-shared.tsv 第 {g} 组已不再重复，可清理")
     referenced = {ch["number"] for ch in channels if ch["number"] in present}
     for stem in sorted(present - referenced):
         warn(f"{stem}: 未被任何频道引用")
