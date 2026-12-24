@@ -190,6 +190,9 @@ def build(version: str, since_commit: str | None = None) -> str:
     total = tv["channels"] + radio["channels"]
     logos = tv["logos"] + radio["logos"]
     changes = main_commits(since_commit)
+    missing_radio = [c for c in load("radio.json")["channels"] if not c.get("frequencies")]
+    missing_radio_hmt = sum(1 for c in missing_radio
+                            if (c.get("region") or {}).get("province") in ("台湾", "香港", "澳门"))
 
     lines = [
         "# CNRTINFOS %s" % version,
@@ -261,7 +264,8 @@ def build(version: str, since_commit: str | None = None) -> str:
         "- %d 个频道无公开台标（电视 %d / 广播 %d），按 docs/decisions.md 允许长期空缺，不生成假图；" % (
             tv["logoMissing"] + radio["logoMissing"], tv["logoMissing"], radio["logoMissing"]),
         "- %d 个广播频道暂无频率（大陆 28 / 港澳台 39）；" % (
-            radio["channels"] - radio["frequencies"]),
+            radio["channels"] - radio["frequencies"],
+            len(missing_radio) - missing_radio_hmt, missing_radio_hmt),
         "- 总局频率表自述更新至 2016-09-30，增量靠省局 / 台站官网补录，逐条带来源层级。",
         "",
     ]
