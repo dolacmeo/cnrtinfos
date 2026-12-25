@@ -10,15 +10,15 @@
 > **权威口径**：中国的播出机构、频道频率、网络视听持证都是行政许可事项，凡总局已公布的数据
 > 一律以其为**最终依据**；台站官网、省局公示、百科、聚合站、社区库只能补总局未覆盖的字段，不得推翻。
 >
-> 当前版本 **20261207**（版本号即发布日，格式 `YYYYMMDD`）。
+> 最新 Release **20261225**（版本号即发布日，格式 `YYYYMMDD`）；`main` 当前内容尚未发布。
 
 ## 是什么
 
-- 4,421 条频道记录（电视 2,662 + 广播 1,759），每条一个台号（国内 / 港澳台 10 位）+ 一个永不改变的字符串 ID
+- 4,540 条频道记录（电视 2,736 + 广播 1,804），每条一个台号（国内 / 港澳台 10 位）+ 一个永不改变的字符串 ID
 - 港澳台频道：`name` / `group` 保留繁体，`nameHans` / `groupHans` 提供简体，便于检索与展示
-- 2,292 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
-- 台标原始版 1,895 张（按台号命名，PNG / SVG）；另有 2,526 个频道暂无台标，缺口允许长期空缺（口径见 [docs/decisions.md](docs/decisions.md)）
-- 广播频率 3,021 条，覆盖 1,309 个广播频道（来源含总局《经批准可使用频率频道表》、江苏省局 2024 年在播频率名录，以及百科、聚合站等参考来源；逐条带来源与来源层级）
+- 2,374 条频道带别名（名称规则派生 + 省级频道网络简称 + 旧称/简称人工补录），来源标记可区分
+- 台标原始版 2,083 张（按台号命名，PNG / SVG）；另有 2,457 个频道暂无台标，缺口允许长期空缺（口径见 [docs/decisions.md](docs/decisions.md)）
+- 广播频率 3,122 条，覆盖 1,348 个广播频道（来源含总局《经批准可使用频率频道表》、江苏省局 2024 年在播频率名录，以及百科、聚合站等参考来源；逐条带来源与来源层级）
 - 播出机构名录（411 家持证台：持证号、电视/广播频道数）与广电总局原始名录快照：地级以上 386 家、教育台 25 家、付费频道 72 条、移动数字电视 32 条、县级机构 2,097 家、FM/MW 发射记录 9,683 条、《信息网络传播视听节目许可证》持证机构 403 家
 - 中国移动 / 中国电信 / 中国联通 / 中国广电 品牌标识；24 张设备商 LOGO；`data/devices/models.json` 收录 25 个品牌、290 个机型
 - 用户端法规 17 份（服务 / 设备 / 播出频段 / 监督 / 公共服务），另有参考档 27 份（边界 6 + 法务 21，不进主库）；用户指南见 [docs/regulations-user.md](docs/regulations-user.md)
@@ -40,19 +40,19 @@
 │   ├── schema.json           JSON Schema（定义段含 devices / websites）
 │   ├── devices.json          设备库：品牌 / LOGO 目录 + 机型详情
 │   ├── websites.json         网站目录：名称、域名、图标路径与来源
-│   ├── tv.json               电视频道 2,662 条（含 stats / sources）
-│   ├── radio.json            广播频道 1,759 条（含 stats / sources）
+│   ├── tv.json               电视频道 2,736 条（含 stats / sources）
+│   ├── radio.json            广播频道 1,804 条（含 stats / sources）
 │   ├── logos-tv.json         电视台标索引（raw / x256 / 雪碧图坐标 + missing）
 │   ├── logos-radio.json      广播台标索引
 │   ├── cnrtinfos.css         样式表：台标 / 图标 / 网站 / 厂商 / 运营商
 │   └── cnrtinfos.js          页面脚本：自动挂载、按需加载
 ├── images/                   全部图片资产
 │   ├── channels/
-│   │   ├── raw/<台号>.png|.svg      台标原图（1,895）
-│   │   ├── x256/<台号>.png|.webp    256 方块图（1,895）
+│   │   ├── raw/<台号>.png|.svg      台标原图（2,083）
+│   │   ├── x256/<台号>.png|.webp    256 方块图（2,083）
 │   │   ├── matrix/sprite-*.png|.webp  雪碧图（18 张，每张 .png + .webp）
 │   │   ├── matrix/index.json        雪碧图坐标索引
-│   │   ├── refine/                  人工调整过的图（当前为空）
+│   │   ├── refine/                  人工调整过的图（250）
 │   │   └── doubt/                   台标存疑池
 │   ├── carriers/             运营商标志（浅色 + 深色，SVG + PNG）
 │   ├── vendors/              设备商 LOGO（24）
@@ -94,17 +94,17 @@
 <script src="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.js" defer></script>
 
 <!-- 需要可读的源码就换 full/；锁定版本用日期标签 -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/full/cnrtinfos.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261225/full/cnrtinfos.css">
 ```
 
-- 产物**只以标签发布**，仓库不保留产物分支：自包含静态目录（约 149 MB / 约 3,800 个文件），
+- 产物**只以标签发布**，仓库不保留产物分支：自包含静态目录（约 220 MB / 约 4,550 个文件），
   含数据、样式表、脚本与全部图片；
 - 根下并列 **`full/`（带缩进 JSON + 未压缩 CSS / JS）与 `min/`（紧凑 JSON + 压缩 CSS / JS）**，
   文件名相同，换目录名即可切换；两版共用 `images/`，样式表用相对路径 `../images/…`，
   因此**单独引用这一个 CSS 就能显示全部台标**；
-- 滚动标签 `latest` 指向最新一版，日期标签 `20261207` 锁定该版且不可变；
+- 滚动标签 `latest` 指向最新一版，日期标签 `20261225` 锁定该版且不可变；
 - 更新后刷新缓存：`curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest`；
-- jsDelivr 单仓库有 50 MB 包体上限，本快照约 149 MB，未命中边缘缓存的个别文件可能偶发 403；
+- jsDelivr 单仓库有 50 MB 包体上限，本快照约 220 MB，未命中边缘缓存的个别文件可能偶发 403；
   需要全量稳定访问时以 Release 包或自托管为准。
 
 ### 方式二：下载 Release 压缩包
@@ -112,8 +112,8 @@
 从 [Releases](https://github.com/dolacmeo/cnrtinfos/releases/latest) 下载后解压，保持目录结构即可：
 
 ```
-cnrtinfos-20261207.zip         数据 + 样式表 + 脚本 + 雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标 / 设备照片（约 138 MB）
-cnrtinfos-logos-20261207.zip   README + 台标原图 images/channels/raw/（约 156 MB）
+cnrtinfos-20261225.zip         数据 + 样式表 + 脚本 + 雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标 / 设备照片（约 200 MB）
+cnrtinfos-logos-20261225.zip   README + 台标原图 images/channels/raw/（约 174 MB）
 SHA256SUMS.txt                 两个 zip 与嵌入清单的 sha256
 EMBED-MANIFEST.txt             最小嵌入清单的逐文件 sha256（sha256sum -c 可直接校验）
 ```
@@ -172,6 +172,10 @@ python scripts/build.py          # 全量 / 精简 / Schema / devices.json / web
 python scripts/build_web.py
 python scripts/build_web.py --check
 
+# 频率源表 / 弱来源清单门禁（CI 同款）
+python scripts/gen_frequencies.py --check
+python scripts/gen_frequency_verify.py --check
+
 # 校验（贡献前必跑，CI 同款；退出码 0 = 产物可用）
 python scripts/validate.py
 
@@ -187,9 +191,9 @@ python -m unittest discover -s tests -p "test_*.py"
 发布相关（维护者）：
 
 ```bash
-python scripts/package_release.py --version 20261207    # 打 zip + SHA256SUMS + Release 正文
-python scripts/build_cdn.py --version 20261207 --ref main --push       # 推送日期标签与 latest
-python scripts/publish_github.py --tag 20261207 --use-git-credential \
+python scripts/package_release.py --version 20261225    # 打 zip + SHA256SUMS + Release 正文
+python scripts/build_cdn.py --version 20261225 --ref main --push       # 推送日期标签与 latest
+python scripts/publish_github.py --tag 20261225 --use-git-credential \
   --assets tmp/release/*.zip tmp/release/SHA256SUMS.txt tmp/release/EMBED-MANIFEST.txt
 ```
 
@@ -229,20 +233,20 @@ python scripts/publish_github.py --tag 20261207 --use-git-credential \
 
 | 产物 | 说明 |
 |---|---|
-| `dist/tv.json` / `dist/radio.json` | 电视 2,662 / 广播 1,759 条，字段与全量产物一致，附 `stats` 与 `sources` |
+| `dist/tv.json` / `dist/radio.json` | 电视 2,736 / 广播 1,804 条，字段与全量产物一致，附 `stats` 与 `sources` |
 | `dist/devices.json` | 设备库：24 个品牌 / 63 个型号（含 LOGO）+ 机型详情 25 品牌 / 290 机型 / 279 张实物图 |
 | `dist/websites.json` | 网站目录：88 个站点的名称、域名、图标路径与来源 |
 | `dist/logos-tv.json` / `logos-radio.json` | 台标文件路径 + 256 方块图 + 雪碧图坐标；`missing` 列出无图台号 |
 | `dist/cnrtinfos.css` | 台标（雪碧图 / 单图 / 空占位）、Tabler 图标、网站 / 厂商 / 运营商标志 |
 | `dist/cnrtinfos.js` | 自动挂载、按需加载频道元信息、自动插入样式表；无第三方依赖 |
 
-覆盖率：台标 1,895 / 4,421（**42.86%**，电视 44.37% / 广播 40.59%）；广播频率 1,309 / 1,759（**74.42%**）。
+覆盖率：台标 2,083 / 4,540（**45.88%**，电视 46.56% / 广播 44.84%）；广播频率 1,348 / 1,804（**74.72%**）。
 详细口径与缺口说明见 [docs/web-assets.md](docs/web-assets.md)。
 
 ## 版本与发布
 
-- 版本号 = 发布日期，格式 `YYYYMMDD`（如 `20261207`），一次发布一个日期版本；
-- 日期标签（`20261207`）与滚动标签 `latest` 都打在**产物快照提交**上（只推标签，不留远端产物分支）；
+- 版本号 = 发布日期，格式 `YYYYMMDD`（如 `20261225`），一次发布一个日期版本；
+- 日期标签（`20261225`）与滚动标签 `latest` 都打在**产物快照提交**上（只推标签，不留远端产物分支）；
 - 该提交的提交信息 = Release 正文 = `RELEASE_NOTES.md`，逐条写明「本版内容」与「本版变化」；
 - 产物快照由 `scripts/build_cdn.py` 生成（无历史的自包含目录），根下分 `full/` 与 `min/` 两个版本，换目录名即可切换；
 - Release 附件为 `cnrtinfos-<版本>.zip`（数据 + 资源）与 `cnrtinfos-logos-<版本>.zip`（README + 台标原图），
@@ -263,13 +267,13 @@ python scripts/publish_github.py --tag 20261207 --use-git-credential \
 
 > A **data-only** repository of Chinese broadcast/TV channels: directory, unique IDs, logos, carriers and set-top-box brands.
 > **Contains no live streams, playback URLs or credentials.**
-> Current version **20261207** (version = release date, `YYYYMMDD`).
+> Latest release **20261225** (version = release date, `YYYYMMDD`); `main` is not released yet.
 
 ## What it is
 
-- 4,421 channels (2,662 TV + 1,759 radio), each with a number (10 digits domestic / HMT) and an immutable string ID
-- 3,021 radio frequencies across 1,309 radio channels
-- 1,895 original logos named by channel number
+- 4,540 channels (2,736 TV + 1,804 radio), each with a number (10 digits domestic / HMT) and an immutable string ID
+- 3,122 radio frequencies across 1,348 radio channels
+- 2,083 original logos named by channel number
 - Split per-media JSON (`dist/tv.json` / `dist/radio.json`), logo indices, a CSS stylesheet and an auto-mount script
 - Broadcaster registry (411 licensed stations) and the NRTA source snapshot (386 prefecture-level stations, 25 education stations, 72 paid channels, 32 mobile DTV channels, 2,097 county-level bodies, 9,683 FM/MW transmitter records, 403 network audio-visual licensees)
 - 17 user-facing regulations (service / devices / broadcast-frequencies / supervision / public service), with 27 reference files (boundary / legal, not in the main set)
@@ -296,7 +300,7 @@ python scripts/publish_github.py --tag 20261207 --use-git-credential \
 ```
 
 Two variants live side by side: `full/` (indented JSON, readable CSS/JS) and `min/` (compact JSON, minified CSS/JS).
-Pin a release with `https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css`.
+Pin a release with `https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261225/min/cnrtinfos.css`.
 See [docs/web-assets.md](docs/web-assets.md) for classes, sizes and the JavaScript API.
 Script contracts (inputs, outputs, exit codes) are in [docs/scripts.md](docs/scripts.md);
 published artifacts follow the compatibility promise in [docs/decisions.md](docs/decisions.md) §9.

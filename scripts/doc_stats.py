@@ -36,6 +36,17 @@ def numbers() -> dict:
     tiers = collections.Counter((c.get("refs") or {}).get("frequencySourceTier") for c in with_freq)
     devices = load(DIST / "devices.json")
     websites = load(DIST / "websites.json")
+    review_path = ROOT / "tools" / "review-data" / "manifest.json"
+    review = load(review_path).get("totals", {}) if review_path.exists() else {}
+    verify_path = ROOT / "data" / "channels" / "candidates" / "frequency-need-verify.tsv"
+    verify = sum(1 for line in verify_path.read_text(encoding="utf-8").splitlines()
+                 if line.strip() and not line.startswith("#") and not line.startswith("number\t"))
+    drift_path = ROOT / "data" / "channels" / "candidates" / "frequency-tsv-drift.tsv"
+    drift = sum(1 for line in drift_path.read_text(encoding="utf-8").splitlines()
+                if line.strip() and not line.startswith("#") and not line.startswith("number\t"))
+    logo_source_present = sum(1 for c in with_logo if (c.get("refs") or {}).get("logoSource"))
+    logo_source_no_raw = sum(1 for c in channels if c["number"] not in present
+                             and (c.get("refs") or {}).get("logoSource"))
     return {
         "generatedAt": full.get("generatedAt"),
         "channels": len(channels),
@@ -55,6 +66,9 @@ def numbers() -> dict:
         "logosTv": sum(1 for c in with_logo if c.get("mediaType") == "tv"),
         "logosRadio": sum(1 for c in with_logo if c.get("mediaType") == "radio"),
         "svgLogos": sum(1 for c in with_logo if (raw / (c["number"] + ".svg")).is_file()),
+        "logoSourcePresent": logo_source_present,
+        "logoSourceMissing": len(with_logo) - logo_source_present,
+        "logoSourceNoRaw": logo_source_no_raw,
         "frequencies": len(with_freq),
         "frequencyEntries": sum(len(c.get("frequencies") or []) for c in radio),
         "frequencyMissing": len(radio) - len(with_freq),
@@ -64,6 +78,9 @@ def numbers() -> dict:
         "devices": devices["stats"],
         "deviceDetail": devices["detail"]["stats"],
         "websites": websites["stats"],
+        "review": review,
+        "frequencyVerify": verify,
+        "frequencyDrift": drift,
         "regulations": len(load(ROOT / "data" / "regulations" / "index.json").get("items") or []),
     }
 
@@ -89,6 +106,13 @@ def rows(stats: dict) -> list:
             f(stats["deviceDetail"]["brands"]), f(stats["deviceDetail"]["models"]),
             f(stats["deviceDetail"]["withImages"]))),
         ("网站目录", "%s 个站点" % f(stats["websites"]["sites"])),
+        ("审核台", "人工已审核 %s / 机检通过 %s / 未审核 %s / 共 %s" % (
+            f(stats["review"].get("approved", 0)), f(stats["review"].get("auto", 0)),
+            f(stats["review"].get("idle", 0)), f(stats["review"].get("total", 0)))),
+        ("频率弱来源清单", "%s 行" % f(stats["frequencyVerify"])),
+        ("频率源表已知漂移", "%s 个频道" % f(stats["frequencyDrift"])),
+        ("台标来源", "%s 有来源 / %s 缺来源 / %s 有来源无图" % (
+            f(stats["logoSourcePresent"]), f(stats["logoSourceMissing"]), f(stats["logoSourceNoRaw"]))),
         ("用户端法规", "%s 份" % f(stats["regulations"])),
     ]
 

@@ -1,37 +1,37 @@
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "tv",
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "stats": {
-    "channels": 2662,
-    "active": 2652,
+    "channels": 2736,
+    "active": 2726,
     "closed": 10,
     "levels": {
-      "central": 104,
+      "central": 176,
       "city": 854,
       "county": 1060,
-      "province": 644
+      "province": 646
     },
     "categories": {
       "agriculture": 18,
-      "business": 87,
-      "culture": 106,
-      "education": 89,
-      "general": 1046,
-      "kids": 29,
-      "movie": 93,
+      "business": 88,
+      "culture": 111,
+      "education": 90,
+      "general": 1047,
+      "kids": 35,
+      "movie": 122,
       "news": 611,
-      "other": 344,
+      "other": 368,
       "paid": 159,
-      "science": 27,
+      "science": 28,
       "shopping": 20,
-      "sports": 33
+      "sports": 39
     },
     "frequencies": 0,
     "frequencyEntries": 0,
-    "logos": 1181,
-    "logoMissing": 1481,
-    "logoRate": 44.37,
+    "logos": 1274,
+    "logoMissing": 1462,
+    "logoRate": 46.56,
     "vectorLogos": 6
   },
   "idRule": "台号 = [区划6][类型1][编号3]：中央 / 大陆 / 港澳台 10 位（编号 3 位）；区划为 GB/T 2260 码（港澳台 710000 / 810000 / 820000），类型 0=电视 1=广播；编号 001-799 普通 / 800-899 购物 / 900-999 付费仅用于中央与大陆块，港澳台不设段。id 为域名式字符串，形如 cctv1.cn，一经发布不再变更。",
@@ -2624,6 +2624,2084 @@
       }
     },
     {
+      "id": "ihot-adj.cn",
+      "number": "0000000038",
+      "name": "iHOT爱电竞",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "iHOT 爱电竞",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-1.png",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-1.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-adz.cn",
+      "number": "0000000039",
+      "name": "iHOT爱谍战",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱谍战",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-2.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-2.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-adm.cn",
+      "number": "0000000040",
+      "name": "iHOT爱动漫",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "iHOT 爱动漫",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-3.png",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-3.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ahj.cn",
+      "number": "0000000041",
+      "name": "iHOT爱怀旧",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱怀旧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-5.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-5.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajt.cn",
+      "number": "0000000042",
+      "name": "iHOT爱家庭",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 4,
+        "sourceName": "iHOT 爱家庭",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-6.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-6.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajh.cn",
+      "number": "0000000043",
+      "name": "iHOT爱江湖",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱江湖",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-7.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-7.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajm.cn",
+      "number": "0000000044",
+      "name": "iHOT爱解密",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 4,
+        "sourceName": "iHOT 爱解密",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-8.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-8.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajd.cn",
+      "number": "0000000045",
+      "name": "iHOT爱经典",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱经典",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-9.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-9.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajw.cn",
+      "number": "0000000046",
+      "name": "iHOT爱军武",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "iHOT 爱军武",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-10.png",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-10.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-akh.cn",
+      "number": "0000000047",
+      "name": "iHOT爱科幻",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 6,
+        "sourceName": "iHOT 爱科幻",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-11.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-11.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-akx.cn",
+      "number": "0000000048",
+      "name": "iHOT爱科学",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "science",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱科学",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-12.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://github.com/qist/tvbox/blob/master/ITV.txt"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、qist/tvbox ITV.txt；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-12.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-alm.cn",
+      "number": "0000000049",
+      "name": "iHOT爱浪漫",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 6,
+        "sourceName": "iHOT 爱浪漫",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-13.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-13.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-als.cn",
+      "number": "0000000050",
+      "name": "iHOT爱历史",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 6,
+        "sourceName": "iHOT 爱历史",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-14.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-14.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-alq.cn",
+      "number": "0000000051",
+      "name": "iHOT爱猎奇",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "iHOT 爱猎奇",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-15.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-15.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-alx.cn",
+      "number": "0000000052",
+      "name": "iHOT爱旅行",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱旅行",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-16.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-16.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ams.cn",
+      "number": "0000000053",
+      "name": "iHOT爱美食",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "iHOT 爱美食",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-17.png",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-17.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-aqt.cn",
+      "number": "0000000054",
+      "name": "iHOT爱奇谈",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱奇谈",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-18.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-18.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x106"
+      }
+    },
+    {
+      "id": "ihot-aqc.cn",
+      "number": "0000000055",
+      "name": "iHOT爱青春",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 4,
+        "sourceName": "iHOT 爱青春",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-19.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-19.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-asc.cn",
+      "number": "0000000056",
+      "name": "iHOT爱赛车",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱赛车",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-20.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-20.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ass.cn",
+      "number": "0000000057",
+      "name": "iHOT爱时尚",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "iHOT 爱时尚",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-21.png",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-21.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-asj.cn",
+      "number": "0000000058",
+      "name": "iHOT爱世界",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 4,
+        "sourceName": "iHOT 爱世界",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-22.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-22.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ats.cn",
+      "number": "0000000059",
+      "name": "iHOT爱探索",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 4,
+        "sourceName": "iHOT 爱探索",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-23.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-23.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-awj.cn",
+      "number": "0000000060",
+      "name": "iHOT爱玩具",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱玩具",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-25.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-25.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-axj.cn",
+      "number": "0000000061",
+      "name": "iHOT爱喜剧",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 6,
+        "sourceName": "iHOT 爱喜剧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-26.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-26.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-axy.cn",
+      "number": "0000000062",
+      "name": "iHOT爱悬疑",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱悬疑",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-27.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-27.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ayj.cn",
+      "number": "0000000063",
+      "name": "iHOT爱幼教",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 5,
+        "sourceName": "iHOT 爱幼教",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-28.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-28.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ayl.cn",
+      "number": "0000000064",
+      "name": "iHOT爱娱乐",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "iHOT 爱娱乐",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-29.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-29.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ayx.cn",
+      "number": "0000000065",
+      "name": "iHOT爱院线",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 6,
+        "sourceName": "iHOT 爱院线",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-30.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV",
+          "https://www.tvmao.com/program/ZJYDIPTV-IHOT22-w2.html",
+          "https://www.right.com.cn/forum/thread-8307217-1-1.html"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-30.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "ihot-ajx.cn",
+      "number": "0000000066",
+      "name": "iHOT爱极限",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "iHOT 爱极限",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-31.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/kakaxi-1/IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "待核"
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/iHOT/ihot-31.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 184x105"
+      }
+    },
+    {
+      "id": "cibn-gzjc.cn",
+      "number": "0000000067",
+      "name": "CIBN古装剧场",
+      "aliases": [
+        "CIBN HD 古装剧场"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 古装剧场",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN02.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN02.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 古装剧场": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN02.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-dhly.cn",
+      "number": "0000000068",
+      "name": "CIBN动画乐园",
+      "aliases": [
+        "CIBN HD 动画乐园"
+      ],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 动画乐园",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN03.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN03.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 动画乐园": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN03.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-jyjc.cn",
+      "number": "0000000069",
+      "name": "CIBN骄阳剧场",
+      "aliases": [
+        "CIBN HD 骄阳剧场"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 骄阳剧场",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN04.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN04.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 骄阳剧场": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN04.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-ljsy.cn",
+      "number": "0000000070",
+      "name": "CIBN流金岁月",
+      "aliases": [
+        "CIBN HD 流金岁月"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 流金岁月",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN05.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN05.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 流金岁月": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN05.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-fsyd.cn",
+      "number": "0000000071",
+      "name": "CIBN风尚运动",
+      "aliases": [
+        "CIBN HD 风尚运动"
+      ],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 风尚运动",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN06.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN06.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 风尚运动": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN06.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-zrx.cn",
+      "number": "0000000072",
+      "name": "CIBN真人秀",
+      "aliases": [
+        "CIBN HD 真人秀"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 真人秀",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN07.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN07.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 真人秀": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN07.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-wdy.cn",
+      "number": "0000000073",
+      "name": "CIBN微电影",
+      "aliases": [
+        "CIBN HD 微电影"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 微电影",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN08.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN08.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 微电影": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN08.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-jlp.cn",
+      "number": "0000000074",
+      "name": "CIBN纪录片",
+      "aliases": [
+        "CIBN HD 纪录片"
+      ],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 纪录片",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN09.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN09.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 纪录片": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN09.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-zh.cn",
+      "number": "0000000075",
+      "name": "CIBN综合",
+      "aliases": [
+        "CIBN HD 综合"
+      ],
+      "mediaType": "tv",
+      "category": "general",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN HD 综合",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN10.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN10.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 257x135",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CIBN HD 综合": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN10.png"
+        }
+      }
+    },
+    {
+      "id": "cibn-dy.cn",
+      "number": "0000000076",
+      "name": "CIBN电影",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 电影",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN11.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN11.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-dzyy.cn",
+      "number": "0000000077",
+      "name": "CIBN动作影院",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 动作影院",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN12.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN12.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-hlw.cn",
+      "number": "0000000078",
+      "name": "CIBN好莱坞",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 好莱坞",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN13.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN13.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-jpyy.cn",
+      "number": "0000000079",
+      "name": "CIBN精品影院",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 精品影院",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN15.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN15.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-js.cn",
+      "number": "0000000080",
+      "name": "CIBN军事",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 军事",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN16.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN16.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-lxsj.cn",
+      "number": "0000000081",
+      "name": "CIBN留学世界",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "education",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 留学世界",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN17.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN17.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-qc.cn",
+      "number": "0000000082",
+      "name": "CIBN汽车",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 汽车",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN18.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN18.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-qgyy.cn",
+      "number": "0000000083",
+      "name": "CIBN情感影院",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 情感影院",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN19.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN19.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-xjyy.cn",
+      "number": "0000000084",
+      "name": "CIBN喜剧影院",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 喜剧影院",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN20.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN20.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-ysyx.cn",
+      "number": "0000000085",
+      "name": "CIBN艺术院线",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 艺术院线",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN21.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN21.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cibn-yxdp.cn",
+      "number": "0000000086",
+      "name": "CIBN院线大片",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "CIBN 院线大片",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN22.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "CIBN互联网电视（国广东方）"
+        },
+        "operatorSource": "https://www.cibn.cc/ott.html",
+        "operatorQuote": "CIBN互联网电视是中央广播电视总台旗下的互联网电视业务平台，由国广东方网络（北京）有限公司负责整体运营",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/CIBN/CIBN22.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；210x210 content 195x121"
+      }
+    },
+    {
+      "id": "cgtnglobalbiz.cn",
+      "number": "0000000087",
+      "name": "CGTN Global Biz",
+      "aliases": [
+        "CGTN Global Business"
+      ],
+      "mediaType": "tv",
+      "category": "business",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "CGTN Global Biz",
+        "evidenceBasis": "运营方新闻稿 + 源清单",
+        "note": "CGTN / CMG 的 FAST 财经频道，2025-11-06 开播，24/7 在 15 个国际 FAST 平台播出；总局 2026-11 名录未收（2026-12-25）",
+        "operatorSource": "https://www.prnewswire.com/news-releases/cctv-cmg-launches-3-specialized-fast-channels-reaching-200-million-global-viewers-302606902.html",
+        "operatorQuote": "The newly launched channels -- CGTN Global Biz, China Travel and Discovering China -- will be broadcast 24/7 across 15 major international FAST platforms, reaching nearly 200 million viewers worldwide.",
+        "logoSourceEvidence": "iptv-org 台标库（logos.json: CGTNGlobalBiz.cn）：图内「CGTN GLOBAL BIZ」，内容宽 610；官方台标查无（cgtn.com 无独立频道页）；与 cnstream 抓帧 CGTN Global Biz_f2.jpg 屏上台标同名（2026-12-25）",
+        "logoSource": "https://i.imgur.com/qBmomnF.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；688x464 content 610x150",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "CGTN Global Business": "https://espanol.cgtn.com/2025/11/07/ARTI1777315685142788"
+        }
+      }
+    },
+    {
+      "id": "chinaenvivo.cn",
+      "number": "0000000088",
+      "name": "China en Vivo",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "C",
+        "sourceLists": 1,
+        "sourceName": "China en Vivo",
+        "evidenceBasis": "运营方新闻稿 + 源清单",
+        "note": "CGTN Español 出品的西语 FAST 频道，2026-11-15 开播，旅行与中国文化；总局 2026-11 名录未收（2026-12-25）",
+        "operatorSource": "https://espanol.cgtn.com/2026/11/13/ARTI1794479667892544",
+        "operatorQuote": "El próximo 15 de noviembre, CGTN Español estrenará \"China en vivo\", un nuevo canal en español dedicado a los viajes y la cultura china. El lanzamiento se realizará a través del modelo de televisión FAST.",
+        "logoSourceEvidence": "iptv-org 台标库（logos.json: ChinaenVivo.cn）：图内金色手写「China en Vivo」+ 白字「CGTN」，透明底；与 cnstream 抓帧 China en Vivo_f1.jpg 屏上台标一致（2026-12-25）",
+        "logoSource": "https://i.imgur.com/xN3thUv.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；256x256 content 238x117"
+      }
+    },
+    {
       "id": "sypd.cn",
       "number": "5200000901",
       "name": "摄影频道",
@@ -2919,7 +4997,10 @@
         "iptv": {
           "kind": "轮播",
           "operator": "中国IPTV（央视网·爱上电视传媒）"
-        }
+        },
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 复核：atsushi444/iptv logo/NEWTV/NewTV21.png，图内「NewTV HD 金牌综艺」，与库内 0000000944 同名；源清单 URL/台标映射一致",
+        "logoCheck": "原样复制；300x180 content 255x134"
       }
     },
     {
@@ -3186,7 +5267,10 @@
         "iptv": {
           "kind": "IPTV专有",
           "operator": "北京IPTV"
-        }
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjmctv.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 284x163"
       }
     },
     {
@@ -3517,7 +5601,10 @@
         "iptv": {
           "kind": "IPTV专有",
           "operator": "北京IPTV"
-        }
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtjc.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 252x156"
       }
     },
     {
@@ -3550,7 +5637,10 @@
         "iptv": {
           "kind": "IPTV专有",
           "operator": "北京IPTV"
-        }
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtdy.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 252x156"
       }
     },
     {
@@ -3808,6 +5898,951 @@
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/NewTV精品萌宠.png",
         "logoSourceTier": 3,
         "logoCheck": "原样复制；300x180 content 255x134"
+      }
+    },
+    {
+      "id": "newtv-dzdy.cn",
+      "number": "0000000977",
+      "name": "NewTV动作电影",
+      "aliases": [
+        "NewTV HD 动作电影"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 动作电影",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV03.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV03.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 动作电影": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV03.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-zggf.cn",
+      "number": "0000000978",
+      "name": "NewTV中国功夫",
+      "aliases": [
+        "NewTV HD 中国功夫"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "NewTV HD 中国功夫",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV07.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV07.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 中国功夫": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV07.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-dbrj.cn",
+      "number": "0000000979",
+      "name": "NewTV东北热剧",
+      "aliases": [
+        "NewTV HD 东北热剧"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 东北热剧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV09.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV09.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 东北热剧": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV09.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-jsxy.cn",
+      "number": "0000000980",
+      "name": "NewTV惊悚悬疑",
+      "aliases": [
+        "NewTV HD 惊悚悬疑"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "NewTV HD 惊悚悬疑",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV10.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV10.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 惊悚悬疑": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV10.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mxdp.cn",
+      "number": "0000000981",
+      "name": "NewTV明星大片",
+      "aliases": [
+        "NewTV HD 明星大片"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "NewTV HD 明星大片",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV12.png",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV12.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 明星大片": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV12.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-wbsj.cn",
+      "number": "0000000982",
+      "name": "NewTV武搏世界",
+      "aliases": [
+        "NewTV HD 武搏世界"
+      ],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "NewTV HD 武搏世界",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV14.png",
+          "https://github.com/CCSH/IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV14.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 武搏世界": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV14.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-aqxj.cn",
+      "number": "0000000983",
+      "name": "NewTV爱情喜剧",
+      "aliases": [
+        "NewTV HD 爱情喜剧"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "NewTV HD 爱情喜剧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV17.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV17.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 爱情喜剧": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV17.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-jpdj.cn",
+      "number": "0000000984",
+      "name": "NewTV精品大剧",
+      "aliases": [
+        "NewTV HD 精品大剧"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "NewTV HD 精品大剧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV19.png",
+          "https://github.com/CCSH/IPTV",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV19.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 精品大剧": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV19.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-cjdsj.cn",
+      "number": "0000000985",
+      "name": "NewTV超级电视剧",
+      "aliases": [
+        "NewTV HD 超级电视剧"
+      ],
+      "mediaType": "tv",
+      "category": "movie",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 超级电视剧",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV25.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV25.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 超级电视剧": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV25.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlhlj.cn",
+      "number": "0000000986",
+      "name": "NewTV魅力黑龙江",
+      "aliases": [
+        "NewTV HD 魅力黑龙江"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力黑龙江",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV26.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV26.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力黑龙江": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV26.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mljx.cn",
+      "number": "0000000987",
+      "name": "NewTV魅力江西",
+      "aliases": [
+        "NewTV HD 魅力江西"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力江西",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV27.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV27.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力江西": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV27.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlsd.cn",
+      "number": "0000000988",
+      "name": "NewTV魅力山东",
+      "aliases": [
+        "NewTV HD 魅力山东"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力山东",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV28.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV28.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力山东": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV28.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlgd.cn",
+      "number": "0000000989",
+      "name": "NewTV魅力广东",
+      "aliases": [
+        "NewTV HD 魅力广东"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力广东",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV29.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV29.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力广东": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV29.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlsc.cn",
+      "number": "0000000990",
+      "name": "NewTV魅力四川",
+      "aliases": [
+        "NewTV HD 魅力四川"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力四川",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV30.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV30.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力四川": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV30.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mljl.cn",
+      "number": "0000000991",
+      "name": "NewTV魅力吉林",
+      "aliases": [
+        "NewTV HD 魅力吉林"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力吉林",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV31.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV31.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力吉林": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV31.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlgx.cn",
+      "number": "0000000992",
+      "name": "NewTV魅力广西",
+      "aliases": [
+        "NewTV HD 魅力广西"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力广西",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV32.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV32.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力广西": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV32.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlyn.cn",
+      "number": "0000000993",
+      "name": "NewTV魅力云南",
+      "aliases": [
+        "NewTV HD 魅力云南"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力云南",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV33.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV33.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力云南": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV33.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-mlxx.cn",
+      "number": "0000000994",
+      "name": "NewTV魅力潇湘",
+      "aliases": [
+        "NewTV HD 魅力潇湘"
+      ],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV HD 魅力潇湘",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV34.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV34.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 255x134",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "NewTV HD 魅力潇湘": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV34.png"
+        }
+      }
+    },
+    {
+      "id": "newtv-jkyy.cn",
+      "number": "0000000995",
+      "name": "NewTV健康有约",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "NewTV 健康有约",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV35.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV35.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x172 content 263x133"
+      }
+    },
+    {
+      "id": "newtv-jcbj.cn",
+      "number": "0000000996",
+      "name": "NewTV精彩搏击",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "sports",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "sourceLists": 1,
+        "sourceName": "New TV 精彩搏击",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV36.png"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "operatorSource": "https://www.cctv.cn/special/guanyunew/PAGE13818868795101870/index.shtml",
+        "operatorQuote": "中国IPTV是客厅端新型智慧融媒体平台，由央视网控股子公司爱上电视传媒（北京）有限公司负责运营。",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/NEWTV/NewTV36.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x172 content 263x133"
+      }
+    },
+    {
+      "id": "newtv-hmdh.cn",
+      "number": "0000000997",
+      "name": "NewTV黑莓动画",
+      "aliases": [
+        "黑莓动画"
+      ],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "nrtaLevel": "国家",
+        "evidenceTier": "C",
+        "sourceLists": 3,
+        "sourceName": "黑莓动画",
+        "sourceListRefs": [
+          "https://github.com/atsushi444/iptv",
+          "https://github.com/CCSH/IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：精选源、atsushi444/iptv VIP.txt（中国移动 PLTV 轮播）、CCSH/IPTV 与 epg.112114.xyz 文件名「NEWTV黑莓动画」；台标图内无 NewTV 字样；官方渠道查无频道名录（2026-12-25）",
+        "iptv": {
+          "kind": "轮播",
+          "operator": "中国IPTV（央视网·爱上电视传媒）"
+        },
+        "logoSourceEvidence": "聚合站 fanmingming/live「黑莓动画.png」（与 CCSH/IPTV、atsushi444/iptv logo/other/hmdh.png 同 sha）：图形与 cnstream 抓帧 黑莓动画_f2.jpg 屏上台标一致（2026-12-25）",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/hmdh.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 168x170",
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "黑莓动画": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/other/hmdh.png"
+        }
       }
     },
     {
@@ -4260,7 +7295,10 @@
         "iptv": {
           "kind": "IPTV专有",
           "operator": "北京IPTV"
-        }
+        },
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjdjk.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 294x105"
       }
     },
     {
@@ -4327,6 +7365,86 @@
         "sourceName": "少儿卫视",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "bjiptv-tbb.cn",
+      "number": "1100000015",
+      "name": "北京IPTV淘BABY",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "kids",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "北京",
+        "gb": "110000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "淘BABY 北京 IPTV",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtbb.png",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方只写「至少 7 个高清自制频道及 1 个 4K 自制频道」不点名（2026 招标文件）；台标 6 高清 + 1 4K 与之数量吻合",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        },
+        "operatorSource": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbggs/2026/8/c8d994f4b99748fe9b2b7d73a2ee0461.htm",
+        "operatorQuote": "1.采购人信息 名 称：北京广播电视台(本级)",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtbb.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 252x155"
+      }
+    },
+    {
+      "id": "bjiptv-tyl.cn",
+      "number": "1100000016",
+      "name": "北京IPTV淘娱乐",
+      "aliases": [],
+      "mediaType": "tv",
+      "category": "other",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "北京",
+        "gb": "110000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "C",
+        "sourceLists": 2,
+        "sourceName": "淘娱乐 北京 IPTV",
+        "sourceListRefs": [
+          "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtyl.png",
+          "https://github.com/xisohi/CHINA-IPTV"
+        ],
+        "evidenceBasis": "仅源清单线索",
+        "note": "源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方只写「至少 7 个高清自制频道及 1 个 4K 自制频道」不点名（2026 招标文件）；台标 6 高清 + 1 4K 与之数量吻合",
+        "iptv": {
+          "kind": "IPTV专有",
+          "operator": "北京IPTV"
+        },
+        "operatorSource": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbggs/2026/8/c8d994f4b99748fe9b2b7d73a2ee0461.htm",
+        "operatorQuote": "1.采购人信息 名 称：北京广播电视台(本级)",
+        "logoSource": "https://raw.githubusercontent.com/atsushi444/iptv/main/logo/IPTV/bjtyl.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；300x180 content 252x156"
       }
     },
     {
@@ -5496,7 +8614,11 @@
         "nrtaCode": "3203001004",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3203001:004",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSourceEvidence": "实拍台标「文旅体育」：cnstream 抓帧 河北文旅体育频道_f2.jpg（2026-12-25）",
+        "logoSource": "截图裁切（cnstream 抓帧 河北文旅体育频道_f2.jpg，2026-12-25；素材在 tmp/，不入库）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；134x63 content 129x60"
       }
     },
     {
@@ -5960,7 +9082,11 @@
         "nrtaCode": "3303002002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3303002:002",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://sjz.sjzntv.cn/channel/logo/f00e692fd2194b16b2196f212905e5b4/f00e692fd2194b16b2196f212905e5b4.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.sjzntv.cn/；官方站点头图（石家庄网络广播电视台），同台 4 频道共用",
+        "logoCheck": "562x130 content 561x129；官方站点头图（石家庄网络广播电视台），同台 4 频道共用"
       }
     },
     {
@@ -5995,7 +9121,11 @@
         "nrtaCode": "3303002003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3303002:003",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://sjz.sjzntv.cn/channel/logo/f00e692fd2194b16b2196f212905e5b4/f00e692fd2194b16b2196f212905e5b4.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.sjzntv.cn/；官方站点头图（石家庄网络广播电视台），同台 4 频道共用",
+        "logoCheck": "562x130 content 561x129；官方站点头图（石家庄网络广播电视台），同台 4 频道共用"
       }
     },
     {
@@ -6025,7 +9155,11 @@
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "石家庄生活",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://sjz.sjzntv.cn/channel/logo/f00e692fd2194b16b2196f212905e5b4/f00e692fd2194b16b2196f212905e5b4.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.sjzntv.cn/；官方站点头图（石家庄网络广播电视台），同台 4 频道共用",
+        "logoCheck": "562x130 content 561x129；官方站点头图（石家庄网络广播电视台），同台 4 频道共用"
       }
     },
     {
@@ -6055,7 +9189,11 @@
         "evidenceTier": "A",
         "sourceLists": 4,
         "sourceName": "石家庄都市",
-        "evidenceBasis": "机构在册 + 源清单多源一致"
+        "evidenceBasis": "机构在册 + 源清单多源一致",
+        "logoSource": "https://sjz.sjzntv.cn/channel/logo/f00e692fd2194b16b2196f212905e5b4/f00e692fd2194b16b2196f212905e5b4.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.sjzntv.cn/；官方站点头图（石家庄网络广播电视台），同台 4 频道共用",
+        "logoCheck": "562x130 content 561x129；官方站点头图（石家庄网络广播电视台），同台 4 频道共用"
       }
     },
     {
@@ -6586,7 +9724,11 @@
         "nrtaCode": "3303011002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3303011:002",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSourceEvidence": "实拍台标「城市生活」：cnstream 抓帧 邢台城市生活频道_f3.jpg（2026-12-25）",
+        "logoSource": "截图裁切（cnstream 抓帧 邢台城市生活频道_f3.jpg，2026-12-25；素材在 tmp/，不入库）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；171x81 content 166x75"
       }
     },
     {
@@ -15243,7 +18385,11 @@
         "nrtaCode": "3307010002",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3307010:002",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSourceEvidence": "实拍台标「松原生活」（文字偏淡）：cnstream 抓帧 松原生活频道_f3.jpg（2026-12-25）",
+        "logoSource": "截图裁切（cnstream 抓帧 松原生活频道_f3.jpg，2026-12-25；素材在 tmp/，不入库）",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；105x54 content 92x40；内容宽 92px 低于 100px 门槛（2026-12-25 破例收录，待换源）"
       }
     },
     {
@@ -17728,7 +20874,8 @@
       "aliases": [
         "新视觉高清",
         "新视觉高清频道",
-        "SiTV新视觉"
+        "SiTV新视觉",
+        "新视觉HD频道"
       ],
       "mediaType": "tv",
       "category": "paid",
@@ -17753,7 +20900,8 @@
         "aliasRefs": {
           "新视觉高清": "https://baike.baidu.com/item/%E4%BB%98%E8%B4%B9%E9%A2%91%E9%81%93/2670750",
           "新视觉高清频道": "https://baike.baidu.com/item/%E4%BB%98%E8%B4%B9%E9%A2%91%E9%81%93/2670750",
-          "SiTV新视觉": "https://www.sitv.com.cn/"
+          "SiTV新视觉": "https://www.sitv.com.cn/",
+          "新视觉HD频道": "https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
         }
       }
     },
@@ -20050,7 +23198,11 @@
         "nrtaCode": "3310011003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3310011:003",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSourceEvidence": "聚合站 CCSH/IPTV「徐州3.png」：图内「徐州·3」，与官网 huaihai.tv 选项卡图标一致；总局名录 3310011 第 3 套=影视文旅（2026-12-25）",
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%BE%90%E5%B7%9E3.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；270x92 content 262x72"
       }
     },
     {
@@ -22563,7 +25715,11 @@
         "nrtaLicense": "3410048",
         "institution": "句容市融媒体中心",
         "evidenceTier": "B",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSourceEvidence": "聚合站 epg.112114.xyz「句容生活.png」：图内「生活频道」；官方台标查无（官网频道图标仅 18×18），流内当前为测试卡（2026-12-25）",
+        "logoSource": "https://epg.112114.xyz/logo/%E5%8F%A5%E5%AE%B9%E7%94%9F%E6%B4%BB.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；188x156 content 125x132"
       }
     },
     {
@@ -28264,7 +31420,11 @@
         "nrtaCode": "3312002003",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3312002:003",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://www.hfbtv.com/_nuxt/img/logo1.903ab8d.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.hfbtv.com/；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用",
+        "logoCheck": "787x466 content 787x466；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用"
       }
     },
     {
@@ -28293,7 +31453,11 @@
         "nrtaCode": "3312002004",
         "nrtaCodeMonth": "2026-11",
         "nrtaCodeBasis": "3312002:004",
-        "nrtaCodeKind": "public"
+        "nrtaCodeKind": "public",
+        "logoSource": "https://www.hfbtv.com/_nuxt/img/logo1.903ab8d.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.hfbtv.com/；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用",
+        "logoCheck": "787x466 content 787x466；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用"
       }
     },
     {
@@ -28323,7 +31487,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "合肥公共",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://www.hfbtv.com/_nuxt/img/logo1.903ab8d.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.hfbtv.com/；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用",
+        "logoCheck": "787x466 content 787x466；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用"
       }
     },
     {
@@ -28353,7 +31521,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "合肥教育法制",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://www.hfbtv.com/_nuxt/img/logo1.903ab8d.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.hfbtv.com/；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用",
+        "logoCheck": "787x466 content 787x466；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用"
       }
     },
     {
@@ -28383,7 +31555,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "sourceName": "合肥财经",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://www.hfbtv.com/_nuxt/img/logo1.903ab8d.png",
+        "logoSourceTier": 2,
+        "logoSourceEvidence": "2026-12-25 子代理收集：https://www.hfbtv.com/；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用",
+        "logoCheck": "787x466 content 787x466；官方机构台标（HMG 合肥市广播电视台/合肥文广集团），同台 5 频道共用"
       }
     },
     {
@@ -40401,7 +43577,11 @@
         "institution": "聊城市茌平区融媒体中心",
         "evidenceTier": "B",
         "sourceName": "茌平综合",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSourceEvidence": "聚合站 CCSH/IPTV「聊城茌平.png」：图内「CPTV」，与同机构 3715030001 茌平生活频道台标的字母标一致；官方渠道查无（2026-12-25）",
+        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%81%8A%E5%9F%8E%E8%8C%8C%E5%B9%B3.png",
+        "logoSourceTier": 3,
+        "logoCheck": "原样复制；540x271 content 380x96"
       }
     },
     {

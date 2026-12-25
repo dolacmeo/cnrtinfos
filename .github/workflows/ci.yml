@@ -27,6 +27,10 @@ jobs:
         run: python scripts/gen_nrta_code.py --check
       - name: Channel aliases match generator output
         run: python scripts/gen_aliases.py --check
+      - name: Frequency TSV matches channels (known drift only)
+        run: python scripts/gen_frequencies.py --check
+      - name: Frequency weak-source list is current
+        run: python scripts/gen_frequency_verify.py --check
       - name: Build artifacts are reproducible
         run: python scripts/build.py --check
       - name: Web artifacts are reproducible
@@ -35,6 +39,8 @@ jobs:
         run: python -m unittest tests.test_minified_artifacts -v
       - name: Validate artifacts
         run: python scripts/validate.py
+      - name: Verified manifest is intact
+        run: python scripts/check_verified.py
       - name: Review catalog matches data sources
         run: python scripts/gen_review.py --check
       - name: Logo states match the spec

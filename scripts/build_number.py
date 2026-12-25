@@ -47,6 +47,12 @@ def build(gb: str, media: str, seq: int, category: str = "normal") -> str:
         if not 1 <= seq <= 999:
             raise ValueError("港澳台编号必须在 001-999")
         return f"{gb}{typ}{seq:03d}"
+    if category == "iptv":
+        # 境内 IPTV 与专有频道名录（refs.iptv）：三位编号 001-999 全部可用，不分普通 / 购物 / 付费段
+        # （docs/decisions.md §11，2026-12-24 维护者决定）
+        if not 1 <= seq <= 999:
+            raise ValueError("IPTV 名录频道编号必须在 001-999")
+        return f"{gb}{typ}{seq:03d}"
     if category == "shopping":
         if not 800 <= seq <= 899:
             raise ValueError("购物频道编号必须在 800-899")
@@ -78,6 +84,9 @@ def demo() -> int:
         ("310000", "tv", 800, "shopping", "上海东方购物频道"),
         ("430000", "tv", 900, "paid", "快乐垂钓"),
         ("419001", "tv", 1, "normal", "济源新闻综合频道"),
+        # 境内 IPTV 名录：三位编号全部可用（不分 800 / 900 段）
+        ("000000", "tv", 38, "iptv", "iHOT爱电竞（IPTV 名录）"),
+        ("000000", "tv", 977, "iptv", "NewTV动作电影（IPTV 名录）"),
         # 港澳台：10 位、编号 3 位、不设 800 / 900 段
         ("810000", "tv", 1, "normal", "翡翠台（香港）"),
         ("810000", "tv", 801, "normal", "香港购物频道（无 800 段）"),
@@ -93,6 +102,7 @@ def demo() -> int:
         ("130000", "tv", 700, "shopping", "购物段必须 800-899"),
         ("810000", "tv", 1000, "normal", "港澳台编号 3 位，上限 999"),
         ("810000", "tv", 801, "shopping", "港澳台不设 800 购物段"),
+        ("130000", "tv", 1000, "iptv", "IPTV 名录编号上限 999"),
     ]:
         try:
             build(gb, media, seq, cat)
@@ -107,7 +117,7 @@ def main() -> int:
     ap.add_argument("--gb", help="6 位 GB/T 2260 区划码")
     ap.add_argument("--type", dest="media", choices=["tv", "radio"], default="tv")
     ap.add_argument("--seq", type=int, help="编号 001-999")
-    ap.add_argument("--category", choices=["normal", "shopping", "paid"], default="normal")
+    ap.add_argument("--category", choices=["normal", "shopping", "paid", "iptv"], default="normal")
     ap.add_argument("--demo", action="store_true")
     args = ap.parse_args()
     if args.demo or not args.gb:

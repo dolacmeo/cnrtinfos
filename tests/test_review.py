@@ -198,6 +198,18 @@ class ReviewCatalogTest(unittest.TestCase):
         self.assertEqual(total, self.data["totals"]["total"])
         self.assertGreater(total, 7000)
 
+    def test_auto_state_is_separate_from_manual(self):
+        state, _ = self.gen_review.load_state()
+        manual = sum(1 for v in state.values() if v.get("state") == "approved")
+        auto = sum(1 for k in self.data["kinds"] for it in k["items"] if it.get("state") == "auto")
+        totals = self.data["totals"]
+        self.assertEqual(totals["approved"], manual)
+        self.assertEqual(totals["auto"], auto)
+        self.assertGreater(totals["auto"], 0)
+        self.assertNotIn("auto", {v.get("state") for v in state.values()})
+        self.assertEqual(totals["total"], sum(totals[k] for k in
+                         ("approved", "auto", "todo", "replace", "doubt", "idle")))
+
 
 if __name__ == "__main__":
     unittest.main()

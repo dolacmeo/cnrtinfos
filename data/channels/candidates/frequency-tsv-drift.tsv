@@ -1,0 +1,3 @@
+# 频率源表与 channels.json 的已知差异（CI 只允许这些台号暂不一致）。
+# 这是待核对债务，不是长期豁免；逐条核对后更新 TSV 或 channels.json，并删除对应行。
+number	name	oldCount	newCount	kind	note

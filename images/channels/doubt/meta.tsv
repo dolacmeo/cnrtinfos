@@ -1,4 +1,4 @@
 # 台标候选：现存台标可用、但广播迷版本分辨率/画幅更大，留待人工审核决定是否替换（2026-12-02）
-# ours/gbm = 现有与候选的像素尺寸；候选图存于 images/channels/alternates/<台号>--guangbomi.png
+# ours/gbm = 现有与候选的像素尺寸；候选图存于 images/channels/doubt/<台号>--<站点>.png
 # 审核页 tools/review.html 会在该频道下并排显示候选；标「需更换」即采纳候选
 number	name	site	sourceUrl	oursSize	altSize	reason	fetchedAt

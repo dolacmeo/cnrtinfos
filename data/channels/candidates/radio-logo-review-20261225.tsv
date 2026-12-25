@@ -1,0 +1,80 @@
+number	name	logo_candidate	logo_source	decision	reason	size	content	evidence
+0000001026	华语环球广播	https://live.fanmingming.com/radio/华语环球广播.png		reject_small	内容宽<100px，按门槛不收			1) 图中没有任何可见文字。 2) 无文字。 3) 不具备电视频道台标特征。
+0000001027	英语环球广播	https://live.fanmingming.com/radio/chinaplusradio.png		accept	qwen4: 1) CHINA PLUS RADIO 2) 不一致 3) 不像电视频道台标			1) CHINA PLUS RADIO 2) 不一致 3) 不像电视频道台标
+0000001031	世界华声广播	https://live.fanmingming.com/radio/世界华声.png		accept	qwen4: 1) 图中可见文字为：世界华声。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。			1) 图中可见文字为：世界华声。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。
+0000001032	欢乐调频	https://live.fanmingming.com/radio/欢乐调频.png		accept	qwen4: 1) 图中无可转录的文字。 2) 无文字。 3) 否，该图不具备电视频道台标的典型特征。			1) 图中无可转录的文字。 2) 无文字。 3) 否，该图不具备电视频道台标的典型特征。
+0000001033	HIT FM	https://live.fanmingming.com/radio/hitfm联播网.png		accept	qwen4: 1) 图中可见文字为：hit FM。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。			1) 图中可见文字为：hit FM。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。
+1300001008	河北经济广播	https://radio.0472.org/?id=379&logo		accept_batch6	河北广播电视台官网 经济广播栏目头图裁切（原 1980x410）含「河北 经济 广播 FM107.9」			
+1300001009	河北文艺广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/河北文艺广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：图形为红紫渐变的「907」飘带，与河北文艺广播 FM90.7 品牌一致			
+1300001011	河北农民广播	https://radio.0472.org/?id=773&logo		reject_media	图内虽写「FM98.1 河北农民广播」，但整图为带「关注微信公众号」「有家，有爱，有期待」引导语的宣传卡，按口径不收海报 / 宣传图			
+1306001004	保定交通广播	https://radio.0472.org/?id=386&logo		reject_media	图内「民生频率」，与库内 1306001002 保定民生广播同源（蜻蜓FM 20168），张冠李戴			
+1500001007	内蒙古音乐之声	https://raw.githubusercontent.com/fanmingming/live/main/radio/内蒙古音乐之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征。；判定：绿色椭圆+耳机+音符，标准音乐广播台标			
+1529001003	阿拉善汉语广播	https://radio.0472.org/?id=580&logo		reject_media	照片底（沙丘 / 天空实景）宣传横幅，非纯净台标			
+2100001008	辽宁生活广播		https://github.com/atsushi444/iptv/blob/main/logo/other/Liaoning4.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中可见文字为：辽宁、HD、生活频道。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。
+2100001011	辽宁之声	https://live.fanmingming.com/radio/辽宁之声.png		accept	qwen4: 1) 图中可见文字为：辽宁之声。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。			1) 图中可见文字为：辽宁之声。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。
+2103811001	海城综合广播	https://radio.0472.org/?id=2041&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：1) 图中可见文字为：FM100、一路相伴到永久。 2) 文字与频道名不一致。 3) 否，该图带有“FM”标识，更像广播电台台标。			
+2107001001	锦州新闻广播		https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%94%A6%E5%B7%9E.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中可见文字为：锦州电视台。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。
+2300001009	黑龙江朝语广播	https://radio.0472.org/?id=554&logo		accept_batch6	zuiai.tv 台站页图裁切（原 850x478，ZuiaiTV 水印已裁掉）「黑龙江朝语广播 … AM873KHz FM103.5MHz」			
+2300001010	黑龙江爱家广播	https://radio.0472.org/?id=558&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) FM97 爱家频道 2) 部分一致 3) 否；图内「FM97 爱家频道」+ 橙色 7 形标，与库内频率 FM97 一致			
+2300001011	黑龙江老年少儿广播·爱家调频	https://live.fanmingming.com/radio/黑龙江老年少儿广播.png		accept_shared	同台多频道共用台标（加 logo-shared）；qwen4: 1) 图中可见文字为：7。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。			1) 图中可见文字为：7。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。
+3200001013	淮安经典广播	https://radio.0472.org/?id=853&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：992 FM MUSIC RADIO。 2) 图中文字与频道名不一致。 3) 该图不像电视频道台标。；图内「992 FM MUSIC RADIO」，蜻蜓FM 台站页即该频道（淮安经典992）			
+3202131001	无锡梁溪之声广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/无锡梁溪之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无可见文字。 2) 无文字。 3) 否，该图形无频道号、HD或电视字样，不具备典型电视频道台标特征。；判定：橙棕两笔交错波纹，无文字，广播属性			
+3212821001	靖江广播	https://radio.0472.org/?id=432&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：无可见文字。 无文字。 是，该图形具有强烈的视觉设计感，更符合电视频道台标的特征。			
+3300001009	浙江之声	https://raw.githubusercontent.com/fanmingming/live/main/radio/浙江之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无任何可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征（如频道号、HD等）。；判定：红色「N/Z」单笔标，浙江之声现用标志			
+3300001016	乐清人民广播电台	https://radio.0472.org/?id=1965&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：99.5、乐清人民广播电台、Yueqing People Broadcast Radio。 2) 文字与频道名一致。 3) 不像电视频道台标。；图内「fm 99.5 乐清人民广播电台 Yueqing People Broadcast Radio」			
+3300001018	浙江音乐调频·动听广播	https://live.fanmingming.com/radio/动听968.png		accept	qwen4: 1) 图中无可见文字。 2) 无文字。 3) 否。			1) 图中无可见文字。 2) 无文字。 3) 否。
+3301061001	西湖之声	https://radio.0472.org/?id=933&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：FM 105.4、西湖之声、汽车电台、RADIO VOICE OF THE WEST LAKE。 2) 文字与频道名一致。 3) 不像电视频道台标。；图内「FM105.4 西湖之声 汽车电台 RADIO VOICE OF THE WEST LAKE」			
+3304821001	平湖交通生活广播	https://radio.0472.org/?id=1715&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：1) 图中可见文字为：FM90.6 平湖广播。 2) 文字与频道名不一致。 3) 不是更像电视频道台标。			
+3306001004	绍兴之声	https://live.fanmingming.com/radio/绍兴之声.png		accept_batch8	蜻蜓FM 频道页 https://m.qtfm.cn/channels/5052（页面名 FM93.6 绍兴综合广播）封面 http://pic.qtfm.cn/sso/48/1689237317741_ssnuc4EFB.png，图内「绍兴之声 FM93.6」；qwen4 一致			
+3307821002	义乌交通广播	https://radio.0472.org/?id=2247&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 义乌交通广播 FM95.5 2) 一致 3) 否，该图为广播电台频率标识，无电视频道特征。；图内「义乌交通广播 FM95.5」，与库内 FM95.5 一致			
+3400001011	安徽之声	https://live.fanmingming.com/radio/安徽之声.png		accept	qwen4: 1) 图中可见文字为：安徽之声。 2) 图中文字与频道名一致。 3) 它不更像电视频道台标。			1) 图中可见文字为：安徽之声。 2) 图中文字与频道名一致。 3) 它不更像电视频道台标。
+3400001012	安徽旅游广播·高速之声	https://live.fanmingming.com/radio/安徽高速之声.png		accept	qwen4: 1) 高速之声 2) 部分一致 3) 否			1) 高速之声 2) 部分一致 3) 否
+3400001013	安徽戏曲广播·动听广播	https://live.fanmingming.com/radio/安徽戏曲广播.png		accept_shared	同台多频道共用台标（加 logo-shared）；qwen4: 1) 图中无可见文字。 2) 无文字。 3) 否，该图形不包含频道号、HD或电视字样，不具备典型电视频道台标特征。			1) 图中无可见文字。 2) 无文字。 3) 否，该图形不包含频道号、HD或电视字样，不具备典型电视频道台标特征。
+3400001014	安徽故事广播	https://live.fanmingming.com/radio/安徽故事广播.png		accept	qwen4: 1) 图中可见文字为：故事广播。 2) 图中文字与频道名部分一致。 3) 不像电视频道台标。			1) 图中可见文字为：故事广播。 2) 图中文字与频道名部分一致。 3) 不像电视频道台标。
+3401001005	合肥故事广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/合肥故事广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：988。 2) 图中文字与频道名不一致。 3) 不像电视频道台标。；判定：立体「988」= 合肥故事广播 FM98.8			
+3501281001	平潭广播电视台综合广播	https://radio.0472.org/?id=2532&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：FM98.5 平潭广播电视台综合广播 两岸同频 畅听海峡 部分一致 否，该图包含耳机图形与“FM”频率标识，具有明显的广播电台特征。			
+3504001001	三明综合广播		https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=local/fujian/%E4%B8%89%E6%98%8E.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征（如频道号、HD等）。
+3509001002	宁德交通旅游广播	https://radio.0472.org/?id=2237&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：无文字。 无文字。 是。			
+3600001007	江西交通广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/江西交通广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：FM 105.4。 2) 图中文字与频道名不一致。 3) 不像电视频道台标。；判定：绿色圆标内「FM 105.4」= 江西交通广播			
+3604001001	九江综合广播		https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=local/jiangxi/%E4%B9%9D%E6%B1%9F.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中无任何可见文字。 2) 无文字。 3) 否，该图标不具备电视频道台标的典型特征（如频道号、HD等）。
+3605001001	新余综合广播		https://www.modelscope.cn/api/v1/datasets/pengzhendong/tv-logos/repo?Revision=master&FilePath=local/jiangxi/%E6%96%B0%E4%BD%99.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征。
+3700001007	山东体育休闲广播	https://radio.0472.org/?id=520&logo		reject_generic	qwen4：1) 图中可见文字为：Radiofan。 2) 图中文字与频道名不一致。 3) 不像电视频道台标。；判定：图内「Radiofan」为通用电台标志样式，非该频率专有标识，不采用			
+3700001008	山东乡村广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/山东乡村广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无任何可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：绿色叶形叠波，无文字，乡村广播标识			
+3700001017	青岛音体广播	h		merged	2026-12-25 并入 3702001004 青岛音乐体育广播（同频 FM91.5、同许可证 3315003）；旧记录删除，名称入别名			
+3702121001	崂山广播	https://radio.0472.org/?id=2262&logo		accept_batch4	yunfm 台站页封面 崂山921（别名 崂山921）https://yunfm.com/fm1902.html；qwen4：崂山921 听见好时光 部分一致			
+3717001003	菏泽音乐广播	https://radio.0472.org/?id=1386&logo		accept_batch4	yunfm 台站页封面 FM91.8 菏泽音乐广播 https://yunfm.com/fm360.html；qwen4 一致			
+4100001001	河南新闻广播频道		https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8D%97.png	reject_tv	与现有电视台标等他人台标同图，不按广播台标采用			1) 图中可见文字为：河南卫视。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。
+4100001011	河南影视广播	https://radio.0472.org/?id=1023&logo		accept_batch4	河南广播网 影视广播页 https://www.hndt.com/fm/900/index.html 图「河南广电 FM90.0 MY RADIO 音乐有话说」，别名含 河南影视广播·My Radio			
+4100001012	AI潮流音乐台	https://radio.0472.org/?id=1173&logo		accept_batch5	蜻蜓FM 台站页 https://m.qtfm.cn/channels/15318300 封面「BIG RADIO 936 听到音乐 听见科技」，别名 AI潮流音乐台·Big Radio			
+4100001013	河南信息广播	https://radio.0472.org/?id=1246&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：信息广播 部分一致 更像电视频道台标			
+4102121001	开封祥符广播	https://radio.0472.org/?id=2422&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：FM91.9。 2) 图中文字与频道名不一致。 3) 该图更像广播电台台标。；图内「FM91.9」，与库内 FM91.9（祥符）一致			
+4200001005	湖北之声	https://raw.githubusercontent.com/fanmingming/live/main/radio/湖北之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 湖北之声 2) 一致 3) 否；判定：蓝波底 + 红字「湖北之声」			
+4210241001	江陵综合广播	https://radio.0472.org/?id=3270&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；绿蓝「JL」字母标，无文字；为蜻蜓FM 该频道台站封面			
+4300001007	湖南金鹰广播	https://radio.0472.org/?id=523&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：1) 图中可见文字为：金鹰955、GOLDEN VOX MEDIA。 2) 文字与频道名部分一致。 3) 是，该台标设计更像电视频道台标。			
+4301001004	长沙音乐广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/长沙音乐广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征（如频道号、HD等）。；判定：蓝色音符／「M」复合标，无文字			
+4400001015	鹤山电台	https://radio.0472.org/?id=1464&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) FM104.7 2) 不一致 3) 否；图内「FM104.7」，即鹤山电台			
+4400001016	台山人民广播电台	https://radio.0472.org/?id=2443&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：FM90.4。 2) 图中文字与频道名不一致。 3) 该图不像电视频道台标。；彩条「T」形标 +「FM90.4」，即台山人民广播电台			
+4400001019	深圳飞扬广播	https://live.fanmingming.com/radio/深圳飞扬971.png		accept	qwen4: 1) 飞扬 FM 97.1 2) 部分一致 3) 否，该台标设计明显属于广播电台（FM 97.1），不具备电视频道台标特征。			1) 飞扬 FM 97.1 2) 部分一致 3) 否，该台标设计明显属于广播电台（FM 97.1），不具备电视频道台标特征。
+4412241001	怀集音乐之声	https://raw.githubusercontent.com/fanmingming/live/main/radio/怀集音乐之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 怀集音乐之声 www.fm0758.com 2) 一致 3) 否；判定：橙圈内飞鸟 +「怀集音乐之声 www.fm0758.com」			
+4500001017	广西经济广播·女主播电台	https://live.fanmingming.com/radio/广西女主播.png		accept	qwen4: 1) 图中可见文字为：FM970。 2) 图中文字与频道名不一致。 3) 它更像广播电台台标。			1) 图中可见文字为：FM970。 2) 图中文字与频道名不一致。 3) 它更像广播电台台标。
+5000001005	重庆私家车广播	https://radio.0472.org/?id=376&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：FM938、私家车广播、重庆都市广播。 2) 图中文字与频道名部分一致。 3) 该图不像电视频道台标。；图内「FM938 私家车广播 重庆都市广播」			
+5000001006	重庆之声	https://raw.githubusercontent.com/fanmingming/live/main/radio/重庆之声.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：VOC。 2) 图中文字与频道名不一致。 3) 该台标不具备电视频道台标特征。；判定：「VOC」= Voice of Chongqing 官方英文品牌，O 内为广播塔			
+5001101001	綦江综合广播	https://radio.0472.org/?id=3273&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：城市之声、綦江综合广播、FM 98.4。 2) 文字与频道名部分一致（包含了“綦江综合广播”字样）。 3) 不是电视频道台标（无频道号、HD或电视字样，且包含广播频率标识）。；图内「城市之声 綦江综合广播 FM98.4」			
+5001541001	开州之声	https://live.fanmingming.com/radio/开州之声.png		reject_small	内容宽<100px，按门槛不收			1) 图中无可见文字。 2) 无文字。 3) 否，该图不像电视频道台标。
+5100001009	四川城市之音广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/四川城市之音.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：无文字。 无文字。 否。；判定：橙金环形「@/e」标，城市之音品牌图形			
+5100001013	成都潮台	https://radio.0472.org/?id=2400&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：1) 图中可见文字为：CHENGDU、HIT MUSIC STATION、FM 88.7、潮、CHENGDU FM88.7、CHE、NEVER STOP THE BEAT。 2) 文字与频道名属于部分一致。 3) 该图不像电视频道台标。			
+5100001017	四川综合广播四川之声	https://live.fanmingming.com/radio/四川之声.png		accept	qwen4: 1) 图中可见文字为：四川之声。 2) 图中文字与频道名部分一致（图中缺少“综合广播”字样）。 3) 该台标不更像电视频道台标（无频道号、HD或电视字样）。			1) 图中可见文字为：四川之声。 2) 图中文字与频道名部分一致（图中缺少“综合广播”字样）。 3) 该台标不更像电视频道台标（无频道号、HD或电视字样）。
+5110001002	内江交通广播	https://radio.0472.org/?id=1105&logo		closed	2026-09-22 内江市融媒体中心公告：FM102.7 2026-09-28 0 时停播，并入 FM93.4 内江综合广播；status=closed，不补台标			
+5200001005	贵州旅游广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/贵州旅游广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：多彩漩涡（绿/粉/蓝），无文字			
+5200001006	黔西南交通旅游广播	https://radio.0472.org/?id=1657&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：快乐调频 领先883 黔西南广播电视台 QIANXINAN GUANGBO DIANSHITAI FM88.3 RADIO BROADCAST TRAFFIC & TRAVELING 交通旅游广播 领先一步 精彩一路 部分一致 否；图内「FM88.3 交通旅游广播」+ 黔西南广播电视台，与库内 FM88.3 一致			
+5200001007	贵州故事广播	https://live.fanmingming.com/radio/贵州故事广播.png		accept	qwen4: 1) 图中可见文字为：90.3 FM 贵州故事广播。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。			1) 图中可见文字为：90.3 FM 贵州故事广播。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。
+5200001008	贵州都市广播	https://live.fanmingming.com/radio/贵州都市广播.png		accept	qwen4: 1) 图中可见文字为：V FM106.2。 2) 图中文字与频道名不一致。 3) 它不更像电视频道台标。			1) 图中可见文字为：V FM106.2。 2) 图中文字与频道名不一致。 3) 它不更像电视频道台标。
+5308001002	普洱交通广播	https://radio.0472.org/?id=2028&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中无可见文字。 2) 无文字。 3) 否。；绿色「pe」形标，无文字；为蜻蜓FM 该频道台站封面			
+5325291001	红河综合广播	https://radio.0472.org/?id=1683&logo		accept_batch3	蜻蜓FM 台站封面（qtfm id yes）：1) 图中可见文字为：红河之声。 2) 图中文字与频道名不一致。 3) 该台标不具备电视频道台标的典型特征。；红「D2」形标 +「红河之声」，红河综合广播的品牌呼号			
+6100001011	陕西经济广播·896汽车调频	https://live.fanmingming.com/radio/陕西经济广播.png		accept_shared	同台多频道共用台标（加 logo-shared）；qwen4: 1) 图中可见文字为：FM 896 SHAANXI AUTO RADIO。 2) 图中文字与频道名部分一致。 3) 它不是电视频道台标。			1) 图中可见文字为：FM 896 SHAANXI AUTO RADIO。 2) 图中文字与频道名部分一致。 3) 它不是电视频道台标。
+6100001013	陕西青少广播·好听广播	https://live.fanmingming.com/radio/好听1055.png		accept	qwen4: 1) 图中无可见文字。 2) 无文字。 3) 否，该图形设计简洁且无频道号、HD等特征，不更像电视频道台标。			1) 图中无可见文字。 2) 无文字。 3) 否，该图形设计简洁且无频道号、HD等特征，不更像电视频道台标。
+6200001004	甘肃经济广播	https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃经济广播.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：FM934 甘肃经济广播。 2) 图中文字与频道名一致。 3) 该台标不具备电视频道特征，更像广播电台台标。；判定：「FM934 甘肃经济广播」			
+6200001005	甘肃都市调频	https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃都市调频.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：都市调频。 2) 图中文字与频道名部分一致。 3) 不像电视频道台标。；判定：红印章「都市调频」			
+6200001006	甘肃青春调频	https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃青春调频.png		accept_batch2	Cloudflare 拦截改用 fanmingming/live 同名台标；qwen4：1) 图中可见文字为：Fm1048。 2) 图中文字与频道名不一致。 3) 不更像电视频道台标。；判定：「FM1048」= 甘肃青春调频 FM104.8			
+6300001005	青海新闻综合广播青海之声	https://radio.0472.org/?id=615&logo		accept_batch3	fanmingming/live 同名台标 青海新闻综合广播.png；qwen4 读图：无文字（圆绿标）；文件名与频道核心名一致			
+6500001015	新疆柯尔克孜语综合广播	https://radio.0472.org/?id=626&logo		accept_batch7	radio.0472.org/?id=undefined&logo 经 Cloudflare 人工验证重定向到 ytmedia；qwen4：1) 新疆柯尔克孜语广播 2) 部分一致 3) 否，图形元素更偏向广播频率标识。			

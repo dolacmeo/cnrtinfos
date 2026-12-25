@@ -18,6 +18,8 @@
 ```bash
 python scripts/build.py --check      # dist 可复现（全量 / 精简 / Schema / devices / websites）
 python scripts/build_web.py --check   # 分媒体、台标索引、CSS / JS 可复现
+python scripts/gen_frequencies.py --check  # TSV 与 channels.json 一致（只允许已登记漂移）
+python scripts/gen_frequency_verify.py --check  # 频率弱来源清单可复现
 python scripts/validate.py            # 契约校验 0 ERROR（退出码 0 = 产物可用）
 python scripts/check_verified.py      # 已核验文件未被越权改动
 python -m unittest discover -s tests -p "test_*.py"   # 单测 + 发布产物 / 文档数字比对
@@ -41,12 +43,12 @@ python scripts/check_verified.py --report                          # 看已锁�
 ### 3.3 审核台（全类目进度入口）
 
 - 生成：`python scripts/gen_review.py` → `tools/review.html`（外壳）+ `tools/review-data/`（按类目懒加载的数据）。
-  页面是单页应用，覆盖 8 个可审核类目 / 13,573 条；总览看领域与类目的完成率，侧栏切换类目，表格分页（50 / 100 / 200）。
+  页面是单页应用，覆盖 8 个可审核类目 / 13,946 条；总览看领域与类目的完成率，侧栏切换类目，表格分页（50 / 100 / 200）。
 - 两种打开方式：
   - **静态**：双击 `tools/review.html`，单文件外壳、按需加载数据、不写回文件；「提交」只生成可复制批次。
   - **直写（推荐）**：双击 `tools/review-server.cmd`（等价 `python scripts/review_server.py --open`），
     标记直接写 `data/review/state.json` 并重建页面；服务只监听 `127.0.0.1:8765`。
-- 五标签（对每个类目通用）：已审核 / 待补充 / 需更换 / 存疑 / 未审核；语义与各类目的「什么算核验过」见 [review.md](review.md)。
+- 人工四标签 + 机检（对每个类目通用）：已审核 / 待补充 / 需更换 / 存疑 / 未审核，另列「机检通过（非人工）」；语义与各类目的「什么算核验过」见 [review.md](review.md)。
 - 文字修订与候选判定：详情里改字段、选判定，提交记 `state.json` 的 `edits` / `choice`；
   `python scripts/apply_review_edits.py --dry-run` 预览、`--write` 落地（自动跑 build/validate，失败回滚）。
 - 页面能力：搜索、仅有缺口 / 已锁定 / 有候选图筛选、全选筛选结果、批量打标、备注、复制已选清单；

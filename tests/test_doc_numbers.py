@@ -107,6 +107,51 @@ class DocNumbersTest(unittest.TestCase):
                          fmt(self.freq_tiers[2]), fmt(self.freq_tiers[3])), text)
         self.assertIn("仍无频率 %s 个" % fmt(self.freq_missing), text)
 
+    def test_positive_living_doc_numbers(self):
+        self.assertIn("最新 Release **20261225**", read("README.md"))
+        self.assertIn("频率弱来源 430 行", read("TODO.md"))
+        self.assertIn("台标补齐 2,457 张", read("TODO.md"))
+        self.assertIn("1,603 / 13,946 = 11.49%", read("docs/review.md"))
+        self.assertIn("3,655", read("docs/review.md"))
+        self.assertIn("66 张画布宽 <100", read("docs/logo-spec.md"))
+        self.assertIn("53 组", read("docs/logo-spec.md"))
+        self.assertIn("413 个频道", read("docs/data-model.md"))
+        self.assertIn("430 行", read("docs/data-model.md"))
+        self.assertIn("4,540 条", read("docs/id-spec.md"))
+        self.assertIn("人工固定 655 条", read("docs/id-spec.md"))
+        self.assertIn("| 430 |", read("docs/candidates.md"))
+        self.assertIn("13,946 条", read("docs/workflow.md"))
+
+    def test_no_stale_living_doc_numbers(self):
+        readme = read("README.md")
+        for stale in ("广播 1,805", "4,541", "3,021", "1,309 / 1,805", "当前版本 **20261207**"):
+            self.assertNotIn(stale, readme)
+        todo = read("TODO.md")
+        for stale in ("台标补齐 523 张", "台标来源补注 55 张", "频率弱来源 284 行",
+                      "（1,416 条）", "`images/channels/doubt/` 15 张",
+                      "现有 7 条（verified 1 / candidate 6）"):
+            self.assertNotIn(stale, todo)
+        review = read("docs/review.md")
+        for stale in ("4,300 / 7,264", "59.2%", "13,874 条"):
+            self.assertNotIn(stale, review)
+        self.assertNotIn("13,573 条", read("docs/workflow.md"))
+        data_model = read("docs/data-model.md")
+        for stale in ("355 个频道", "284 行", "8 份原件"):
+            self.assertNotIn(stale, data_model)
+        self.assertIn("| 848 |", data_model)
+        id_spec = read("docs/id-spec.md")
+        for stale in ("4,421 条", "4,495 条", "129 warning", "人工固定 535 条", "20.6%"):
+            self.assertNotIn(stale, id_spec)
+        logo_spec = read("docs/logo-spec.md")
+        for stale in ("23 组台标内容重复", "44 组台标内容重复", "55 张台标缺来源",
+                      "画布 <100 的 65 张"):
+            self.assertNotIn(stale, logo_spec)
+        candidates = read("docs/candidates.md")
+        self.assertNotIn("frequency-need-verify.tsv` | 284", candidates)
+        web_assets = read("docs/web-assets.md")
+        for stale in ("广播频道数据（1,805 条）", "| 持证号缺失 | 1,624 | 796 | 2,500 |"):
+            self.assertNotIn(stale, web_assets)
+
 
 if __name__ == "__main__":
     unittest.main()

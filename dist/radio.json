@@ -1,38 +1,38 @@
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "radio",
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "stats": {
-    "channels": 1759,
-    "active": 1759,
-    "closed": 0,
+    "channels": 1804,
+    "active": 1803,
+    "closed": 1,
     "levels": {
-      "central": 34,
-      "city": 873,
-      "county": 382,
+      "central": 49,
+      "city": 874,
+      "county": 411,
       "province": 470
     },
     "categories": {
       "agriculture": 31,
       "business": 73,
-      "culture": 41,
+      "culture": 42,
       "education": 12,
       "elder": 8,
       "ethnic": 13,
-      "general": 946,
-      "life": 50,
-      "music": 148,
+      "general": 970,
+      "life": 51,
+      "music": 164,
       "news": 134,
-      "other": 19,
+      "other": 22,
       "paid": 2,
       "sports": 5,
       "traffic": 277
     },
-    "frequencies": 1309,
-    "frequencyEntries": 3021,
-    "logos": 714,
-    "logoMissing": 1045,
-    "logoRate": 40.59,
+    "frequencies": 1348,
+    "frequencyEntries": 3122,
+    "logos": 809,
+    "logoMissing": 995,
+    "logoRate": 44.84,
     "vectorLogos": 5
   },
   "idRule": "台号 = [区划6][类型1][编号3]：中央 / 大陆 / 港澳台 10 位（编号 3 位）；区划为 GB/T 2260 码（港澳台 710000 / 810000 / 820000），类型 0=电视 1=广播；编号 001-799 普通 / 800-899 购物 / 900-999 付费仅用于中央与大陆块，港澳台不设段。id 为域名式字符串，形如 cctv1.cn，一经发布不再变更。",
@@ -252,6 +252,12 @@
         },
         {
           "band": "FM",
+          "value": 97.0,
+          "unit": "MHz",
+          "city": "成都"
+        },
+        {
+          "band": "FM",
           "value": 90.2,
           "unit": "MHz",
           "city": "杭州"
@@ -291,6 +297,12 @@
           "value": 91.6,
           "unit": "MHz",
           "city": "西宁"
+        },
+        {
+          "band": "FM",
+          "value": 105.6,
+          "unit": "MHz",
+          "city": "常德"
         },
         {
           "band": "FM",
@@ -351,6 +363,12 @@
           "value": 88.7,
           "unit": "MHz",
           "city": "乌鲁木齐"
+        },
+        {
+          "band": "FM",
+          "value": 98.6,
+          "unit": "MHz",
+          "city": "宁波"
         },
         {
           "band": "FM",
@@ -683,6 +701,12 @@
         },
         {
           "band": "FM",
+          "value": 98.3,
+          "unit": "MHz",
+          "city": "泉州"
+        },
+        {
+          "band": "FM",
           "value": 93.9,
           "unit": "MHz",
           "city": "南平"
@@ -1007,6 +1031,12 @@
         },
         {
           "band": "SW",
+          "value": 6010.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
           "value": 6040.0,
           "unit": "kHz",
           "city": "全国"
@@ -1067,13 +1097,37 @@
         },
         {
           "band": "SW",
+          "value": 7350.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
+          "value": 7360.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
           "value": 7375.0,
           "unit": "kHz",
           "city": "全国"
         },
         {
           "band": "SW",
+          "value": 9480.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
           "value": 9515.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
+          "value": 9530.0,
           "unit": "kHz",
           "city": "全国"
         },
@@ -1128,6 +1182,12 @@
         {
           "band": "SW",
           "value": 11670.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
+          "value": 11685.0,
           "unit": "kHz",
           "city": "全国"
         },
@@ -1202,9 +1262,10 @@
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%BB%8F%E6%B5%8E%E4%B9%8B%E5%A3%B0.png",
         "aliasSource": "curated",
         "frequencySources": [
+          "http://cnr.cn/jmb/erji/jjzs.html",
           "https://baike.baidu.com/item/%E4%B8%AD%E5%A4%AE%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E6%80%BB%E5%8F%B0%E7%BB%8F%E6%B5%8E%E4%B9%8B%E5%A3%B0"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 2
       }
     },
     {
@@ -1456,6 +1517,12 @@
         },
         {
           "band": "FM",
+          "value": 89.8,
+          "unit": "MHz",
+          "city": "海口"
+        },
+        {
+          "band": "FM",
           "value": 90.6,
           "unit": "MHz",
           "city": "重庆"
@@ -1585,9 +1652,10 @@
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0.png",
         "aliasSource": "curated",
         "frequencySources": [
+          "http://cnr.cn/jmb/erji/yyzs.html",
           "https://baike.baidu.com/item/%E4%B8%AD%E5%A4%AE%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E6%80%BB%E5%8F%B0%E9%9F%B3%E4%B9%90%E4%B9%8B%E5%A3%B0"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 2
       }
     },
     {
@@ -1742,6 +1810,12 @@
         },
         {
           "band": "SW",
+          "value": 9420.0,
+          "unit": "kHz",
+          "city": "全国"
+        },
+        {
+          "band": "SW",
           "value": 11905.0,
           "unit": "kHz",
           "city": "全国"
@@ -1775,9 +1849,10 @@
         "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E7%A5%9E%E5%B7%9E%E4%B9%8B%E5%A3%B0.png",
         "aliasSource": "curated",
         "frequencySources": [
+          "http://cnr.cn/jmb/erji/szzs.html",
           "https://baike.baidu.com/item/%E4%B8%AD%E5%A4%AE%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E6%80%BB%E5%8F%B0%E7%A5%9E%E5%B7%9E%E4%B9%8B%E5%A3%B0"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 2
       }
     },
     {
@@ -2821,6 +2896,12 @@
           "value": 91.1,
           "unit": "MHz",
           "city": "南昌"
+        },
+        {
+          "band": "FM",
+          "value": 96.4,
+          "unit": "MHz",
+          "city": "青岛"
         }
       ],
       "languages": [
@@ -2914,7 +2995,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=652&logo",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://live.fanmingming.com/radio/%E9%98%85%E8%AF%BB%E4%B9%8B%E5%A3%B0.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/阅读之声.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 832×832；中央人民广播电台(1.00)；AM747(1.00)；阅读之声(1.00)；CNR(0.99)",
+        "logoCheck": "832x832 content 831x831；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -2942,7 +3027,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=689&logo",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://live.fanmingming.com/radio/%E8%BD%BB%E6%9D%BE%E8%B0%83%E9%A2%91.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/轻松调频.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 449×449；FM(0.88)；eN(0.68)；ez(0.59)",
+        "logoCheck": "449x449 content 397x397；high；OCR仅捕获 ez/FM 等片段（艺术字），但 GitHub radio 目录文件与台名完全同名，真透明 PNG、尺寸通过；建议目检字形。"
       }
     },
     {
@@ -3003,7 +3092,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/My%20Radio.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://live.fanmingming.com/radio/My%20Radio.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/My Radio.png 在册；curl 200 image/png；PIL 实测 PNG 300×300；河南广电FM90.0(1.00)；MY(1.00)；音乐有话说(0.99)；RADIO(0.99)",
+        "logoCheck": "300x300 content 300x300；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -3036,7 +3129,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/私家车999.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://live.fanmingming.com/radio/私家车999.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/私家车999.png 在册；curl 200 image/png；PIL 实测 PNG 300×300；私家车999电台(1.00)",
+        "logoCheck": "300x300 content 300x300；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -3135,7 +3232,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/chinaplusradio.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://live.fanmingming.com/radio/chinaplusradio.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/chinaplusradio.png；qwen4 读图：1) CHINA PLUS RADIO 2) 不一致 3) 不像电视频道台标（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；2759x2759 content 2759x2759"
       }
     },
     {
@@ -3168,7 +3269,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/chinaplusradio.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://live.fanmingming.com/radio/chinaplusradio.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/chinaplusradio.png 在册；curl 200 image/png；PIL 实测 PNG 2759×2759；D(1.00)；R(0.98)；PLUS(0.97)；CHiNA(0.92)；A(0.82)；O(0.82)",
+        "logoCheck": "2759x2759 content 2759x2759；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -3239,7 +3344,11 @@
         "aliasSource": "mixed",
         "institution": "宁波人民广播电台",
         "nrtaLicense": "1311004",
-        "nrtaLevel": "单列市"
+        "nrtaLevel": "单列市",
+        "logoSource": "https://live.fanmingming.com/radio/宁波老少广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/宁波老少广播.png 在册；curl 200 image/png；PIL 实测 PNG 640×640；904(1.00)；阳光(0.99)；06(0.98)",
+        "logoCheck": "640x640 content 493x493；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -3271,7 +3380,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/世界华声.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "curated"
+        "aliasSource": "curated",
+        "logoSource": "https://live.fanmingming.com/radio/世界华声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/世界华声.png；qwen4 读图：1) 图中可见文字为：世界华声。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；420x420 content 419x419"
       }
     },
     {
@@ -3299,7 +3412,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/欢乐调频.png",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "https://live.fanmingming.com/radio/欢乐调频.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/欢乐调频.png；qwen4 读图：1) 图中无可转录的文字。 2) 无文字。 3) 否，该图不具备电视频道台标的典型特征。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；500x500 content 451x314"
       }
     },
     {
@@ -3332,7 +3449,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/hitfm联播网.png",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://live.fanmingming.com/radio/hitfm联播网.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/hitfm联播网.png；qwen4 读图：1) 图中可见文字为：hit FM。 2) 图中文字与频道名一致。 3) 该台标没有频道号、HD或电视字样，不更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；800x800 content 800x800"
       }
     },
     {
@@ -3398,51 +3519,11 @@
         "aliasSource": "mixed",
         "institution": "深圳人民广播电台",
         "nrtaLicense": "1319003",
-        "nrtaLevel": "单列市"
-      }
-    },
-    {
-      "id": "qdytgb.cn",
-      "number": "3700001017",
-      "name": "青岛音体广播",
-      "aliases": [
-        "青岛音体"
-      ],
-      "mediaType": "radio",
-      "category": "general",
-      "level": "province",
-      "status": "active",
-      "region": {
-        "province": "山东",
-        "gb": "370000"
-      },
-      "license": null,
-      "quality": null,
-      "frequencies": [
-        {
-          "band": "FM",
-          "value": 91.5,
-          "unit": "MHz",
-          "city": "山东"
-        }
-      ],
-      "languages": [
-        "zh-CN"
-      ],
-      "refs": {
-        "nrta": "2026-11",
-        "evidenceTier": "B",
-        "sourceLists": 1,
-        "logoCandidate": "h",
-        "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "frequencySources": [
-          "http://www.guangbomi.com/live/sd/FM915simul.html"
-        ],
-        "frequencySourceTier": 3,
-        "institution": "青岛广播电视台",
-        "nrtaLicense": "3315003",
-        "nrtaLevel": "单列市"
+        "nrtaLevel": "单列市",
+        "logoSource": "https://live.fanmingming.com/radio/深圳飞扬971.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/深圳飞扬971.png；qwen4 读图：1) 飞扬 FM 97.1 2) 部分一致 3) 否，该台标设计明显属于广播电台（FM 97.1），不具备电视频道台标特征。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；1080x1080 content 776x226"
       }
     },
     {
@@ -3509,6 +3590,535 @@
         "logoSource": "https://pic.qingting.fm/2015/0521/20150521164427620.png",
         "logoSourceTier": 3,
         "logoCheck": "源站直取 PNG 转真 PNG；180x180 content 176x163"
+      }
+    },
+    {
+      "id": "cjssaqxxt.cn",
+      "number": "0000001035",
+      "name": "长江水上安全信息台·长江之声",
+      "aliases": [
+        "长江之声"
+      ],
+      "mediaType": "radio",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "evidenceTier": "D",
+        "evidenceBasis": "行业主管单位公开资料",
+        "sourceLists": 1,
+        "sourceName": "长江水上安全信息台·长江之声",
+        "note": "交通运输部指定、交通运输部长江航务管理局成立的公益性广播电台；非广电总局名录频道；2026-12-25 维护者指定归属中央。VHF 160.65 MHz / SW 8795 kHz，覆盖宜宾—上海长江干线。",
+        "sourceUrl": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B1%9F%E6%B0%B4%E4%B8%8A%E5%AE%89%E5%85%A8%E4%BF%A1%E6%81%AF%E5%8F%B0",
+        "sourceListRefs": [
+          "https://m.qtfm.cn/channels/5021868",
+          "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B1%9F%E6%B0%B4%E4%B8%8A%E5%AE%89%E5%85%A8%E4%BF%A1%E6%81%AF%E5%8F%B0"
+        ],
+        "aliasSource": "curated",
+        "aliasRefs": {
+          "长江之声": "https://m.qtfm.cn/channels/5021868"
+        }
+      }
+    },
+    {
+      "id": "hnwlgbjs.cn",
+      "number": "0000001036",
+      "name": "河南网络广播·爵士FM",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "河南网络广播·爵士FM",
+        "sourceListRefs": [],
+        "note": "2026-12-25 网络电台分类：名称含「网络广播」；radio-browser 中国电台目录单条，无机构/频率记录"
+      }
+    },
+    {
+      "id": "hnwljd.cn",
+      "number": "0000001037",
+      "name": "河南网络经典FM",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "河南网络经典FM",
+        "sourceListRefs": [
+          "https://www.radio-browser.info/history/9047f146-c0a0-477b-8ec1-a13db4780af4"
+        ],
+        "note": "2026-12-25 网络电台分类：名称「河南网络经典FM」；radio-browser 中国电台目录单条，无机构/频率记录"
+      }
+    },
+    {
+      "id": "fszhpd-000000.cn",
+      "number": "0000001038",
+      "name": "蝠声综合频道",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "蝠声综合频道",
+        "sourceListRefs": [
+          "http://www.fsaxgb.com/"
+        ],
+        "note": "2026-12-25 网络电台分类：「蝠声广播」无障碍公益广播平台（fsaxgb.com），网络广播"
+      }
+    },
+    {
+      "id": "asiafm-000000.cn",
+      "number": "0000001039",
+      "name": "AsiaFM亚洲音乐台",
+      "aliases": [
+        "AsiaFM亚洲音乐台(新)"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "AsiaFM亚洲音乐台(新)",
+        "sourceListRefs": [
+          "https://baike.baidu.com/item/AsiaFM%E4%BA%9A%E6%B4%B2%E9%9F%B3%E4%B9%90%E5%8F%B0/13858064"
+        ],
+        "note": "2026-12-25 网络电台分类：百度百科：AsiaFM亚洲音乐台 线上流行音乐电台之一",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "xsyyt.cn",
+      "number": "0000001040",
+      "name": "891线上音乐台",
+      "aliases": [
+        "891线上音乐台 高清",
+        "Fm891线上音乐台"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "891线上音乐台 高清",
+        "sourceListRefs": [
+          "https://www.qtfm.cn/radios/15318128/",
+          "https://www.fm891.net/"
+        ],
+        "note": "2026-12-25 网络电台分类：蜻蜓FM 891线上音乐台：Fm891线上音乐台，热门网络歌曲；Fm891线上音乐台 官网 fm891.net：蜻蜓FM/B站/TingFM 在线收听",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "asiafmhd.cn",
+      "number": "0000001041",
+      "name": "AsiaFM HD音乐台",
+      "aliases": [
+        "AsiaFM HD音乐台【HTTPS】",
+        "AsiaFM HD音樂臺"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "AsiaFM HD音乐台【HTTPS】",
+        "sourceListRefs": [
+          "https://www.qtfm.cn/radios/337/",
+          "https://www.radio-browser.info/history/ea5e18e6-8897-417f-bf9c-d696c9d8f887"
+        ],
+        "note": "2026-12-25 网络电台分类：AsiaFM 线上音乐台系列（蜻蜓FM 有台）；AsiaFM 线上音乐台系列（radio-browser 条目）",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "asiafm-000000-042.cn",
+      "number": "0000001042",
+      "name": "AsiaFM 亚洲热歌台",
+      "aliases": [
+        "AsiaFM 亚洲热歌台【2023.10.17】"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "AsiaFM 亚洲热歌台【2023.10.17】",
+        "sourceListRefs": [
+          "https://www.qtfm.cn/radios/337/"
+        ],
+        "note": "2026-12-25 网络电台分类：蜻蜓FM AsiaFM 亚洲热歌台：亚洲地区热门流行音乐电台",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "asiafm-000000-043.cn",
+      "number": "0000001043",
+      "name": "AsiaFM 亚洲粤语台",
+      "aliases": [
+        "AsiaFM 亚洲粤语台【2023.10.18】"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "AsiaFM 亚洲粤语台【2023.10.18】",
+        "sourceListRefs": [
+          "https://radiobox.live/stations/2454-asiafm-20231018"
+        ],
+        "note": "2026-12-25 网络电台分类：RadioBox：AsiaFM 亚洲粤语台",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "asiafm-000000-044.cn",
+      "number": "0000001044",
+      "name": "AsiaFM 亚洲经典台",
+      "aliases": [
+        "AsiaFM 亚洲经典台【2023.10.17】"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "AsiaFM 亚洲经典台【2023.10.17】",
+        "sourceListRefs": [
+          "https://allradiolist.com/station/asiafm-china/"
+        ],
+        "note": "2026-12-25 网络电台分类：AllRadioList：AsiaFM亚洲经典台",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "bigbig.cn",
+      "number": "0000001045",
+      "name": "BIG BIG MIX 乐享音乐",
+      "aliases": [
+        "BIG BIG MIX – 乐享音乐 标清"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "BIG BIG MIX – 乐享音乐 标清",
+        "sourceListRefs": [
+          "https://bigbigmix.com/"
+        ],
+        "note": "2026-12-25 网络电台分类：BIG BIG MIX 官网 bigbigmix.com：创办于2012年，网络广播",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "fredfilm.cn",
+      "number": "0000001046",
+      "name": "Fred Film Radio 中文",
+      "aliases": [
+        "Fred Film Radio(中文)"
+      ],
+      "mediaType": "radio",
+      "category": "culture",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "Fred Film Radio(中文)",
+        "sourceListRefs": [
+          "https://radioregistry.com/station/fred-film-radio-ch12-chinese/"
+        ],
+        "note": "2026-12-25 网络电台分类：Fred Film Radio 网络电台（Radio Registry）",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "hardbestfm.cn",
+      "number": "0000001047",
+      "name": "HardBestFM",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "HardBestFM",
+        "sourceListRefs": [
+          "https://www.hardbest.cn/"
+        ],
+        "note": "2026-12-25 网络电台分类：HARDBEST 官网 hardbest.cn：HARDBEST-网络电台"
+      }
+    },
+    {
+      "id": "tiktok.cn",
+      "number": "0000001048",
+      "name": "Tiktok网络电台-英语频道",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "other",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "Tiktok网络电台-英语频道",
+        "sourceListRefs": [
+          "https://www.atplayer.com/music/radio/china/tiktokwang-luo-dian-tai-ying-yu-pin-dao.html"
+        ],
+        "note": "2026-12-25 网络电台分类：AT Player：Tiktok网络电台-英语频道 在线电台"
+      }
+    },
+    {
+      "id": "universalhealth.cn",
+      "number": "0000001049",
+      "name": "Universal Health Radio 中文",
+      "aliases": [
+        "Universal Health Radio (中文)"
+      ],
+      "mediaType": "radio",
+      "category": "life",
+      "level": "central",
+      "status": "active",
+      "region": {
+        "province": "中央",
+        "gb": "000000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "networkRadio": {
+          "kind": "网络电台"
+        },
+        "evidenceTier": "D",
+        "evidenceBasis": "网络电台分类（来源查证）",
+        "sourceLists": 1,
+        "sourceName": "Universal Health Radio (中文)",
+        "sourceListRefs": [
+          "https://www.universalhealthradio.org/"
+        ],
+        "note": "2026-12-25 网络电台分类：Universal Health Radio 网络在线电台（英文站）",
+        "aliasSource": "curated"
       }
     },
     {
@@ -3763,7 +4373,14 @@
       },
       "license": "3201001",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.6,
+          "unit": "MHz",
+          "city": "北京"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -3775,7 +4392,11 @@
         "aliasRefs": {
           "京津冀之声": "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0"
         },
-        "logoSource": "https://m.qtfm.cn/channels/5022463"
+        "logoSource": "https://m.qtfm.cn/channels/5022463",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/bj/FM100.6.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -3850,7 +4471,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E5%8C%97%E4%BA%AC%E4%BD%93%E8%82%B2%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/北京体育广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 800×800；102.5(1.00)；FM(1.00)；SPORTS(0.99)",
+        "logoCheck": "800x800 content 716x716；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -3915,7 +4540,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/北京经典969.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/北京经典969.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/北京经典969.png 在册；curl 200 image/png；PIL 实测 PNG 832×832；经典调频(1.00)；FM969)(0.98)；Classic Radio(0.96)",
+        "logoCheck": "832x832 content 831x831；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -4012,8 +4641,10 @@
       "refs": {
         "nrta": "2026-09",
         "nrtaLicense": "paid",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%88%8F%E6%9B%B2.png",
-        "nrtaLevel": "省"
+        "logoSource": "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0/3168100",
+        "nrtaLevel": "省",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 用户指定：用北京广播电视台总台标（BRTV）替换「IPTV 戏曲」图；百度百科《北京广播电视台》词条图（图内「BRTV 北京广播电视台」）"
       }
     },
     {
@@ -4286,13 +4917,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3202001",
         "nrtaLevel": "省",
-        "logoSource": "https://github.com/atsushi444/iptv/blob/main/logo/other/Tianjin2.png",
+        "logoSource": "https://baike.baidu.com/item/%E5%A4%A9%E6%B4%A5%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0%E6%96%87%E8%89%BA%E5%B9%BF%E6%92%AD/62397422",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：百度百科《天津广播电视台文艺广播》词条图（图内「天津文艺广播 FM104.6 AM1008」）"
       }
     },
     {
@@ -4848,6 +5481,12 @@
       "quality": null,
       "frequencies": [
         {
+          "band": "FM",
+          "value": 98.1,
+          "unit": "MHz",
+          "city": "石家庄"
+        },
+        {
           "band": "AM",
           "value": 558.0,
           "unit": "kHz",
@@ -5243,7 +5882,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://www.hebtv.com/public/img/radio/jjgb.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第六批：河北广播电视台官网 经济广播栏目头图裁切（原图 1980x410）；qwen4 读图：河北 经济 广播 FM107.9 一致；页面 https://www.hebtv.com/2/2gfwz/jjgb/index.shtml",
+        "logoCheck": "裁切自 官网栏目头图；460x290"
       }
     },
     {
@@ -5324,7 +5967,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/河北文艺广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/河北文艺广播.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：图形为红紫渐变的「907」飘带，与河北文艺广播 FM90.7 品牌一致",
+        "logoCheck": "原样复制；462x462 content 459x273"
       }
     },
     {
@@ -5344,7 +5991,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.6,
+          "unit": "MHz",
+          "city": "河北"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -5357,7 +6011,11 @@
         "logoCandidate": "https://radio.0472.org/?id=387&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/hebei/FM101.6-city.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -5617,6 +6275,40 @@
         "institution": "河北广播电视台",
         "sourceLists": 1,
         "aliasSource": "derived"
+      }
+    },
+    {
+      "id": "hbqcyygb.cn",
+      "number": "1300001017",
+      "name": "河北汽车音乐广播",
+      "aliases": [
+        "河北汽车音乐台",
+        "河北汽车音乐"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "province",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130000"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "河北汽车音乐台",
+        "institution": "河北广播电视台",
+        "nrtaLicense": "3203001",
+        "nrtaLevel": "省",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -6496,7 +7188,14 @@
       },
       "license": "3303004",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.8,
+          "unit": "MHz",
+          "city": "邯郸"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -6505,7 +7204,11 @@
         "nrtaLicense": "3303004",
         "nrtaLevel": "地市",
         "aliasSource": "derived",
-        "logoSource": "http://pic.qtfm.cn/2021/0730/20210730055726.jpeg"
+        "logoSource": "http://pic.qtfm.cn/2021/0730/20210730055726.jpeg",
+        "frequencySources": [
+          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -6639,6 +7342,39 @@
           "http://www.guangbomi.com/live/hebei/FM1003.html"
         ],
         "frequencySourceTier": 3
+      }
+    },
+    {
+      "id": "fxgbdstyygb.cn",
+      "number": "1304071001",
+      "name": "肥乡广播电视台音乐广播",
+      "aliases": [
+        "肥乡广播电视台音乐"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130407"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "肥乡广播电视台音乐广播",
+        "institution": "邯郸市肥乡区融媒体中心",
+        "nrtaLicense": "3403109",
+        "nrtaLevel": "县级",
+        "aliasSource": "derived"
       }
     },
     {
@@ -6986,7 +7722,8 @@
         "nrtaLevel": "地市",
         "aliasSource": "derived",
         "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
+          "http://211.146.6.56/Plpd.aspx",
+          "http://www.guangbomi.com/live/hebei/FM917-FM997.html"
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
@@ -7054,6 +7791,40 @@
       }
     },
     {
+      "id": "xdqcsyygb.cn",
+      "number": "1305031001",
+      "name": "信都区城市音乐广播",
+      "aliases": [
+        "FM98.6城市音乐广播·信都区融媒体中心",
+        "信都区城市音乐"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130503"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "FM98.6城市音乐广播·信都区融媒体中心",
+        "institution": "邢台市信都区融媒体中心",
+        "nrtaLicense": "3403094",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
+      }
+    },
+    {
       "id": "bdxwgb.cn",
       "number": "1306001001",
       "name": "保定新闻广播",
@@ -7116,7 +7887,14 @@
       },
       "license": "3303009",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.8,
+          "unit": "MHz",
+          "city": "保定"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -7125,7 +7903,11 @@
         "nrtaLicense": "3303009",
         "nrtaLevel": "地市",
         "aliasSource": "derived",
-        "logoSource": "https://m.qtfm.cn/channels/20168"
+        "logoSource": "https://m.qtfm.cn/channels/20168",
+        "frequencySources": [
+          "https://m.qtfm.cn/channels/20168"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -7628,7 +8410,14 @@
       },
       "license": "3303003",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.3,
+          "unit": "MHz",
+          "city": "张家口"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -7636,7 +8425,11 @@
         "nrta": "2026-09",
         "nrtaLicense": "3303003",
         "nrtaLevel": "地市",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/hebei/zjkly.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -7741,6 +8534,40 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "xhqrmtzxzhgb.cn",
+      "number": "1307051001",
+      "name": "宣化区融媒体中心综合广播",
+      "aliases": [
+        "动听913（宣化区融媒体中心综合广播）",
+        "宣化区融媒体中心综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130705"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "动听913（宣化区融媒体中心综合广播）",
+        "institution": "张家口市宣化区融媒体中心",
+        "nrtaLicense": "3403107",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -8127,7 +8954,14 @@
       },
       "license": "3303007",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.6,
+          "unit": "MHz",
+          "city": "沧州"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -8136,7 +8970,11 @@
         "nrtaLicense": "3303007",
         "nrtaLevel": "地市",
         "logoSource": "http://pic.qtfm.cn/2023/0228/20230228093513.jpeg",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://pic.qtfm.cn/2023/0228/20230228093513.jpeg"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -8317,6 +9155,36 @@
           "http://www.guangbomi.com/live/hebei/xxFM910.html"
         ],
         "frequencySourceTier": 3
+      }
+    },
+    {
+      "id": "ptsgbdstgbjm.cn",
+      "number": "1309811001",
+      "name": "泊头市广播电视台广播节目",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "河北",
+        "gb": "130981"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "泊头市广播电视台广播节目",
+        "institution": "泊头市融媒体中心",
+        "nrtaLicense": "3403088",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -9183,13 +10051,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3204001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/Alisban/iptv/main/radio/%E5%B1%B1%E8%A5%BF%E7%BB%BC%E5%90%88%E5%B9%BF%E6%92%AD.png",
+        "logoSource": "https://baike.baidu.com/item/%E5%B1%B1%E8%A5%BF%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0%E7%BB%BC%E5%90%88%E5%B9%BF%E6%92%AD/1377550",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：百度百科《山西广播电视台综合广播》词条图（图内「山西综合广播 FM904 AM819」）"
       }
     },
     {
@@ -9236,13 +10106,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3204001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%B1%B1%E8%A5%BF%E7%BB%8F%E6%B5%8E.png",
+        "logoSource": "https://baike.baidu.com/item/%E5%B1%B1%E8%A5%BF%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0/5504739",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：百度百科《山西广播电视台》词条图（图内「FM 95.8 山西经济广播」）"
       }
     },
     {
@@ -9622,7 +10494,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/山西文艺广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/山西文艺广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/山西文艺广播.png 在册；curl 200 image/png；PIL 实测 PNG 639×639；FM(1.00)；101.5(1.00)；山西文艺广播(0.99)",
+        "logoCheck": "639x639 content 576x576；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -11444,7 +12320,14 @@
       },
       "license": "3205001",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.6,
+          "unit": "MHz",
+          "city": "呼和浩特"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -11452,7 +12335,11 @@
         "nrta": "2026-09",
         "nrtaLicense": "3205001",
         "nrtaLevel": "省",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -11472,7 +12359,14 @@
       },
       "license": "3205001",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.9,
+          "unit": "MHz",
+          "city": "呼和浩特"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -11480,7 +12374,11 @@
         "nrta": "2026-09",
         "nrtaLicense": "3205001",
         "nrtaLevel": "省",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://zh.wikipedia.org/zh-hans/中华人民共和国广播电台列表"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -11616,7 +12514,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/内蒙古音乐之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/内蒙古音乐之声.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征。；判定：绿色椭圆+耳机+音符，标准音乐广播台标",
+        "logoCheck": "原样复制；514x514 content 470x356"
       }
     },
     {
@@ -13204,7 +14106,8 @@
         "logoSource": "http://pic.qtfm.cn/2018/1026/20181026124803.jpeg",
         "aliasSource": "derived",
         "frequencySources": [
-          "http://211.146.6.56/Plpd.aspx"
+          "http://211.146.6.56/Plpd.aspx",
+          "http://www.guangbomi.com/live/nm/FM100.8-jiaotong.html"
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
@@ -14729,7 +15632,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/辽宁之声.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/辽宁之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/辽宁之声.png；qwen4 读图：1) 图中可见文字为：辽宁之声。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；320x320 content 272x271"
       }
     },
     {
@@ -14990,13 +15897,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3306003",
         "nrtaLevel": "单列市",
-        "logoSource": "https://raw.githubusercontent.com/wanglindl/TVLogo/main/img/Dalian1.png",
+        "logoSource": "https://m.qingting.fm/channels/1089",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：蜻蜓FM《大连新闻广播》电台封面（图内「DLNR 大连新闻综合广播 FM103.3 AM882」）"
       }
     },
     {
@@ -15137,13 +16046,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3306003",
         "nrtaLevel": "单列市",
-        "logoSource": "https://raw.githubusercontent.com/wanglindl/TVLogo/main/img/Dalian6.png",
+        "logoSource": "https://radoxo.com/china/da-lian-shao-er-guang-bo",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：Radoxo《大连少儿广播》台站图（图内「Young Radio FM106.7」）"
       }
     },
     {
@@ -15652,7 +16563,11 @@
         "frequencySources": [
           "https://github.com/CCSH/IPTV"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202506/09/15/PDmyH33ZNBAeSZhDDQXKC0eUIsRc7MI4pcgpNO2025060915985.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202506/09/15/PDmyH33ZNBAeSZhDDQXKC0eUIsRc7MI4pcgpNO2025060915985.jpg；qwen4 读图：1) 图中可见文字为：FM100、一路相伴到永久。 2) 文字与频道名不一致。 3) 否，该图带有“FM”标识，更像广播电台台标。",
+        "logoCheck": "JPEG 转 PNG；400x400 content 329x183"
       }
     },
     {
@@ -18078,7 +18993,14 @@
       },
       "license": "3307002",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.3,
+          "unit": "MHz",
+          "city": "长春"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -18087,7 +19009,11 @@
         "nrtaLicense": "3307002",
         "nrtaLevel": "省会",
         "aliasSource": "derived",
-        "logoSource": "https://m.qtfm.cn/channels/4984"
+        "logoSource": "https://m.qtfm.cn/channels/4984",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/jl/FM106.4-music.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -18730,7 +19656,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.4,
+          "unit": "MHz",
+          "city": "吉林"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -18741,7 +19674,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3407019",
         "institution": "梨树县融媒体中心（梨树县广播电视台）",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://www.guangbomi.com/live/jl/FM102.4.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -20541,13 +21478,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3208001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB.png",
+        "logoSource": "https://baike.baidu.com/item/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB%E5%B9%BF%E6%92%AD/66023449",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：百度百科《黑龙江新闻广播》词条图（图内「HNR 黑龙江新闻广播」）"
       }
     },
     {
@@ -21122,7 +22061,11 @@
         "logoCandidate": "https://radio.0472.org/?id=554&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://zuiai.tv/static/upload/2025/8/2025080577247009.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第六批：zuiai.tv 台站页图裁切（原图 850x478，含 ZuiaiTV 水印已裁掉）；qwen4 读图：黑龙江朝语广播 흑룡강조선어방송국 AM873KHz FM103.5MHz；页面 https://zuiai.tv/radio/HLJFM1035.html",
+        "logoCheck": "裁切自 台站页图；350x270"
       }
     },
     {
@@ -21166,7 +22109,11 @@
           "http://www.guangbomi.com/live/hlj/FM97-longguang.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "http://pic.qtfm.cn/2012/0821/20120821035528889.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2012/0821/20120821035528889.jpg；qwen4 读图：1) FM97 爱家频道 2) 部分一致 3) 否；判定：图内「FM97 爱家频道」+ 橙色 7 形标，与库内频率 FM97 一致",
+        "logoCheck": "JPEG 转 PNG；180x180 content 180x128"
       }
     },
     {
@@ -21196,7 +22143,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/黑龙江老年少儿广播.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/黑龙江老年少儿广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/黑龙江老年少儿广播.png；qwen4 读图：1) 图中可见文字为：7。 2) 图中文字与频道名不一致。 3) 它更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；766x768 content 766x743"
       }
     },
     {
@@ -22924,7 +23875,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=843&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E9%95%BF%E4%B8%89%E8%A7%92%E4%B9%8B%E5%A3%B0.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/长三角之声.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 331×331；OCR 白/黑底均无可读文字",
+        "logoCheck": "331x331 content 265x265；high；GitHub radio 目录同名，无线电专属台名，真透明 PNG 265 宽；OCR 未识别到文字（艺术字），未见 TV 字样；建议目检字形。"
       }
     },
     {
@@ -22975,7 +23930,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E4%B8%8A%E6%B5%B7%E6%95%85%E4%BA%8B%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/上海故事广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 640×640；107(0.64)",
+        "logoCheck": "640x640 content 530x530；high；GitHub radio 目录同名，无线电专属台名，真透明 PNG 530 宽；OCR 仅得 107 片段，未见 TV 字样；建议目检。"
       }
     },
     {
@@ -23020,7 +23979,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E4%BA%94%E6%98%9F%E4%BD%93%E8%82%B2%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/五星体育广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 330×330；OCR 白/黑底均无可读文字",
+        "logoCheck": "330x330 content 306x306；high；GitHub radio 目录同名 五星体育广播.png，台名明确为广播，真透明 PNG 306 宽；OCR 未识别到文字，建议目检确认不是电视体育频道标。"
       }
     },
     {
@@ -23090,7 +24053,11 @@
         "logoCandidate": "https://radio.0472.org/?id=1311&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E5%8A%A8%E6%84%9F101.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/动感101.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 417×417；OCR 白/黑底均无可读文字",
+        "logoCheck": "417x417 content 311x311；high；依据 targets 别名「动感101」匹配 radio/动感101.png，真透明 PNG 311 宽；OCR 未识别到文字；上海动感101为广播品牌，建议目检。"
       }
     },
     {
@@ -23125,7 +24092,11 @@
         "logoCandidate": "https://radio.0472.org/?id=1313&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/loveradio.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/loveradio.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 640×640；Radio103.7FM(0.99)；LOve(0.84)；OV(0.53)",
+        "logoCheck": "640x640 content 565x565；high；GitHub radio 目录匹配别名 Love Radio -> loveradio.png；OCR Love Radio103.7FM 与品牌吻合。"
       }
     },
     {
@@ -23368,7 +24339,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz",
+          "city": "上海"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -23380,7 +24358,11 @@
         "nrtaLicense": "3209001",
         "institution": "上海广播电视台",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/sh/sh-101music.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -23456,6 +24438,39 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "dshzs.cn",
+      "number": "3101151002",
+      "name": "东上海之声",
+      "aliases": [
+        "上海浦东FM106.5东上海之声"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "上海",
+        "gb": "310115"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "上海浦东FM106.5东上海之声",
+        "institution": "上海市浦东新区融媒体中心",
+        "nrtaLicense": "3409005",
+        "nrtaLevel": "县级",
+        "aliasSource": "curated"
       }
     },
     {
@@ -24442,7 +25457,11 @@
           "http://www.guangbomi.com/live/js/FM1011.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E6%B1%9F%E8%8B%8F%E4%BA%A4%E9%80%9A%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/江苏交通广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 450×450；好(1.00)；出(1.00)；行(1.00)；FM101.1(1.00)；江苏交通广播网(1.00)；网(1.00)；听网路(0.99)；STATION(0.98)；JIANGSU(0.98)",
+        "logoCheck": "450x450 content 450x450；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -24521,7 +25540,11 @@
         "logoCandidate": "https://radio.0472.org/?id=853&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "http://pic.qtfm.cn/2020/1029/20201029101716.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2020/1029/20201029101716.png；qwen4 读图：1) 图中可见文字为：992 FM MUSIC RADIO。 2) 图中文字与频道名不一致。 3) 该图不像电视频道台标。；判定：图内「992 FM MUSIC RADIO」，蜻蜓FM 台站页即该频道（淮安经典992）",
+        "logoCheck": "原样复制；500x500 content 466x382"
       }
     },
     {
@@ -24541,7 +25564,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.7,
+          "unit": "MHz",
+          "city": "扬州市江都区"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -24554,7 +25584,12 @@
         "logoCandidate": "https://radio.0472.org/?id=856&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "frequencySources": [
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
+        ],
+        "frequencyUpdatedAt": "2024-05-20",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -24622,7 +25657,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.1,
+          "unit": "MHz",
+          "city": "苏州市吴江区"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -24636,7 +25678,12 @@
         "logoCandidate": "https://radio.0472.org/?id=1624&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "县级"
+        "nrtaLevel": "县级",
+        "frequencySources": [
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
+        ],
+        "frequencyUpdatedAt": "2024-05-20",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -24656,7 +25703,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.0,
+          "unit": "MHz",
+          "city": "苏州市张家港市"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -24669,7 +25723,12 @@
         "logoCandidate": "https://radio.0472.org/?id=2257&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "县级"
+        "nrtaLevel": "县级",
+        "frequencySources": [
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
+        ],
+        "frequencyUpdatedAt": "2024-05-20",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -25213,7 +26272,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.6,
+          "unit": "MHz",
+          "city": "江苏"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -25224,7 +26290,15 @@
         "logoCandidate": "https://radio.0472.org/?id=1440&logo",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/无锡梁溪之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/无锡梁溪之声.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形无频道号、HD或电视字样，不具备典型电视频道台标特征。；判定：橙棕两笔交错波纹，无文字，广播属性",
+        "logoCheck": "原样复制；791x791 content 711x349",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/js/FM92.6-jiangnan.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -25874,6 +26948,12 @@
       "quality": null,
       "frequencies": [
         {
+          "band": "FM",
+          "value": 91.1,
+          "unit": "MHz",
+          "city": "苏州"
+        },
+        {
           "band": "MW",
           "value": 1080.0,
           "unit": "kHz",
@@ -26216,7 +27296,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.8,
+          "unit": "MHz",
+          "city": "苏州市常熟市"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -26228,7 +27315,12 @@
         "nrtaLicense": "3410009",
         "institution": "常熟市融媒体中心",
         "sourceLists": 1,
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
+        ],
+        "frequencyUpdatedAt": "2024-05-20",
+        "frequencySourceTier": 1
       }
     },
     {
@@ -27066,8 +28158,8 @@
         "nrtaLevel": "地市",
         "aliasSource": "derived",
         "frequencySources": [
-          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html",
-          "http://www.guangbomi.com/live/js/FM1042.html"
+          "http://www.guangbomi.com/live/js/FM1042.html",
+          "https://jsgd.jiangsu.gov.cn/col/col90856/index.html"
         ],
         "frequencyUpdatedAt": "2024-05-20",
         "frequencySourceTier": 2
@@ -27268,6 +28360,12 @@
       "license": "3310013",
       "quality": null,
       "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz",
+          "city": "盐城"
+        },
         {
           "band": "AM",
           "value": 747.0,
@@ -28297,7 +29395,11 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202407/31/15/tI9tE93ldBz3kBkEQy6ABtsTk8lXOf3P2nVqauMQF2024073115353.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202407/31/15/tI9tE93ldBz3kBkEQy6ABtsTk8lXOf3P2nVqauMQF2024073115353.jpg；qwen4 读图：无可见文字。 无文字。 是，该图形具有强烈的视觉设计感，更符合电视频道台标的特征。",
+        "logoCheck": "JPEG 转 PNG；960x960 content 849x814"
       }
     },
     {
@@ -29152,7 +30254,11 @@
           "http://www.guangbomi.com/live/zj/AM810news.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/浙江之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/浙江之声.png；qwen4 读图：1) 图中无任何可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征（如频道号、HD等）。；判定：红色「N/Z」单笔标，浙江之声现用标志",
+        "logoCheck": "原样复制；401x401 content 299x201"
       }
     },
     {
@@ -29413,7 +30519,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1965&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "县级"
+        "nrtaLevel": "县级",
+        "logoSource": "http://pic.qtfm.cn/2016/0301/20160301154016348.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2016/0301/20160301154016348.png；qwen4 读图：1) 图中可见文字为：99.5、乐清人民广播电台、Yueqing People Broadcast Radio。 2) 文字与频道名一致。 3) 不像电视频道台标。；判定：图内「fm 99.5 乐清人民广播电台 Yueqing People Broadcast Radio」",
+        "logoCheck": "原样复制；240x240 content 206x164"
       }
     },
     {
@@ -29478,7 +30588,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/动听968.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/动听968.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/动听968.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；500x500 content 466x474"
       }
     },
     {
@@ -29756,7 +30870,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=933&logo",
         "note": "仅源清单线索，无机构级别依据",
-        "evidenceBasis": "仅源清单线索"
+        "evidenceBasis": "仅源清单线索",
+        "logoSource": "http://pic.qtfm.cn/2020/0405/20200405112241.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2020/0405/20200405112241.jpeg；qwen4 读图：1) 图中可见文字为：FM 105.4、西湖之声、汽车电台、RADIO VOICE OF THE WEST LAKE。 2) 文字与频道名一致。 3) 不像电视频道台标。；判定：图内「FM105.4 西湖之声 汽车电台 RADIO VOICE OF THE WEST LAKE」",
+        "logoCheck": "JPEG 转 PNG；500x500 content 500x475"
       }
     },
     {
@@ -30137,6 +31255,36 @@
         "sourceLists": 1,
         "sourceName": "镇海104.7 Nice FM",
         "aliasSource": "mixed"
+      }
+    },
+    {
+      "id": "yzq.cn",
+      "number": "3302121001",
+      "name": "鄞州区1052LoveRadio",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "浙江",
+        "gb": "330212"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "鄞州区1052LoveRadio",
+        "institution": "宁波市鄞州区融媒体中心（宁波市鄞州区广播电视台）",
+        "nrtaLicense": "3411060",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -30976,7 +32124,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1715&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202406/24/16/EgSJvfCy7m2024062416157.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202406/24/16/EgSJvfCy7m2024062416157.jpg；qwen4 读图：1) 图中可见文字为：FM90.6 平湖广播。 2) 文字与频道名不一致。 3) 不是更像电视频道台标。",
+        "logoCheck": "JPEG 转 PNG；400x400 content 317x121"
       }
     },
     {
@@ -31363,7 +32515,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/绍兴之声.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "http://pic.qtfm.cn/sso/48/1689237317741_ssnuc4EFB.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第八批：蜻蜓FM 频道页 https://m.qtfm.cn/channels/5052（页面名「FM93.6 绍兴综合广播」，同频 93.6）封面，图内文字「绍兴之声 FM93.6」；qwen4 读图：绍兴之声 / FM93.6 一致",
+        "logoCheck": "原样复制；604x322"
       }
     },
     {
@@ -31434,6 +32590,36 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "sygb-330604.cn",
+      "number": "3306041002",
+      "name": "上虞广播-3",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "浙江",
+        "gb": "330604"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "上虞广播-3",
+        "institution": "绍兴市上虞区融媒体中心",
+        "nrtaLicense": "3411015",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -31917,7 +33103,11 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/zj/FM95.5-jt.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "logoSource": "http://pic.qtfm.cn/2017/0526/20170526124711.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2017/0526/20170526124711.jpeg；qwen4 读图：1) 义乌交通广播 FM95.5 2) 一致 3) 否，该图为广播电台频率标识，无电视频道特征。；判定：图内「义乌交通广播 FM95.5」，与库内 FM95.5 一致",
+        "logoCheck": "JPEG 转 PNG；500x500 content 361x409"
       }
     },
     {
@@ -32023,6 +33213,12 @@
       "license": "3311009",
       "quality": null,
       "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz",
+          "city": "衢州"
+        },
         {
           "band": "MW",
           "value": 711.0,
@@ -32596,6 +33792,40 @@
         "nrtaLicense": "3411048",
         "institution": "天台县广播电视台",
         "sourceLists": 1
+      }
+    },
+    {
+      "id": "xjrmtgb.cn",
+      "number": "3310241001",
+      "name": "仙居融媒体广播",
+      "aliases": [
+        "FM101仙居融媒体广播",
+        "仙居融媒体"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "浙江",
+        "gb": "331024"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "FM101仙居融媒体广播",
+        "institution": "仙居县广播电视台",
+        "nrtaLicense": "3411007",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -33694,7 +34924,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/安徽之声.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/安徽之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/安徽之声.png；qwen4 读图：1) 图中可见文字为：安徽之声。 2) 图中文字与频道名一致。 3) 它不更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；600x600 content 552x571"
       }
     },
     {
@@ -33724,7 +34958,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/安徽高速之声.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/安徽高速之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/安徽高速之声.png；qwen4 读图：1) 高速之声 2) 部分一致 3) 否（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；632x632 content 595x359"
       }
     },
     {
@@ -33759,7 +34997,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/安徽戏曲广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/安徽戏曲广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/安徽戏曲广播.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不包含频道号、HD或电视字样，不具备典型电视频道台标特征。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；501x501 content 328x464"
       }
     },
     {
@@ -33792,7 +35034,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/安徽故事广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/安徽故事广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/安徽故事广播.png；qwen4 读图：1) 图中可见文字为：故事广播。 2) 图中文字与频道名部分一致。 3) 不像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；666x666 content 595x358"
       }
     },
     {
@@ -33937,7 +35183,14 @@
       },
       "license": "3312002",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.6,
+          "unit": "MHz",
+          "city": "合肥"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -33946,7 +35199,11 @@
         "nrtaLicense": "3312002",
         "nrtaLevel": "省会",
         "logoSource": "http://pic.qtfm.cn/2022/0112/20220112024349.jpeg",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://pic.qtfm.cn/2022/0112/20220112024349.jpeg"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -34042,7 +35299,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省会"
+        "nrtaLevel": "省会",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/合肥故事广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/合肥故事广播.png；qwen4 读图：1) 图中可见文字为：988。 2) 图中文字与频道名不一致。 3) 不像电视频道台标。；判定：立体「988」= 合肥故事广播 FM98.8",
+        "logoCheck": "原样复制；470x470 content 352x404"
       }
     },
     {
@@ -35118,6 +36379,34 @@
       }
     },
     {
+      "id": "cznqzsjddt.cn",
+      "number": "3411031001",
+      "name": "滁州南谯之声经典983电台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "安徽",
+        "gb": "341103"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "D",
+        "evidenceBasis": "仅源清单线索",
+        "sourceLists": 1,
+        "sourceName": "滁州南谯之声 经典983电台",
+        "note": "2026-12-25 广播无锚点复核：无机构在册依据，仅源清单线索"
+      }
+    },
+    {
       "id": "tzzhpl.cn",
       "number": "3411811001",
       "name": "天长综合频率",
@@ -35257,6 +36546,12 @@
       "license": "3312003",
       "quality": null,
       "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.0,
+          "unit": "MHz",
+          "city": "阜阳"
+        },
         {
           "band": "FM",
           "value": 103.5,
@@ -36463,7 +37758,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/福建汽车音乐广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/福建汽车音乐广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/福建汽车音乐广播.png 在册；curl 200 image/png；PIL 实测 PNG 345×345；913(1.00)",
+        "logoCheck": "345x345 content 324x324；high；GitHub radio 目录同名，OCR 读出 913（对应频率线索），真透明 PNG；OCR 未读到全称，建议目检。"
       }
     },
     {
@@ -36652,7 +37951,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省会"
+        "nrtaLevel": "省会",
+        "logoSource": "https://live.fanmingming.com/radio/福州音乐广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/福州音乐广播.png 在册；curl 200 image/png；PIL 实测 PNG 800×800；Favor(1.00)；Radio(0.99)；顺城893(0.87)",
+        "logoCheck": "800x800 content 800x800；high；OCR 读到 Favor / 顺城893 / Radio（中文可能为艺术字误读，英文与 893 较清楚），与福州音乐广播 FM89.3 品牌线索相符；GitHub radio 目录同名，建议采纳前快速目检中文。"
       }
     },
     {
@@ -36739,7 +38042,11 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202212/21/17/gLQ402022122117783.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202212/21/17/gLQ402022122117783.jpg；qwen4 读图：FM98.5 平潭广播电视台综合广播 两岸同频 畅听海峡 部分一致 否，该图包含耳机图形与“FM”频率标识，具有明显的广播电台特征。",
+        "logoCheck": "JPEG 转 PNG；400x400 content 366x202"
       }
     },
     {
@@ -37096,6 +38403,40 @@
       }
     },
     {
+      "id": "yagbdstzhgb.cn",
+      "number": "3504811001",
+      "name": "永安广播电视台综合广播",
+      "aliases": [
+        "Nice Radio 永安广播电视台综合广播",
+        "永安广播电视台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "福建",
+        "gb": "350481"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "Nice Radio 永安广播电视台综合广播",
+        "institution": "永安市融媒体中心（永安市广播电视台）",
+        "nrtaLicense": "3413030",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
+      }
+    },
+    {
       "id": "qzxwzhgb.cn",
       "number": "3505001001",
       "name": "泉州新闻综合广播",
@@ -37361,6 +38702,39 @@
           "http://www.guangbomi.com/live/fj/FM91.4.html"
         ],
         "frequencySourceTier": 3
+      }
+    },
+    {
+      "id": "nasgbdstzhgb.cn",
+      "number": "3505831001",
+      "name": "南安市广播电视台综合广播",
+      "aliases": [
+        "南安市广播电视台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "福建",
+        "gb": "350583"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "南安市广播电视台综合广播",
+        "institution": "南安市融媒体中心（南安市广播电视台）",
+        "nrtaLicense": "3413036",
+        "nrtaLevel": "县级",
+        "aliasSource": "derived"
       }
     },
     {
@@ -37700,7 +39074,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202411/12/10/i5Md3SnW9zqlzUyyu2024111210651.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202411/12/10/i5Md3SnW9zqlzUyyu2024111210651.jpg；qwen4 读图：无文字。 无文字。 是。",
+        "logoCheck": "JPEG 转 PNG；640x640 content 527x596"
       }
     },
     {
@@ -38101,7 +39479,11 @@
           "http://www.guangbomi.com/live/jx/FM105.4-jiaotong.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/江西交通广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/江西交通广播.png；qwen4 读图：1) 图中可见文字为：FM 105.4。 2) 图中文字与频道名不一致。 3) 不像电视频道台标。；判定：绿色圆标内「FM 105.4」= 江西交通广播",
+        "logoCheck": "原样复制；299x299 content 254x254"
       }
     },
     {
@@ -38158,7 +39540,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E6%B1%9F%E8%A5%BF%E9%83%BD%E5%B8%82%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/江西都市广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 320×320；C(0.94)；D(0.71)",
+        "logoCheck": "320x320 content 299x299；high；GitHub radio 目录同名，真透明 PNG 299 宽；OCR 仅得 D/C 字母片段，未见 TV 字样；建议目检。"
       }
     },
     {
@@ -38374,7 +39760,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/江西旅游广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/江西旅游广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/江西旅游广播.png 在册；curl 200 image/png；PIL 实测 PNG 720×720；踏(1.00)；遍世界·聆听经典(0.98)；ifm97.4(0.86)",
+        "logoCheck": "720x720 content 661x661；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -38405,7 +39795,11 @@
         "sourceName": "江西故事广播·潮台969",
         "logoCandidate": "https://live.fanmingming.com/radio/江西故事广播.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/江西故事广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/江西故事广播.png 在册；curl 200 image/png；PIL 实测 PNG 1320×1320；FM(1.00)；96.9(0.99)",
+        "logoCheck": "1320x1320 content 1195x1195；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -40123,7 +41517,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/山东乡村广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/山东乡村广播.png；qwen4 读图：1) 图中无任何可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：绿色叶形叠波，无文字，乡村广播标识",
+        "logoCheck": "原样复制；407x407 content 364x365"
       }
     },
     {
@@ -40262,7 +41660,12 @@
       "number": "3700001013",
       "name": "青岛西海岸综合广播",
       "aliases": [
-        "青岛西海岸综合"
+        "青岛西海岸综合",
+        "青岛FM9.26",
+        "青岛FM92.6",
+        "FM92.6 综合广播",
+        "青岛西海岸城市生活广播",
+        "黄岛区广播电视台综合广播"
       ],
       "mediaType": "radio",
       "category": "general",
@@ -40286,8 +41689,15 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1573&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived",
-        "nrtaLevel": "单列市"
+        "aliasSource": "mixed",
+        "nrtaLevel": "单列市",
+        "aliasRefs": {
+          "青岛FM9.26": "https://m.qtfm.cn/channels/20176",
+          "青岛FM92.6": "https://m.qtfm.cn/channels/20176",
+          "FM92.6 综合广播": "https://m.qtfm.cn/channels/20176",
+          "青岛西海岸城市生活广播": "https://www.xihaian.gov.cn/ztzl/hfrx/",
+          "黄岛区广播电视台综合广播": "https://www.xihaian.gov.cn/ztzl/hfrx/"
+        }
       }
     },
     {
@@ -40958,7 +42368,9 @@
       "number": "3702001004",
       "name": "青岛音乐体育广播",
       "aliases": [
-        "青岛音乐体育"
+        "青岛音乐体育",
+        "青岛音体广播",
+        "青岛音体"
       ],
       "mediaType": "radio",
       "category": "music",
@@ -40985,7 +42397,7 @@
         "nrta": "2026-09",
         "nrtaLicense": "3315003",
         "nrtaLevel": "单列市",
-        "aliasSource": "derived",
+        "aliasSource": "mixed",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
@@ -41217,7 +42629,11 @@
         "logoCandidate": "https://radio.0472.org/?id=2262&logo",
         "note": "仅源清单线索，无机构级别依据",
         "evidenceBasis": "仅源清单线索",
-        "aliasSource": "mixed"
+        "aliasSource": "mixed",
+        "logoSource": "https://img.123tv.cn/file/2023/04/qdls.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第四批（0472/蜻蜓均无源，改用官方台站页）：https://yunfm.com/fm1902.html；qwen4 读图「崂山921 听见好时光」；别名已有 崂山921，一致",
+        "logoCheck": "JPEG 转 PNG；500x500 content 345x368"
       }
     },
     {
@@ -41460,6 +42876,34 @@
       }
     },
     {
+      "id": "zcgbdst.cn",
+      "number": "3703021001",
+      "name": "淄川广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370302"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "D",
+        "evidenceBasis": "仅源清单线索",
+        "sourceLists": 1,
+        "sourceName": "淄川广播电视台",
+        "note": "2026-12-25 广播无锚点复核：无机构在册依据，仅源清单线索"
+      }
+    },
+    {
       "id": "lzgbgx.cn",
       "number": "3703051001",
       "name": "临淄广播·公信971",
@@ -41485,6 +42929,34 @@
         "nrtaLevel": "县级",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据"
+      }
+    },
+    {
+      "id": "zcqgbdst.cn",
+      "number": "3703061001",
+      "name": "周村区广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370306"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "D",
+        "evidenceBasis": "仅源清单线索",
+        "sourceLists": 1,
+        "sourceName": "周村区广播电视台",
+        "note": "2026-12-25 广播无锚点复核：无机构在册依据，仅源清单线索"
       }
     },
     {
@@ -41837,6 +43309,36 @@
       }
     },
     {
+      "id": "grgbdst.cn",
+      "number": "3705231001",
+      "name": "广饶广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370523"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "广饶广播电视台",
+        "institution": "广饶县融媒体中心",
+        "nrtaLicense": "3415034",
+        "nrtaLevel": "县级"
+      }
+    },
+    {
       "id": "ytzhgb-370600.cn",
       "number": "3706001001",
       "name": "烟台综合广播",
@@ -41899,6 +43401,12 @@
           "band": "AM",
           "value": 801.0,
           "unit": "kHz",
+          "city": "烟台"
+        },
+        {
+          "band": "FM",
+          "value": 105.9,
+          "unit": "MHz",
           "city": "烟台"
         }
       ],
@@ -42052,6 +43560,69 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "ytjdyygb.cn",
+      "number": "3706001006",
+      "name": "烟台经典音乐广播",
+      "aliases": [
+        "烟台经典音乐"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "city",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370600"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "烟台经典音乐广播",
+        "institution": "烟台广播电视台",
+        "nrtaLicense": "3315004",
+        "nrtaLevel": "地市",
+        "aliasSource": "derived"
+      }
+    },
+    {
+      "id": "mpgbdst.cn",
+      "number": "3706121001",
+      "name": "牟平广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370612"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "牟平广播电视台",
+        "institution": "烟台市牟平区融媒体中心",
+        "nrtaLicense": "3415094",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -42418,6 +43989,36 @@
       }
     },
     {
+      "id": "sggbdst.cn",
+      "number": "3707831001",
+      "name": "寿光广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370783"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "寿光广播电视台",
+        "institution": "寿光市融媒体中心",
+        "nrtaLicense": "3415052",
+        "nrtaLevel": "县级"
+      }
+    },
+    {
       "id": "aq.cn",
       "number": "3707841001",
       "name": "安丘924",
@@ -42456,6 +44057,36 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "gmgbdst.cn",
+      "number": "3707851001",
+      "name": "高密广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370785"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "高密广播电视台",
+        "institution": "高密市融媒体中心",
+        "nrtaLicense": "3415059",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -42608,6 +44239,72 @@
         "nrtaLicense": "3415077",
         "institution": "金乡县融媒体中心",
         "sourceLists": 1,
+        "aliasSource": "derived"
+      }
+    },
+    {
+      "id": "ssrmgbdt-370831.cn",
+      "number": "3708311001",
+      "name": "泗水人民广播电台",
+      "aliases": [
+        "泗水广播电视台"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370831"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "泗水广播电视台",
+        "institution": "泗水县融媒体中心",
+        "nrtaLicense": "3415081",
+        "nrtaLevel": "县级",
+        "aliasSource": "curated"
+      }
+    },
+    {
+      "id": "lsgbdstzhgb.cn",
+      "number": "3708321001",
+      "name": "梁山广播电视台综合广播",
+      "aliases": [
+        "梁山广播电视台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "370832"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "梁山广播电视台综合广播",
+        "institution": "梁山县融媒体中心",
+        "nrtaLicense": "3415082",
+        "nrtaLevel": "县级",
         "aliasSource": "derived"
       }
     },
@@ -43625,6 +45322,64 @@
       }
     },
     {
+      "id": "bcgbdst.cn",
+      "number": "3716021001",
+      "name": "滨城广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "371602"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "D",
+        "evidenceBasis": "仅源清单线索",
+        "sourceLists": 1,
+        "sourceName": "滨城广播电视台",
+        "note": "2026-12-25 广播无锚点复核：无机构在册依据，仅源清单线索"
+      }
+    },
+    {
+      "id": "yxgbdst.cn",
+      "number": "3716221001",
+      "name": "阳信广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "山东",
+        "gb": "371622"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "阳信广播电视台",
+        "institution": "阳信县融媒体中心",
+        "nrtaLicense": "3415017",
+        "nrtaLevel": "县级"
+      }
+    },
+    {
       "id": "wdgb.cn",
       "number": "3716231001",
       "name": "无棣广播",
@@ -43835,7 +45590,11 @@
           "http://www.guangbomi.com/live/sd/heze-music.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "https://img.123tv.cn/file/2023/11-1699883785.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第四批（0472/蜻蜓均无源，改用官方台站页）：https://yunfm.com/fm360.html；qwen4 读图「FM91.8 菏泽音乐广播」一致；库内频率 FM91.8",
+        "logoCheck": "JPEG 转 PNG；400x400 content 283x278"
       }
     },
     {
@@ -44192,13 +45951,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3216001",
         "nrtaLevel": "省",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%B2%B3%E5%8D%97%E6%88%8F%E6%9B%B2.png",
+        "logoSource": "https://baike.baidu.com/item/%E6%B2%B3%E5%8D%97%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0%E6%88%8F%E6%9B%B2%E5%B9%BF%E6%92%AD/67435205",
         "aliasSource": "derived",
         "frequencySources": [
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：百度百科《河南广播电视台戏曲广播》词条图（图内「AM1143 FM97.6 中原」）"
       }
     },
     {
@@ -44407,7 +46168,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://www.hndt.com/fm/900/res/dJkNYkGj.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第四批（0472/蜻蜓均无源，改用官方台站页）：https://www.hndt.com/fm/900/index.html；qwen4 读图「河南广电 FM90.0 MY RADIO 音乐有话说」；别名 河南影视广播·My Radio，官方河南广播网影视广播页",
+        "logoCheck": "JPEG 转 PNG；1169x1169 content 1090x492"
       }
     },
     {
@@ -44439,7 +46204,11 @@
         "logoCandidate": "https://radio.0472.org/?id=1173&logo",
         "evidenceBasis": "仅源清单线索",
         "aliasSource": "curated",
-        "note": "仅源清单线索，无机构级别依据；疑为网络电台（Big Radio），非广电机构"
+        "note": "仅源清单线索，无机构级别依据；疑为网络电台（Big Radio），非广电机构",
+        "logoSource": "http://pic.qtfm.cn/2020/1111/20201111040035.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第五批：蜻蜓FM 台站页 https://m.qtfm.cn/channels/15318300 台站封面；qwen4 读图：BIG RADIO 936、听到音乐 听见科技；别名 AI潮流音乐台·Big Radio 一致",
+        "logoCheck": "JPEG 转 PNG；500x500"
       }
     },
     {
@@ -44485,7 +46254,11 @@
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
         "aliasSource": "curated",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202407/24/22/6is18m2S4vvUIdyslkwjfKTQdz3aOxhvytVQAE2dTc6z60vCc2024072422618.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202407/24/22/6is18m2S4vvUIdyslkwjfKTQdz3aOxhvytVQAE2dTc6z60vCc2024072422618.jpg；qwen4 读图：信息广播 部分一致 更像电视频道台标",
+        "logoCheck": "JPEG 转 PNG；984x984 content 976x978"
       }
     },
     {
@@ -45416,7 +47189,11 @@
         "frequencySources": [
           "http://www.guangbomi.com/live/henan/kfFM91.9.html"
         ],
-        "frequencySourceTier": 3
+        "frequencySourceTier": 3,
+        "logoSource": "http://pic.qtfm.cn/2023/0912/20230912112528.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2023/0912/20230912112528.png；qwen4 读图：1) 图中可见文字为：FM91.9。 2) 图中文字与频道名不一致。 3) 该图更像广播电台台标。；判定：图内「FM91.9」，与库内 FM91.9（祥符）一致",
+        "logoCheck": "原样复制；500x500 content 485x484"
       }
     },
     {
@@ -45840,7 +47617,7 @@
         "institution": "汝州市广播电视台（汝州市融媒体中心）",
         "sourceLists": 1,
         "frequencySources": [
-          "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8"
+          "http://rz.hnr.cn/jpyc/20170821/323581/"
         ],
         "frequencySourceTier": 3,
         "aliasSource": "derived"
@@ -47048,6 +48825,12 @@
       "quality": null,
       "frequencies": [
         {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz",
+          "city": "南阳"
+        },
+        {
           "band": "AM",
           "value": 846.0,
           "unit": "kHz",
@@ -48152,7 +49935,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=527&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/湖北之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/湖北之声.png；qwen4 读图：1) 湖北之声 2) 一致 3) 否；判定：蓝波底 + 红字「湖北之声」",
+        "logoCheck": "原样复制；500x500 content 422x329"
       }
     },
     {
@@ -48242,7 +50029,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E6%A5%9A%E5%A4%A9%E9%9F%B3%E4%B9%90%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/楚天音乐广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 599×599；105.8(0.99)；FM(0.99)；楚天新招(0.73)；楚天言新招(0.68)",
+        "logoCheck": "599x599 content 531x531；high；GitHub radio 目录同名，OCR 读到 FM105.8、楚天…（后两字为低分误读/艺术字），频率与品牌前缀相符，透明 PNG 531 宽。"
       }
     },
     {
@@ -48283,7 +50074,11 @@
           "http://www.guangbomi.com/live/hubei/hubei-FM107.8.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E6%B9%96%E5%8C%97%E5%9F%8E%E5%B8%82%E4%B9%8B%E5%A3%B0.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/湖北城市之声.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 500×500；FM107.8(1.00)",
+        "logoCheck": "500x500 content 446x446；high；GitHub radio 目录同名，OCR 清楚读到 FM107.8，与湖北城市之声频率相符；透明 PNG 446 宽。"
       }
     },
     {
@@ -48414,7 +50209,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/湖北亲子广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/湖北亲子广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/湖北亲子广播.png 在册；curl 200 image/png；PIL 实测 PNG 387×387；102.6(1.00)；FM(0.93)",
+        "logoCheck": "387x387 content 350x350；high；GitHub radio 目录同名，OCR 清楚读到 FM102.6，与湖北亲子广播频率相符；透明 PNG 350 宽。"
       }
     },
     {
@@ -48459,7 +50258,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/湖北生活广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/湖北生活广播.png 在册；curl 200 image/png；PIL 实测 PNG 542×542；生活广播(1.00)",
+        "logoCheck": "542x542 content 484x484；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -48492,7 +50295,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/湖北资讯广播.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/湖北资讯广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/湖北资讯广播.png 在册；curl 200 image/png；PIL 实测 PNG 256×256；资讯广播(1.00)",
+        "logoCheck": "256x256 content 242x242；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -48636,13 +50443,15 @@
         "nrta": "2026-09",
         "nrtaLicense": "3317002",
         "nrtaLevel": "省会",
-        "logoSource": "https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E6%AD%A6%E6%B1%89%E7%BB%8F%E6%B5%8E.png",
+        "logoSource": "https://m.qtfm.cn/channels/20200/",
         "aliasSource": "derived",
         "frequencyUpdatedAt": "2026-09-30",
         "frequencySources": [
           "https://www.nrta.gov.cn/art/2026/10/14/art_69_74218.html"
         ],
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 换 HD 台标：蜻蜓FM《武汉经济广播》电台封面（图内「FM 100.6 AM 1125 武汉经济广播 FINANCE RADIO」）"
       }
     },
     {
@@ -49893,7 +51702,11 @@
           "http://211.146.6.56/Plpd.aspx"
         ],
         "frequencyUpdatedAt": "2016-09-30",
-        "frequencySourceTier": 1
+        "frequencySourceTier": 1,
+        "logoSource": "http://pic.qtfm.cn/sso/48/1704348992639_gbNMIhY2y.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/sso/48/1704348992639_gbNMIhY2y.jpeg；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：绿蓝「JL」字母标，无文字；为蜻蜓FM 该频道台站封面",
+        "logoCheck": "JPEG 转 PNG；800x800 content 625x525"
       }
     },
     {
@@ -50017,6 +51830,36 @@
         ],
         "frequencySourceTier": 3,
         "logoSource": "http://pic.qtfm.cn/2017/0627/20170627045850.jpeg"
+      }
+    },
+    {
+      "id": "tfxgbdst.cn",
+      "number": "4211211001",
+      "name": "团风县广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "湖北",
+        "gb": "421121"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "团风县广播电视台",
+        "institution": "团风县融媒体中心",
+        "nrtaLicense": "3417058",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -50889,7 +52732,11 @@
         "logoCandidate": "https://radio.0472.org/?id=523&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202407/30/21/hIrRoSyWeq7EgriW2024073021770.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202407/30/21/hIrRoSyWeq7EgriW2024073021770.png；qwen4 读图：1) 图中可见文字为：金鹰955、GOLDEN VOX MEDIA。 2) 文字与频道名部分一致。 3) 是，该台标设计更像电视频道台标。",
+        "logoCheck": "原样复制；500x500 content 474x474"
       }
     },
     {
@@ -51137,7 +52984,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/摩登音乐台.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/摩登音乐台.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 原始线索 hintKind=fanmingming，指向同名直链；GitHub fanmingming/live tree(main) radio/摩登音乐台.png 在册；curl 200 image/png；PIL 实测 PNG 491×491；FM97.5(1.00)；摩登音乐台(1.00)",
+        "logoCheck": "491x491 content 479x479；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -51370,7 +53221,11 @@
           "http://www.guangbomi.com/live/hunan/FM88.6gou.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "省会"
+        "nrtaLevel": "省会",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/长沙音乐广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/长沙音乐广播.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标的典型特征（如频道号、HD等）。；判定：蓝色音符／「M」复合标，无文字",
+        "logoCheck": "原样复制；226x226 content 131x190"
       }
     },
     {
@@ -52100,6 +53955,39 @@
         "nrtaLicense": "3418089",
         "institution": "常德市鼎城区融媒体中心",
         "sourceLists": 1
+      }
+    },
+    {
+      "id": "lxrmgbdt-430723.cn",
+      "number": "4307231001",
+      "name": "澧县人民广播电台",
+      "aliases": [
+        "FM104.7 澧县人民广播电台"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "湖南",
+        "gb": "430723"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "FM104.7 澧县人民广播电台",
+        "institution": "澧县融媒体中心",
+        "nrtaLicense": "3418055",
+        "nrtaLevel": "县级",
+        "aliasSource": "curated"
       }
     },
     {
@@ -53311,7 +55199,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E5%B9%BF%E4%B8%9C%E5%9F%8E%E5%B8%82%E4%B9%8B%E5%A3%B0.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/广东城市之声.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 500×500；城市之声(1.00)；FM103.6 -(0.94)",
+        "logoCheck": "500x500 content 423x423；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -53525,7 +55417,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1464&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "县级"
+        "nrtaLevel": "县级",
+        "logoSource": "http://pic.qtfm.cn/2015/0323/20150323103813782.jpg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2015/0323/20150323103813782.jpg；qwen4 读图：1) FM104.7 2) 不一致 3) 否；判定：图内「FM104.7」，即鹤山电台",
+        "logoCheck": "JPEG 转 PNG；1902x2047 content 1854x1985"
       }
     },
     {
@@ -53555,7 +55451,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2443&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "县级"
+        "nrtaLevel": "县级",
+        "logoSource": "http://pic.qtfm.cn/2019/0313/20190313010126.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2019/0313/20190313010126.jpeg；qwen4 读图：1) 图中可见文字为：FM90.4。 2) 图中文字与频道名不一致。 3) 该图不像电视频道台标。；判定：彩条「T」形标 +「FM90.4」，即台山人民广播电台",
+        "logoCheck": "JPEG 转 PNG；500x500 content 493x486"
       }
     },
     {
@@ -55354,7 +57254,11 @@
         "evidenceTier": "B",
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=2518&logo",
-        "evidenceBasis": "仅机构在册"
+        "evidenceBasis": "仅机构在册",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/怀集音乐之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/怀集音乐之声.png；qwen4 读图：1) 怀集音乐之声 www.fm0758.com 2) 一致 3) 否；判定：橙圈内飞鸟 +「怀集音乐之声 www.fm0758.com」",
+        "logoCheck": "原样复制；832x832 content 832x832"
       }
     },
     {
@@ -57430,7 +59334,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/广西女主播.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/广西女主播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/广西女主播.png；qwen4 读图：1) 图中可见文字为：FM970。 2) 图中文字与频道名不一致。 3) 它更像广播电台台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；800x800 content 800x800"
       }
     },
     {
@@ -58026,6 +59934,12 @@
       "license": "3320012",
       "quality": null,
       "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz",
+          "city": "钦州"
+        },
         {
           "band": "FM",
           "value": 98.6,
@@ -58883,7 +60797,14 @@
       },
       "license": "3321002",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.6,
+          "unit": "MHz",
+          "city": "海口"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -58891,7 +60812,11 @@
         "nrta": "2026-09",
         "nrtaLicense": "3321002",
         "nrtaLevel": "省会",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/hainan/hksh.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -59341,7 +61266,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.8,
+          "unit": "MHz",
+          "city": "重庆"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -59354,7 +61286,15 @@
         "logoCandidate": "https://radio.0472.org/?id=376&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "http://pic.qtfm.cn/2024/0606/20240606020132.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2024/0606/20240606020132.jpeg；qwen4 读图：1) 图中可见文字为：FM938、私家车广播、重庆都市广播。 2) 图中文字与频道名部分一致。 3) 该图不像电视频道台标。；判定：图内「FM938 私家车广播 重庆都市广播」",
+        "logoCheck": "JPEG 转 PNG；500x500 content 369x405",
+        "frequencySources": [
+          "http://www.guangbomi.com/live/cq/cq-CityRadio.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -59384,7 +61324,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1330&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/重庆之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/重庆之声.png；qwen4 读图：1) 图中可见文字为：VOC。 2) 图中文字与频道名不一致。 3) 该台标不具备电视频道台标特征。；判定：「VOC」= Voice of Chongqing 官方英文品牌，O 内为广播塔",
+        "logoCheck": "原样复制；496x496 content 469x205"
       }
     },
     {
@@ -59644,7 +61588,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=3273&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "http://pic.qtfm.cn/sso/48/1704165322689_yviT76O7h.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/sso/48/1704165322689_yviT76O7h.png；qwen4 读图：1) 图中可见文字为：城市之声、綦江综合广播、FM 98.4。 2) 文字与频道名部分一致（包含了“綦江综合广播”字样）。 3) 不是电视频道台标（无频道号、HD或电视字样，且包含广播频率标识）。；判定：图内「城市之声 綦江综合广播 FM98.4」",
+        "logoCheck": "原样复制；488x489 content 464x236"
       }
     },
     {
@@ -60444,7 +62392,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E5%9B%9B%E5%B7%9D%E7%BB%8F%E6%B5%8E%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/四川经济广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 387×387；FM940(1.00)",
+        "logoCheck": "387x387 content 301x301；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -60535,7 +62487,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/四川城市之音.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/四川城市之音.png；qwen4 读图：无文字。 无文字。 否。；判定：橙金环形「@/e」标，城市之音品牌图形",
+        "logoCheck": "原样复制；260x260 content 174x207"
       }
     },
     {
@@ -60664,7 +62620,11 @@
         "logoCandidate": "https://radio.0472.org/?id=2400&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "curated",
-        "nrtaLevel": "省会"
+        "nrtaLevel": "省会",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202206/09/10/OyMpDn2MMW9xIS2022060910364.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202206/09/10/OyMpDn2MMW9xIS2022060910364.png；qwen4 读图：1) 图中可见文字为：CHENGDU、HIT MUSIC STATION、FM 88.7、潮、CHENGDU FM88.7、CHE、NEVER STOP THE BEAT。 2) 文字与频道名属于部分一致。 3) 该图不像电视频道台标。",
+        "logoCheck": "原样复制；400x400 content 400x400"
       }
     },
     {
@@ -60806,7 +62766,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/四川之声.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/四川之声.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/四川之声.png；qwen4 读图：1) 图中可见文字为：四川之声。 2) 图中文字与频道名部分一致（图中缺少“综合广播”字样）。 3) 该台标不更像电视频道台标（无频道号、HD或电视字样）。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；456x456 content 392x392"
       }
     },
     {
@@ -61087,6 +63051,40 @@
         "nrtaLevel": "县级",
         "sourceLists": 1,
         "note": "仅源清单线索，无机构级别依据"
+      }
+    },
+    {
+      "id": "xdqgbdstzhgb.cn",
+      "number": "5101141001",
+      "name": "新都区广播电视台综合广播",
+      "aliases": [
+        "新都区广播电视台综合广播 新声905",
+        "新都区广播电视台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "四川",
+        "gb": "510114"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "新都区广播电视台综合广播 新声905",
+        "institution": "成都市新都区融媒体中心（成都市新都区广播电视台）",
+        "nrtaLicense": "3423039",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -62439,7 +64437,7 @@
       "mediaType": "radio",
       "category": "traffic",
       "level": "city",
-      "status": "active",
+      "status": "closed",
       "region": {
         "province": "四川",
         "gb": "511000"
@@ -62470,7 +64468,10 @@
           "http://www.guangbomi.com/live/sc/njFM1027.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "closedAt": "2026-09-28",
+        "closedSource": "https://news.qq.com/rain/a/20260922A03OQC00",
+        "closedEvidence": "内江市融媒体中心 2026-09-22 停播公告：经国家广播电视总局、四川省广播电视局批复同意，FM102.7 内江交通广播 2026-09-28 0 时起正式停播，原节目并入 FM93.4 内江综合广播"
       }
     },
     {
@@ -64256,7 +66257,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/贵州旅游广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/贵州旅游广播.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形不具备电视频道台标特征。；判定：多彩漩涡（绿/粉/蓝），无文字",
+        "logoCheck": "原样复制；602x602 content 386x578"
       }
     },
     {
@@ -64300,7 +66305,11 @@
           "http://www.guangbomi.com/live/gz/FM88.3-jiaotong.html"
         ],
         "frequencySourceTier": 3,
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "http://pic.qtfm.cn/2021/0122/20210122033304.jpeg",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2021/0122/20210122033304.jpeg；qwen4 读图：快乐调频 领先883 黔西南广播电视台 QIANXINAN GUANGBO DIANSHITAI FM88.3 RADIO BROADCAST TRAFFIC & TRAVELING 交通旅游广播 领先一步 精彩一路 部分一致 否；判定：图内「FM88.3 交通旅游广播」+ 黔西南广播电视台，与库内 FM88.3 一致",
+        "logoCheck": "JPEG 转 PNG；500x500 content 500x201"
       }
     },
     {
@@ -64393,7 +66402,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/贵州故事广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/贵州故事广播.png；qwen4 读图：1) 图中可见文字为：90.3 FM 贵州故事广播。 2) 图中文字与频道名一致。 3) 它不像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；640x640 content 530x262"
       }
     },
     {
@@ -64486,7 +66499,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/贵州都市广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/贵州都市广播.png；qwen4 读图：1) 图中可见文字为：V FM106.2。 2) 图中文字与频道名不一致。 3) 它不更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；640x640 content 479x412"
       }
     },
     {
@@ -65174,6 +67191,36 @@
           "http://pic.qtfm.cn/2020/0610/20200610042315.jpeg"
         ],
         "frequencySourceTier": 3
+      }
+    },
+    {
+      "id": "xysgbdst.cn",
+      "number": "5223011001",
+      "name": "兴义市广播电视台",
+      "aliases": [],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "贵州",
+        "gb": "522301"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "兴义市广播电视台",
+        "institution": "兴义市融媒体中心",
+        "nrtaLicense": "3424073",
+        "nrtaLevel": "县级"
       }
     },
     {
@@ -66258,7 +68305,14 @@
       },
       "license": "3325002",
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.4,
+          "unit": "MHz",
+          "city": "昆明"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -66266,7 +68320,11 @@
         "nrta": "2026-09",
         "nrtaLicense": "3325002",
         "nrtaLevel": "省会",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "frequencySources": [
+          "https://zh.wikipedia.org/zh-hans/昆明广播电视台"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -66972,7 +69030,11 @@
         "logoCandidate": "https://radio.0472.org/?id=2028&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "http://pic.qtfm.cn/2019/0919/20190919034737.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：http://pic.qtfm.cn/2019/0919/20190919034737.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否。；判定：绿色「pe」形标，无文字；为蜻蜓FM 该频道台站封面",
+        "logoCheck": "原样复制；500x500 content 500x391"
       }
     },
     {
@@ -67321,7 +69383,14 @@
       },
       "license": null,
       "quality": null,
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.3,
+          "unit": "MHz",
+          "city": "云南"
+        }
+      ],
       "languages": [
         "zh-CN"
       ],
@@ -67332,7 +69401,11 @@
         "nrtaLevel": "县级",
         "nrtaLicense": "3425010",
         "institution": "弥勒市融媒体中心",
-        "sourceLists": 1
+        "sourceLists": 1,
+        "frequencySources": [
+          "http://www.guangbomi.com/live/yn/FM1033.html"
+        ],
+        "frequencySourceTier": 3
       }
     },
     {
@@ -67364,7 +69437,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=1683&logo",
         "evidenceBasis": "仅机构在册",
-        "aliasSource": "derived"
+        "aliasSource": "derived",
+        "logoSource": "https://pic.qtfm.cn/2026/0827/20260827083338.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批（radio.0472.org 被 Cloudflare 拦截，改用蜻蜓FM 台站封面）：https://pic.qtfm.cn/2026/0827/20260827083338.png；qwen4 读图：1) 图中可见文字为：红河之声。 2) 图中文字与频道名不一致。 3) 该台标不具备电视频道台标的典型特征。；判定：红「D2」形标 +「红河之声」，红河综合广播的品牌呼号",
+        "logoCheck": "原样复制；500x500 content 401x329"
       }
     },
     {
@@ -69045,7 +71122,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E9%99%95%E8%A5%BF%E6%88%8F%E6%9B%B2%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/陕西戏曲广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 1232×1232；FM107.8AM747(0.99)；陕西懿曲廣播(0.88)",
+        "logoCheck": "1232x1232 content 1232x1232；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -69216,7 +71297,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://live.fanmingming.com/radio/陕西经济广播.png",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/陕西经济广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/陕西经济广播.png；qwen4 读图：1) 图中可见文字为：FM 896 SHAANXI AUTO RADIO。 2) 图中文字与频道名部分一致。 3) 它不是电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；640x640 content 520x257"
       }
     },
     {
@@ -69285,7 +71370,11 @@
         "logoCandidate": "https://live.fanmingming.com/radio/好听1055.png",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "mixed",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/好听1055.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 候选回源：https://live.fanmingming.com/radio/好听1055.png；qwen4 读图：1) 图中无可见文字。 2) 无文字。 3) 否，该图形设计简洁且无频道号、HD等特征，不更像电视频道台标。（qwen4:35b-a3b）",
+        "logoCheck": "原样复制；800x800 content 711x544"
       }
     },
     {
@@ -70756,7 +72845,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃经济广播.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃经济广播.png；qwen4 读图：1) 图中可见文字为：FM934 甘肃经济广播。 2) 图中文字与频道名一致。 3) 该台标不具备电视频道特征，更像广播电台台标。；判定：「FM934 甘肃经济广播」",
+        "logoCheck": "原样复制；963x963 content 963x522"
       }
     },
     {
@@ -70858,7 +72951,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃都市调频.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃都市调频.png；qwen4 读图：1) 图中可见文字为：都市调频。 2) 图中文字与频道名部分一致。 3) 不像电视频道台标。；判定：红印章「都市调频」",
+        "logoCheck": "原样复制；640x640 content 504x520"
       }
     },
     {
@@ -70888,7 +72985,11 @@
         "sourceLists": 1,
         "logoCandidate": "https://radio.0472.org/?id=485&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃青春调频.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第二批（Cloudflare 拦截改用 fanmingming/live 同源台标）：https://raw.githubusercontent.com/fanmingming/live/main/radio/甘肃青春调频.png；qwen4 读图：1) 图中可见文字为：Fm1048。 2) 图中文字与频道名不一致。 3) 不更像电视频道台标。；判定：「FM1048」= 甘肃青春调频 FM104.8",
+        "logoCheck": "原样复制；500x500 content 342x123"
       }
     },
     {
@@ -71234,9 +73335,8 @@
         "institution": "永昌县融媒体中心(永昌县广播电视台）",
         "sourceLists": 1,
         "frequencySources": [
-          "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-          "https://github.com/YuanHsing/freed/raw/master/tv/live.txt",
-          "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+          "https://github.com/Guovin/iptv-api",
+          "https://github.com/YuanHsing/freed/raw/master/tv/live.txt"
         ],
         "frequencySourceTier": 3,
         "aliasSource": "derived"
@@ -71755,6 +73855,40 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1
+      }
+    },
+    {
+      "id": "szgbdstzhgb.cn",
+      "number": "6209021001",
+      "name": "肃州广播电视台综合广播",
+      "aliases": [
+        "肃州广播电视台FM106.6",
+        "肃州广播电视台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "甘肃",
+        "gb": "620902"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "肃州广播电视台FM106.6",
+        "institution": "酒泉市肃州区融媒体中心（酒泉市肃州区广播电视台）",
+        "nrtaLicense": "3428024",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -72676,7 +74810,11 @@
         "sourceName": "青海新闻综合广播 青海之声",
         "logoCandidate": "https://radio.0472.org/?id=615&logo",
         "evidenceBasis": "仅机构在册",
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://raw.githubusercontent.com/fanmingming/live/main/radio/%E9%9D%92%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第三批补充：fanmingming/live 同名台标（青海新闻综合广播.png）；qwen4 读图：无文字（圆形绿标）；判定：文件名与频道核心名一致",
+        "logoCheck": "原样复制；192x192 content 192x192"
       }
     },
     {
@@ -73277,7 +75415,11 @@
         ],
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
-        "nrtaLevel": "省"
+        "nrtaLevel": "省",
+        "logoSource": "https://live.fanmingming.com/radio/%E5%AE%81%E5%A4%8F%E7%BB%8F%E6%B5%8E%E5%B9%BF%E6%92%AD.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 子代理 logo-radio-2：fanmingming/live radio/；targets-hints.tsv 有缺图线索(原线索 radio0472)；GitHub fanmingming/live tree(main) radio/宁夏经济广播.png 文件名与台名/别名规范化后完全一致；curl 200 image/png；PIL 实测 PNG 582×582；就爱928(0.98)；米(0.90)；米茶(0.75)",
+        "logoCheck": "582x582 content 552x552；high；OCR 台名/品牌/频率与目标吻合或高度一致，radio 目录同名，真PNG、画布与内容宽均≥100。"
       }
     },
     {
@@ -73400,6 +75542,40 @@
         "frequencyUpdatedAt": "2016-09-30",
         "frequencySourceTier": 1,
         "logoSource": "https://m.qtfm.cn/channels/3995"
+      }
+    },
+    {
+      "id": "ycjdyygb.cn",
+      "number": "6401211001",
+      "name": "银川经典音乐广播",
+      "aliases": [
+        "永宁电台 银川经典音乐广播",
+        "银川经典音乐"
+      ],
+      "mediaType": "radio",
+      "category": "music",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "宁夏",
+        "gb": "640121"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "永宁电台 银川经典音乐广播",
+        "institution": "永宁县融媒体中心",
+        "nrtaLicense": "3430003",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
       }
     },
     {
@@ -74733,7 +76909,11 @@
         "logoCandidate": "https://radio.0472.org/?id=626&logo",
         "evidenceBasis": "仅机构在册",
         "aliasSource": "derived",
-        "nrtaLevel": "地市"
+        "nrtaLevel": "地市",
+        "logoSource": "https://ytmedia.radio.cn/CCYT/202407/18/16/u9udqwptaQ57VoUvYQUZUDWLcol3AH4CIS1BW9B02024071816832.png",
+        "logoSourceTier": 3,
+        "logoSourceEvidence": "2026-12-25 第七批：radio.0472.org/?id=&logo 经 Cloudflare 人工验证后重定向到 https://ytmedia.radio.cn/CCYT/202407/18/16/u9udqwptaQ57VoUvYQUZUDWLcol3AH4CIS1BW9B02024071816832.png；qwen4 读图：1) 新疆柯尔克孜语广播 2) 部分一致 3) 否，图形元素更偏向广播频率标识。",
+        "logoCheck": "原样复制；400x400 content 280x280"
       }
     },
     {
@@ -76203,6 +78383,39 @@
       }
     },
     {
+      "id": "kellczs.cn",
+      "number": "6528011001",
+      "name": "库尔勒梨城之声",
+      "aliases": [
+        "VOK 库尔勒梨城之声 FM105.3"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "新疆",
+        "gb": "652801"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "VOK 库尔勒梨城之声 FM105.3",
+        "institution": "库尔勒市融媒体中心",
+        "nrtaLicense": "3431010",
+        "nrtaLevel": "县级",
+        "aliasSource": "curated"
+      }
+    },
+    {
       "id": "ltzs.cn",
       "number": "6528221001",
       "name": "轮台之声",
@@ -76956,6 +79169,40 @@
       }
     },
     {
+      "id": "swrmgbdtzhgb.cn",
+      "number": "6542031001",
+      "name": "沙湾人民广播电台综合广播",
+      "aliases": [
+        "动感调频FM94.3 沙湾人民广播电台综合广播",
+        "沙湾人民广播电台综合"
+      ],
+      "mediaType": "radio",
+      "category": "general",
+      "level": "county",
+      "status": "active",
+      "region": {
+        "province": "新疆",
+        "gb": "654203"
+      },
+      "license": null,
+      "quality": null,
+      "frequencies": [],
+      "languages": [
+        "zh-CN"
+      ],
+      "refs": {
+        "nrta": "2026-11",
+        "evidenceTier": "B",
+        "evidenceBasis": "仅机构在册",
+        "sourceLists": 1,
+        "sourceName": "动感调频FM94.3 沙湾人民广播电台综合广播",
+        "institution": "沙湾市融媒体中心",
+        "nrtaLicense": "3431018",
+        "nrtaLevel": "县级",
+        "aliasSource": "mixed"
+      }
+    },
+    {
       "id": "althskyzhgb.cn",
       "number": "6543001001",
       "name": "阿勒泰哈萨克语综合广播",
@@ -77363,11 +79610,22 @@
         "evidence": "OFCA 一覽表(2026-07-24) 電台廣播服務 新城廣播有限公司「新城知訊台」（英文 Metro Info）",
         "logoSource": "https://www.metroradio.com.hk/SuperHome/2022/images/icon/img_logo_mi-white.svg",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "metroradio.com.hk 官网 Metro Info 997 知訊台 台标（img_logo_mi-white.svg，矢量渲染 800px），独立台标；官网只有 -white 白色版，浅色底不可见"
+        "logoSourceEvidence": "metroradio.com.hk 官网 Metro Info 997 知訊台 台标（img_logo_mi-white.svg，矢量渲染 800px），独立台标；官网只有 -white 白色版，浅色底不可见",
+        "frequencySources": [
+          "https://www.metroradio.com.hk/footer/aboutus_c.html"
+        ],
+        "frequencySourceTier": 2
       },
       "nameHans": "新城知讯台",
       "groupHans": "新城广播有限公司（Metro）",
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.7,
+          "unit": "MHz",
+          "city": "香港"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77415,11 +79673,22 @@
         "evidence": "OFCA 一覽表(2026-07-24) 電台廣播服務 新城廣播有限公司「新城采訊台」（英文 Metro Plus；官方資料集字形作「釆」）",
         "logoSource": "https://www.metroradio.com.hk/SuperHome/2022/images/icon/img_logo_am1044-white.svg",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "metroradio.com.hk 官网 AM1044 采訊台 台标（img_logo_am1044-white.svg，矢量渲染 800px），独立台标；官网只有 -white 白色版，浅色底不可见"
+        "logoSourceEvidence": "metroradio.com.hk 官网 AM1044 采訊台 台标（img_logo_am1044-white.svg，矢量渲染 800px），独立台标；官网只有 -white 白色版，浅色底不可见",
+        "frequencySources": [
+          "https://www.metroradio.com.hk/footer/aboutus_c.html"
+        ],
+        "frequencySourceTier": 2
       },
       "nameHans": "新城采讯台",
       "groupHans": "新城广播有限公司（Metro）",
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1044.0,
+          "unit": "kHz",
+          "city": "香港"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77441,11 +79710,22 @@
         "evidence": "OFCA 一覽表(2026-07-24) 電台廣播服務 香港商業廣播有限公司「AM 864」",
         "logoSource": "https://www.881903.com/static/img/logo_881903.70ec7964.svg",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "商業電台官網 logo_881903.svg；881 / 903 / AM864 同集團共用"
+        "logoSourceEvidence": "商業電台官網 logo_881903.svg；881 / 903 / AM864 同集團共用",
+        "frequencySources": [
+          "https://www.881903.com/live/881"
+        ],
+        "frequencySourceTier": 2
       },
       "nameHans": "AM 864",
       "groupHans": "香港商业广播有限公司（CRHK）",
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 864.0,
+          "unit": "kHz",
+          "city": "香港"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77807,9 +80087,39 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "警廣官網 template/logo.png（517×91，內容 388×74）；全國治安交通網與各分臺共用同一台標 → 同台共用（廣播，非電視台標）"
+        "logoSourceEvidence": "警廣官網 template/logo.png（517×91，內容 388×74）；全國治安交通網與各分臺共用同一台標 → 同台共用（廣播，非電視台標）",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.9,
+          "unit": "MHz",
+          "city": "基隆/新北/臺北/桃園/雲林/嘉義/臺南/高雄/屏東/宜蘭"
+        },
+        {
+          "band": "FM",
+          "value": 105.1,
+          "unit": "MHz",
+          "city": "新竹/苗栗/臺中/彰化/南投/雲林"
+        },
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz",
+          "city": "花蓮/臺東"
+        },
+        {
+          "band": "FM",
+          "value": 106.5,
+          "unit": "MHz",
+          "city": "花蓮舞鶴"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77833,9 +80143,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz",
+          "city": "宜蘭"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77859,9 +80181,27 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.9,
+          "unit": "MHz",
+          "city": "新竹"
+        },
+        {
+          "band": "AM",
+          "value": 1512.0,
+          "unit": "kHz",
+          "city": "新竹"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77885,9 +80225,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.5,
+          "unit": "MHz",
+          "city": "臺中"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77911,9 +80263,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz",
+          "city": "臺北"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77937,9 +80301,27 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.7,
+          "unit": "MHz",
+          "city": "臺南"
+        },
+        {
+          "band": "AM",
+          "value": 1314.0,
+          "unit": "kHz",
+          "city": "臺南"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77963,9 +80345,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz",
+          "city": "臺東"
+        }
+      ],
       "aliases": []
     },
     {
@@ -77989,9 +80383,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz",
+          "city": "花蓮"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78015,9 +80421,21 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.pbs.npa.gov.tw/static/images/template/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用"
+        "logoSourceEvidence": "同上；分臺共用警廣台標 → 同台共用",
+        "frequencySources": [
+          "https://www.pbs.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1564&serno=0678e94a-6d82-4ef5-902c-c48e4934d5f6"
+        ],
+        "frequencySourceTier": 2,
+        "frequencyUpdatedAt": "2026-12-25"
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.1,
+          "unit": "MHz",
+          "city": "高雄"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78041,9 +80459,32 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.ner.gov.tw/images/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "教育廣播電臺官網 images/logo.png（399×73）；彰化分臺用總臺台標 → 同台共用（廣播，非電視台標）"
+        "logoSourceEvidence": "教育廣播電臺官網 images/logo.png（399×73）；彰化分臺用總臺台標 → 同台共用（廣播，非電視台標）",
+        "frequencySources": [
+          "https://www.ner.gov.tw/Channel/Changhua/"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.5,
+          "unit": "MHz",
+          "city": "臺中/彰化/雲林"
+        },
+        {
+          "band": "FM",
+          "value": 103.9,
+          "unit": "MHz",
+          "city": "苗栗"
+        },
+        {
+          "band": "FM",
+          "value": 98.1,
+          "unit": "MHz",
+          "city": "南投"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78093,9 +80534,50 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.ner.gov.tw/images/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；臺北總臺共用教育電臺台標 → 同台共用"
+        "logoSourceEvidence": "同上；臺北總臺共用教育電臺台標 → 同台共用",
+        "frequencySources": [
+          "https://www.ner.gov.tw/Channel/Taipei/"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.1,
+          "unit": "MHz",
+          "city": "基隆"
+        },
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz",
+          "city": "金門"
+        },
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz",
+          "city": "臺北、桃園、新竹"
+        },
+        {
+          "band": "FM",
+          "value": 91.5,
+          "unit": "MHz",
+          "city": "馬祖"
+        },
+        {
+          "band": "FM",
+          "value": 103.5,
+          "unit": "MHz",
+          "city": "宜蘭"
+        },
+        {
+          "band": "AM",
+          "value": 1494.0,
+          "unit": "kHz",
+          "city": "臺北"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78119,9 +80601,26 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.ner.gov.tw/images/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；臺東分臺共用教育電臺台標 → 同台共用"
+        "logoSourceEvidence": "同上；臺東分臺共用教育電臺台標 → 同台共用",
+        "frequencySources": [
+          "https://www.ner.gov.tw/Channel/Taitung/"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.9,
+          "unit": "MHz",
+          "city": "臺東"
+        },
+        {
+          "band": "FM",
+          "value": 100.5,
+          "unit": "MHz",
+          "city": "臺東"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78145,9 +80644,38 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.ner.gov.tw/images/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；花蓮分臺共用教育電臺台標 → 同台共用"
+        "logoSourceEvidence": "同上；花蓮分臺共用教育電臺台標 → 同台共用",
+        "frequencySources": [
+          "https://www.ner.gov.tw/Channel/Hualien/"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.7,
+          "unit": "MHz",
+          "city": "花蓮"
+        },
+        {
+          "band": "FM",
+          "value": 97.3,
+          "unit": "MHz",
+          "city": "花蓮"
+        },
+        {
+          "band": "FM",
+          "value": 100.3,
+          "unit": "MHz",
+          "city": "舞鶴"
+        },
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz",
+          "city": "舞鶴"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78171,9 +80699,44 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.ner.gov.tw/images/logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "同上；高雄分臺共用教育電臺台標 → 同台共用"
+        "logoSourceEvidence": "同上；高雄分臺共用教育電臺台標 → 同台共用",
+        "frequencySources": [
+          "https://www.ner.gov.tw/Channel/Kaohsiung/"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz",
+          "city": "高雄/屏東"
+        },
+        {
+          "band": "FM",
+          "value": 99.3,
+          "unit": "MHz",
+          "city": "恆春"
+        },
+        {
+          "band": "FM",
+          "value": 99.1,
+          "unit": "MHz",
+          "city": "澎湖"
+        },
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz",
+          "city": "澎湖"
+        },
+        {
+          "band": "FM",
+          "value": 107.7,
+          "unit": "MHz",
+          "city": "嘉義/臺南"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78249,9 +80812,117 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.voh.com.tw/tw/Images/Layout/Logo.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "漢聲廣播電臺官網 Layout/Logo.png（CSS 背景台標）"
+        "logoSourceEvidence": "漢聲廣播電臺官網 Layout/Logo.png（CSS 背景台標）",
+        "frequencySources": [
+          "https://voh.mnd.gov.tw/tw/AboutUs/ugC_Company.aspx?CompanyID=5"
+        ],
+        "frequencyUpdatedAt": "2026-12-25",
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.5,
+          "unit": "MHz",
+          "city": "北部/宜蘭"
+        },
+        {
+          "band": "FM",
+          "value": 104.5,
+          "unit": "MHz",
+          "city": "中部/花蓮"
+        },
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz",
+          "city": "嘉南"
+        },
+        {
+          "band": "FM",
+          "value": 107.3,
+          "unit": "MHz",
+          "city": "高屏/金門"
+        },
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz",
+          "city": "臺東/關山"
+        },
+        {
+          "band": "AM",
+          "value": 684.0,
+          "unit": "kHz",
+          "city": "臺北"
+        },
+        {
+          "band": "AM",
+          "value": 1116.0,
+          "unit": "kHz",
+          "city": "臺北/宜蘭"
+        },
+        {
+          "band": "AM",
+          "value": 693.0,
+          "unit": "kHz",
+          "city": "桃園/臺南"
+        },
+        {
+          "band": "AM",
+          "value": 936.0,
+          "unit": "kHz",
+          "city": "桃園"
+        },
+        {
+          "band": "AM",
+          "value": 1287.0,
+          "unit": "kHz",
+          "city": "臺中"
+        },
+        {
+          "band": "AM",
+          "value": 1377.0,
+          "unit": "kHz",
+          "city": "雲林"
+        },
+        {
+          "band": "AM",
+          "value": 1332.0,
+          "unit": "kHz",
+          "city": "高屏"
+        },
+        {
+          "band": "AM",
+          "value": 1251.0,
+          "unit": "kHz",
+          "city": "高屏"
+        },
+        {
+          "band": "AM",
+          "value": 1359.0,
+          "unit": "kHz",
+          "city": "花蓮"
+        },
+        {
+          "band": "AM",
+          "value": 792.0,
+          "unit": "kHz",
+          "city": "花蓮"
+        },
+        {
+          "band": "AM",
+          "value": 1269.0,
+          "unit": "kHz",
+          "city": "澎湖"
+        },
+        {
+          "band": "AM",
+          "value": 846.0,
+          "unit": "kHz",
+          "city": "澎湖"
+        }
+      ],
       "aliases": []
     },
     {
@@ -78327,9 +80998,50 @@
         "evidence": "官方/公營廣播台站官網；只收官方廣播，民營/社區 92 家不收录",
         "logoSource": "https://www.hakkaradio.org.tw/logos/apple-icon-180.png",
         "logoSourceTier": 2,
-        "logoSourceEvidence": "講客廣播電臺官網 apple-icon-180.png（180×180，內容 108×82，白底非透明）"
+        "logoSourceEvidence": "講客廣播電臺官網 apple-icon-180.png（180×180，內容 108×82，白底非透明）",
+        "frequencySources": [
+          "https://www.hakkaradio.org.tw/frequency"
+        ],
+        "frequencySourceTier": 2
       },
-      "frequencies": [],
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.9,
+          "unit": "MHz",
+          "city": "基隆/臺北/新北/高雄/屏東"
+        },
+        {
+          "band": "FM",
+          "value": 105.7,
+          "unit": "MHz",
+          "city": "桃園/新竹"
+        },
+        {
+          "band": "FM",
+          "value": 104.3,
+          "unit": "MHz",
+          "city": "雲林/嘉義/臺南"
+        },
+        {
+          "band": "FM",
+          "value": 101.5,
+          "unit": "MHz",
+          "city": "苗栗/臺中/彰化/南投"
+        },
+        {
+          "band": "FM",
+          "value": 106.9,
+          "unit": "MHz",
+          "city": "花蓮/臺東"
+        },
+        {
+          "band": "FM",
+          "value": 102.9,
+          "unit": "MHz",
+          "city": "宜蘭"
+        }
+      ],
       "aliases": []
     },
     {

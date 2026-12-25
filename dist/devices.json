@@ -1,6 +1,6 @@
 {
   "schema": "cnrtinfos/devices/v1",
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "updatedAt": "2026-12-01",
   "note": "IPTV 机顶盒品牌与型号库（v2）。LOGO 位于 images/vendors/<code>.png，版权归各品牌方；型号来自公开资料汇编，refs 指向 sources；逐品牌证据见 docs/devices-sources.md。",
   "evidenceDoc": "docs/devices-sources.md",

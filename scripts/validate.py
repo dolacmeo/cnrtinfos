@@ -12,6 +12,8 @@
       前 6 位区划合法且与号段一致（号段 ↔ 区划），第 7 位类型位与 mediaType 一致；
     - id 为域名式小写串且全局唯一；
     - category 必须在枚举内，且与台号编号段一致（800 购物 / 900 付费，仅中央 / 大陆块）；
+    - category 必须在枚举内，且与台号编号段一致（800 购物 / 900 付费，仅中央 / 大陆块；
+      带 refs.iptv 的境内 IPTV 名录频道不受号段约束，三位编号全部可用）；
     - level 与区划码层级一致；region.gb 与台号前 6 位一致；
     - logos.raw 指向的文件必须存在且是真 PNG；
     - data/websites/websites.json 的字段、id/domain 唯一性与图标引用；
@@ -52,7 +54,7 @@ PUB_WEBSITES = DIST / "websites.json"
 HISTORY = ROOT / "data" / "channels" / "history.json"
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 MIN_WIDTH = 100
-STREAM_PAT = re.compile(r"https?://[^\s\x22\x27]+\.(m3u8|flv|ts)(\?|$)", re.I)
+STREAM_PAT = re.compile(r"https?://[^\s\x22\x27]+\.(m3u8|flv|ts)(?=[\x22\x27\s?]|$)", re.I)
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z]{2,5}$")
 TV_CATEGORIES = {"general", "news", "sports", "movie", "kids", "education", "business",
                  "science", "culture", "agriculture", "shopping", "paid", "other"}
@@ -82,7 +84,7 @@ def load(path: Path):
 def check_no_streams() -> None:
     tmp = ROOT / "tmp"   # 采集缓存与一次性草稿（.gitignore 排除，不入库），不参与红线扫描
     for path in ROOT.rglob("*"):
-        if not path.is_file() or ".git" in path.parts or tmp in path.parents:
+        if not path.is_file() or ".git" in path.parts or "__pycache__" in path.parts or tmp in path.parents:
             continue
         if path.suffix.lower() in SKIP_SUFFIX:
             continue
@@ -337,7 +339,9 @@ def check_channels(doc: dict) -> None:
         if cat not in cats:
             err(f"category 不在 {ch.get('mediaType')} 的枚举内: {label} -> {cat!r}")
         # 800 / 900 段只适用于中央与大陆块；港澳台不设段（§一.4.4）
-        if block in ("central", "domestic"):
+        # 境内 IPTV 与专有频道名录（refs.iptv）三位编号 001-999 全部可用，
+        # 不受 800 / 900 号段约束（docs/decisions.md §11，2026-12-24 维护者决定）。
+        if block in ("central", "domestic") and not (ch.get("refs") or {}).get("iptv"):
             seq = int(num[7:])
             if 800 <= seq <= 899:
                 if cat != "shopping":

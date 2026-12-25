@@ -1,4 +1,4 @@
-# 节目数据与 Web 资源（20261207）
+# 节目数据与 Web 资源（20261225）
 
 > 本文说明 `dist/` 下**分媒体节目数据**、**频道图（台标）索引**、**样式表**、**页面脚本**的生成物、
 > 用法、当前数据规模与覆盖率，以及 jsDelivr 在线调用与版本发布方式。
@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 生成方式 |
 |---|---|---|
-| `dist/tv.json` | 电视频道数据（2,662 条） | `scripts/build_web.py` |
-| `dist/radio.json` | 广播频道数据（1,759 条） | `scripts/build_web.py` |
+| `dist/tv.json` | 电视频道数据（2,736 条） | `scripts/build_web.py` |
+| `dist/radio.json` | 广播频道数据（1,804 条） | `scripts/build_web.py` |
 | `dist/logos-tv.json` | 电视台标索引（文件路径 + 雪碧图坐标） | `scripts/build_web.py` |
 | `dist/logos-radio.json` | 广播台标索引 | `scripts/build_web.py` |
 | `dist/cnrtinfos.css` | 台标 / 图标 / 网站 / 厂商 / 运营商样式表 | 基础样式 `web/cnrtinfos.base.css` + 数据规则 |
@@ -25,7 +25,7 @@
 构建顺序固定：
 
 ```bash
-python scripts/build.py --date 2026-12-07   # 先重建全量 dist
+python scripts/build.py --date 2026-12-25   # 先重建全量 dist
 python scripts/build_web.py                 # 再生成分媒体数据与 Web 资源
 python scripts/build_web.py --check         # 只比对（CI 同款）
 ```
@@ -38,7 +38,7 @@ python scripts/build_web.py --check         # 只比对（CI 同款）
 {
   "schema": "cnrtinfos/channel-set/v1",
   "mediaType": "tv",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-25",
   "stats": {
     "channels": 1114,
     "active": 1113,
@@ -94,7 +94,7 @@ images/channels/matrix/index.json     雪碧图坐标索引
 {
   "schema": "cnrtinfos/logos/v1",
   "mediaType": "radio",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-25",
   "stats": { "channels": 1010, "withLogo": 705, "missing": 305, "spriteTiles": 705, "sprites": 9 },
   "sprite": {
     "cell": 256,
@@ -275,7 +275,7 @@ document.addEventListener("cnrt:channel", function (e) { console.log(e.detail.na
 
 产物**只以标签发布**，远端不保留产物分支。每次发布生成一份自包含的静态站点目录（约 149 MB / 约 3,800 个文件），
 包含全部成品——数据 JSON、样式表、脚本，以及样式表引用的所有图片，
-由日期标签（如 `20261207`）与滚动标签 `latest` 共同引用。
+由日期标签（如 `20261225`）与滚动标签 `latest` 共同引用。
 
 ### 1. 两个版本
 
@@ -286,7 +286,7 @@ document.addEventListener("cnrt:channel", function (e) { console.log(e.detail.na
 | `full/` | 带缩进（可读、便于 diff） | 未压缩（带注释、可调试） |
 | `min/` | 紧凑单行 | 压缩版（去注释、折叠空白） |
 
-体积对比（20261207）：
+体积对比（20261207 历史快照；当前工作区体积见 §7.3）：
 
 | 文件 | full | min | 压缩率 |
 |---|---:|---:|---:|
@@ -314,10 +314,10 @@ https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/full/cnrtinfos.css
 https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.css
 
 # 日期标签（不可变，锁定该次发布）
-https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css
+https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261225/min/cnrtinfos.css
 ```
 
-`@latest` 随发布移动，`@20261207` 永远不变。
+`@latest` 随发布移动，`@20261225` 永远不变。
 
 ### 3. 分支目录结构
 
@@ -349,8 +349,8 @@ https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css
 ### 4. 发布流程与提交信息
 
 ```bash
-python scripts/package_release.py --version 20261207
-python scripts/build_cdn.py --version 20261207 --ref main --push
+python scripts/package_release.py --version 20261225
+python scripts/build_cdn.py --version 20261225 --ref main --push
 ```
 
 `build_cdn.py` 会：
@@ -358,7 +358,7 @@ python scripts/build_cdn.py --version 20261207 --ref main --push
 1. 生成自包含产物目录（full/ 与 min/ 两套数据与样式表 + 共用图片）；
 2. 用 `scripts/release_notes.py` 生成发布说明，**同时**写进产物提交信息、`RELEASE_NOTES.md` 与 Release 正文——
    三者内容一致，提交信息里写明「本版内容」与「本版变化」；
-3. 在产物提交上打 `20261207` 与 `latest` 两个标签并推送。
+3. 在产物提交上打 `20261225` 与 `latest` 两个标签并推送。
 
 ### 5. 缓存刷新
 
@@ -368,7 +368,7 @@ python scripts/build_cdn.py --version 20261207 --ref main --push
 curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 ```
 
-标签 `@20261207` 不可变，不需要刷新。
+标签 `@20261225` 不可变，不需要刷新。
 
 ### 4. 最小示例
 
@@ -384,7 +384,7 @@ curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 > 注意：`fetch` 需要 HTTP(S) 环境，直接双击本地 `file://` 打开会因同源策略读不到 JSON；
 > 本地预览请用任意静态服务器（如 `python -m http.server`）。
 
-### 5. 已发布地址（20261207）
+### 5. 已发布地址（20261225）
 
 | 用途 | 地址 |
 |---|---|
@@ -392,48 +392,48 @@ curl https://purge.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest
 | 样式表（最新，完整版） | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/full/cnrtinfos.css> |
 | 页面脚本（最新，压缩版） | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/min/cnrtinfos.js> |
 | 版本元信息 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@latest/version.json> |
-| 锁定版本样式表 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261207/min/cnrtinfos.css> |
-| Release 页面 | <https://github.com/dolacmeo/cnrtinfos/releases/tag/20261207> |
+| 锁定版本样式表 | <https://cdn.jsdelivr.net/gh/dolacmeo/cnrtinfos@20261225/min/cnrtinfos.css> |
+| Release 页面 | <https://github.com/dolacmeo/cnrtinfos/releases/tag/20261225> |
 
-Release 附件（2026-12-07 包；大小由 `package_release.py` 现算，发布后即为本版附件）：
+Release 附件（2026-12-25 包；大小由 `package_release.py` 现算，发布后即为本版附件）：
 
 | 附件 | 大小 | 内容 |
 |---|---:|---|
-| `cnrtinfos-20261207.zip` | 138.4 MB | 数据、样式表、脚本，以及雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标 / 设备照片资源 |
-| `cnrtinfos-logos-20261207.zip` | 156.4 MB | README + 台标原图 `images/channels/raw/` 1,773 张 |
+| `cnrtinfos-20261225.zip` | 200.3 MB | 数据、样式表、脚本，以及雪碧图 / 台标 / 网站 / 厂商 / 运营商 / 图标 / 设备照片资源 |
+| `cnrtinfos-logos-20261225.zip` | 174.4 MB | README + 台标原图 `images/channels/raw/` 1,970 张 |
 | `SHA256SUMS.txt` | 272 B | 两个 zip 与嵌入清单的 sha256，下载后请自行核对 |
-| `EMBED-MANIFEST.txt` | 0.4 MB | 最小嵌入清单的逐文件 sha256（3,795 行），`sha256sum -c` 可直接校验 |
+| `EMBED-MANIFEST.txt` | 0.4 MB | 最小嵌入清单的逐文件 sha256（4,533 行），`sha256sum -c` 可直接校验 |
 
 校验和以 Release 附带的 `SHA256SUMS.txt` 为准（每次重新打包会变，不在文档里写死）。
 `EMBED-MANIFEST.txt` 的哈希按 **Release 包内字节**计算：`dist/cnrtinfos.css`、`dist/cnrtinfos.min.css`、
 `dist/logos-tv.json`、`dist/logos-radio.json` 在打包时已把 raw 改写成 x256，对 main / 日期标签直接校验会不一致；
 `scripts/validate.py` 不在包里，需从 main 取。
 
-产物快照由脚本生成并推送为标签（full/ 与 min/ 各 11 个文件 + images/ 约 3,780 个文件，约 149 MB；只留标签，不留远端分支）。
-对 `@latest` 与 `@20261207` 抽样 20 个路径（样式表、脚本、分媒体数据、设备库 / 网站目录、台标 / 图标 / 设备图）：
+产物快照由脚本生成并推送为标签（full/ 与 min/ 各 11 个文件 + images/ 约 4,520 个文件，合计约 220 MB；只留标签，不留远端分支）。
+对 `@latest` 与 `@20261225` 抽样 20 个路径（样式表、脚本、分媒体数据、设备库 / 网站目录、台标 / 图标 / 设备图）：
 18 个 200；`images/channels/matrix/index.json` 未随快照发布（404，属预期）；另一个图标文件偶发 403（未命中边缘缓存）。
 样式表规则与 20261206 版逐条一致（只改生成日期与新增产物），渲染沿用该版实测结果。
 
 ## 七、当前数据规模与覆盖率
 
-数据基准：总局名录截至 **2026-11-30**，产物生成日 **2026-12-07**。权威口径见 [sources.md](sources.md)。
+数据基准：总局名录截至 **2026-11-30**，产物生成日 **2026-12-25**。权威口径见 [sources.md](sources.md)。
 
 ### 7.1 频道
 
 | 指标 | 电视 | 广播 | 合计 |
 |---|---:|---:|---:|
-| 频道记录 | 2,662 | 1,759 | 4,421 |
-| 在播 / 已停播 | 2,652 / 10 | 1,759 / 0 | 4,411 / 10 |
-| 中央 / 省 / 市 / 县 | 110 / 644 / 850 / 1,058 | 39 / 471 / 878 / 383 | 149 / 1,115 / 1,728 / 1,441 |
-| 港澳台 | — | — | 123（香港 40 / 澳门 12 / 台湾 71） |
-| 有别名 | 877 个（1,161 条） | 1,415 个（1,572 条） | 2,292 个（2,733 条） |
-| 持证号缺失 | 1,596 | 800 | 2,396 |
-| 付费（`license=paid`） | 116 | 2 | 118 |
+| 频道记录 | 2,736 | 1,804 | 4,540 |
+| 在播 / 已停播 | 2,726 / 10 | 1,803 / 1 | 4,529 / 11 |
+| 中央 / 省 / 市 / 县 | 176 / 646 / 854 / 1,060 | 49 / 470 / 874 / 411 | 225 / 1,116 / 1,728 / 1,471 |
+| 港澳台 | — | — | 124（香港 40 / 澳门 12 / 台湾 72） |
+| 有别名 | 918 个（1,210 条） | 1,456 个（1,671 条） | 2,374 个（2,881 条） |
+| 持证号缺失 | 1,665 | 835 | 2,500 |
+| 付费（`license=paid`） | 121 | 2 | 123 |
 | 清晰度已证实 | 250（HD 234 / 4K 14 / 8K 2） | 0 | 250 |
-| 广播频率 | 0 | 1,309 个 / 3,021 条 | 1,309 个 / 3,021 条 |
+| 广播频率 | 0 | 1,348 个 / 3,122 条 | 1,348 个 / 3,122 条 |
 
-电视 13 类（按条数）：综合 1,046、新闻 611、其他 348、付费 149、文艺 105、影视 100、教育 88、
-财经 87、体育 33、少儿 29、科教 28、购物 20、农业 18。
+电视 13 类（按条数）：综合 1,047、新闻 611、其他 368、付费 159、影视 122、文艺 111、教育 90、
+财经 88、体育 35、少儿 35、科教 28、购物 20、农业 18。
 广播 14 类：综合 948、交通 279、音乐 151、新闻 135、经济 73、生活 50、文艺 43、农业 31、其他 21、
 民族 13、教育 12、老年 8、体育 5、付费 2。
 
@@ -441,17 +441,17 @@ Release 附件（2026-12-07 包；大小由 `package_release.py` 现算，发布
 
 | 指标 | 电视 | 广播 | 合计 |
 |---|---:|---:|---:|
-| 有台标（raw） | 1,181 | 714 | 1,895 |
-| 无台标 | 1,481 | 1,045 | 2,526 |
-| 覆盖率 | **39.74%** | **40.37%** | **40.00%** |
+| 有台标（raw） | 1,274 | 809 | 2,083 |
+| 无台标 | 1,462 | 995 | 2,457 |
+| 覆盖率 | **46.56%** | **44.84%** | **45.88%** |
 | 其中矢量 SVG | 6 | 5 | 11 |
-| x256 方块图（PNG + WebP） | 1,181 | 714 | 1,895 |
-| 雪碧图分组 / 格 | 9 / 1,181 | 9 / 714 | 18 / 1,895 |
+| x256 方块图（PNG + WebP） | 1,274 | 809 | 2,083 |
+| 雪碧图分组 / 格 | 9 / 1,274 | 9 / 809 | 18 / 2,083 |
 
 缺口分布（允许长期空缺，口径见 [decisions.md](decisions.md)）：
 
-- 电视缺 1,604：市级 342、省级 247、县级 982、中央 33；
-- 广播缺 1,056：市级 391、省级 263、县级 383、中央 19。
+- 电视缺 1,462：市级 321、省级 225、县级 907、中央 9；
+- 广播缺 1,025：市级 381、省级 220、县级 398、中央 26。
 
 覆盖率分母是**该媒体全部频道**，不是“有公开台标”的频道；缺图不生成占位文件，
 由 `cnrt-logo--empty` 的透明底灰线占位图在前端兜底。
@@ -467,38 +467,38 @@ Release 附件（2026-12-07 包；大小由 `package_release.py` 现算，发布
 | Tabler 图标 | 线性 86 + 实心 29 = 115 条 CSS 规则 |
 | 播出机构 | 411 家（全量 `cnrtinfos.json`） |
 | 来源登记 | 15 项（总局快照与原始表） |
-| 样式表规则 | 台标 1,895 + 图标 115 + 网站 88 + 厂商 24 + 运营商 4 |
+| 样式表规则 | 台标 2,083 + 图标 115 + 网站 88 + 厂商 24 + 运营商 4 |
 
-生成物体积（2026-12-07，工作区字节；git / CDN 为 LF 时会略小）：
+生成物体积（2026-12-25，工作区字节；git / CDN 为 LF 时会略小）：
 
 | 文件 | 大小 |
 |---|---:|
-| `tv.json` | 974.5 KB |
-| `radio.json` | 1,203.9 KB |
-| `cnrtinfos.json` | 2,247.0 KB |
-| `logos-tv.json` | 298.6 KB |
-| `logos-radio.json` | 238.4 KB |
+| `tv.json` | 2,355.8 KB |
+| `radio.json` | 2,003.5 KB |
+| `cnrtinfos.json` | 4,427.8 KB |
+| `logos-tv.json` | 441.9 KB |
+| `logos-radio.json` | 276.0 KB |
 | `devices.json` | 597.6 KB |
 | `websites.json` | 74.2 KB |
-| `cnrtinfos.css` | 465.7 KB |
+| `cnrtinfos.css` | 588.4 KB |
 | `cnrtinfos.js` | 9.8 KB |
 
 ### 7.4 覆盖率口径
 
 - **台标覆盖率** = 有 raw 台标（`.png` 或 `.svg`）的频道数 / 该媒体频道总数。
-  raw、x256、雪碧图三者当前一一对应（1,895 张），因此三种取图方式的可用率相同。
-- **频率覆盖率** = 至少有一条频率的广播频道 / 广播频道总数 = 1,309 / 1,759 = **74.42%**；
-  仍无频率 450 个（县级 147 / 省级 197 / 市级 91 / 中央 15）。电视不适用。
-- **清晰度覆盖率** = `quality` 非空的电视频道 / 电视频道总数 = 250 / 2,662 = **9.39%**；
+  raw、x256、雪碧图三者当前一一对应（2,083 张），因此三种取图方式的可用率相同。
+- **频率覆盖率** = 至少有一条频率的广播频道 / 广播频道总数 = 1,348 / 1,804 = **74.72%**；
+  仍无频率 456 个（县级 173 / 省级 192 / 市级 84 / 中央 30）。电视不适用。
+- **清晰度覆盖率** = `quality` 非空的电视频道 / 电视频道总数 = 250 / 2,736 = **9.14%**；
   广播无清晰度字段。名录未标注一律为 `null`（未证实），不臆测为标清。
-- **持证号覆盖率** = 有 `license` 的频道 / 频道总数 = (4,421 − 2,381) / 4,421 = **46.14%**。
-- **别名覆盖率** = 有 `aliases` 的频道 / 频道总数 = 2,319 / 4,421 = **52.45%**。
+- **持证号覆盖率** = 有 `license` 的频道 / 频道总数 = (4,540 − 2,500) / 4,540 = **44.93%**。
+- **别名覆盖率** = 有 `aliases` 的频道 / 频道总数 = 2,374 / 4,540 = **52.29%**。
 
 ## 八、构建、发布与 CDN
 
 ```bash
 # 1. 重建数据与 Web 产物
-python scripts/build.py --date 2026-12-07
+python scripts/build.py --date 2026-12-25
 python scripts/build_web.py
 
 # 2. 校验（CI 同款）
@@ -506,24 +506,24 @@ python scripts/build_web.py --check
 python scripts/validate.py
 
 # 3. 打包（生成 release 用 zip、SHA256SUMS 与 EMBED-MANIFEST.txt）
-python scripts/package_release.py --version 20261207
+python scripts/package_release.py --version 20261225
 
 # 4. 生成产物并推送标签（默认只写 tmp/payload，加 --push 才推远端）
-python scripts/build_cdn.py --version 20261207 --ref main
-python scripts/build_cdn.py --version 20261207 --ref main --push
+python scripts/build_cdn.py --version 20261225 --ref main
+python scripts/build_cdn.py --version 20261225 --ref main --push
 
 # 5. 发布 GitHub Release（需 GITHUB_TOKEN 或 --use-git-credential）
-python scripts/publish_github.py --tag 20261207 --assets tmp/release/*.zip \
+python scripts/publish_github.py --tag 20261225 --assets tmp/release/*.zip \
   tmp/release/SHA256SUMS.txt tmp/release/EMBED-MANIFEST.txt
 ```
 
 发布约定：
 
-- 版本号 = 发布日期（`YYYYMMDD`，如 `20261207`），同名 git 标签内是**完整**目录（dist + images + web 源）；
+- 版本号 = 发布日期（`YYYYMMDD`，如 `20261225`），同名 git 标签内是**完整**目录（dist + images + web 源）；
 - 另有滚动标签 `latest` 指向最新一次发布，供不关心具体版本的引用方使用；
 - 产物快照由 `scripts/build_cdn.py` 生成，只以日期标签与 `latest` 引用，不手改、不合并回主干；
-- Release 附件为 `cnrtinfos-20261207.zip`（数据、样式表、脚本与图片资源）与
-  `cnrtinfos-logos-20261207.zip`（README + 台标原图 `images/channels/raw/`）；另有 `SHA256SUMS.txt`
+- Release 附件为 `cnrtinfos-20261225.zip`（数据、样式表、脚本与图片资源）与
+  `cnrtinfos-logos-20261225.zip`（README + 台标原图 `images/channels/raw/`）；另有 `SHA256SUMS.txt`
   与 `EMBED-MANIFEST.txt`（最小嵌入清单的逐文件 sha256，可解压后 `sha256sum -c`）。
 
 ## 九、设备库与网站目录（2026-12 新增）
@@ -561,7 +561,7 @@ fetch("/dist/devices.json").then(function (r) { return r.json(); }).then(functio
 
 - 本仓库**不含**任何播放地址、m3u/m3u8、鉴权参数；本样式表与脚本只解决“数据 + 图标”展示。
 - 台标、网站图标、厂商与运营商标志的版权归各自权利人，仅用于识别与链接展示（见 [DISCLAIMER.md](../DISCLAIMER.md)）。
-- 台标缺口 2,526 个是**已知且允许**的长期状态，不生成假图；新图先进候选池再审核。
+- 台标缺口 2,457 个是**已知且允许**的长期状态，不生成假图；新图先进候选池再审核。
 - `dist/` 全部是产物；不要手改 `cnrtinfos.css` / `cnrtinfos.js` / 分媒体 JSON / `devices.json` / `websites.json`，改 `web/` 或数据源后重跑脚本。
 - 兼容承诺（同 schema 版本只增字段、文件名稳定、日期标签不可变、`dist/` 与 `images/` 同级）见 [decisions.md](decisions.md) §9；
   下游校验用 `python scripts/validate.py`（退出码 0 = 可用）。

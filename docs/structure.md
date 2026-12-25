@@ -32,7 +32,8 @@
 | `data/channels/history.json` | 频道沿革事件库（开播 / 停播 / 复播 / 更名 / 改版 / 频率调整 / 合并；`candidate` / `verified`，逐条 `sourceUrl`） | 固定文件名 |
 | `data/channels/id-migration.tsv`、`id-pinned.txt`、`number-migration.tsv` | id 迁移、人工固定 id、台号迁移留痕 | 固定文件名 |
 | `data/cnnrta/` | 广电总局名录快照：解析产物 `YYYY-MM.json`（`scripts/gen_cnnrta.py` 生成） | `YYYY-MM.json` |
-| `data/iptv/` | 境内 IPTV / 互动电视 / 有线专有轮播 / 融媒自办 / 移动电视名录：`channels.tsv` + `README.md` 口径；频道记录仍在 `channels.json`，以 `refs.iptv` 标记 | 固定文件名 |
+| `data/cnnrta/count-exceptions.tsv` | 总局名录「统计列 vs 节目列」已知差异登记；未登记差异会让 `gen_cnnrta.py --check` 失败 | 固定文件名 |
+| `data/iptv/` | 境内 IPTV / 互动电视 / 有线专有轮播 / 融媒自办 / 移动电视名录：`channels.tsv` + `operators.tsv`（运营方与关联主体，逐条留一手依据）+ `README.md` 口径 + `research/<日期>/`（检索原件）；频道记录仍在 `channels.json`，以 `refs.iptv` 标记 | 固定文件名；`research/<YYYYMMDD>/R<n>-<主题>.md` |
 | `data/cnnrta/raw/<月>/` | 总局原始表，一份一个 `.xlsx`（下发的 `.xls` 入库时一次性转换，不留重复副本）；`manifest.tsv` 记归档与原始文件双份 sha256 / 原文件名 / 发布页 / 自述日期 | 见 [sources.md](sources.md) |
 | `data/regulations/` | 用户端法规主库：`pdf/<文号>.pdf`（发布方原件或网页正文转 PDF）、`md/<文号>.md`、`index.json`、`manifest.tsv`；边界 6 + 法务 21 存 `_reference/`；**文件名只用文号，不带标题** | 见 [regulations.md](regulations.md) / [regulations-user.md](regulations-user.md) |
 | `data/devices/brands.json` | 设备品牌库（品牌、LOGO 来源、logoSpec）；由 `build.py` 发布为 `dist/devices.json` | 固定文件名 |
@@ -81,7 +82,7 @@
 ## 四、docs/
 
 - 一个主题一篇，**不在子目录放 README.md**，目录说明统一写在本文件；
-- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策，含产物兼容承诺）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）、`web-assets.md`（分媒体节目数据、频道图索引、样式表 / 脚本、jsDelivr 与覆盖率）、`scripts.md`（脚本 CLI 契约：输入、输出、退出码、是否写盘）。
+- 现有文档：`data-model.md`（字段口径）、`id-spec.md`（id 规则）、`logo-spec.md`（台标规格）、`sources.md`（来源与夹具授权）、`iptv-sources.md`（境内 IPTV 运营方一手依据与频道名录现状）、`frequency-sources.md`（频率官方发布位置清单）、`guangbomi.md`（第三方线索站评估）、`devices-sources.md`（设备证据）、`regulations.md`（用户端法规主库口径）、`regulations-user.md`（用户关切指南）、`channel-history-sources.md`（频道沿革数据源）、`hmt-sources.md`（港澳台官方源）、`decisions.md`（口径与决策，含产物兼容承诺）、`structure.md`（本文件）、`workflow.md`（协作与提交规矩）、`candidates.md`（候选池使用纪律）、`third-party.md`（第三方依赖与语料）、`icons.md`（图标资源）、`websites.md`（网站图标目录）、`websites-license.md`（许可证补充网站映射）、`review.md`（审核台：类目、五标签、进度口径）、`web-assets.md`（分媒体节目数据、频道图索引、样式表 / 脚本、jsDelivr 与覆盖率）、`scripts.md`（脚本 CLI 契约：输入、输出、退出码、是否写盘）。
 
 ## 五、不该入库的东西
 

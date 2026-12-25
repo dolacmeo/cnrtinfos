@@ -137,6 +137,18 @@ class ValidateChannelsTest(unittest.TestCase):
         errors = self.run_check(ch)
         self.assertTrue(any("普通段不应出现 paid" in e for e in errors), errors)
 
+    def test_iptv_records_ignore_segment_rules(self):
+        # 境内 IPTV 名录（refs.iptv）：三位编号 001-999 全部可用，不分普通 / 800 / 900 段
+        ch = channel(number="1300000800", name="IPTV 轮播", id="iptvlb.cn",
+                     category="other", region={"province": "河北", "gb": "130000"},
+                     refs={"iptv": {"kind": "轮播", "operator": "测试"}})
+        self.assertEqual(self.run_check(ch), [])
+        ch2 = channel(number="0000000038", name="IPTV 专有", id="iptvzy.cn",
+                      category="paid", level="central",
+                      region={"province": "中央", "gb": "000000"},
+                      refs={"iptv": {"kind": "IPTV专有", "operator": "测试"}})
+        self.assertEqual(self.run_check(ch2), [])
+
     def test_duplicate_numbers(self):
         errors = self.run_check(
             channel(),
@@ -168,6 +180,13 @@ class BuildNumberTest(unittest.TestCase):
             build_number.build("130000", "tv", 900, "normal")
         with self.assertRaises(ValueError):
             build_number.build("130000", "tv", 700, "shopping")
+
+    def test_iptv_segment_uses_full_range(self):
+        self.assertEqual(build_number.build("000000", "tv", 38, "iptv"), "0000000038")
+        self.assertEqual(build_number.build("000000", "tv", 977, "iptv"), "0000000977")
+        self.assertEqual(build_number.build("110000", "tv", 999, "iptv"), "1100000999")
+        with self.assertRaises(ValueError):
+            build_number.build("130000", "tv", 1000, "iptv")
 
     def test_describe_10_digits(self):
         text = build_number.describe("8100000001")

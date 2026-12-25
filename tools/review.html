@@ -10,6 +10,7 @@
   --accent:#0969da; --accent-weak:#ddf4ff;
   --ok:#1a7f37; --ok-bg:#dafbe1; --todo:#9a6700; --todo-bg:#fff8c5;
   --repl:#bc4c00; --repl-bg:#fff1e5; --doubt:#8250df; --doubt-bg:#fbefff;
+  --auto:#0969da; --auto-bg:#ddf4ff;
   --idle:#8c959f; --idle-bg:#eaeef2; --danger:#cf222e;
   --shadow:0 8px 24px rgba(140,149,159,.2);
 }
@@ -18,6 +19,7 @@ html[data-theme="dark"]{
   --accent:#58a6ff; --accent-weak:#13233a;
   --ok:#3fb950; --ok-bg:#12261e; --todo:#d29922; --todo-bg:#2b2413;
   --repl:#db6d28; --repl-bg:#2d1a10; --doubt:#a371f7; --doubt-bg:#21182f;
+  --auto:#58a6ff; --auto-bg:#13233a;
   --idle:#6e7681; --idle-bg:#21262d; --danger:#f85149;
   --shadow:0 8px 24px rgba(1,4,9,.6);
 }
@@ -35,6 +37,7 @@ a{color:var(--accent);text-decoration:none}
 .chip.todo{background:var(--todo-bg);color:var(--todo)}
 .chip.repl{background:var(--repl-bg);color:var(--repl)}
 .chip.doubt{background:var(--doubt-bg);color:var(--doubt)}
+.chip.auto{background:var(--auto-bg);color:var(--auto)}
 .chip.live{background:var(--ok-bg);color:var(--ok)}
 .global{flex:1;min-width:180px;max-width:520px}
 .glabel{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px}
@@ -65,7 +68,7 @@ main{overflow:auto;padding:18px 22px 70px}
 .bar{display:flex;height:8px;border-radius:6px;overflow:hidden;background:var(--idle-bg)}
 .bar.big{height:10px}
 .bar i{display:block;height:100%}
-.bar .s-ok{background:var(--ok)} .bar .s-todo{background:var(--todo)} .bar .s-repl{background:var(--repl)} .bar .s-doubt{background:var(--doubt)} .bar .s-idle{background:transparent}
+.bar .s-ok{background:var(--ok)} .bar .s-auto{background:var(--auto)} .bar .s-todo{background:var(--todo)} .bar .s-repl{background:var(--repl)} .bar .s-doubt{background:var(--doubt)} .bar .s-idle{background:transparent}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:4px 0 18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .card .k{color:var(--muted);font-size:12px}
@@ -239,9 +242,9 @@ var serverBase = null;
 
 window.__REVIEW_ITEMS = function(key, items){ cache[key] = items; };
 
-var STATE_ORDER = ['', 'doubt', 'replace', 'todo', 'approved'];
-var STATE_TXT = {'': '未审核', approved: '已审核', todo: '待补充', replace: '需更换', doubt: '存疑'};
-var STATE_CLS = {approved: 'ok', todo: 'todo', replace: 'repl', doubt: 'doubt', '': 'idle'};
+var STATE_ORDER = ['', 'auto', 'doubt', 'replace', 'todo', 'approved'];
+var STATE_TXT = {'': '未审核', auto: '机检通过', approved: '已审核', todo: '待补充', replace: '需更换', doubt: '存疑'};
+var STATE_CLS = {approved: 'ok', auto: 'auto', todo: 'todo', replace: 'repl', doubt: 'doubt', '': 'idle'};
 var OP_CHAR = {approved: '+', todo: '!', replace: '~', doubt: '?'}; function stateTok(st){ return st || 'idle'; }
 var FILTER_TXT = {issues: '仅有缺口', locked: '已锁定', alt: '有候选图', picked: '已选候选', iconbad: '图标待优化'};
 
@@ -274,10 +277,10 @@ function pickOf(it, kindKey){
 }
 function countsNow(k){
   var arr = cache[k.key];
-  var c = {approved:0, todo:0, replace:0, doubt:0, idle:0, total:0};
+  var c = {approved:0, auto:0, todo:0, replace:0, doubt:0, idle:0, total:0};
   if (!arr){
     c.approved = k.counts.approved; c.todo = k.counts.todo; c.replace = k.counts.replace;
-    c.doubt = k.counts.doubt; c.idle = k.counts.idle; c.total = k.total;
+    c.doubt = k.counts.doubt; c.idle = k.counts.idle; c.auto = k.counts.auto || 0; c.total = k.total;
     return c;
   }
   for (var i=0;i<arr.length;i++){
@@ -289,10 +292,10 @@ function countsNow(k){
 }
 function countsFor(k){
   var arr = cache[k.key];
-  if (!arr) { var c0 = countsNow(k); c0.pending = c0.total - c0.approved - c0.doubt; return c0; }
+  if (!arr) { var c0 = countsNow(k); c0.pending = c0.total - c0.approved - c0.auto - c0.doubt; return c0; }
   var want = mediaFilter === 'tv' ? '电视' : '广播';
   var useMedia = mediaFilter && mediaFilter !== 'all';
-  var c = {approved:0, todo:0, replace:0, doubt:0, idle:0, total:0, pending:0};
+  var c = {approved:0, auto:0, todo:0, replace:0, doubt:0, idle:0, total:0, pending:0};
   for (var i=0;i<arr.length;i++){
     var it = arr[i];
     if (useMedia){
@@ -302,7 +305,7 @@ function countsFor(k){
     var st = eff(it, k.key);
     if (c[st] !== undefined) c[st]++; else c.idle++;
     c.total++;
-    if (!(it.sub === 'logo' && !it.thumb) && st !== 'approved' && st !== 'doubt') c.pending++;
+    if (!(it.sub === 'logo' && !it.thumb) && st !== 'approved' && st !== 'auto' && st !== 'doubt') c.pending++;
   }
   return c;
 }
@@ -310,6 +313,7 @@ function barHtml(c){
   var t = c.total || 1;
   return '<div class="bar">' +
     '<i class="s-ok" style="width:' + (c.approved*100/t) + '%"></i>' +
+    '<i class="s-auto" style="width:' + (c.auto*100/t) + '%"></i>' +
     '<i class="s-doubt" style="width:' + (c.doubt*100/t) + '%"></i>' +
     '<i class="s-repl" style="width:' + (c.replace*100/t) + '%"></i>' +
     '<i class="s-todo" style="width:' + (c.todo*100/t) + '%"></i>' +
@@ -359,7 +363,7 @@ function initTheme(){
 
 /* ---------- 头部 / 侧栏 ---------- */
 function totalsNow(){
-  var t = {approved:0, todo:0, replace:0, doubt:0, idle:0, total:0, issues:0};
+  var t = {approved:0, auto:0, todo:0, replace:0, doubt:0, idle:0, total:0, issues:0};
   for (var i=0;i<M.kinds.length;i++){
     var c = countsNow(M.kinds[i]);
     for (var k in c) if (k !== 'total' && k !== 'issues' && t[k] !== undefined) t[k] += c[k];
@@ -373,9 +377,10 @@ function renderHeader(){
   var rate = pct(t.approved, t.total).toFixed(1) + '%';
   $('gRate').textContent = rate;
   $('gCounts').textContent = '已审核 ' + fmt(t.approved) + ' / ' + fmt(t.total) + ' · 待补充 ' + fmt(t.todo) +
-    ' · 需更换 ' + fmt(t.replace) + ' · 存疑 ' + fmt(t.doubt) + ' · 未审核 ' + fmt(t.idle);
+    ' · 需更换 ' + fmt(t.replace) + ' · 存疑 ' + fmt(t.doubt) + ' · 机检通过 ' + fmt(t.auto) + ' · 未审核 ' + fmt(t.idle);
   var bar = $('gBar');
   bar.innerHTML = '<i class="s-ok" style="width:' + (t.approved*100/(t.total||1)) + '%"></i>' +
+    '<i class="s-auto" style="width:' + (t.auto*100/(t.total||1)) + '%"></i>' +
     '<i class="s-doubt" style="width:' + (t.doubt*100/(t.total||1)) + '%"></i>' +
     '<i class="s-repl" style="width:' + (t.replace*100/(t.total||1)) + '%"></i>' +
     '<i class="s-todo" style="width:' + (t.todo*100/(t.total||1)) + '%"></i>';
@@ -414,6 +419,7 @@ function renderOverview(){
   var h = '<h1>项目总览</h1><div class="desc">全部 ' + M.kinds.length + ' 个类目、' + fmt(t.total) + ' 条可审核条目；状态按类目独立统计，也可看全局。</div>';
   h += '<div class="cards">' +
     '<div class="card"><div class="k">总完成率（已审核）</div><div class="v">' + pct(t.approved, t.total).toFixed(1) + '%<small>' + fmt(t.approved) + ' / ' + fmt(t.total) + '</small></div></div>' +
+    '<div class="card"><div class="k">机检通过（非人工）</div><div class="v" style="color:var(--auto)">' + fmt(t.auto) + '</div></div>' +
     '<div class="card"><div class="k">待补充</div><div class="v" style="color:var(--todo)">' + fmt(t.todo) + '</div></div>' +
     '<div class="card"><div class="k">需更换</div><div class="v" style="color:var(--repl)">' + fmt(t.replace) + '</div></div>' +
     '<div class="card"><div class="k">存疑</div><div class="v" style="color:var(--doubt)">' + fmt(t.doubt) + '</div></div>' +
@@ -424,16 +430,16 @@ function renderOverview(){
     var dom = M.domains[d];
     var kinds = M.kinds.filter(function(k){ return k.domain === dom.key; });
     if (!kinds.length) continue;
-    var dc = {approved:0, total:0, todo:0, replace:0, doubt:0, idle:0};
+    var dc = {approved:0, auto:0, total:0, todo:0, replace:0, doubt:0, idle:0};
     kinds.forEach(function(k){ var c = countsNow(k); for (var key in dc) dc[key] += c[key]; });
     h += '<div class="domain-block"><div class="domain-head"><b>' + esc(dom.label) + '</b><span class="chip">' + kinds.length + ' 类</span>' +
       '<span class="rate">' + pct(dc.approved, dc.total).toFixed(1) + '%</span>' + barHtml(dc) + '</div>' +
-      '<table class="tbl"><thead><tr><th>类目</th><th class="num">条目</th><th class="num">已审核</th><th class="num">待补充</th>' +
+      '<table class="tbl"><thead><tr><th>类目</th><th class="num">条目</th><th class="num">已审核</th><th class="num">机检</th><th class="num">待补充</th>' +
       '<th class="num">需更换</th><th class="num">存疑</th><th class="num">未审核</th><th class="num">缺口</th><th style="width:150px">完成率</th></tr></thead><tbody>';
     kinds.forEach(function(k){
       var c = countsNow(k);
       h += '<tr style="cursor:pointer" data-kind="' + k.key + '"><td><b>' + esc(k.label) + '</b><div class="sub">' + esc(k.desc) + '</div></td>' +
-        '<td class="num">' + fmt(c.total) + '</td><td class="num">' + fmt(c.approved) + '</td><td class="num">' + fmt(c.todo) + '</td>' +
+        '<td class="num">' + fmt(c.total) + '</td><td class="num">' + fmt(c.approved) + '</td><td class="num">' + fmt(c.auto) + '</td><td class="num">' + fmt(c.todo) + '</td>' +
         '<td class="num">' + fmt(c.replace) + '</td><td class="num">' + fmt(c.doubt) + '</td><td class="num">' + fmt(c.idle) + '</td>' +
         '<td class="num">' + fmt(k.issues || 0) + '</td><td>' + barHtml(c) + '<div class="sub">' + pct(c.approved, c.total).toFixed(1) + '%</div></td></tr>';
     });
@@ -563,7 +569,7 @@ function filteredItems(){
   for (var i=0;i<arr.length;i++){
     var it = arr[i];
     var st = eff(it, k.key);
-    if (activeState === '__all'){ if (st === 'approved' || st === 'doubt') continue; } else if (stateTok(st) !== activeState) continue;
+    if (activeState === '__all'){ if (st === 'approved' || st === 'auto' || st === 'doubt') continue; } else if (stateTok(st) !== activeState) continue;
     if (activeState === '__all' && it.sub === 'logo' && !it.thumb) continue;
     if (onlyFilter === 'issues' && !(it.issues && it.issues.length)) continue;
     if (onlyFilter === 'locked' && it.lock !== 'locked') continue;

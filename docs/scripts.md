@@ -49,7 +49,7 @@ CI 与仓库内运行时 `data/` 都在，行为不变。台标 `raw/` 不在嵌
 ```bash
 python scripts/build.py                 # 重建全部 dist 产物
 python scripts/build.py --check         # 只比对（CI 用），不写盘
-python scripts/build.py --date 2026-12-07   # 固定 generatedAt
+python scripts/build.py --date 2026-12-25   # 固定 generatedAt
 ```
 
 `--date` 缺省时沿用已提交 `dist/cnrtinfos.json` 的 `generatedAt`，因此**重建不会改变产物日期**；
@@ -67,9 +67,9 @@ python scripts/build_web.py --check     # 只比对（CI 用），不写盘
 ### 4. `package_release.py`
 
 ```bash
-python scripts/package_release.py --version 20261207
-python scripts/package_release.py --version 20261207 --out tmp/release
-python scripts/package_release.py --version 20261207 --since <上一版 main 提交>
+python scripts/package_release.py --version 20261225
+python scripts/package_release.py --version 20261225 --out tmp/release
+python scripts/package_release.py --version 20261225 --since <上一版 main 提交>
 ```
 
 `--since` 给出上一版在 main 上的提交时，Release 说明的「本版变化」会列出该提交之后的 main 提交标题；
@@ -88,6 +88,8 @@ python scripts/package_release.py --version 20261207 --since <上一版 main 提
 | `scripts/gen_cnnrta.py --check` | 名录快照与 `data/cnnrta/raw/` 原件一致 | 否 |
 | `scripts/gen_broadcasters.py --check` | 播出机构表与快照一致 | 否 |
 | `scripts/gen_nrta_code.py --check` | `refs.nrtaCode` 与快照一致 | 否 |
+| `scripts/gen_frequencies.py --check` | 频率 TSV 与 `channels.json` 一致；只允许 `data/channels/candidates/frequency-tsv-drift.tsv` 中已登记的台号 | 否 |
+| `scripts/gen_frequency_verify.py --check` | 频率弱来源清单与 `channels.json` 现算一致 | 否 |
 | `scripts/gen_review.py --check` | 审核台类目 / id / 状态键对账 | 否 |
 | `scripts/build_logos.py verify` | 台标 refine / x256 规格校验 | 否 |
 | `scripts/check_verified.py` | 人工核验单（`data/verified/manifest.tsv`）未被越权改动 | 否（`--seal` 需另跑） |
@@ -100,15 +102,16 @@ python scripts/package_release.py --version 20261207 --since <上一版 main 提
 与 `images/`，写 `tmp/payload/`；缺 Web 产物时退出 1，只有加 `--push` 才推日期标签与 `latest`（不保留远端分支）：
 
 ```bash
-python scripts/build_cdn.py --version 20261207 --ref main            # 只生成 tmp/payload
-python scripts/build_cdn.py --version 20261207 --ref main --push     # 打标签并推送
-python scripts/build_cdn.py --version 20261207 --ref main --push --since <上一版 main 提交>
-python scripts/build_cdn.py --version 20261207 --ref main --no-images  # 只放数据与样式表
+python scripts/build_cdn.py --version 20261225 --ref main            # 只生成 tmp/payload
+python scripts/build_cdn.py --version 20261225 --ref main --push     # 打标签并推送
+python scripts/build_cdn.py --version 20261225 --ref main --push --since <上一版 main 提交>
+python scripts/build_cdn.py --version 20261225 --ref main --no-images  # 只放数据与样式表
 ```
 
 CI 依次跑：`selfcheck_imports.py` → `gen_ids.py --audit` → `gen_cnnrta.py --check` →
-`gen_broadcasters.py --check` → `gen_nrta_code.py --check` → `gen_aliases.py --check` → `build.py --check` →
-`build_web.py --check` → `validate.py` → `gen_review.py --check` → `build_logos.py verify` → 单元测试
+`gen_broadcasters.py --check` → `gen_nrta_code.py --check` → `gen_aliases.py --check` →
+`gen_frequencies.py --check` → `gen_frequency_verify.py --check` → `build.py --check` →
+`build_web.py --check` → `validate.py` → `check_verified.py` → `gen_review.py --check` → `build_logos.py verify` → 单元测试
 （含 `test_publish_artifacts`、`test_doc_numbers`、`test_artifact_only_validate`）。
 
 ## 四、一个最小示例
@@ -120,4 +123,3 @@ if [ $? -ne 0 ]; then echo '产物不可用'; exit 1; fi
 ```
 
 `validate.py` 只读、不联网、不写盘，可安全地在解压目录里跑（`scripts/` 需与 `dist/`、`images/` 同级）。
-

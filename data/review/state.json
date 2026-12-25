@@ -1,6 +1,6 @@
 {
   "schema": "cnrtinfos/review/v1",
-  "updated": "2026-12-24 21:20",
+  "updated": "2026-12-25",
   "items": {
     "alias:0000000012|CCTV-12法制": {
       "state": "approved",
@@ -1230,8 +1230,8 @@
     "img:images/channels/raw/1100001900.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「IPTV 戏曲」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 按用户要求换北京广播电视台总台标（BRTV 北京广播电视台）；原图 IPTV 戏曲 不对"
     },
     "img:images/channels/raw/1101070001.png": {
       "state": "approved",
@@ -1296,7 +1296,8 @@
     "img:images/channels/raw/1200001003.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 20:29"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：百度百科《天津广播电视台文艺广播》词条图（图上「天津文艺广播 FM104.6 AM1008」）"
     },
     "img:images/channels/raw/1200001004.png": {
       "state": "approved",
@@ -1593,14 +1594,14 @@
     "img:images/channels/raw/1400001001.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「山西 HD」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：百度百科《山西广播电视台综合广播》词条图（图上「山西综合广播 FM904 AM819」）"
     },
     "img:images/channels/raw/1400001002.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「山西 HD 经济科技」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：百度百科《山西广播电视台》词条图（图上「FM 95.8 山西经济广播」）"
     },
     "img:images/channels/raw/1400001003.png": {
       "state": "approved",
@@ -2173,8 +2174,8 @@
     "img:images/channels/raw/2102001001.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「大连 HD 新闻综合」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：蜻蜓FM《大连新闻广播》电台封面（图上「DLNR 大连新闻综合广播 FM103.3 AM882」）"
     },
     "img:images/channels/raw/2102001003.png": {
       "state": "approved",
@@ -2189,8 +2190,8 @@
     "img:images/channels/raw/2102001005.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「大连 HD 少儿频道」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：Radoxo《大连少儿广播》台站图（图上「Young Radio FM106.7」）"
     },
     "img:images/channels/raw/2102001006.png": {
       "state": "approved",
@@ -2721,7 +2722,8 @@
     "img:images/channels/raw/2300001001.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-01 22:13"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：百度百科《黑龙江新闻广播》词条图（图上「HNR 黑龙江新闻广播」）"
     },
     "img:images/channels/raw/2300001002.png": {
       "state": "approved",
@@ -5166,8 +5168,8 @@
     "img:images/channels/raw/4100001004.png": {
       "state": "approved",
       "by": "dolacmeo",
-      "at": "2026-12-23 21:22",
-      "note": "图上是「河南 HD 河南戏曲」"
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：百度百科《河南广播电视台戏曲广播》词条图（图上「AM1143 FM97.6 中原」）"
     },
     "img:images/channels/raw/4100001006.png": {
       "state": "approved",
@@ -8336,6 +8338,12 @@
       "state": "approved",
       "by": "dolacmeo",
       "at": "2026-12-06 12:59"
+    },
+    "img:images/channels/raw/4201001003.png": {
+      "state": "approved",
+      "by": "dolacmeo",
+      "at": "2026-12-25 11:21",
+      "note": "2026-12-25 换 HD 台标：蜻蜓FM《武汉经济广播》电台封面（图上「FM 100.6 AM 1125 武汉经济广播」）"
     }
   }
 }

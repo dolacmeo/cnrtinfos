@@ -79,7 +79,8 @@ def rewrite_logo_paths(doc: dict, out: Path) -> dict:
     return doc
 
 
-def branch_readme(version: str, ref: str, repo: str, branch: str, with_images: bool) -> str:
+def branch_readme(version: str, ref: str, repo: str, branch: str, with_images: bool,
+                 tv_count: int = 0, radio_count: int = 0) -> str:
     # 产物只以标签发布：latest 是移动指针，日期标签不可变
     base = CDN_ROOT.format(repo, "latest")
     pinned = CDN_ROOT.format(repo, version)
@@ -115,7 +116,7 @@ def branch_readme(version: str, ref: str, repo: str, branch: str, with_images: b
         "|---|---|",
         "| cnrtinfos.css | 台标（雪碧图 / 单图 / 空占位）、Tabler 图标、网站 / 厂商 / 运营商 |",
         "| cnrtinfos.js | 自动挂载脚本，数据文件与本文件同级 |",
-        "| tv.json / radio.json | 1,114 / 1,010 条分媒体频道数据 |",
+        "| tv.json / radio.json | {:,} / {:,} 条分媒体频道数据 |".format(tv_count, radio_count),
         "| logos-tv.json / logos-radio.json | 台标索引（x256 / 雪碧图坐标） |",
         "| devices.json | 设备库：品牌 / LOGO 目录 + 机型详情（含实物图路径） |",
         "| websites.json | 网站目录：名称、域名、图标路径与来源 |",
@@ -231,7 +232,9 @@ def build_payload(out: Path, version: str, ref: str, repo: str,
         "files": JSON_FILES + ["cnrtinfos.css", "cnrtinfos.js"],
     }
     (out / "version.json").write_text(pretty(version_doc), encoding="utf-8")
-    (out / "README.md").write_text(branch_readme(version, ref, repo, "latest", with_images), encoding="utf-8")
+    (out / "README.md").write_text(
+        branch_readme(version, ref, repo, "latest", with_images, tv["channels"], radio["channels"]),
+        encoding="utf-8")
     for name in ("LICENSE", "DISCLAIMER.md"):
         source = ROOT / name
         if source.exists():

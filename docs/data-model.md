@@ -18,7 +18,7 @@
       "url": "https://www.nrta.gov.cn/art/2026/10/14/art_69_74218.html",
       "fetchedAt": "2026-09-30", "publishedAt": "2026-10-14", "path": "data/cnnrta/raw/2026-09/prefecture.xlsx" }
   ],
-  "stats": { "channels": 4421, "tv": 2662, "radio": 1759, "logos": 1895 },
+  "stats": { "channels": 4540, "tv": 2736, "radio": 1804, "logos": 2044 },
   "idRule": "台号 10 位 = [区划6][类型1][编号3] …",
   "broadcasters": [],
   "carriers": [],
@@ -27,7 +27,7 @@
 ```
 
 `sources[]` 由 `raw/<月>/manifest.tsv` 生成：`fetchedAt` = 数据覆盖 / 表内自述截止日，
-`publishedAt` = 总局页面发布日，`url` = 发布页，`path` = 仓库内归档文件；当前 8 份原件逐份登记。
+`publishedAt` = 总局页面发布日，`url` = 发布页，`path` = 仓库内归档文件；当前 15 项来源（快照 + 原始表）逐项登记。
 
 ## 频道记录
 
@@ -86,6 +86,8 @@
 | `refs.aliasSource` | `derived` \| `curated` \| `mixed` | 别名来源：规则派生 / 网络人工 / 两者兼有；无别名时缺省 |
 | `refs.aliasRefs` | object | curated 别名 → 来源 URL，逐条可追溯 |
 | `refs.iptv` | object | 境内 IPTV / 互动电视 / 有线专有轮播 / 融媒自办 / 移动电视名录标记：`kind`、`operator`，移动电视另记 `nrtaListed`；名录见 `data/iptv/channels.tsv` |
+| `refs.sourceListRefs` | string[] | 源清单 URL 列表（IPTV 名录频道的台标与社区源清单；条数记在 `refs.sourceLists`） |
+| `refs.operatorSource` / `refs.operatorQuote` | string | 运营主体的一手依据 URL 与原文摘录（IPTV 名录频道） |
 | `refs.paidLicense` | string | 总局《付费频道名录》许可证号（`PT…`），来自 2018-02 版等历史名录 |
 | `refs.specialChannel` | string | 专用频道说明（如「卫星数字专用频道」） |
 | `refs.closedAt` / `closedEvidence` / `closedSource` | string | 停播日期、依据与来源 URL |
@@ -185,7 +187,7 @@
 | 总局《经批准可使用频率频道表》FM / MW | 1 | 594 个频道 | 源表自述更新至 **2016-09-30**；`band` 记 `MW`（中波表）以区分来源；每个「波段 × 地级市」只保留功率最大的一座发射台，发射台名与功率留在 `frequencies.tsv` 的 `note` 列 |
 | 总局《地级以上广播电视播出机构及频道频率名录》（2026-11） | 1 | 5 个频道 | 表内覆盖至 **2026-09-30**，发布页 2026-10-14（武汉、黄冈、长沙、张家界、黔江各 1 条） |
 | 持证台官网（央广网「全国收听」页等）、省局公示、台站页 | 2 | 65 个频道 | 一城一频，`band` 记 `FM` 或 `AM`；含江苏省局 2024-05-20 表 59 条 |
-| 百科、聚合站、广播迷、台标图面文字（视觉识别） | 3 | 395 个频道 | **仅参考**：存量保留、不下架，等更优来源（层级 1 / 2 且带公告日期）出现时替换；清单见 `candidates/frequency-need-verify.tsv` |
+| 百科、聚合站、广播迷、台标图面文字（视觉识别） | 3 | 413 个频道 | **仅参考**：存量保留、不下架，等更优来源（层级 1 / 2 且带公告日期）出现时替换；清单见 `candidates/frequency-need-verify.tsv` |
 
 ### 来源日期（`updatedAt` / `refs.frequencyUpdatedAt`）
 
@@ -197,8 +199,8 @@
 | `frequencySourceTier` | 含义 | 频道数 |
 |---|---|---:|
 | `1` | 总局频率表（2016-09-30 表 + 2026-11 名录，最终依据） | 848 |
-| `2` | 持证台官网 / 省局公示 / 台站页（2026-12 起含江苏 2024 省局表） | 65 |
-| `3` | 百科、聚合站、广播迷、台标图面（仅参考；**只在我们没有任何频率时采用**，出处写来源站） | 395 |
+| `2` | 持证台官网 / 省局公示 / 台站页（2026-12 起含江苏 2024 省局表） | 87 |
+| `3` | 百科、聚合站、广播迷、台标图面（仅参考；**只在我们没有任何频率时采用**，出处写来源站） | 413 |
 
 | 频道情况 | 条数 | `refs.frequencyUpdatedAt` |
 |---|---:|---|
@@ -206,15 +208,18 @@
 | 取自总局 2026-11 名录（层级 1） | 5 | `2026-09-30`（表内覆盖日，发布页 2026-10-14） |
 | 取自江苏省局在播频率名录（层级 2） | 59 | `2024-05-20`（表内更新日期） |
 | 早期采自持证台官网 / 台站页（层级 2） | 6 | 1 条 `2024-12-19`，5 条缺（只需补日期） |
-| 采自百科 / 聚合站 / 广播迷 / 台标图面（层级 3） | 395 | 缺（站点无日期），已标来源 URL；层级不足但**保留**，等更优来源替换 |
+| 采自百科 / 聚合站 / 广播迷 / 台标图面（层级 3） | 413 | 缺（站点无日期），已标来源 URL；层级不足但**保留**，等更优来源替换 |
 
-284 行待改进记录见 `data/channels/candidates/frequency-need-verify.tsv`（`action` 列区分「补日期」与「等更优来源替换」；两者都**不影响现有数据继续发布**）。
+430 行待改进记录见 `data/channels/candidates/frequency-need-verify.tsv`（413 个层级 3 + 17 个层级 2 缺日期；由 `scripts/gen_frequency_verify.py` 现算；两者都**不影响现有数据继续发布**）。
+
+`data/channels/candidates/frequency-tsv-drift.tsv` 当前 0 条（表头保留）；原 62 个「TSV 与 channels.json 已知不一致」频道已逐条合并：38 条 tsv-only 补入 channels.json，31 条 json-more 补入 TSV，1 条来源差异按多源合并。
+CI 只允许清单内台号暂不一致；新增漂移或清单过期会在 `gen_frequencies.py --check` 中报错。这是待核对债务，不是长期豁免。
 
 总局这两张表的发布时间另在 `dist/cnrtinfos.json` 的 `sources` 段逐份标注：
 `fetchedAt` 记数据覆盖/自述截止日，`publishedAt` 记总局页面发布日，`url` 记发布页。
 
-现状：**1,309 个频道 / 3,021 条**频率，其中 904 个频道带来源日期；
-仍无频率的 450 个广播频道（县级 147 / 省级 197 / 市级 91 / 中央 15），主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
+现状：**1,348 个频道 / 3,122 条**频率，其中 913 个频道带来源日期；
+仍无频率的 456 个广播频道（县级 173 / 省级 192 / 市级 84 / 中央 30），主要是县级台与港澳台同名台。生成器 `scripts/gen_frequencies.py`（TSV → channels.json）。
 
 ## 分类（category）
 
@@ -322,7 +327,7 @@
 ```json
 {
   "schema": "cnrtinfos/devices/v1",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-25",
   "updatedAt": "2026-12-01",
   "stats": { "brands": 24, "models": 63, "carrierModels": 2, "logos": 24 },
   "carriers": [ { "code": "cm", "name": "中国移动", "boxBrand": "移动高清", "aliases": ["魔百和"] } ],
@@ -365,7 +370,7 @@
 ```json
 {
   "schema": "cnrtinfos/websites/v1",
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-25",
   "updatedAt": "2026-12-02",
   "note": "…",
   "licenseNote": "…",

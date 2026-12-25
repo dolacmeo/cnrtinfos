@@ -36,6 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "cnnrta" / "raw"
 SNAP_DIR = ROOT / "data" / "cnnrta"
+COUNT_EXCEPTIONS = SNAP_DIR / "count-exceptions.tsv"
 
 FILES = {
     "prefecture": "prefecture.xlsx",
@@ -173,6 +174,67 @@ def gen_prefecture(rows: list[list]) -> list[dict]:
             "radioCount": radio_count,
         })
     return out
+
+
+def load_count_exceptions() -> dict[tuple[str, str, str], dict]:
+    """读取「原表统计列 vs 节目列」已知差异。"""
+    if not COUNT_EXCEPTIONS.exists():
+        return {}
+    out = {}
+    for line in COUNT_EXCEPTIONS.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#") or line.startswith("month\t"):
+            continue
+        cols = line.split("\t")
+        if len(cols) < 7:
+            continue
+        month, prov, name = cols[0].strip(), cols[1].strip(), cols[2].strip()
+        out[(month, prov, name)] = {
+            "tvCount": to_int(cols[3]),
+            "radioCount": to_int(cols[4]),
+            "tvActual": to_int(cols[5]),
+            "radioActual": to_int(cols[6]),
+            "note": cols[7].strip() if len(cols) > 7 else "",
+        }
+    return out
+
+
+def count_mismatches(doc: dict) -> list[dict]:
+    """原表统计列与节目列条数不一致的持证台。"""
+    out = []
+    for x in doc.get("prefecture", []):
+        tv = len(x.get("tv") or [])
+        ov = len(x.get("tvOverseas") or [])
+        radio = len(x.get("radio") or [])
+        tv_count = x.get("tvCount") or 0
+        radio_count = x.get("radioCount") or 0
+        if tv_count != tv + ov or radio_count != radio:
+            out.append({
+                "prov": x.get("prov") or "",
+                "name": x.get("name") or "",
+                "tvCount": tv_count,
+                "tvActual": tv + ov,
+                "radioCount": radio_count,
+                "radioActual": radio,
+            })
+    return out
+
+
+def count_errors(month: str, doc: dict) -> tuple[list[dict], list[str]]:
+    """返回 (未登记的差异, 错误信息)；已登记且数字一致的差异不报错。"""
+    exceptions = load_count_exceptions()
+    mismatches = count_mismatches(doc)
+    unexpected = []
+    errors = []
+    for m in mismatches:
+        key = (month, m["prov"], m["name"])
+        ex = exceptions.get(key)
+        if not ex:
+            unexpected.append(m)
+            continue
+        if (ex["tvCount"], ex["radioCount"], ex["tvActual"], ex["radioActual"]) != (
+                m["tvCount"], m["radioCount"], m["tvActual"], m["radioActual"]):
+            errors.append("%s %s 的统计差异与 exceptions 不一致（例外记录已过期）" % (m["prov"], m["name"]))
+    return unexpected, errors
 
 
 def gen_education(rows: list[list]) -> list[dict]:
@@ -348,6 +410,19 @@ def main() -> int:
     print("原表统计列合计：电视 %d / 广播 %d" % (
         sum(x["tvCount"] or 0 for x in doc["prefecture"]),
         sum(x["radioCount"] or 0 for x in doc["prefecture"])))
+    mismatches = count_mismatches(doc)
+    exceptions = load_count_exceptions()
+    for m in mismatches:
+        known = (args.month, m["prov"], m["name"]) in exceptions
+        print("WARN 统计列不一致（%s）：%s %s 电视 %d/%d 广播 %d/%d" % (
+            "已登记" if known else "未登记", m["prov"], m["name"],
+            m["tvActual"], m["tvCount"], m["radioActual"], m["radioCount"]))
+    unexpected, errors = count_errors(args.month, doc)
+    for e in errors:
+        print("ERROR", e)
+    for m in unexpected:
+        print("ERROR 未登记的统计列差异：%s %s（电视 %d/%d，广播 %d/%d）" % (
+            m["prov"], m["name"], m["tvActual"], m["tvCount"], m["radioActual"], m["radioCount"]))
     if args.check:
         target = SNAP_DIR / ("%s.json" % args.month)
         if not target.exists():
@@ -356,10 +431,15 @@ def main() -> int:
         if json.loads(target.read_text(encoding="utf-8")) != doc:
             print("DIFF 快照与源表不一致：%s" % target)
             return 1
-        print("OK 快照与源表一致")
+        if unexpected or errors:
+            return 1
+        print("OK 快照与源表一致；统计差异已登记 %d 条" % len(mismatches))
         return 0
     if args.report:
         return 0
+    if unexpected or errors:
+        print("未写快照：先登记或复核统计差异")
+        return 1
     target = SNAP_DIR / ("%s.json" % args.month)
     target.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("wrote %s" % target.relative_to(ROOT))

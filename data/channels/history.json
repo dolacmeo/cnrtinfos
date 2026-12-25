@@ -1,6 +1,6 @@
 {
   "schema": "cnrtinfos/channel-history/v1",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "events": [
     {
       "eventId": "hebeisannong-rename-c1",
@@ -255,6 +255,32 @@
       "from": "CHC高清电影",
       "to": "影迷电影",
       "note": "电影卫星频道节目制作中心开办，2018-02 版许可证 PT100019。库内 0000000959「CHC高清电影」与 0000000960「CHC电影」是旧名 / 同台标重复记录"
+    },
+    {
+      "eventId": "2026-09-28-njjtgb-close",
+      "channelId": "njjtgb-511000.cn",
+      "channelName": "内江交通广播",
+      "type": "close",
+      "effectiveDate": "2026-09-28",
+      "announcedAt": "2026-09-22",
+      "sourceUrl": "https://news.qq.com/rain/a/20260922A03OQC00",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "note": "内江市融媒体中心 2026-09-22 公告：经国家广播电视总局、四川省广播电视局批复，FM102.7 内江交通广播 2026-09-28 0 时停播，原节目并入 FM93.4 内江综合广播"
+    },
+    {
+      "eventId": "2026-12-25-qdytgb-merge",
+      "channelId": "qdyytygb.cn",
+      "channelName": "青岛音乐体育广播",
+      "type": "merge",
+      "sourceUrl": "http://www.guangbomi.com/live/sd/FM915simul.html",
+      "sourceTier": 3,
+      "evidenceLevel": "C",
+      "status": "candidate",
+      "from": "青岛音体广播",
+      "to": "青岛音乐体育广播",
+      "note": "cnstream 2026-11 补充批清单「青岛音体广播」（旧记录 3700001017 / qdytgb.cn）与库内 3702001004 青岛音乐体育广播同为 FM91.5、同属青岛广播电视台（许可证 3315003）；2026-12-25 维护者决定并入，旧记录删除，名称入别名"
     }
   ]
 }

@@ -14,8 +14,9 @@
     python scripts/gen_review.py            # 生成页面与数据文件
     python scripts/gen_review.py --check    # 只校验（不写文件），CI 用
 
-状态：data/review/state.json，键为 kind:id；五标签
-    approved 已审核 / todo 待补充 / replace 需更换 / doubt 存疑 / 空 未审核
+状态：data/review/state.json，键为 kind:id；人工四标签 + 机检一态
+    approved 已审核（仅人工）/ auto 机检通过（非人工）/ todo 待补充 / replace 需更换 /
+    doubt 存疑 / 空 未审核
 """
 from __future__ import annotations
 
@@ -39,7 +40,7 @@ MANIFEST = ROOT / "data" / "verified" / "manifest.tsv"
 IMG = ROOT / "images"
 PREFIX = "../"
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
-SCHEMA = "cnrtinfos/review/3"
+SCHEMA = "cnrtinfos/review/4"
 
 LEVEL_CN = {"central": "央级", "province": "省级", "city": "市级", "county": "县级"}
 CATEGORY_CN = {
@@ -302,7 +303,7 @@ def kind_obj(key, domain, label, desc, id_label, columns, items):
 
 
 def counts_of(items):
-    c = {"approved": 0, "todo": 0, "replace": 0, "doubt": 0, "idle": 0}
+    c = {"approved": 0, "auto": 0, "todo": 0, "replace": 0, "doubt": 0, "idle": 0}
     for it in items:
         st = it.get("state") or ""
         if st in c:
@@ -444,8 +445,8 @@ def build():
     kinds.append(kind_obj("freq", "ch", "广播频率", "frequencies.tsv：每个频道每条频率一行，来源与层级逐条可查", "台号 | 波段 | 频率",
                           ["台号", "频道", "波段", "频率", "城市", "层级", "更新", "来源域名"], freq_items))
 
-    # 可靠信源直接过审：层级 1（总局）/ 2（持证台官网、省局公示）/ 3（百科、商业站点、
-    # 台标图面）只要带来源 URL 都视为可靠；只有完全无来源的条目才留人工。
+    # 有来源 URL 的条目做机检过审，但不再计入人工「已审核」。
+    # 层级 3（百科、商业站点、台标图面）仍需按 L4-02 等更优来源替换。
     for it in freq_items:
         fld = it.get("fields") or {}
         _tier = (fld.get("sourceTier") or "").strip()
@@ -454,17 +455,17 @@ def build():
         if not _src:
             continue
         if _tier in ("1", "2"):
-            it["state"] = "approved"
-            it["note"] = "自动过审：官方来源（层级 %s）" % _tier
+            it["state"] = "auto"
+            it["note"] = "机检通过（非人工）：官方来源（层级 %s）" % _tier
         elif _tier == "3" and "台标" in _note:
-            it["state"] = "approved"
-            it["note"] = "自动过审：台标图面（频道标志）"
+            it["state"] = "auto"
+            it["note"] = "机检通过（非人工）：台标图面（频道标志）"
         elif _tier == "3":
-            it["state"] = "approved"
-            it["note"] = "自动过审：百科 / 商业站点（层级 3）"
+            it["state"] = "auto"
+            it["note"] = "机检通过（非人工）：百科 / 商业站点（层级 3）"
         else:
-            it["state"] = "approved"
-            it["note"] = "自动过审：有来源 URL（未标层级）"
+            it["state"] = "auto"
+            it["note"] = "机检通过（非人工）：有来源 URL（未标层级）"
 
     # ---------- 频率官方来源清单 ----------
     fsrc_items = []
@@ -594,15 +595,15 @@ def build():
         _auto = ""
         _radio_ok = (ch.get("mediaType") != "radio") or _radio_text_ok(stem)
         if size and _size_ok(w, h) and has_alpha(path) and src and not alts_map.get(stem) and _radio_ok:
-            _auto = "自动过审：%d×%d 透明 PNG，来源 %s" % (w, h, domain_of(src) or "已标注")
+            _auto = "机检通过（非人工）：%d×%d 透明 PNG，来源 %s" % (w, h, domain_of(src) or "已标注")
         elif (ch.get("mediaType") == "radio" and size and _size_ok(w, h) and src
               and stem not in dup_of and _radio_ok):
-            _auto = "自动过审：广播台标 %d×%d，图上无 TV/电视台，来源 %s" % (w, h, domain_of(src) or "已标注")
+            _auto = "机检通过（非人工）：广播台标 %d×%d，图上无 TV/电视台，来源 %s" % (w, h, domain_of(src) or "已标注")
         cells = ["%d×%d" % (w, h) if size else "—", human_bytes(path.stat().st_size),
                  (dup_of.get(stem) or "—"), domain_of(src) or "—"]
         item = mk(rel, ch.get("name") or stem, cells, issues,
                   thumb=PREFIX + rel + "?v=" + digest_of[stem][:8], url=PREFIX + rel,
-                  lock=lock_of(rel, digest_of[stem]), src=src, meta=channel_meta(ch), sub="logo", default_state=("approved" if _auto else ""),
+                  lock=lock_of(rel, digest_of[stem]), src=src, meta=channel_meta(ch), sub="logo", default_state=("auto" if _auto else ""),
                   fields={"source": src})
         if _auto:
             item["note"] = _auto
@@ -1004,7 +1005,7 @@ def build():
         {"key": "rel", "label": "发布与文档", "desc": "dist 产物与 docs"},
     ]
     domains = [d for d in domains if any(k["domain"] == d["key"] for k in kinds)]
-    totals = {"total": 0, "approved": 0, "todo": 0, "replace": 0, "doubt": 0, "idle": 0, "issues": 0}
+    totals = {"total": 0, "approved": 0, "auto": 0, "todo": 0, "replace": 0, "doubt": 0, "idle": 0, "issues": 0}
     for k in kinds:
         c = counts_of(k["items"])
         k["total"] = len(k["items"])
@@ -1013,7 +1014,7 @@ def build():
         k["file"] = "review-data/" + k["key"] + ".js"
         k["editFields"] = EDIT_FIELDS.get(k["key"], [])
         k["choices"] = CHOICES.get(k["key"], [])
-        for name in ("approved", "todo", "replace", "doubt", "idle"):
+        for name in ("approved", "auto", "todo", "replace", "doubt", "idle"):
             totals[name] += c[name]
         totals["total"] += k["total"]
         totals["issues"] += k["issues"]
@@ -1071,13 +1072,13 @@ def main() -> int:
     totals = data["totals"]
     empty_kinds = [k["key"] for k in data["kinds"] if k["total"] == 0]
     if args.check:
-        print("%-20s %-18s %6s %8s %8s %8s %8s %8s" % ("kind", "label", "total", "ok", "todo", "replace", "doubt", "idle"))
+        print("%-20s %-18s %6s %8s %8s %8s %8s %8s %8s" % ("kind", "label", "total", "ok", "auto", "todo", "replace", "doubt", "idle"))
         for k in data["kinds"]:
             c = k["counts"]
-            print("%-20s %-18s %6d %8d %8d %8d %8d %8d" % (k["key"], k["label"], k["total"],
-                                                            c["approved"], c["todo"], c["replace"], c["doubt"], c["idle"]))
-        print("%-20s %-18s %6d %8d %8d %8d %8d %8d" % ("TOTAL", "", totals["total"], totals["approved"],
-                                                        totals["todo"], totals["replace"], totals["doubt"], totals["idle"]))
+            print("%-20s %-18s %6d %8d %8d %8d %8d %8d %8d" % (k["key"], k["label"], k["total"],
+                                                            c["approved"], c["auto"], c["todo"], c["replace"], c["doubt"], c["idle"]))
+        print("%-20s %-18s %6d %8d %8d %8d %8d %8d %8d" % ("TOTAL", "", totals["total"], totals["approved"],
+                                                        totals["auto"], totals["todo"], totals["replace"], totals["doubt"], totals["idle"]))
         print("类目 %d 个 / 条目 %d / 状态标记 %d / 孤儿标记 %d / 已锁定文件 %d"
               % (len(data["kinds"]), totals["total"], len(state), len(orphans), data["lockedCount"]))
         for key in empty_kinds:
@@ -1123,8 +1124,8 @@ def main() -> int:
     size = sum(p.stat().st_size for p in OUT_DATA.glob("*.js"))
     print("写出 %s（%d 类 / %d 项 / 数据 %.1f MB / 数据基线 %s）" % (
         OUT_HTML.relative_to(ROOT).as_posix(), len(data["kinds"]), totals["total"], size / (1 << 20), manifest["dataBase"]))
-    print("进度：已审核 %d / 待补充 %d / 需更换 %d / 存疑 %d / 未审核 %d（共 %d）" % (
-        totals["approved"], totals["todo"], totals["replace"], totals["doubt"], totals["idle"], totals["total"]))
+    print("进度：人工已审核 %d / 机检通过 %d / 待补充 %d / 需更换 %d / 存疑 %d / 未审核 %d（共 %d）" % (
+        totals["approved"], totals["auto"], totals["todo"], totals["replace"], totals["doubt"], totals["idle"], totals["total"]))
     for key in empty_kinds:
         print("WARN 类目为空:", key)
     if orphans:

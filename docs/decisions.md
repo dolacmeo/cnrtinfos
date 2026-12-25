@@ -112,3 +112,91 @@ cnstream（Release 包作离线锚点）、doplayer（静态嵌入 `dist/` + `im
 - 沿革事件（更名 / 停播 / 合并）一律登记 `data/channels/history.json`。
 - 本批变动逐条（台号 / id / 图片 / 下游影响）见 [changes-20261224.md](changes-20261224.md)。
 - `validate.py` 的红线扫描跳过 `tmp/`（`.gitignore` 排除的采集缓存，不入库）。
+
+### 11.1 第二批：IPTV 轮播频道台标（2026-12-24 晚）
+
+- **台号**：名录内频道的三位编号 `001`–`999` 全部可用，不分普通 / 800 购物 / 900 付费段；`validate.py` 对带 `refs.iptv` 的记录跳过号段校验。既有记录台号不动，已腾出的旧号不复用。
+- **id**：新频道用「品牌-拼音首字母」（`newtv-dzdy.cn` / `ihot-adj.cn` / `cibn-jlp.cn` / `bjiptv-tyl.cn`），逐条写进 `id-pinned.txt` 固定。既有 id 不改。
+- **名称不含分辨率**：HD / 4K / 超清等写法不进取名，带分辨率的写法进别名（`NewTV动作电影` 的别名 `NewTV HD 动作电影`）；`gen_aliases.py` 对「名称不带、别名带分辨率」的 curated 别名不再按冗余跳过。既有名称不改。
+- **证据**：官方渠道查不到这些轮播频道的名录（2026-12-24 逐入口检索官网、官方号、总局与省局公示、运营商官方页、政府采购文件），运营主体可查实。记录里 `refs.iptv.operator` 填官方查实的主体，`refs.operatorSource` / `refs.operatorQuote` 留一手依据；频道名以台标为准，`refs.sourceListRefs` 列源清单，`evidenceTier` 按源清单条数取 C / D，`refs.note` 写明无官方名录。
+- 同一品牌的两张同名台标（「CIBN HD 纪录片」与「CIBN 纪录片」）算一条，用 HD 台标。
+- 既有记录里台标品牌与记录不符的（古装剧场、经典剧场、江苏移动4K影视频道、动作影院、留学世界）**暂不处理**，待维护者另行决定。
+- 本批变动逐条见 [changes-20261224-iptv-logos.md](changes-20261224-iptv-logos.md)。
+- **运营方与检索留痕入库**：运营方与关联主体逐条记在 `data/iptv/operators.tsv`（主体、角色、官网、一手依据 URL、原文摘录、层级、核验日期），汇总说明见 [iptv-sources.md](iptv-sources.md)，四份检索原件归档在 `data/iptv/research/20261224/`。运营方是后续核对频道归属的依据，未核的运营方标「未核」，不猜。
+
+### 11.2 第三批：cnstream 台标 / 锚点缺口（2026-12-25）
+
+- **范围**：只处理 cnstream v0.3.2 电视播放列表里没有台标的 10 条；广播播放列表「伴音」组不处理（维护者决定）。
+- **新增锚点 3 条**：`0000000087` CGTN Global Biz、`0000000088` China en Vivo、`0000000997` NewTV黑莓动画。两条 FAST 频道不在总局名录里，也不属于境内 IPTV 名录，按中央普通频道收录；`refs.evidenceBasis` 记「运营方新闻稿 + 源清单」，`refs.operatorSource` / `refs.operatorQuote` 留一手依据。NewTV黑莓动画的名称用 NewTV 前缀（维护者决定，台标图内无 NewTV），沿用 NewTV 系列的「仅源清单线索」。
+- **补台标 6 张**：流内抓帧裁切 3 张（河北文旅体育、邢台城市生活、松原生活），聚合站 3 张（徐州影视文旅、句容生活、茌平综合）；官方台标查无的在 `refs.logoSourceEvidence` 写明查无。
+- **小图破例**：松原生活频道台标内容宽 92px，低于 100px 门槛，`refs.logoCheck` 标注破例收录、待换源。
+- **复核更正（2026-12-25）**：`NewTV金牌综艺` 已有锚点 `0000000944`（2026-12-24 入库，IPTV 轮播，已有台标）；「X剧场」是腾讯视频剧集厂牌，不是频道，不建锚点。该条在 cnstream 侧只是漏映射（12-16 审计早于锚点入库），已补 `stream_channel`。详见 [changes-20261225-newtv-jpzy-correction.md](changes-20261225-newtv-jpzy-correction.md)。
+- 逐条变动与一手依据见 [changes-20261225-cnstream-logogap.md](changes-20261225-cnstream-logogap.md)；检索原件 `data/iptv/research/20261225/R1-newtv-heimei.md`。
+
+## 12. 广播无锚点复核与补锚点（2026-12-25）
+
+- 2026-12-25 维护者口径：**总局批准的广播频道**（《地级以上广播电视播出机构及频道频率名录》广播节目单列名）与**地方实际存在的广播频道**归同一类（广播频道）；**网络电台**单独一类，不进 `channels.json`。
+- 对 `tmp/cnstream-radio-logogap-20261225/radio-no-anchor.tsv` 的 187 个无锚点清单名逐条复核：没有能对上 2026-11 总局名录广播节目单的；补 32 条广播频道锚点：31 条「地方实际存在」（27 条 `evidenceTier=B` 仅机构在册，4 条 `D` 仅源清单线索）+ 1 条行业台（`长江水上安全信息台·长江之声`，按维护者口径归中央，`0000001035`）。
+- `烟台经典音乐广播` 原 12-19 审计建议归 `ytyygb.cn`（烟台音乐广播）有误：前者 FM94.8、后者 FM105.9，是同城两个频道 → 按新锚点 `3706001006` 收录。
+- 2026-12-25 查证：`青岛FM9.26` = `3700001013` 青岛西海岸综合广播（FM92.6）→ 不是新锚点，已在 `aliases.curated.tsv` 补别名；`长江水上安全信息台·长江之声` = 交通运输部长江航务管理局成立的行业公益广播电台（非广电播出机构）→ 按 2026-12-25 维护者指示归属中央，补 0000001035。
+- **网络电台**单独一类：`data/channels/candidates/radio-network.tsv`（16 条，未审计复核后判为网络电台，已逐条查来源），不进 `channels.json`。
+- 逐条见 [changes-20261225-radio-anchor.md](changes-20261225-radio-anchor.md)。
+
+## 13. 网络电台分类（2026-12-25）
+
+- 按维护者 2026-12-25 指示：网络电台与 `data/iptv/` 分类同样，单独一套锚点 —— 新建 `data/network-radio/` 名录（`channels.tsv` + `README.md`），频道记录仍在 `channels.json`，以 `refs.networkRadio = {kind: "网络电台"}` 标记。
+- 本批 16 条网络电台清单名（`data/channels/candidates/radio-network.tsv`）归并为 14 个锚点，台号 `0000001036`–`0000001049`（中央普通段）、`level=central`、`region.gb=000000`；id 写进 `id-pinned.txt`。网络电台单独一类，不与总局批准 / 地方实际存在的广播频道混计。
+
+## 14. 广播台标第一批（2026-12-25）
+
+- 只处理 540 个有锚点缺台标频道里带 `logoCandidate`/`logoSource` 线索的 79 个：下载即成功 26 个，逐张用本地 qwen4:35b-a3b 读图 + 内容宽≥100px 门槛复核，accept 15、同台共用 3（登记 logo-shared）、reject 电视台标 6、reject 小图 2，其余 53 个下载未成（Cloudflare 403 等）待后续。
+- 18 张入 `images/channels/raw/<台号>.png`，x256/雪碧图重建；`refs.logoSource` / `logoSourceTier=3` / `logoSourceEvidence` / `logoCheck` 逐条写。台标 raw 1,979→1,997（广播 714→732）。
+- 逐条见 [changes-20261225-radio-logo-batch1.md](changes-20261225-radio-logo-batch1.md)。
+
+## 15. 广播台标第二、三批（2026-12-25）
+
+- 第一批后 53 个候选被 Cloudflare（radio.0472.org）拦，ego 浏览器 Turnstile 点不过 → 改 fanmingming/live radio 库精确匹配 17（16 accept、1 拒）及蜻蜓FM 台站封面 18 个 id → 14 accept、3 拒（宣传卡/照片横幅/张冠李戴），另 6300001005 青海新闻综合广播青海之声 用 fanmingming 同名 1 张。
+- 台标 raw 1,997→2,028（广播 732→763），无台标 2,544→2,513，覆盖率 43.98%→44.66%。
+- 逐条见 [changes-20261225-radio-logo-batch2-3.md](changes-20261225-radio-logo-batch2-3.md)。
+
+## 16. 广播台标第四、五、六批（2026-12-25）
+
+- 18 个 pending 再补 6 张：崂山广播、菏泽音乐广播、河南影视广播（yunfm / 河南广播网 台站页封面）、AI潮流音乐台（蜻蜓FM 15318300 封面）、河北经济广播（官网栏目头图裁切）、黑龙江朝语广播（zuiai 台站图裁切）。台标 raw 2,028→2,034（广播 763→769），无台标 2,513→2,507。
+- 另：内江交通广播 2026-09-28 停播（公告 09-22）应改 closed；青岛音体广播 与 青岛音乐体育广播 同频 91.5 疑重复；黑龙江朝语广播、河北经济广播 有候选图但有水印 / 需裁切。
+- 剩余 12 个 pending：内江交通广播应改 closed、青岛音体广播疑与青岛音乐体育广播重复；其余 9 个暂无公开台标。
+- 逐条见 [changes-20261225-radio-logo-batch4-6.md](changes-20261225-radio-logo-batch4-6.md)。
+
+## 17. 内江交通广播停播 / 青岛音体广播并库（2026-12-25）
+
+- 内江交通广播（5110001002）：内江市融媒体中心 2026-09-22 公告，FM102.7 2026-09-28 0 时停播、节目并入 FM93.4 内江综合广播；`status=closed`，`refs.closedAt=2026-09-28`，`history.json` 新增 close 事件。
+- 青岛音体广播（3700001017）：与 3702001004 青岛音乐体育广播同为 FM91.5、同许可证 3315003，按 2026-12-25 维护者决定并入；旧记录删除、名称入别名，`id-migration.tsv` / `number-migration.tsv` 留迁移，`history.json` 新增 merge 事件。
+- 频道 4,541→4,540；广播 1,805→1,804；在播/停播 4,531/10→4,529/11；频率 1,309/3,021→1,308/3,020。
+- 逐条见 [changes-20261225-njtgb-close-qdytgb-merge.md](changes-20261225-njtgb-close-qdytgb-merge.md)。
+
+## 18. 广播台标第七批（radio.0472.org，2026-12-25）
+
+- 维护者手动通过 Cloudflare 验证后，用 ego 浏览器逐个打开 radio.0472.org 的 `?id=<id>&logo`，走 `ytmedia.radio.cn` 重定向取 9 张台标：海城综合广播、靖江广播、平湖交通生活广播、平潭综合广播、宁德交通旅游广播、河南信息广播、湖南金鹰广播、成都潮台、新疆柯尔克孜语综合广播。台标 raw 2,034→2,043（广播 769→778），无台标 2,506→2,497，覆盖率 44.80%→45.00%。
+- 仍缺 `3306001004 绍兴之声`（fanmingming 404、官网/聚合站均无可核实图），留 pending。
+- 逐条见 [changes-20261225-radio-logo-batch7.md](changes-20261225-radio-logo-batch7.md)。
+
+## 19. 广播台标第八批 / 清单清零（2026-12-25）
+
+- 最后一个 `3306001004 绍兴之声` 用蜻蜓FM 频道 5052（FM93.6 绍兴综合广播，同频 93.6）封面补齐，图内「绍兴之声 FM93.6」。台标 raw 2,043→2,044（广播 778→779），无台标 2,497→2,496，覆盖率 45.00%→45.02%。
+- `radio-logo-review-20261225.tsv` 的 pending 清零（79 条候选全部有结论：accept 62 / 同台共用 3 / 拒 12 / merged 1 / closed 1）。
+- 逐条见 [changes-20261225-radio-logo-batch8.md](changes-20261225-radio-logo-batch8.md)。
+
+## 20. 审核台机检状态与源表漂移（2026-12-25）
+
+- **审核台状态拆分**：`approved` 只表示人工核验通过；生成器对「有来源 URL 的频率 / 满足尺寸与透明条件且来源可写的台标」标记为 `auto`（机检通过，非人工）。`auto` 单列、不进入人工完成率。`state.json` 不写 `auto`，人工提交仍只写 approved / todo / replace / doubt。
+- **频率源表孤儿行清理**：`frequencies.tsv` 删除了 23 行孤儿 / 迁移前重复台号（如 `4100001005`、`5100001008`、`5100001019`、`3100001015` 等）；这些行对应的频率已存在于当前频道记录，删除不减少发布频率。清理后 `gen_frequencies.py --check` 从 23 行孤儿错误降为 0。
+- **已知漂移基线**：`data/channels/candidates/frequency-tsv-drift.tsv` 已逐条核对清零（表头保留）。原 62 个不一致频道中：38 条 tsv-only 频率补入 `channels.json`，31 条 json-more 频率补入 `frequencies.tsv`，1 条来源差异按多源合并；CI 新增差异会失败。
+- **NRTA 统计列差异**：`data/cnnrta/count-exceptions.tsv` 登记安徽宿州广播电视台「原表统计广播 3、节目列只列 2」的差异；`gen_cnnrta.py --check` 对未登记差异失败，原始 xlsx 不改。
+- **频率弱来源清单**：`frequency-need-verify.tsv` 改由 `scripts/gen_frequency_verify.py` 从 `channels.json` 现算，当前 430 行（413 个层级 3 + 17 个层级 2 缺日期）；不再手工维护。
+- **流地址红线**：`4104821001` 原 `refs.frequencySources` 含 `cnTV1_ALL.m3u8`，已替换为映象网 2017-08-21 文章（汝州人民广播电台 FM99.8 改版开播）；`validate.py` 的流地址正则补上引号和查询串，并跳过 `__pycache__`，避免把播放列表地址或本地字节码误放行/误报。
+
+## 21. 子代理数据收集第一轮（2026-12-25）
+
+- **缺失频率**：`freq-missing` 产出 68 条候选 / 27 个频道；父级采纳 64 条 high / 23 个频道，来源为台湾 NER、警察广播电台、讲客、汉声、香港新城 / 商台、江苏广电局 2024 名录；4 条 medium 未采纳。频率总数为 3,058→3,122，覆盖 1,325→1,348 个频道，无频率 479→456。
+- **电视台标**：`logo-tv` 产出 17 条候选；父级采纳 9 条 high（合肥 5 / 石家庄 4，官方站点头图/机构台标，同台共用），新增 2 组 `logo-shared.tsv`；4 条 low/uncertain、4 条 rejected 未采纳。
+- **广播台标**：`logo-radio-2` 下载并检查 53 张，父级采纳 30 条 high（fanmingming/live radio 镜像，真 PNG、内容宽达标、OCR 未见 TV 字样）；4 张与现有 raw 字节相同，按同台共用登记 4 组 `logo-shared.tsv`；18 条 medium、3 条 uncertain、2 条 rejected 未采纳。raw 2,044→2,083，缺口 2,496→2,457。
+- **未完成**：`freq-weak`（421→430 行弱来源）与 `logo-radio`（1,025 个缺图广播）两个子代理因本会话工具不可用/上下文限制失败，未产出候选；本轮未把它们的失败计入数据，后续需换执行方式重试。

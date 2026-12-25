@@ -33,7 +33,8 @@
 | `guangbomi-vs-nrta.tsv` | 1,684 | `prov` `name` `freq` `href` `verdict` `matchNumber` `matchName` `nrtaInstitution` `program` | 广播迷条目逐条回溯广电总局名录的判定：`1` 已在本库 808 / `2` 名录列了该频道、本库缺 43（经同频比对 33 条是**别名**，非缺台）/ `3` 机构在册但名录未列该频道 429 / `4` 县级机构在册但名录不列频道名 165 / `5` 总局查无此机构 239。**只有 1、2 之内能确认的才补，3/4/5 按「总局没有就不补」处理**，原始数据仍留在 `guangbomi-radio.tsv` |
 | `guangbomi-radio.tsv` | 1,890 | `prov` `name` `freq` `title` `href` | 广播迷 guangbomi.com 广播列表全量快照（37 个地区入口 + 分页）：站点自报 2,122 台，去重后 1,890 条，其中 1,774 条带频率串。**层级 3**，判档与使用边界见 [guangbomi.md](guangbomi.md) |
 | `guangbomi-changes.tsv` | 86 | `eventDate` `publishDate` `type` `channel` `newName` `number` `name` `mediaType` `province` `gbmName` `gbmHref` `broadcaster` `evidence` `url` | 广播迷 /news/radio（频道资讯）+ /news/jiemu（节目资讯）里抽出的**频道级变动事件**：停播 2 / 更名 5 / 复播 3 / 改版 28 / 开播 45 / 频率调整 3，年份 2011 15 / 2012 39 / 2013 27 / 2023 5；29 条能对上本库台号。**层级 3，只作沿革线索**（P2-4 底稿），见 [guangbomi.md](guangbomi.md) §十 |
-| `frequency-need-verify.tsv` | 284 | `number` `name` `level` `province` `freqCount` `sourceTier` `issue` `action` `sources` | 已有频率但**来源一般**的频道：261 条缺来源日期（其中 257 条同时只靠层级 3：百科 / 聚合站 / 台标图面），4 条只缺日期，23 条等更优来源替换。数据**照常发布不下架**；`action=补日期` 补日期，`action=等更优来源替换` 只在出现层级 1/2 且带公告日期的来源时才替换 |
+| `frequency-need-verify.tsv` | 430 | `number` `name` `level` `province` `freqCount` `sourceTier` `issue` `action` `sources` | 已有频率但**来源一般**的频道：413 条只靠层级 3（百科 / 聚合站 / 台标图面），17 条为层级 2 缺来源日期。由 `scripts/gen_frequency_verify.py` 从 `channels.json` 现算；数据**照常发布不下架**，`action=补日期` 补日期，`action=等更优来源替换` 只在出现层级 1/2 且带公告日期的来源时才替换 |
+| `frequency-tsv-drift.tsv` | 0 | `number` `name` `oldCount` `newCount` `kind` `note` | 已知漂移已逐条核对并清零；当前仅保留表头作为登记入口。62 个旧漂移的修正是：38 条 tsv-only 补入 `channels.json`、31 条 json-more 补入 `frequencies.tsv`、1 条来源差异按多源合并 |
 
 ## 三、使用纪律
 

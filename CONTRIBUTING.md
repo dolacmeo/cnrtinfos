@@ -20,6 +20,8 @@
 ```bash
 python scripts/build.py          # 重建 dist（含 devices.json / websites.json）
 python scripts/build_web.py      # 重建分媒体数据、台标索引与 CSS / JS
+python scripts/gen_frequencies.py --check       # 频率 TSV 与 channels.json（只允许已登记漂移）
+python scripts/gen_frequency_verify.py --check  # 频率弱来源清单可复现
 python scripts/validate.py       # 契约校验；退出码 0 = 通过
 python scripts/doc_stats.py      # 文档统计数字以它为准（改了数据记得回填 docs）
 ```

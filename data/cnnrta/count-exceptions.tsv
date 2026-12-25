@@ -1,0 +1,6 @@
+# 总局名录「原表统计列」与「节目列」条数的已知差异。
+# 原始 xlsx 不改；这里只登记差异与待复核说明。未登记的差异会被 gen_cnnrta.py --check 拦住。
+# 列：month prov name tvCount radioCount tvActual radioActual note
+month	prov	name	tvCount	radioCount	tvActual	radioActual	note
+2026-09	安徽	宿州广播电视台	2	3	2	2	原表统计列广播 3，节目列只列「综合广播、交通音乐广播」2 条；待安徽局/总局复核
+2026-11	安徽	宿州广播电视台	2	3	2	2	原版统计列广播 3，节目列只列「综合广播、交通音乐广播」2 条；待安徽局/总局复核

@@ -42,6 +42,10 @@ SOURCE_DERIVED = "derived"
 SOURCE_CURATED = "curated"
 SOURCE_MIXED = "mixed"
 
+# 分辨率写法：名称不带、别名带（HD / 4K / 超清…）时按别名保留，不按冗余跳过
+# （docs/decisions.md §11，2026-12-24 维护者决定：名称不写分辨率，带分辨率的写法算别名）。
+RESOLUTION = re.compile(r"(?i)(hd|sd|4k|8k|高清|超清|标清|超高清)")
+
 # 归一化规则集中在 name_norm.py（4K/8K 品牌号尤其重要）。
 sys.path.insert(0, str(ROOT / "scripts"))
 from name_norm import normalize  # noqa: E402
@@ -148,8 +152,9 @@ def build(channels: list[dict], curated: dict[str, list[tuple[str, str, str]]]):
                 stats["curated_conflict"] += 1
                 continue
             if key == normalize(name) or key in keys_of_current():
-                stats["curated_redundant"] += 1
-                continue
+                if not (RESOLUTION.search(alias) and not RESOLUTION.search(name)):
+                    stats["curated_redundant"] += 1
+                    continue
             aliases.append(alias)
             occupied[media][key].add(number)
             has_curated = True

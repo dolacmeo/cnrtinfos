@@ -1,4 +1,53 @@
 number	id	name	kind	operator	nrtaListed	evidence	firstSeen	note
+0000000038	ihot-adj.cn	iHOT爱电竞	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000039	ihot-adz.cn	iHOT爱谍战	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000040	ihot-adm.cn	iHOT爱动漫	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000041	ihot-ahj.cn	iHOT爱怀旧	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000042	ihot-ajt.cn	iHOT爱家庭	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 4 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000043	ihot-ajh.cn	iHOT爱江湖	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000044	ihot-ajm.cn	iHOT爱解密	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 4 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000045	ihot-ajd.cn	iHOT爱经典	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000046	ihot-ajw.cn	iHOT爱军武	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000047	ihot-akh.cn	iHOT爱科幻	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 6 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000048	ihot-akx.cn	iHOT爱科学	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、qist/tvbox ITV.txt；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000049	ihot-alm.cn	iHOT爱浪漫	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 6 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000050	ihot-als.cn	iHOT爱历史	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 6 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000051	ihot-alq.cn	iHOT爱猎奇	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000052	ihot-alx.cn	iHOT爱旅行	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000053	ihot-ams.cn	iHOT爱美食	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000054	ihot-aqt.cn	iHOT爱奇谈	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000055	ihot-aqc.cn	iHOT爱青春	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 4 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000056	ihot-asc.cn	iHOT爱赛车	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000057	ihot-ass.cn	iHOT爱时尚	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000058	ihot-asj.cn	iHOT爱世界	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 4 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000059	ihot-ats.cn	iHOT爱探索	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 4 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000060	ihot-awj.cn	iHOT爱玩具	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000061	ihot-axj.cn	iHOT爱喜剧	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 6 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000062	ihot-axy.cn	iHOT爱悬疑	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000063	ihot-ayj.cn	iHOT爱幼教	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 5 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000064	ihot-ayl.cn	iHOT爱娱乐	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000065	ihot-ayx.cn	iHOT爱院线	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 6 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV、xisohi/CHINA-IPTV、电视猫·浙江移动IPTV 分组、恩山论坛 2023-09 清单；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000066	ihot-ajx.cn	iHOT爱极限	轮播	待核	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、kakaxi-1/IPTV；官方渠道查无 iHOT 品牌与频道名录（2026-12-24）；3 层线索指向华数/浙江华数、浙江移动 IPTV
+0000000067	cibn-gzjc.cn	CIBN古装剧场	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000068	cibn-dhly.cn	CIBN动画乐园	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000069	cibn-jyjc.cn	CIBN骄阳剧场	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000070	cibn-ljsy.cn	CIBN流金岁月	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000071	cibn-fsyd.cn	CIBN风尚运动	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000072	cibn-zrx.cn	CIBN真人秀	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000073	cibn-wdy.cn	CIBN微电影	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000074	cibn-jlp.cn	CIBN纪录片	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000075	cibn-zh.cn	CIBN综合	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000076	cibn-dy.cn	CIBN电影	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000077	cibn-dzyy.cn	CIBN动作影院	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000078	cibn-hlw.cn	CIBN好莱坞	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000079	cibn-jpyy.cn	CIBN精品影院	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000080	cibn-js.cn	CIBN军事	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000081	cibn-lxsj.cn	CIBN留学世界	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000082	cibn-qc.cn	CIBN汽车	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000083	cibn-qgyy.cn	CIBN情感影院	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000084	cibn-xjyy.cn	CIBN喜剧影院	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000085	cibn-ysyx.cn	CIBN艺术院线	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
+0000000086	cibn-yxdp.cn	CIBN院线大片	轮播	CIBN互联网电视（国广东方）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无频道名录（2026-12-24）；官方称联播群；CIBN 是互联网电视（OTT）平台，2016 年总局 IPTV 持证名单无 CIBN，是否在 IPTV 播出无官方依据
 0000000938	newtv.cn	NewTV怡伴健康	轮播	中国IPTV（央视网·爱上电视传媒）	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000939	newtv-000000.cn	NewTV精品体育	轮播	中国IPTV（央视网·爱上电视传媒）	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000940	newtv-000000-940.cn	NewTV精品纪录	轮播	中国IPTV（央视网·爱上电视传媒）	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
@@ -8,7 +57,6 @@ number	id	name	kind	operator	nrtaListed	evidence	firstSeen	note
 0000000944	newtv-000000-944.cn	NewTV金牌综艺	轮播	中国IPTV（央视网·爱上电视传媒）	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000945	ihot.cn	iHOT爱体育	轮播	待核	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000946	ihot-000000.cn	iHOT爱都市	轮播	待核	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
-3301000906	qssh.cn	求索生活	轮播	华数数字电视传媒集团	no	仅源清单线索	2026-12-24	
 0000000953	jypd.cn	金庸频道	轮播	中国移动咪咕	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000954	mlss.cn	魅力时尚	IPTV专有	北京联通IPTV	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
 0000000955	mgty.cn	咪咕体育	轮播	中国移动咪咕	no	仅源清单线索	2026-12-24	仅源清单线索，无机构级别依据
@@ -31,7 +79,30 @@ number	id	name	kind	operator	nrtaListed	evidence	firstSeen	note
 0000000974	newtv-000000-974.cn	NewTV炫舞未来	轮播	中国IPTV（央视网·爱上电视传媒）	no	实拍：cnstream 抓帧 屏上标「炫舞未来」：ch13_f1.jpg（2026-12-24）	2026-12-24	源清单：黑龙江移动 IPTV 清单（人工提供）。2026-12-24 用户要求按台标改名（原清单名 CCTV-6电影）；同样无锚点，是否补待定
 0000000975	newtv-000000-975.cn	NewTV烽烟剧场	轮播	中国IPTV（央视网·爱上电视传媒）	no	实拍：cnstream 抓帧 屏上标「烽烟剧场」：ch14_f1.jpg（2026-12-24）	2026-12-24	源清单：精选源。2026-12-24 用户要求按台标改名（原清单名 NewTV精品纪录）；同样无锚点，是否补待定
 0000000976	newtv-000000-976.cn	NewTV精品萌宠	轮播	中国IPTV（央视网·爱上电视传媒）	no	实拍：cnstream 抓帧 屏上标「精品萌宠」：ch15_f1.jpg（2026-12-24）	2026-12-24	源清单：精选源。仅源清单线索，无机构级别依据
+0000000977	newtv-dzdy.cn	NewTV动作电影	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000978	newtv-zggf.cn	NewTV中国功夫	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000979	newtv-dbrj.cn	NewTV东北热剧	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000980	newtv-jsxy.cn	NewTV惊悚悬疑	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000981	newtv-mxdp.cn	NewTV明星大片	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000982	newtv-wbsj.cn	NewTV武搏世界	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000983	newtv-aqxj.cn	NewTV爱情喜剧	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000984	newtv-jpdj.cn	NewTV精品大剧	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 3 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、CCSH/IPTV、xisohi/CHINA-IPTV；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000985	newtv-cjdsj.cn	NewTV超级电视剧	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000986	newtv-mlhlj.cn	NewTV魅力黑龙江	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000987	newtv-mljx.cn	NewTV魅力江西	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000988	newtv-mlsd.cn	NewTV魅力山东	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000989	newtv-mlgd.cn	NewTV魅力广东	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000990	newtv-mlsc.cn	NewTV魅力四川	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000991	newtv-mljl.cn	NewTV魅力吉林	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000992	newtv-mlgx.cn	NewTV魅力广西	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000993	newtv-mlyn.cn	NewTV魅力云南	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000994	newtv-mlxx.cn	NewTV魅力潇湘	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000995	newtv-jkyy.cn	NewTV健康有约	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000996	newtv-jcbj.cn	NewTV精彩搏击	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（atsushi444/iptv）+ 源清单 1 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标；官方渠道查无轮播频道名录（2026-12-24）；NewTV 为未来电视（央视网控股）品牌，IPTV 轮播频道的 NewTV 前缀无官方说明
+0000000997	newtv-hmdh.cn	NewTV黑莓动画	轮播	中国IPTV（央视网·爱上电视传媒）	no	台标（fanmingming/live）+ 源清单 3 个；官网查无频道名录	2026-12-25	源清单：精选源、atsushi444/iptv VIP.txt、CCSH/IPTV 与 epg.112114.xyz 文件名「NEWTV黑莓动画」；台标图内无 NewTV 字样；官方渠道查无频道名录（2026-12-25）
 1100000012	bjdjkpd.cn	北京IPTV大健康频道	IPTV专有	北京IPTV	no	仅机构在册	2026-12-24	
+1100000015	bjiptv-tbb.cn	北京IPTV淘BABY	IPTV专有	北京IPTV	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方只写「至少 7 个高清自制频道及 1 个 4K 自制频道」不点名（2026 招标文件）；台标 6 高清 + 1 4K 与之数量吻合
+1100000016	bjiptv-tyl.cn	北京IPTV淘娱乐	IPTV专有	北京IPTV	no	台标（atsushi444/iptv）+ 源清单 2 个；官网查无频道名录	2026-12-24	源清单：atsushi444/iptv 台标、xisohi/CHINA-IPTV；官方只写「至少 7 个高清自制频道及 1 个 4K 自制频道」不点名（2026 招标文件）；台标 6 高清 + 1 4K 与之数量吻合
 1100000907	doxyx.cn	DOX院线	轮播	北京天天放送文化传播有限公司	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录
 1100000908	doxjc.cn	DOX剧场	轮播	北京天天放送文化传播有限公司	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录
 1100000909	doxxy.cn	DOX新艺	轮播	北京天天放送文化传播有限公司	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；运营方：北京天天放送文化传播有限公司（2009 年「DOX 多可视」开播方，待复核）；总局付费频道名录未收录
@@ -71,6 +142,7 @@ number	id	name	kind	operator	nrtaListed	evidence	firstSeen	note
 3301000903	hdomyy.cn	HD欧美影院	互动电视	华数数字电视传媒集团	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录
 3301000904	qsdw.cn	求索动物	轮播	华数（求索纪录4K 延伸版块）	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录
 3301000905	qskx.cn	求索科学	轮播	华数（求索纪录4K 延伸版块）	no		2026-12-24	电视猫数字付费目录 2026-12-02 实测在播（7 天节目单）；华数传媒 HSCM 频道组；总局付费频道名录未收录，待补录
+3301000906	qssh.cn	求索生活	轮播	华数数字电视传媒集团	no	仅源清单线索	2026-12-24	
 3301000907	hsdypd.cn	华数电影频道	电影轮播	华数数字电视传媒集团	no	屏底台标「华数 WASU」：cnstream 抓帧 ch27_f2.jpg（2026-12-24）	2026-12-24	源清单：vipxb/zhibo 输出。2026-12-24 用户要求按台标改名（原清单名 CCTV-6）；同样无锚点，是否补待定
 3301100001	yhtypd.cn	余杭体育频道	融媒自办	杭州市余杭区融媒体中心	no	仅机构在册	2026-12-24	
 3301100003	yhyypd.cn	余杭影院频道	融媒自办	杭州市余杭区融媒体中心	no	仅机构在册	2026-12-24	
